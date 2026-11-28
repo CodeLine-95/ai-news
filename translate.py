@@ -536,7 +536,7 @@ BRAND_TERMS = [
     # 意译成「人类的」，产出「人类工程师」——公司名彻底丢失，故补入还原表。
     ("Anthropic", ["安特罗皮克", "人类学", "安思罗匹克", "安索匹克", "anthropic公司",
                    "大赦国际", "人类学国际职业介绍所", "人类学国际",
-                   "人类公司", "人类组织"]),
+                   "人类公司", "人类组织", "人类杂志"]),
     ("Google", ["谷歌", "古歌", "哥OGLE"]),
     ("Microsoft", ["微软", "微软公司"]),
     ("Meta", ["元公司", "梅塔", "Facebook母公司"]),
@@ -947,6 +947,10 @@ TERM_FIXES = [
     ("人类研究员", "Anthropic 研究员", ["anthropic"]),
     # "Anthropic Says ..." 被模型意译成「人类论文说」，还原为「Anthropic 说」
     ("人类论文说", "Anthropic 说", ["anthropic"]),
+    # 2026-11-29 05:00 巡检：标题开头被译成「人类杂志」，摘要开头被译成
+    # 「人类一直」，两处都把 Anthropic 公司名彻底丢掉，补入还原表。
+    ("人类杂志", "Anthropic", ["anthropic"]),
+    ("人类一直", "Anthropic 一直", ["anthropic"]),
     ("大赦国际", "Anthropic", ["anthropic"]),
     ("反重力", "Antigravity", ["antigravity"]),
     ("云飞拉", "Cloudflare", ["cloudflare"]),
