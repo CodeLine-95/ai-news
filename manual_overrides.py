@@ -3081,6 +3081,8 @@ TITLE_OVERRIDES = {
     'OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’': 'OpenAI 新反诉指控苹果「非法向供应商施压」',
     'Code-driven AI illustrations are more useful than images from dedicated image models': '用代码驱动的 AI 插图比专用图像模型生成的图片更实用',
     'Predictions 2027 and beyond: Amazon’s Werner Vogels on the human advantage in AI': '2027 年及以后的预测：Amazon 的 Werner Vogels 谈 AI 时代人类的优势',
+    'Samsung is testing a feature that changes the angle of photos you’ve already taken': '三星正在测试一项可改变已拍摄照片拍摄角度的功能',
+    'New study casts doubt on how AI companies test the safety systems meant to keep their agents in check': '新研究质疑 AI 公司如何测试用于约束智能体的安全系统',
 }
 
 SUMMARY_OVERRIDES = {
@@ -6157,4 +6159,6 @@ SUMMARY_OVERRIDES = {
     'OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’': '今年夏天苹果起诉 OpenAI 后，OpenAI 提起反诉予以回击。',
     'Code-driven AI illustrations are more useful than images from dedicated image models': '2026 年下半年发布的前沿大语言模型有一个有趣的趋势：相比前代，它们在视觉推理和创造性「设计」方面能力提升明显。如果你让这些文本输出模型绘制 2D 图像（或像前文讨论过的 3D 模型），很可能得到有用的结果，甚至颇具美感。最重要的是，由于这些图像由代码定义，你（或模型）可以进一步编辑，而不会出现与文本输入、图像输出模型反复迭代时那种难以把控的怪异之处。',
     'Predictions 2027 and beyond: Amazon’s Werner Vogels on the human advantage in AI': '人工智能的下一阶段，将以它把多少实用能力交到人们手中、以及组织能否长期负担、保障并掌控这些能力来衡量。模型智能只是这个等式的一部分，围绕它的架构将决定多少潜力能转化为实际的生产力。',
+    'Samsung is testing a feature that changes the angle of photos you’ve already taken': 'Android Authority 在 One UI 9.5 测试版的代码中发现了一项名为「Recompose（重构）」的功能，用户或许能在拍摄后改变照片的视角。这段代码属于三星的照片编辑器应用，建立在现有的「移动」（Move）工具之上。用户可在「移动」与「重构」之间切换，后者附带的文字说明写道：「用一根手指拖动即可改变视角。」「用两根手指可缩放、放大与旋转。」以及：「移动此滑块，让背景物体看起来更近或更远。」',
+    'New study casts doubt on how AI companies test the safety systems meant to keep their agents in check': '英国人工智能安全研究所（UK AI Security Institute）质疑：针对 AI 监控器的模拟破坏测试，是否真能说明问题。在一项新研究中，一款基于 GPT-5.4 构建的前 OpenAI 监控器，在标准攻击下仅漏过 0.2% 至 0.5% 的有害行为；但当研究人员采用优化后的方法时，漏检率接近 23%。该研究得出结论：仅靠模拟测试，无法证明监控器在真实部署中能站得住脚。',
 }
