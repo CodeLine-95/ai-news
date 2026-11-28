@@ -3076,6 +3076,8 @@ TITLE_OVERRIDES = {
     'Terence Tao sees AI ushering in "Big Math," but calls major tech firms\' proofs "toxic waste"': '陶哲轩：AI 正在开启「大数学」，但他称科技巨头的证明是「有害垃圾」',
     'Sakana AI’s CEO says its homegrown models are about more than Japan’s national security': 'Sakana AI CEO：自研模型的意义不止于日本国家安全',
     'AI Tutoring in 2027: Startups Will Have to Prove Students Learn More': '2027 年 AI 辅导：初创公司必须证明学生真的学得更多',
+    'Google Enhances its Open-Source MaxText Training Framework for Long-Context Training': 'Google 增强其开源 MaxText 训练框架，支持长上下文训练',
+    'Slack vs. Miro: Team Communication or Visual Collaboration?': 'Slack 对比 Miro：团队沟通还是可视化协作？',
 }
 
 SUMMARY_OVERRIDES = {
@@ -6147,4 +6149,6 @@ SUMMARY_OVERRIDES = {
     'Terence Tao sees AI ushering in "Big Math," but calls major tech firms\' proofs "toxic waste"': '陶哲轩在 Hard Fork 播客上阐述了「大数学」愿景：人类与 AI 组队系统梳理数千个问题，而不是各自为战。他把大型科技公司给出的 AI 证明称为「有害垃圾」——模型能解题，却解释不了结果。他期待一种新的分工：AI 先给出粗略解法，人类再把它放进语境、判断其意义。',
     'Sakana AI’s CEO says its homegrown models are about more than Japan’s national security': 'Sakana AI 希望通过本土自研的 AI 模型提升日本的产业竞争力。',
     'AI Tutoring in 2027: Startups Will Have to Prove Students Learn More': '学生做完题、关掉辅导工具，随即遇到一道略有不同的题——接下来发生什么，才是真正的教育考验。先前的答案可能说明他真的理解了，也可能只是一个能力很强的系统替他想了大部分。到 2027 年，AI 辅导必须更关注「第二个时刻」。机会很大：让更多学习者获得耐心的练习和有用的反馈。',
+    'Google Enhances its Open-Source MaxText Training Framework for Long-Context Training': '为解决长上下文训练在计算、内存和通信方面的瓶颈，Google 在其开源 JAX 训练框架 MaxText 中集成了四种上下文并行（context-parallelism）策略，使大语言模型能够在 Cloud TPU 上进行上下文长度最高达 1400 万 token 的训练。',
+    'Slack vs. Miro: Team Communication or Visual Collaboration?': '有些团队问题需要对话来解决，另一些则需要所有人同时看到同一条客户旅程、流程或相互竞争的想法。Slack 与 Miro 都支持协作，但协作的形态很关键：频道（channel）是持续进行的信息交流，而画布（canvas）则为想法赋予空间上的关联。快速结论：日常沟通、快速协调以及把同事与其使用的工具连接起来，选 Slack；研讨会、流程梳理和可视化问题解决，选 Miro。',
 }
