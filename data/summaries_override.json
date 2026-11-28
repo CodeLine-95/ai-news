@@ -3068,5 +3068,8 @@
   "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security": "Sakana AI 希望通过本土自研的 AI 模型提升日本的产业竞争力。",
   "AI Tutoring in 2027: Startups Will Have to Prove Students Learn More": "学生做完题、关掉辅导工具，随即遇到一道略有不同的题——接下来发生什么，才是真正的教育考验。先前的答案可能说明他真的理解了，也可能只是一个能力很强的系统替他想了大部分。到 2027 年，AI 辅导必须更关注「第二个时刻」。机会很大：让更多学习者获得耐心的练习和有用的反馈。",
   "Google Enhances its Open-Source MaxText Training Framework for Long-Context Training": "为解决长上下文训练在计算、内存和通信方面的瓶颈，Google 在其开源 JAX 训练框架 MaxText 中集成了四种上下文并行（context-parallelism）策略，使大语言模型能够在 Cloud TPU 上进行上下文长度最高达 1400 万 token 的训练。",
-  "Slack vs. Miro: Team Communication or Visual Collaboration?": "有些团队问题需要对话来解决，另一些则需要所有人同时看到同一条客户旅程、流程或相互竞争的想法。Slack 与 Miro 都支持协作，但协作的形态很关键：频道（channel）是持续进行的信息交流，而画布（canvas）则为想法赋予空间上的关联。快速结论：日常沟通、快速协调以及把同事与其使用的工具连接起来，选 Slack；研讨会、流程梳理和可视化问题解决，选 Miro。"
+  "Slack vs. Miro: Team Communication or Visual Collaboration?": "有些团队问题需要对话来解决，另一些则需要所有人同时看到同一条客户旅程、流程或相互竞争的想法。Slack 与 Miro 都支持协作，但协作的形态很关键：频道（channel）是持续进行的信息交流，而画布（canvas）则为想法赋予空间上的关联。快速结论：日常沟通、快速协调以及把同事与其使用的工具连接起来，选 Slack；研讨会、流程梳理和可视化问题解决，选 Miro。",
+  "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’": "今年夏天苹果起诉 OpenAI 后，OpenAI 提起反诉予以回击。",
+  "Code-driven AI illustrations are more useful than images from dedicated image models": "2026 年下半年发布的前沿大语言模型有一个有趣的趋势：相比前代，它们在视觉推理和创造性「设计」方面能力提升明显。如果你让这些文本输出模型绘制 2D 图像（或像前文讨论过的 3D 模型），很可能得到有用的结果，甚至颇具美感。最重要的是，由于这些图像由代码定义，你（或模型）可以进一步编辑，而不会出现与文本输入、图像输出模型反复迭代时那种难以把控的怪异之处。",
+  "Predictions 2027 and beyond: Amazon’s Werner Vogels on the human advantage in AI": "人工智能的下一阶段，将以它把多少实用能力交到人们手中、以及组织能否长期负担、保障并掌控这些能力来衡量。模型智能只是这个等式的一部分，围绕它的架构将决定多少潜力能转化为实际的生产力。"
 }
