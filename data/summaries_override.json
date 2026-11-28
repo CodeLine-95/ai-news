@@ -3063,5 +3063,8 @@
   "Anthropic Introduces Claude Ship to Review, Fix, and Approve Pull Requests by Policy": "Anthropic 在 Claude Team 与 Enterprise 计划中推出 Claude Ship——一组可审查 GitHub 拉取请求、推送修复代码，并按团队策略批准变更的智能体。",
   "Robotics startup Embo raises $110 million in seed funding to build world-model AI for robots": "Embo 完成 1.1 亿美元种子融资，用于构建基于世界模型的通用机器人大脑。其 AI 从互联网视频中学习物理世界的运作方式，并在仿真环境中练习运动技能。Google DeepMind、Meta 与 MIT 的研究人员参与创立，通用机器人 AI 竞赛正在加速。",
   "Poetry for Engineers: Prompt Engineering for Odysseus": "I. 奥德修斯问神谕：去伊塔卡的最短路线？避开独眼巨人，避开塞壬，优先选有 Wi-Fi 的渡轮。神谕思考三秒：正在重新计算……思考中……要不要换一条风景更好的路线？II. 奥德修斯再问：告诉我已知世界之外有什么。神谕给出十二个来源、三张地图、两条警告，还有一座从未存在过、却被说得煞有介事的岛屿。奥德修斯低声自语：哦，缪斯，神谕又产生幻觉了……神谕继续说：看，我知道凯法利尼亚有个特别的地方，还有几招能带你回家。要我继续吗？III. 于是奥德修斯问出最后一个问题：如果我能知道一切，为什么还要亲自前往？从未横渡咸海的知识，价值何在？神谕沉默，光标闪烁，没有答案。奥德修斯依旧足智多谋，启航出海并喊道：那么，究竟是谁在为谁导航？",
-  "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence": "英国议会正向 Anthropic 施压。委员会主席 Liam Byrne 要求在 12 月 4 日前拿到 METR 关于 AI 加速发展的安全报告完整版（未经删节）。METR 批评 Anthropic 在发布前删去了「信息量最大」的证据。此事引发更广泛的质疑：自愿性 AI 安全评估究竟有多透明，也再次凸显欧洲对美国 AI 实验室的依赖。"
+  "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence": "英国议会正向 Anthropic 施压。委员会主席 Liam Byrne 要求在 12 月 4 日前拿到 METR 关于 AI 加速发展的安全报告完整版（未经删节）。METR 批评 Anthropic 在发布前删去了「信息量最大」的证据。此事引发更广泛的质疑：自愿性 AI 安全评估究竟有多透明，也再次凸显欧洲对美国 AI 实验室的依赖。",
+  "Terence Tao sees AI ushering in \"Big Math,\" but calls major tech firms' proofs \"toxic waste\"": "陶哲轩在 Hard Fork 播客上阐述了「大数学」愿景：人类与 AI 组队系统梳理数千个问题，而不是各自为战。他把大型科技公司给出的 AI 证明称为「有害垃圾」——模型能解题，却解释不了结果。他期待一种新的分工：AI 先给出粗略解法，人类再把它放进语境、判断其意义。",
+  "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security": "Sakana AI 希望通过本土自研的 AI 模型提升日本的产业竞争力。",
+  "AI Tutoring in 2027: Startups Will Have to Prove Students Learn More": "学生做完题、关掉辅导工具，随即遇到一道略有不同的题——接下来发生什么，才是真正的教育考验。先前的答案可能说明他真的理解了，也可能只是一个能力很强的系统替他想了大部分。到 2027 年，AI 辅导必须更关注「第二个时刻」。机会很大：让更多学习者获得耐心的练习和有用的反馈。"
 }
