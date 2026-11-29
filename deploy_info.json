@@ -86,7 +86,7 @@
     "translation_coverage": "2937/2937 (100%)",
     "code_changed": true,
     "republished": false,
-    "git_push": "待推送 patrol-1500 断言脚本与巡检记录",
+    "git_push": "已推送 ba61a3a 至 origin/main",
     "styles": {
       "entry_before_rules": 0,
       "metrics_padding_all_zero": true,
