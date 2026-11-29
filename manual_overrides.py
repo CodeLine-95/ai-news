@@ -3083,6 +3083,8 @@ TITLE_OVERRIDES = {
     'Predictions 2027 and beyond: Amazon’s Werner Vogels on the human advantage in AI': '2027 年及以后的预测：Amazon 的 Werner Vogels 谈 AI 时代人类的优势',
     'Samsung is testing a feature that changes the angle of photos you’ve already taken': '三星正在测试一项可改变已拍摄照片拍摄角度的功能',
     'New study casts doubt on how AI companies test the safety systems meant to keep their agents in check': '新研究质疑 AI 公司如何测试用于约束智能体的安全系统',
+    'Anthropic denies that Claude is ‘trained to sabotage work’': 'Anthropic 否认 Claude 被「训练去破坏工作」',
+    'Long-Context Inference': '长上下文推理',
 }
 
 SUMMARY_OVERRIDES = {
@@ -6162,4 +6164,5 @@ SUMMARY_OVERRIDES = {
     'Samsung is testing a feature that changes the angle of photos you’ve already taken': 'Android Authority 在 One UI 9.5 测试版的代码中发现了一项名为「Recompose（重构）」的功能，用户或许能在拍摄后改变照片的视角。这段代码属于三星的照片编辑器应用，建立在现有的「移动」（Move）工具之上。用户可在「移动」与「重构」之间切换，后者附带的文字说明写道：「用一根手指拖动即可改变视角。」「用两根手指可缩放、放大与旋转。」以及：「移动此滑块，让背景物体看起来更近或更远。」',
     'New study casts doubt on how AI companies test the safety systems meant to keep their agents in check': '英国人工智能安全研究所（UK AI Security Institute）质疑：针对 AI 监控器的模拟破坏测试，是否真能说明问题。在一项新研究中，一款基于 GPT-5.4 构建的前 OpenAI 监控器，在标准攻击下仅漏过 0.2% 至 0.5% 的有害行为；但当研究人员采用优化后的方法时，漏检率接近 23%。该研究得出结论：仅靠模拟测试，无法证明监控器在真实部署中能站得住脚。',
     'Anthropic denies that Claude is ‘trained to sabotage work’': 'Anthropic 一直在回应外界对其聊天机器人 Claude 破坏某些类型工作的指控。',
+    'Long-Context Inference': '概览 本文分为四部分：• 长上下文的成本 • 分块预填充（Chunked Prefill） • 长生命周期 KV 状态的管理 • 筛选有用上下文。「长上下文的成本」一节指出：对于包含 $N$ 个 token 的提示词，若要执行完整的因果注意力，预填充阶段需要计算一个 $N \\times N$ 得分矩阵的三角部分。',
 }

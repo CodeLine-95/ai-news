@@ -740,6 +740,14 @@ BRAND_TERMS = [
 # 通用 AI 领域术语：无论原文是否出现品牌名，都按固定搭配还原。
 # (需在译文中出现的错误片段, 正确写法, 触发所需的英文关键词)
 TERM_FIXES = [
+    # ---- 2026-11-29 08:00 巡检新增 ----
+    # Long-Context Inference 一文的三个专业术语被 NLLB 误译：
+    # Chunked Prefill 是「分块预填充」不是「碎片预填」；
+    # Long-Lived KV State 指 KV 缓存的生命周期，不是「长生」；
+    # Selecting Useful Context 是「筛选有用上下文」，不是「选择有用文本」。
+    ("碎片预填", "分块预填充", ["chunked prefill"]),
+    ("长生 KV", "长生命周期 KV", ["long-lived kv"]),
+    ("选择有用文本", "筛选有用上下文", ["selecting useful context"]),
     # ---- 2026-11-03 02:30 巡检新增 ----
     # 1) Brave 是浏览器厂商名（Security/Privacy 浏览器），
     #    NLLB 按普通英文词意译成「勇敢」，正文里出现「勇敢软件」
