@@ -1,0 +1,126 @@
+{
+  "time": "2026-11-30 03:00 例行巡检",
+  "all_pass": true,
+  "states": {
+    "light": {
+      "file": "/workspace/ai-news/screenshots/巡检-0300-1130-默认浅色.png",
+      "entry_before_rules": 0,
+      "entry_before_content": "none",
+      "metrics_padding": [
+        "0px",
+        "0px",
+        "0px",
+        "0px"
+      ],
+      "metrics_padding_all_zero": true,
+      "sync_buttons": [],
+      "entries": 2932,
+      "data_theme": "light",
+      "theme_btns": [
+        "dark",
+        "light",
+        "auto"
+      ],
+      "view_btns": [
+        "zh",
+        "en"
+      ]
+    },
+    "dark": {
+      "file": "/workspace/ai-news/screenshots/巡检-0300-1130-暗黑.png",
+      "entry_before_rules": 0,
+      "entry_before_content": "none",
+      "metrics_padding": [
+        "0px",
+        "0px",
+        "0px",
+        "0px"
+      ],
+      "metrics_padding_all_zero": true,
+      "sync_buttons": [],
+      "entries": 2932,
+      "data_theme": "dark",
+      "theme_btns": [
+        "dark",
+        "light",
+        "auto"
+      ],
+      "view_btns": [
+        "zh",
+        "en"
+      ]
+    },
+    "auto_dark": {
+      "file": "/workspace/ai-news/screenshots/巡检-0300-1130-系统自动-深色.png",
+      "entry_before_rules": 0,
+      "entry_before_content": "none",
+      "metrics_padding": [
+        "0px",
+        "0px",
+        "0px",
+        "0px"
+      ],
+      "metrics_padding_all_zero": true,
+      "sync_buttons": [],
+      "entries": 2932,
+      "data_theme": "dark",
+      "theme_btns": [
+        "dark",
+        "light",
+        "auto"
+      ],
+      "view_btns": [
+        "zh",
+        "en"
+      ]
+    },
+    "auto_light": {
+      "file": "/workspace/ai-news/screenshots/巡检-0300-1130-系统自动-浅色.png",
+      "entry_before_rules": 0,
+      "entry_before_content": "none",
+      "metrics_padding": [
+        "0px",
+        "0px",
+        "0px",
+        "0px"
+      ],
+      "metrics_padding_all_zero": true,
+      "sync_buttons": [],
+      "entries": 2932,
+      "data_theme": "light",
+      "theme_btns": [
+        "dark",
+        "light",
+        "auto"
+      ],
+      "view_btns": [
+        "zh",
+        "en"
+      ]
+    },
+    "en": {
+      "file": "/workspace/ai-news/screenshots/巡检-0300-1130-英文原文.png",
+      "entry_before_rules": 0,
+      "entry_before_content": "none",
+      "metrics_padding": [
+        "0px",
+        "0px",
+        "0px",
+        "0px"
+      ],
+      "metrics_padding_all_zero": true,
+      "sync_buttons": [],
+      "entries": 2932,
+      "data_theme": "light",
+      "theme_btns": [
+        "dark",
+        "light",
+        "auto"
+      ],
+      "view_btns": [
+        "zh",
+        "en"
+      ]
+    }
+  }
+}

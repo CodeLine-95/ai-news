@@ -1,0 +1,104 @@
+{
+  "light": {
+    "entry_before_rules": 0,
+    "entry_before_content": "none",
+    "metrics_padding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "metrics_padding_all_zero": true,
+    "sync_buttons": [],
+    "entries": 2932,
+    "data_theme": "light",
+    "has_theme_toggle": true,
+    "has_view_toggle": true,
+    "body_bg": "rgb(244, 247, 251)"
+  },
+  "dark": {
+    "entry_before_rules": 0,
+    "entry_before_content": "none",
+    "metrics_padding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "metrics_padding_all_zero": true,
+    "sync_buttons": [],
+    "entries": 2930,
+    "data_theme": "dark",
+    "has_theme_toggle": true,
+    "has_view_toggle": true,
+    "body_bg": "rgb(7, 12, 22)"
+  },
+  "auto_dark": {
+    "entry_before_rules": 0,
+    "entry_before_content": "none",
+    "metrics_padding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "metrics_padding_all_zero": true,
+    "sync_buttons": [],
+    "entries": 2930,
+    "data_theme": "dark",
+    "has_theme_toggle": true,
+    "has_view_toggle": true,
+    "body_bg": "rgb(7, 12, 22)"
+  },
+  "auto_light": {
+    "entry_before_rules": 0,
+    "entry_before_content": "none",
+    "metrics_padding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "metrics_padding_all_zero": true,
+    "sync_buttons": [],
+    "entries": 2930,
+    "data_theme": "light",
+    "has_theme_toggle": true,
+    "has_view_toggle": true,
+    "body_bg": "rgb(244, 247, 251)"
+  },
+  "en": {
+    "entry_before_rules": 0,
+    "entry_before_content": "none",
+    "metrics_padding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "metrics_padding_all_zero": true,
+    "sync_buttons": [],
+    "entries": 2930,
+    "data_theme": "light",
+    "has_theme_toggle": true,
+    "has_view_toggle": true,
+    "body_bg": "rgb(244, 247, 251)"
+  },
+  "online": {
+    "entry_before_rules": 0,
+    "entry_before_content": "none",
+    "metrics_padding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "metrics_padding_all_zero": true,
+    "sync_buttons": [],
+    "entries": 2930,
+    "data_theme": "light",
+    "has_theme_toggle": true,
+    "has_view_toggle": true,
+    "body_bg": "rgb(244, 247, 251)"
+  }
+}
