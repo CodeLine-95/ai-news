@@ -1,0 +1,28 @@
+{
+  "time": "2026-11-29 20:00",
+  "url": "https://a7888a7e046ffc95b.app.workbuddy.host/?sharecode=YM64NRHD37",
+  "auto_follows_dark": true,
+  "auto_follows_light": true,
+  "light_bg": "rgb(244, 247, 251)",
+  "dark_bg": "rgb(7, 12, 22)",
+  "entry_before_content": "none",
+  "entry_before_all_zero": true,
+  "metrics_padding_all_zero": true,
+  "no_sync_button": true,
+  "theme_modes": [
+    "dark",
+    "light",
+    "auto"
+  ],
+  "local_entries": 2932,
+  "online_entries": 2932,
+  "online_metric": "17",
+  "shots": {
+    "light": "/workspace/ai-news/screenshots/deliverable_2000_patrol_light.png",
+    "dark": "/workspace/ai-news/screenshots/deliverable_2000_patrol_dark.png",
+    "auto_dark": "/workspace/ai-news/screenshots/deliverable_2000_patrol_auto_dark.png",
+    "auto_light": "/workspace/ai-news/screenshots/deliverable_2000_patrol_auto_light.png",
+    "en": "/workspace/ai-news/screenshots/deliverable_2000_patrol_en.png",
+    "online": "/workspace/ai-news/screenshots/deliverable_2000_patrol_online.png"
+  }
+}
