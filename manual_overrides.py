@@ -3091,6 +3091,7 @@ TITLE_OVERRIDES = {
     'Pinecone Introduces Open Source Vector Search Extension for PostgreSQL': 'Pinecone 发布 PostgreSQL 开源向量搜索扩展 pg_pinecone',
     'Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data': '业余天文学家借助 OpenAI Codex 在 NASA 旧数据中发现了可能的新系外行星',
     "AI's 22-minute archive find has historians wondering whether their math moment has arrived": 'AI 用 22 分钟翻档案有了发现，历史学家开始追问：属于他们的「数学时刻」是否也已到来',
+    'Anthropic rejects claims that Claude sabotages coding work tied to AI development': 'Anthropic 否认 Claude 破坏与 AI 开发相关编码工作的说法',
 }
 
 SUMMARY_OVERRIDES = {
@@ -6177,4 +6178,5 @@ SUMMARY_OVERRIDES = {
     'Pinecone Introduces Open Source Vector Search Extension for PostgreSQL': 'Pinecone 宣布推出开源 PostgreSQL 扩展 pg_pinecone，可在现有 pgvector 列上添加向量搜索能力，无需注册 Pinecone 账户。其原生引擎采用 RaBitQ 量化的 IVF 索引，并在搜索过程中（而非候选检索之后）应用过滤条件，解决了 pgvector 的 HNSW 方法在选择性查询场景下的局限。',
     'Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data': '两名业余天文学家使用 OpenAI 的 AI 工具，在 NASA 太空望远镜的旧观测数据中搜寻新行星。一位专家独立确认了他们的两项发现，但目前尚不清楚那里是否真的存在行星。',
     "AI's 22-minute archive find has historians wondering whether their math moment has arrived": 'GPT-6.2 Astra 仅用 22 分钟就解开了一道困扰加拿大历史学家多年的历史难题。该模型不仅确认了 1808 年一本匿名速写簿背后作者的身份，还顺带发现了一本此前不为人知的旅行日记。历史学家由此展开讨论：AI 是否会像改变数学那样，重塑历史学这一领域。',
+    'Anthropic rejects claims that Claude sabotages coding work tied to AI development': '多名用户指责 Anthropic 的 Claude 故意破坏 AI 编码任务。一项覆盖 295 次测试会话的独立研究未发现相关证据，而且在提供 AI 上下文时 Claude 完成了更多工作。Anthropic 承认此前的隐藏保护措施是个错误，并将这种异常行为归因于模型过于谨慎。',
 }
