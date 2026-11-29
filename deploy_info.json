@@ -5,7 +5,7 @@
   "sharecode_required": true,
   "app": "ai-news-app",
   "port": 8080,
-  "published_at": "2026-11-27T16:05:00+08:00",
+  "published_at": "2026-11-29T14:06:00+08:00",
   "stack": "FastAPI + 静态前端 + 后台定时抓取（每小时整点）+ NLLB-200 离线翻译",
   "start_cmd": "python3.11 main.py",
   "auto_sync": "后端每小时整点自动抓取并写库（对齐整点，间隔恒为 3600s），每轮术语确定性重清洗 + 人工覆盖表回写；前端每 60 秒轮询 /api/news 自动刷新，全站无手动同步按钮",
@@ -36,9 +36,9 @@
   "report_file": "/workspace/ai-news/AI资讯摘要.md",
   "data_file": "/workspace/ai-news/data/news.json",
   "checks": {
-    "total_items": 2921,
-    "translated": 2921,
-    "translation_coverage": "2921/2921 (100%)",
+    "total_items": 2937,
+    "translated": 2937,
+    "translation_coverage": "2937/2937 (100%)",
     "day_groups": 32,
     "date_format": "YYYY-MM-DD",
     "timestamp_precision": "HH:MM",
@@ -61,32 +61,34 @@
     ],
     "auto_follows_system": true,
     "online_local_in_sync": true,
-    "last_update": "2026-11-27T18:00:27.101559+08:00",
-    "next_update": "2026-11-27T19:00:00+08:00",
+    "last_update": "2026-11-29T14:59:55.986886+08:00",
+    "next_update": "2026-11-29T16:00:00+08:00",
     "model": "NLLB-200 离线模型(bf16)",
     "screenshots": [
-      "巡检截图-1800-默认浅色.png",
-      "巡检截图-1800-暗黑.png",
-      "巡检截图-1800-系统自动.png",
-      "巡检截图-1800-英文原文视图.png"
+      "screenshots/deliverable_1129_1500_patrol_light.png",
+      "screenshots/deliverable_1129_1500_patrol_dark.png",
+      "screenshots/deliverable_1129_1500_patrol_auto_dark.png",
+      "screenshots/deliverable_1129_1500_patrol_en.png",
+      "screenshots/deliverable_1129_1500_patrol_online.png"
     ],
-    "empty_summary_note": "1 条原文源站本身无摘要（iFood），标题已译，非漏译",
-    "patrol_note": "18:00 例行巡检：整点周期已落库（18:00:27），本次新增 0 条（跨源重复跳过 4 条），总量维持 2921，100% 全译。本轮自动完成高质量译文升级 4 条、术语确定性重清洗 162 条、人工覆盖表回写（标题 91/摘要 138）。报告为 2921 条/32 天，日期 YYYY-MM-DD、时间戳 HH:MM、中文译文括注英文原标题。六态样式门禁全通过：.entry::before 0 条、.metrics padding 四向 0、无手动同步按钮、暗黑/默认/系统自动三态 + 英文原文视图。线上与本地数据一致（18:00:27）。"
+    "empty_summary_note": "1 条原文源站本身无摘要（openai.com/index/ifood），标题已译，非漏译",
+    "patrol_note": "15:00 例行巡检：14:59:55 周期自动抓取触发，本轮 0 条新增（源站无新稿）；现 2937 条 100% 全译。本地=线上完全一致；报告 32 天 YYYY-MM-DD / HH:MM / 中文主标题括注英文原标题；六态断言全通过（.entry::before 0 / .metrics padding 四向 0 / 无同步按钮 / 三模式跟随系统）。",
+    "timestamp_count": "3037（含当日要点 100 个）",
+    "origin_annotations": "2931 条英文标题括注原文，6 条为技术标识符/版本号按原文保留",
+    "read_original_links": "2937 条均带原文链接"
   },
   "this_run": {
-    "time": "2026-11-27 18:00–18:05（每小时例行巡检）",
+    "time": "2026-11-29 15:00（每小时例行巡检）",
     "type": "例行巡检（每小时）",
-    "service": "在线；平台自启动 main.py，18:00:27 整点周期落库，下一轮 19:00",
+    "service": "在线；14:59:55 周期抓取完成，本轮 0 条新增，下轮 16:00",
     "new_items_this_cycle": 0,
-    "expired_removed": 0,
     "net_change": 0,
-    "translation_coverage": "2921/2921 (100%)",
+    "translation_coverage": "2937/2937 (100%)",
     "code_changed": true,
     "republished": false,
-    "git_push": "chore(patrol-1800): 18点例行巡检记录；2921条100%全译，六态样式门禁通过，线上本地同步 -> origin/main",
+    "git_push": "待推送 patrol-1500 断言脚本与巡检记录",
     "styles": {
       "entry_before_rules": 0,
-      "entry_before_content": "none",
       "metrics_padding_all_zero": true,
       "sync_buttons": 0,
       "theme_modes": [
@@ -96,23 +98,25 @@
       ],
       "auto_follows_system": true
     },
-    "fixed_items": 0,
+    "quality_upgraded": 0,
+    "retranslate": false,
     "online_in_sync": true,
-    "republish_note": "本轮无新增条目、无需人工定稿修复，站点代码未变更，线上数据已由 18:00 周期自动同步，无需重新发布；域名与 sharecode 保持不变。"
+    "republish_note": "本轮仅新增巡检截图脚本与部署记录，网站运行代码（static/server/report）未改动，线上数据与本地已完全一致，无需重新发布；域名与 sharecode 完整保留。"
   },
   "last_inspection": {
-    "time": "2026-11-27T18:05:00+08:00",
+    "time": "2026-11-29T15:03:00+08:00",
     "service_online": true,
-    "local_total": 2921,
-    "local_translated": 2921,
-    "online_total": 2921,
-    "online_translated": 2921,
+    "local_total": 2937,
+    "local_translated": 2937,
+    "online_total": 2937,
+    "online_translated": 2937,
     "coverage": "100%",
     "new_items": 0,
     "expired_removed": 0,
     "retranslate": false,
     "fixed_items": 0,
-    "git_push": "chore(patrol-1800)",
-    "republish": false
+    "git_push": true,
+    "republish": false,
+    "all_assertions_pass": true
   }
 }
