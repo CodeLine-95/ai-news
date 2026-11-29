@@ -1773,7 +1773,7 @@
   "Anthropic's IPO is six times oversubscribed and on track to become the largest public offering in history": "Anthropic 的 IPO 已被超额订阅 6 倍，并正走向成为历史上最大的公开投资",
   "Meta's Muse now calls businesses for you, but many companies might just hang up on the AI": "现在 Meta 的 Muse 为您打电话，但许多公司可能会关闭 AI",
   "OpenAI enters the cybersecurity market with two Daybreak products": "OpenAI 通过两款 Daybreak 产品进入网络安全市场",
-  "OpenAI Codex Review: It Fixed Every Bug I Threw at It": "OpenAI Codex 评论：它修复了我扔进的每一个错误",
+  "OpenAI Codex Review: It Fixed Every Bug I Threw at It": "OpenAI Codex 评测：我抛给它的每个 Bug 它都修好了",
   "Introducing ChatGPT Wallet": "介绍 ChatGPT 钱包",
   "GridAI Signs Deal to Acquire Pronghorn for Wyoming AI Power": "GridAI 签署了收购 Wyoming AI Power 的长角交易",
   "Cohere Acquires AISLE and Cubic to Add Cyber Defense and Secure Coding": "科赫收购了 AISLE 和 Cubic，以添加网络防御和安全编码",
@@ -3076,5 +3076,6 @@
   "Samsung Electronics Plans CES Debut for Humanoid Prototype": "三星计划在 CES 首发人形机器人原型",
   "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs": "LlamaIndex 发布 OCRia-nano-1：面向 CPU 的 810 万参数 OCR 模型",
   "UBTECH Introduces Walker S3 as Its New Industrial Humanoid Robot": "优必选发布新一代工业人形机器人 Walker S3",
-  "Pinecone Introduces Open Source Vector Search Extension for PostgreSQL": "Pinecone 发布 PostgreSQL 开源向量搜索扩展 pg_pinecone"
+  "Pinecone Introduces Open Source Vector Search Extension for PostgreSQL": "Pinecone 发布 PostgreSQL 开源向量搜索扩展 pg_pinecone",
+  "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data": "业余天文学家借助 OpenAI Codex 在 NASA 旧数据中发现了可能的新系外行星"
 }

@@ -1782,7 +1782,7 @@
   "Anthropic's IPO is six times oversubscribed and on track to become the largest public offering in history": "Anthropic 公司正在进行史上最大的 IPO，订单超过可用股票的六倍。",
   "Meta's Muse now calls businesses for you, but many companies might just hang up on the AI": "根据 Meta 的 AI 官员亚历山大王的说法，该智能体已经拥有超过 1000 万用户。Google 双胞胎，本能和 xAI 的 Grok Bot 提供了相同的功能，但许多企业在线发现人工智能时关闭。",
   "OpenAI enters the cybersecurity market with two Daybreak products": "OpenAI 在 Daybreak 品牌下推出了两个安全产品。",
-  "OpenAI Codex Review: It Fixed Every Bug I Threw at It": "你需要构建一个简单的工具，修复一个没有工作的错误，或者最终组建一个你一周都避免的比较表。这一切都不是很难的。这只是一个繁的工作，吃了一个下午，如果你不能编码，它就不会完成。这是 OpenAI 与 Codex 的空白。与一些人工智能编码工具不同，它不仅仅建议编码。它编写文件，运行它们，测试它们，甚至可以在背景下点击您的其他应用程序来完成工作。",
+  "OpenAI Codex Review: It Fixed Every Bug I Threw at It": "我搭建了一个简单的工具，想修掉一个一直没顾上的 bug，或者最终整理一张拖了一周的表——这并不难，只是有点繁琐，花了一个下午。如果你不会写代码，这件事根本做不成。这正是 OpenAI 推出 Codex 的意义所在。与一些 AI 编程工具不同，它不只是给出建议：它会写文件、运行代码、做测试，甚至能在后台操作你其他的应用程序来完成工作。",
   "Introducing ChatGPT Wallet": "介绍 ChatGPT 钱包，这是 ChatGPT 工作，Codex 和点中的智能体可以通过用户批准和现有卡保护来完成购买的安全方式。",
   "GridAI Signs Deal to Acquire Pronghorn for Wyoming AI Power": "2026 年 11 月 13 日，GridAI Technologies 宣布，已经签署了一项最终的股票交易协议，以收购 Pronghorn Resources，旨在利用怀俄明州天然气生产商的资产为专门的 AI 数据中心发电，最初的交付目标是 2027 年达到 300MW.Pronghorn 在怀俄明州的粉末河流盆地运营。",
   "Cohere Acquires AISLE and Cubic to Add Cyber Defense and Secure Coding": "2026 年 11 月 13 日，Cohere 宣布，已完成收购漏洞发现公司 AISLE，并收购了 AI 代码审查公司立方，将网络防御和安全软件开发添加到其主权 AI 平台。这些补充使 Coheres 在 2026 年完成的战略 M&A 交易达到四个。2026 年 11 月 10 日，AISLE 已经透露了其收购于当天早上正式结束，并将从那一天开始作为 Cohere Cyber 服务客户。",
@@ -3079,5 +3079,6 @@
   "Samsung Electronics Plans CES Debut for Humanoid Prototype": "路透社 2026 年 11 月 29 日报道，据一位知情人士透露，三星电子已向董事会展示了其首个人形机器人原型，并计划在 1 月于拉斯维加斯举行的国际消费电子展（CES）上公开发布。三星拒绝置评。该人士因原型尚未公开亮相而匿名发言，并称 1 月的展示仍属计划，并非三星已确认的公告。",
   "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs": "LlamaIndex 发布 OCRia 家族中体积最小的模型 OCRia-nano-1，参数量为 810 万，权重已在 Hugging Face 开放。它能在 CPU 上读取文字、重建表格并恢复页面布局，无需 GPU；该模型内置于公司的开源本地解析器 LiteParse，目标是为海量积压文档提供低成本的初筛。要点：由 7 个小模型组成，合计 810 万参数（OCR 栈 390 万、LayoutNet 427 万）；不限制上下文长度，按页处理；可运行在 Linux、macOS、Windows 的任意 CPU 上，也可通过 WebAssembly 在浏览器中运行，下载体积约 60–75 MB；在仅含 4 个系统的 ParseBench-2 榜单中以 59.2 分居首，单核每页耗时 426 毫秒，格式化单项得分 82.2，为该项最佳。",
   "UBTECH Introduces Walker S3 as Its New Industrial Humanoid Robot": "优必选（UBTECH Robotics）于 2026 年 11 月 29 日通过微博公告正式推出新一代工业人形机器人 Walker S3，称其动作更轻盈、响应更快、任务执行更稳定、决策更智能。此次工业版发布之前，该机器人曾公开演示过移动能力。",
-  "Pinecone Introduces Open Source Vector Search Extension for PostgreSQL": "Pinecone 宣布推出开源 PostgreSQL 扩展 pg_pinecone，可在现有 pgvector 列上添加向量搜索能力，无需注册 Pinecone 账户。其原生引擎采用 RaBitQ 量化的 IVF 索引，并在搜索过程中（而非候选检索之后）应用过滤条件，解决了 pgvector 的 HNSW 方法在选择性查询场景下的局限。"
+  "Pinecone Introduces Open Source Vector Search Extension for PostgreSQL": "Pinecone 宣布推出开源 PostgreSQL 扩展 pg_pinecone，可在现有 pgvector 列上添加向量搜索能力，无需注册 Pinecone 账户。其原生引擎采用 RaBitQ 量化的 IVF 索引，并在搜索过程中（而非候选检索之后）应用过滤条件，解决了 pgvector 的 HNSW 方法在选择性查询场景下的局限。",
+  "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data": "两名业余天文学家使用 OpenAI 的 AI 工具，在 NASA 太空望远镜的旧观测数据中搜寻新行星。一位专家独立确认了他们的两项发现，但目前尚不清楚那里是否真的存在行星。"
 }
