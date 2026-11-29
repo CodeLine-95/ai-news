@@ -3098,6 +3098,7 @@ TITLE_OVERRIDES = {
     'Rocket, an Indian rival to Lovable and Replit, is shutting down': '印度版 Lovable / Replit 竞争对手 Rocket 即将关停',
     'ScreenPoint Launches MammoCloud and Unveils TRI5 Breast Cancer Risk AI': 'ScreenPoint 推出 MammoCloud 并发布 TRI5 乳腺癌风险评估 AI',
     'Rocket to Shut Down After Investors Cancel Planned Funding Round': '融资轮被取消后，印度 AI 应用开发平台 Rocket 宣布关停',
+    'Jensen Huang scheduled to testify before Congress this week': '黄仁勋（Jensen Huang）计划本周在国会上作证',
 }
 
 SUMMARY_OVERRIDES = {
@@ -6191,4 +6192,5 @@ SUMMARY_OVERRIDES = {
     'Rocket, an Indian rival to Lovable and Replit, is shutting down': '获 Accel 与 Salesforce Ventures 投资的 Rocket 表示，在投资人取消既定融资轮后，公司仅剩数月现金流，因而决定关停。Rocket 被视为印度本土对标 Lovable 与 Replit 的 AI 编程平台。',
     'ScreenPoint Launches MammoCloud and Unveils TRI5 Breast Cancer Risk AI': 'ScreenPoint Medical 于 2026 年 11 月 29 日在 RSNA 2026 上宣布推出 MammoCloud——一个用于部署其 Transpara 乳腺成像 AI 的云平台，并发布 TRI5 五年期乳腺癌风险评估工具。MammoCloud 面向未使用第三方放射学平台的医疗机构和筛查项目，让他们能直接接入 Transpara，同时兼容 ScreenPoint 现有的合作伙伴集成。',
     'Rocket to Shut Down After Investors Cancel Planned Funding Round': '据 TechCrunch 2026 年 11 月 29 日报道，印度 AI 应用开发初创公司 Rocket 告知用户，因投资人取消既定融资轮，平台将于 2026 年 12 月 31 日关停。这家总部位于古吉拉特邦的公司已停止接受新套餐购买，并敦促客户在截止日期前下载自己的代码和数据。',
+    'Jensen Huang scheduled to testify before Congress this week': '英伟达（Nvidia）这位「时隐时现」的首席执行官本周将在国会两院作证。英伟达总法律顾问 Tim Teter 也将在周三的闭门会议上面临部分众议院委员会成员的质询。周二，包括情报委员会和外交事务委员会在内的三个不同众议院委员会的成员将与黄仁勋举行私人会面。预计他将面临强烈质询，内容涉及他与疑似中国间谍 Alice Huang 的关系，以及公司向可能将芯片走私至中国的中间人出售芯片一事。',
 }
