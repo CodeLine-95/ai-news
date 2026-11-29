@@ -3074,5 +3074,7 @@
   "Anthropic denies that Claude is ‘trained to sabotage work’": "Anthropic 否认 Claude 被「训练去破坏工作」",
   "Long-Context Inference": "长上下文推理",
   "Samsung Electronics Plans CES Debut for Humanoid Prototype": "三星计划在 CES 首发人形机器人原型",
-  "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs": "LlamaIndex 发布 OCRia-nano-1：面向 CPU 的 810 万参数 OCR 模型"
+  "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs": "LlamaIndex 发布 OCRia-nano-1：面向 CPU 的 810 万参数 OCR 模型",
+  "UBTECH Introduces Walker S3 as Its New Industrial Humanoid Robot": "优必选发布新一代工业人形机器人 Walker S3",
+  "Pinecone Introduces Open Source Vector Search Extension for PostgreSQL": "Pinecone 发布 PostgreSQL 开源向量搜索扩展 pg_pinecone"
 }
