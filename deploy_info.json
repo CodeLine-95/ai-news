@@ -87,7 +87,7 @@
     "translation_coverage": "2934/2934 (100%)",
     "code_changed": false,
     "republished": false,
-    "git_push": "待推送本次巡检记录",
+    "git_push": "已推送 f2865a1 至 origin/main",
     "styles": {
       "entry_before_rules": 0,
       "metrics_padding_all_zero": true,
