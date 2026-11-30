@@ -1,0 +1,71 @@
+{
+  "ts": "0700-1130",
+  "checks": {
+    "entryBeforeRemoved": true,
+    "metricsPaddingAllZero": true,
+    "noSyncButtons": true,
+    "sixStatesCaptured": true,
+    "darkBgDiffersFromLight": true,
+    "autoFollowsDark": true,
+    "autoFollowsLight": true
+  },
+  "results": {
+    "light": {
+      "theme": "light",
+      "bg": "rgb(244, 247, 251)",
+      "entryBefore": false,
+      "metricsPadding": [
+        "0px",
+        "0px",
+        "0px",
+        "0px"
+      ],
+      "metricsPaddingAllZero": true,
+      "syncButtons": 0,
+      "entries": 2931
+    },
+    "dark": {
+      "theme": "dark",
+      "bg": "rgb(7, 12, 22)",
+      "entryBefore": false,
+      "metricsPadding": [
+        "0px",
+        "0px",
+        "0px",
+        "0px"
+      ],
+      "metricsPaddingAllZero": true,
+      "syncButtons": 0,
+      "entries": 2931
+    },
+    "autoDark": {
+      "theme": "dark",
+      "bg": "rgb(7, 12, 22)",
+      "entryBefore": false,
+      "metricsPadding": [
+        "0px",
+        "0px",
+        "0px",
+        "0px"
+      ],
+      "metricsPaddingAllZero": true,
+      "syncButtons": 0,
+      "entries": 2931
+    },
+    "autoLight": {
+      "theme": "light",
+      "bg": "rgb(244, 247, 251)",
+      "entryBefore": false,
+      "metricsPadding": [
+        "0px",
+        "0px",
+        "0px",
+        "0px"
+      ],
+      "metricsPaddingAllZero": true,
+      "syncButtons": 0,
+      "entries": 2931
+    },
+    "enViewMode": "seg-btn active"
+  }
+}

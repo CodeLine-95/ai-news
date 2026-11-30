@@ -3107,6 +3107,11 @@ TITLE_OVERRIDES = {
     'MIT Framework Maps When AI Assistance Helps or Hurts Human Decisions': 'MIT 框架厘清 AI 辅助何时有益、何时损害人类决策',
     'Microsoft Foundry Adds an Optimization Loop for Production Agents': 'Microsoft Foundry 为生产环境智能体加入优化闭环',
     'AI Model Predicts CT Biomarkers and Disease Risk From 3D Body Shape': 'AI 模型仅凭 3D 体形即可预测 CT 生物标志物与疾病风险',
+    'Auchan Retail Tests AI Shelf Monitoring at Bordeaux Hypermarket': '欧尚零售在波尔多大型超市测试 AI 货架监测',
+    'Ericsson Finds GenAI Traffic Small but More Uplink-Intensive': '爱立信发现 GenAI 流量占比虽小，但上行链路更密集',
+    "'Like Being Friends With Your Drug Dealer': Inside AA for AI": '「就像和你的毒贩做朋友」：走进 AI 版匿名戒酒会',
+    'Astrobase Raises $75M Series A to Advance Reusable Rocket Development': 'Astrobase 完成 7500 万美元 A 轮融资，推进可重复使用火箭研发',
+    '‘Like Being Friends With Your Drug Dealer’: Inside AA for AI': '「就像和你的毒贩做朋友」：走进 AI 版匿名戒酒会',
 }
 
 SUMMARY_OVERRIDES = {
@@ -6209,4 +6214,9 @@ SUMMARY_OVERRIDES = {
     'MIT Framework Maps When AI Assistance Helps or Hurts Human Decisions': '据 MIT News 2026 年 11 月 30 日报道，麻省理工学院研究人员构建了一个框架，用于判断 AI 辅助在何时可能改善或损害人类决策。在针对选择题答案的实证分析中，AI 辅助把正确率从无人协助时的 61.2% 提升至 82.4%；不过 GPT-4o 单独作答的得分高于其与人类搭档协作的得分。论文《相关性忽视与信任下的 AI 辅助分类》（AI-Assisted Classification under Correlation Neglect and Trust）指出，仅看模型准确率无法预测人机团队的表现。',
     'Microsoft Foundry Adds an Optimization Loop for Production Agents': '微软为 Microsoft Foundry 加入持续改进能力：把生产环境的追踪记录、专家标注与评估结果接入智能体优化器，由优化器提出并对智能体指令、技能与模型方面的改动进行排序。「洞察」功能已正式可用，优化器与训练选项仍处于预览阶段。',
     'AI Model Predicts CT Biomarkers and Disease Risk From 3D Body Shape': '北美放射学会（RSNA）于 2026 年 11 月 30 日公布一项研究：一种神经网络无需人口统计信息，仅凭外部 3D 体形就能预测由 CT 得出的身体成分生物标志物与疾病概率。研究摘要涵盖 48,392 次扫描，包括开发阶段测试与独立外部验证。',
+    'Auchan Retail Tests AI Shelf Monitoring at Bordeaux Hypermarket': '欧尚零售（Auchan Retail）于 2026 年 11 月 30 日宣布，正与埃森哲（Accenture）和 Vusion 在其波尔多-布利亚克（Bordeaux-Bouliac）大型超市测试一套 AI 支持的门店运营系统。该系统部署了 7.5 万多个电子货架标签，旨在把货架信号转化为员工可优先处理的任务。该门店于 2026 年 11 月 24 日开业，作为欧尚下一代大型超市模式的实景测试场地。',
+    'Ericsson Finds GenAI Traffic Small but More Uplink-Intensive': '爱立信于 2026 年 11 月 30 日发布《2026 年 11 月移动性报告》，发现在一个移动市场较为先进的地区，消费者生成式 AI（GenAI）流量在 18 个月内增长了五倍，占移动数据流量的比例从约 0.06% 升至 0.31%，但相较一般移动流量仍更偏向上行链路。该结果来自单一运营商的网络，其中高端智能手机占主导，并非全球性估计。',
+    "'Like Being Friends With Your Drug Dealer': Inside AA for AI": '专家称，新一波 AI 成瘾者正转向十二步互助计划，试图戒除对 Claude 和 ChatGPT 的依赖。但在一个越来越围绕这项技术构建的世界里，如何保持「清醒」？',
+    'Astrobase Raises $75M Series A to Advance Reusable Rocket Development': 'Peak XV Partners 于 2026 年 11 月 30 日宣布领投对 Astrobase Space Technologies 的 7500 万美元（7 亿卢比）A 轮投资。Astrobase 表示，资金将用于 EVEREST 热试车与可靠性工作、首枚飞行载具，以及其工厂和测试设施。Astrobase 于 2024 年开始研发大型可重复使用火箭，并设定了从印度本土实现每年 1000 吨发射能力的长期目标。',
+    '‘Like Being Friends With Your Drug Dealer’: Inside AA for AI': '专家称，新一波 AI 成瘾者正转向十二步互助计划，试图戒除对 Claude 和 ChatGPT 的依赖。但在一个越来越围绕这项技术构建的世界里，如何保持「清醒」？',
 }
