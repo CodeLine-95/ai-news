@@ -3101,5 +3101,9 @@
   "Auchan Retail Tests AI Shelf Monitoring at Bordeaux Hypermarket": "欧尚零售（Auchan Retail）于 2026 年 11 月 30 日宣布，正与埃森哲（Accenture）和 Vusion 在其波尔多-布利亚克（Bordeaux-Bouliac）大型超市测试一套 AI 支持的门店运营系统。该系统部署了 7.5 万多个电子货架标签，旨在把货架信号转化为员工可优先处理的任务。该门店于 2026 年 11 月 24 日开业，作为欧尚下一代大型超市模式的实景测试场地。",
   "Ericsson Finds GenAI Traffic Small but More Uplink-Intensive": "爱立信于 2026 年 11 月 30 日发布《2026 年 11 月移动性报告》，发现在一个移动市场较为先进的地区，消费者生成式 AI（GenAI）流量在 18 个月内增长了五倍，占移动数据流量的比例从约 0.06% 升至 0.31%，但相较一般移动流量仍更偏向上行链路。该结果来自单一运营商的网络，其中高端智能手机占主导，并非全球性估计。",
   "Astrobase Raises $75M Series A to Advance Reusable Rocket Development": "Peak XV Partners 于 2026 年 11 月 30 日宣布领投对 Astrobase Space Technologies 的 7500 万美元（7 亿卢比）A 轮投资。Astrobase 表示，资金将用于 EVEREST 热试车与可靠性工作、首枚飞行载具，以及其工厂和测试设施。Astrobase 于 2024 年开始研发大型可重复使用火箭，并设定了从印度本土实现每年 1000 吨发射能力的长期目标。",
-  "‘Like Being Friends With Your Drug Dealer’: Inside AA for AI": "专家称，新一波 AI 成瘾者正转向十二步互助计划，试图戒除对 Claude 和 ChatGPT 的依赖。但在一个越来越围绕这项技术构建的世界里，如何保持「清醒」？"
+  "‘Like Being Friends With Your Drug Dealer’: Inside AA for AI": "专家称，新一波 AI 成瘾者正转向十二步互助计划，试图戒除对 Claude 和 ChatGPT 的依赖。但在一个越来越围绕这项技术构建的世界里，如何保持「清醒」？",
+  "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of": "Bel-0 是首个号称支持全同态加密的大型语言模型，但速度慢得离谱、能力也有限。不过，它或许也预示着完全私密 AI 工具的一条新路。",
+  "Pony.ai Cleared to Test Gen-7 Robotaxis on Changsha Roads": "小马智行（Pony.ai）于 2026 年 11 月 30 日宣布已获得监管批准，不久将在中国中部湖南省会长沙开展第七代（Gen-7）Robotaxi 的道路测试。该批准开启的是测试阶段，而非立即启动商业载客服务。小马智行称，该市的路网是未来商业化推广的基础。",
+  "Belfort Labs Releases Bel-0, an LLM Running Entirely on Encrypted Data": "Belfort Labs 于 2026 年 11 月 30 日发布 Bel-0 公开研究预览版，可完全在加密数据上运行 Meta 的 Llama 3.1 8B Instruct 模型。公司公布的初始测试数据为：在 8 块 NVIDIA B200 GPU 上，首个 token 耗时 4.8 秒，此后每秒生成 1.7 个 token。Belfort 称 Bel-0 为首个端到端加密的大语言模型。全同态加密（FHE）允许直接在密文上计算。",
+  "A new model helps AI and humans team up effectively": "即便是最强的 AI 助手，如果人类没有意识到 AI 说的正是自己已经知道的东西，也无法提升其决策准确率；事实上，这种误解还会损害团队表现。这是 MIT 一项新研究的关键发现，该研究探索了人类如何与 AI 助手有效协作——例如放射科医生在诊断时参考 AI 建议，或房地产经纪人用 AI 评估房价。研究人员构建了一个建模框架，刻画了人类的行为偏差与 AI 模型的底层机制如何共同决定协作结果。框架显示，如果人类没有察觉 AI 正在强化自己的既有信念（尤其是错误信念），人机团队的表现可能不进反退。"
 }
