@@ -3181,5 +3181,11 @@
   "People must remain in control of the future": "OpenAI 提出共享 AI 安全标准的起点，以帮助确保随着 AI 能力增强，人类仍能保持掌控。",
   "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August": "SpaceXSI 将 Cursor 及其现有 AI 编程工具整合到新品牌 Grok Build 之下。桌面应用获得彻底重写的 Agents Window、多人协作项目与计算机使用能力。公司同时宣布计划把算力扩展至 10 GW 以上，并于 2027 年发射首颗 Starmind 卫星。",
   "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.": "OpenAI 最新模型找出了 1808 年一本匿名速写簿背后那位鲜为人知的法国贵族。",
-  "OpenAI countersues Apple for allegedly stealing trade secrets": "Apple 数月前起诉 OpenAI 涉嫌窃取商业机密，如今 OpenAI 反击，指控 Apple 通过一名前 OpenAI 员工获取机密信息。在这份于周五提交的加州反诉状中，这家 ChatGPT 开发商还指控 Apple 阻碍竞争、削弱创新。"
+  "OpenAI countersues Apple for allegedly stealing trade secrets": "Apple 数月前起诉 OpenAI 涉嫌窃取商业机密，如今 OpenAI 反击，指控 Apple 通过一名前 OpenAI 员工获取机密信息。在这份于周五提交的加州反诉状中，这家 ChatGPT 开发商还指控 Apple 阻碍竞争、削弱创新。",
+  "How agents are reshaping software engineering": "Google Antigravity 负责人 Varun Mohan 分享自主智能体与 Gemini 4 如何重塑日常软件工程。",
+  "The College Board says SAT test taker data was breached with help from AI": "美国大学理事会（College Board）称发生数据泄露，暴露了与 SAT 和 AP（大学预修课程）考试相关的学生及专业人员的姓名与电子邮箱地址，此前由 NPR 报道。理事会在博客文章中表示，攻击者可能使用「复杂的 AI 工具」访问用于创建账户和申请助学的系统。理事会称「没有证据表明有人不当访问我们的考试成绩和内容库」，并补充说攻击者在某些情况下可能提交了密码重置请求。",
+  "AWS re:Invent 2026: The cloud desktop becomes the control point for AI agents": "本周，亚马逊云科技（AWS）2026 年度 re:Invent 大会在拉斯维加斯举行。用亚马逊自己的话说，AI 智能体「处于一切的中心」。与去年相比，围绕 AI 的讨论已经改变——问题不再是智能体能否完成真正的工作。",
+  "SpaceXSI Unifies Cursor and Grok Build Around a New Agents Window": "SpaceXSI 于 2026 年 11 月 30 日表示，Cursor 正在成为 Grok Build 桌面应用，其重写的 Agents Window 响应速度提升三倍。现有的 Grok Build TUI 将成为桌面应用的配套终端产品，运行改进版的 Cursor 智能体框架。核心体验保持不变：IDE、现有智能体会话和第三方模型继续照常工作。",
+  "Nielsen Closes DoubleVerify Deal to Support Agentic AI Advertising": "尼尔森于 2026 年 11 月 30 日表示，已完成对 DoubleVerify 的收购，为合并生效前持有的每股 DV 普通股支付 13.60 美元现金。DoubleVerify 成为尼尔森旗下的私营企业，其股票不再公开交易，并将继续以 DV 名称和品牌运营。2026 年 8 月 6 日宣布的最终协议对 DoubleVerify 的企业价值估值约为 21.5 亿美元。",
+  "Amazon takes another shot at productivity software, this time with AI agents": "亚马逊宣布面向企业推出自有文字处理、电子表格和幻灯片演示应用。Quick Docs、Quick Sheets 和 Quick Slides 属于 AWS Quick——一款 2025 年 10 月推出的企业 AI 助手，包含 AI 智能体、工作流自动化和生成式 AI 聊天机器人。与其他面向企业的效率套件一样，新的云端应用包含辅助用户的 AI 智能体。不过，亚马逊的应用似乎更强调那些依赖 AI 智能体处理核心任务、主动进行修改的用户。亚马逊公告称：「智能体可以让数据保持最新、留下评论或作出回复，并进行带追踪的编辑。Quick 有自己的光标，员工可以看到智能体在任意时刻的工作位置。」"
 }
