@@ -1826,7 +1826,7 @@
   "Cerebras Raises Full-Year Outlook as Cloud Revenue Jumps 265%": "脑电脑提高了全年展望，因为云收入升了 265%",
   "CopilotKit Releases OpenBot 1.0: An MIT-Licensed, Self-Hostable AI Coworker With Built-In Governance": "CopilotKit 发布了 OpenBot 1.0：一个 MIT 授权的，自主托管的 AI 同事，具有内置治理",
   "Gates Introduces Self-Cooling Pump for Compact AI Server Racks": "盖茨介绍了对小型 AI 服务器架构的自制冷",
-  "3 ways AI is changing the healthcare revenue cycle": "3 种人工智能正在改变医疗保健收入周期的方法",
+  "3 ways AI is changing the healthcare revenue cycle": "AI 改变医疗收入周期的三种方式",
   "SpaceX Unveils Two AI Supercomputing Campus Plans in Texas and Arizona": "太空公司发布了 2 个 AI 超级计算机校园计划在德克萨斯州和亚利桑那州",
   "Luminal Lands $25M Series A as Standard Capital Leads the Round": "林土地 2500 万美元 A 系列作为标准资本领先轮",
   "Nebius tests the neocloud playbook with $40 billion in planned spending": "尼比乌斯测试了 Neocloud 的游戏簿，计划支出 400 亿美元",
@@ -2823,7 +2823,7 @@
   "Ohio Voters Back Local Data Center Limits in Unofficial Results": "俄俄州投票者回归局部数据中心的局限性在非官方结果",
   "Data Center Policy Fears Hit AI Stocks After Hinojosa’s Texas Win": "数据中心政策担心击中 AI 股份后，Hinojosas 德克萨斯州赢",
   "Cerillion 26.2 Extends AI From Customer Care to Churn Prediction": "塞里里万 26.2 扩展了人工智能从客户服务到炼预测",
-  "Mount Sinai Chooses Sectra’s AI-Assisted Radiology Reporting": "西奈山选择了 AI 辅助放射能报告的部门",
+  "Mount Sinai Chooses Sectra’s AI-Assisted Radiology Reporting": "西奈山医疗系统选用 Sectra 的 AI 辅助放射学报告方案",
   "Harvey to Bring Jus Mundi’s Arbitration Agent Into Legal Workflows": "哈维将 Jus Mundi 的仲裁智能体带入法律工作流程",
   "A thousand fewer paths to root": "一千个更少的路径可以根植",
   "STMicroelectronics Unifies STM32 for Physical AI and Automotive": "STMicroelectronics 统一了 STM32 用于物理 AI 和汽车",
@@ -3164,5 +3164,9 @@
   "Google backtracks on controversial AI training policy": "Google 撤回备受争议的 AI 训练政策",
   "Vijay Mehta, Chief AI Officer at Experian – Interview Series": "Experian 首席 AI 官 Vijay Mehta 访谈",
   "HiddenLayer Adds Agent Skills Governance and Runtime Policy Tools": "HiddenLayer 新增智能体技能治理与运行时策略工具",
-  "New AI-driven chemistry discovery points the way to ‘alien science’": "AI 驱动的化学新发现，为「异星科学」指明方向"
+  "New AI-driven chemistry discovery points the way to ‘alien science’": "AI 驱动的化学新发现，为「异星科学」指明方向",
+  "NeuBird Puts Its AI SRE in Charge of Governed Incident Response": "NeuBird 让其 AI SRE 智能体主导受管控的事件响应",
+  "Rival Security Announces $10M Seed Round and Stealth Exit": "网络安全初创公司 Rival Security 完成 1000 万美元种子轮融资，正式结束隐身状态",
+  "Rad AI Projects 20% US Radiology Reporting Reach, Adds AI Partners": "Rad AI 预计其报告软件覆盖全美 20% 的放射学市场，并新增 AI 合作伙伴",
+  "DoorDash Cuts LLM Search Costs by 98% by Decoupling Retrieval from Reasoning": "DoorDash 通过解耦检索与推理，将 LLM 搜索成本降低 98%"
 }

@@ -1838,7 +1838,7 @@ TITLE_OVERRIDES = {
     'Cerebras Raises Full-Year Outlook as Cloud Revenue Jumps 265%': '脑电脑提高了全年展望，因为云收入升了 265%',
     'CopilotKit Releases OpenBot 1.0: An MIT-Licensed, Self-Hostable AI Coworker With Built-In Governance': 'CopilotKit 发布了 OpenBot 1.0：一个 MIT 授权的，自主托管的 AI 同事，具有内置治理',
     'Gates Introduces Self-Cooling Pump for Compact AI Server Racks': '盖茨介绍了对小型 AI 服务器架构的自制冷',
-    '3 ways AI is changing the healthcare revenue cycle': '3 种人工智能正在改变医疗保健收入周期的方法',
+
     'SpaceX Unveils Two AI Supercomputing Campus Plans in Texas and Arizona': '太空公司发布了 2 个 AI 超级计算机校园计划在德克萨斯州和亚利桑那州',
     'Luminal Lands $25M Series A as Standard Capital Leads the Round': '林土地 2500 万美元 A 系列作为标准资本领先轮',
     'Nebius tests the neocloud playbook with $40 billion in planned spending': '尼比乌斯测试了 Neocloud 的游戏簿，计划支出 400 亿美元',
@@ -2835,7 +2835,7 @@ TITLE_OVERRIDES = {
     'Ohio Voters Back Local Data Center Limits in Unofficial Results': '俄俄州投票者回归局部数据中心的局限性在非官方结果',
     'Data Center Policy Fears Hit AI Stocks After Hinojosa’s Texas Win': '数据中心政策担心击中 AI 股份后，Hinojosas 德克萨斯州赢',
     'Cerillion 26.2 Extends AI From Customer Care to Churn Prediction': '塞里里万 26.2 扩展了人工智能从客户服务到炼预测',
-    'Mount Sinai Chooses Sectra’s AI-Assisted Radiology Reporting': '西奈山选择了 AI 辅助放射能报告的部门',
+
     'Harvey to Bring Jus Mundi’s Arbitration Agent Into Legal Workflows': '哈维将 Jus Mundi 的仲裁智能体带入法律工作流程',
     'A thousand fewer paths to root': '一千个更少的路径可以根植',
     'STMicroelectronics Unifies STM32 for Physical AI and Automotive': 'STMicroelectronics 统一了 STM32 用于物理 AI 和汽车',
@@ -3177,6 +3177,12 @@ TITLE_OVERRIDES = {
     'Vijay Mehta, Chief AI Officer at Experian – Interview Series': 'Experian 首席 AI 官 Vijay Mehta 访谈',
     'HiddenLayer Adds Agent Skills Governance and Runtime Policy Tools': 'HiddenLayer 新增智能体技能治理与运行时策略工具',
     'New AI-driven chemistry discovery points the way to ‘alien science’': 'AI 驱动的化学新发现，为「异星科学」指明方向',
+    'NeuBird Puts Its AI SRE in Charge of Governed Incident Response': 'NeuBird 让其 AI SRE 智能体主导受管控的事件响应',
+    'Rival Security Announces $10M Seed Round and Stealth Exit': '网络安全初创公司 Rival Security 完成 1000 万美元种子轮融资，正式结束隐身状态',
+    'Rad AI Projects 20% US Radiology Reporting Reach, Adds AI Partners': 'Rad AI 预计其报告软件覆盖全美 20% 的放射学市场，并新增 AI 合作伙伴',
+    'DoorDash Cuts LLM Search Costs by 98% by Decoupling Retrieval from Reasoning': 'DoorDash 通过解耦检索与推理，将 LLM 搜索成本降低 98%',
+    '3 ways AI is changing the healthcare revenue cycle': 'AI 改变医疗收入周期的三种方式',
+    'Mount Sinai Chooses Sectra’s AI-Assisted Radiology Reporting': '西奈山医疗系统选用 Sectra 的 AI 辅助放射学报告方案',
 
 }
 
@@ -5018,7 +5024,7 @@ SUMMARY_OVERRIDES = {
     'Cerebras Raises Full-Year Outlook as Cloud Revenue Jumps 265%': '脑电图系统于 2026 年 11 月 12 日提升了全年收入预测，在第三季度的 GAAP 收入同比增长了 55%至创纪录的 2.11 亿美元后，云和其他服务收入增长了 265%至 1.42 亿美元，该公司将增长归因于对高速人工智能推断的需求，但其 GAAP 净亏损扩大到 1.61 亿美元。',
     'CopilotKit Releases OpenBot 1.0: An MIT-Licensed, Self-Hostable AI Coworker With Built-In Governance': '大多数人工智能同事产品都是供应商锁定的。它们选择模型，托管数据，并编写规则。CopilotKit 正在采取相反的路径。OpenBot 1.0，发布于 11 月 9 日，是一个 MIT 授权的，自主托管的智能体工作空间。它所区分的是，一个公司带来了自己的模型，智能体和基础设施。管理是完全包装的，每一个 Bot 操作都会在运行前检查一项政策。OpenBot 是什么？OpenBot 是来自 CopilotKit 的模块化智能体工作空间，这是 AG-UI 协议背后的团队。你给 Bot 一个任务，看着它工作。你审查发现，与结果互动，并批准在同一对话中下一步的步骤。每个 Bot 都获得了自己的计算机。这是一个容器，拥有自己的 Chromium 浏览器，登录和文件。它只访问你授予的工具。答案可以图表，检查列表，表格和卡来回来。',
     'Gates Introduces Self-Cooling Pump for Compact AI Server Racks': '盖茨工业公司于 2026 年 11 月 12 日推出了 ThermalCool 2100SS，将不钢冷却液循环添加到其数据中心投资组合中。为提供 AI 和高密度计算的架子级单元建造，它使用其循环的冷却液来冷却其发动机，并且在 4U 兼容的包装中被盖茨评价为每分钟高达 200 升，3 条。',
-    '3 ways AI is changing the healthcare revenue cycle': '医疗保健收入周期取决于团队调查被拒绝的索赔，检查付款规则，并决定哪些问题需要人类的注意力。AI 智能体可以承担一些工作，但更困难的问题是如何将它们融入卫生系统运作方式。为山西医疗系统公司',
+
     'SpaceX Unveils Two AI Supercomputing Campus Plans in Texas and Arizona': '2026 年 11 月 12 日，SpaceX 宣布计划建设两所人工智能超级计算机校园，占计划投资超过 740 亿美元：在德克萨斯州的星球基地达 240 亿美元，在亚利桑那州的科奇斯县还需要 500 亿美元，该校还需要县批准。',
     'Luminal Lands $25M Series A as Standard Capital Leads the Round': '2026 年 11 月 12 日该投资者宣布，Luminal 已经筹集了由标准资本领导的 2500 万美元的 A 轮资金。AI 基础设施创业公司正在扩大其编译器和托管推断业务到 Nvidia，AMD 和专业芯片，重点是从已经拥有的硬件客户中提取更多有用的工作。联合创始人 Joe Fioti，Jake Stevens 和 Matthew Gunton 建立了两个围绕推理的业务，这是计算产生 AI 模型输出的计算。',
     'Nebius tests the neocloud playbook with $40 billion in planned spending': '尼比乌斯计划通过客户预付款和贷款资助其 400 亿美元的人工智能基础设施扩张，尽管 Microsoft 数据中心的延迟引发了有关其融资模式的问题。',
@@ -6020,7 +6026,7 @@ SUMMARY_OVERRIDES = {
     'Ohio Voters Back Local Data Center Limits in Unofficial Results': '特伦顿，帕塔斯卡拉，格兰维尔，孙伯里，格罗夫城和阿什维尔的选民支持俄俄州的局部数据中心限制 2026 年 11 月 3 日大选，根据包括德拉华县的选举夜总结的非官方县结果。特伦顿 17 号问题获得了 79.68%的支持。巴特勒县的非官方结果使特伦顿获得了 3,541 票赞成票，903 票没有，所有八个区都报告。',
     'Data Center Policy Fears Hit AI Stocks After Hinojosa’s Texas Win': '2026 年 11 月 4 日，CNBC 报道称，由于民主党人 Gina Hinojosa 在德克萨斯州长竞选中预测的胜利加剧了投资者的担忧，即州限制可能会延迟数据中心项目。随着选举结果的到来，Nasdaq-100 期货下跌 0.8%，超过达斯工业平均值期货下跌的两倍。州街技术选择部门 SPDRETF 在 Robinhood 上下跌了 2%。',
     'Cerillion 26.2 Extends AI From Customer Care to Churn Prediction': '2026 年 11 月 4 日，Cerillion 宣布 Cerillion 26.2 的通用可用性，并将人工智能功能添加到其已整合的通信服务提供商 BSS/OSS 套件中。该发布范围涵盖客户服务，服务配置，竞争对手意识的包装设计和 urn 预测。工作范围的增加通常分为支持，产品和保留团队。',
-    'Mount Sinai Chooses Sectra’s AI-Assisted Radiology Reporting': '2026 年 11 月 4 日，SECTRA 宣布了为期七年的协议，将其人工智能辅助的 SECTRA 报告模块提供在 SECTRA One 云中的所有山西医疗系统放射性服务中，每年覆盖超过 120 万次检查。纽约卫生系统的现场直播计划于 2027 年春季。塞克特拉将西奈山描述为美国第一个与其合作的放射性报告的健康系统。',
+
     'Harvey to Bring Jus Mundi’s Arbitration Agent Into Legal Workflows': '哈维于 2026 年 11 月 4 日宣布合作伙伴关系，将 Jus Mundis Jus AI 仲裁智能体集成到其助理，智能体，库存和工作流程产品中。该集成旨在用于国际仲裁和跨境争端团队，计划在 2026 年底向联合客户提供全球可用性，没有额外成本。与案例文件相关的研究集成旨在将专业研究放在事项记录旁边。',
     'A thousand fewer paths to root': 'OpenAI 建立了一个自主管道，它可以找到，验证和生成 Linux 内核中 948 个本地特权升级漏洞的补丁。',
     'STMicroelectronics Unifies STM32 for Physical AI and Automotive': '在 2026 年 11 月 3 日的 STM32 峰会 2026 主题演讲中，STMicroelectronics 在 2026 年 11 月 3 日推出了统一的 STM32 微控制器平台和三条 STM32A 产品线，用于高安全和汽车系统，扩展了工业，汽车和机器人设计的共享边缘 AI 基础。这项战略将重点从选择单个微控制器转移到重复使用共同的工程基础。',
@@ -6350,5 +6356,11 @@ SUMMARY_OVERRIDES = {
     'Vijay Mehta, Chief AI Officer at Experian – Interview Series': 'Vijay Mehta 是 Experian（益博睿）的首席 AI 官，负责领导公司的 AI 战略，致力于把创新与可信数据、业务需求及负责任部署连接起来。他的经历涵盖工程、创新与全球分析，包括参与 Experian 的云和数据基础以及 Ascend 平台建设。Experian 是一家为消费者和企业提供服务的全球数据与技术公司。',
     'HiddenLayer Adds Agent Skills Governance and Runtime Policy Tools': 'HiddenLayer 于 2026 年 11 月 30 日宣布扩展其 AI 安全平台，推出技能治理（Skills Governance）、项目（Projects）、增强的运行时安全策略管理、Databricks 集成，以及与 NVIDIA NeMo Guardrails 的集成工作。此次更新面向 AI 智能体能够访问工具、检索数据、与应用交互并采取自动操作的企业。技能治理帮助组织发现智能体具备的能力，并评估潜在安全风险。',
     'New AI-driven chemistry discovery points the way to ‘alien science’': 'Google 与 Molecule.one 利用 AI 发现了一种具有商业价值的化学反应，展示了自动化实验室颠覆从药物发现到材料科学等一切领域的潜力。',
+    'NeuBird Puts Its AI SRE in Charge of Governed Incident Response': 'NeuBird 于 2026 年 11 月 30 日发布 Incident Command（事件指挥）功能，让其 AI 站点可靠性工程（SRE）智能体在调查、协调、修复与记录全流程担任事件指挥官角色。人工审批关卡决定工程师在哪个环节介入响应。此前，NeuBird 通过 Slack、Jira、终端以及网页和桌面应用交付分析结果，需要响应人员在事件通话中口头转述这些分析。',
+    'Rival Security Announces $10M Seed Round and Stealth Exit': 'Rival Security 于 2026 年 11 月 30 日宣布正式结束隐身状态，并由 CRV 领投完成 1000 万美元种子轮融资。Maple Capital、Guillermo Rauch 与 Squared Circle Ventures 亦参与投资。这家初创公司正在开发面向网络安全的智能体运行框架，使 AI 智能体能够适配各组织的环境、工具与流程。由于融资到位极早，公司甚至还没来得及确定名称；它的第一位付费客户也是首位使用其软件的人。',
+    'Rad AI Projects 20% US Radiology Reporting Reach, Adds AI Partners': 'Rad AI 于 2026 年 11 月 30 日宣布，其报告软件预计将覆盖美国放射学市场的 20%，每年逾 8000 万次检查。同时，公司公布了新的影像 AI 合作伙伴关系以及更广泛的影像系统集成，旨在把外部分析结果与测量数据直接写入放射科医生的报告中。',
+    'DoorDash Cuts LLM Search Costs by 98% by Decoupling Retrieval from Reasoning': 'DoorDash 推出 Decoupled Search Grounding——一个兼容 MCP 的网关，将网页检索与 LLM 推理分离。它支持可互换的搜索服务商、精确与语义缓存、可配置的检索深度以及服务商故障回退。在生产环境的查询意图评估中，该方案在保持与原生搜索接地相当准确率的同时，将搜索成本降低逾 98%。',
+    '3 ways AI is changing the healthcare revenue cycle': '医疗收入周期依赖团队调查被拒赔的申诉、核对付款方规则，并判断哪些问题需要人工介入。AI 智能体可以承担其中部分工作，但更难的问题是如何把它们融入医疗系统的运作方式。以 Mount Sinai Health System（西奈山医疗系统）为例，其实践展示了落地路径。',
+    'Mount Sinai Chooses Sectra’s AI-Assisted Radiology Reporting': 'Sectra 于 2026 年 11 月 4 日宣布达成一项为期七年的协议，将由其 AI 辅助的 Sectra Reporting 模块通过 Sectra One Cloud 部署到西奈山医疗系统的全部放射学服务中，每年覆盖逾 120 万次检查。该纽约医疗系统计划于 2027 年春季上线。Sectra 称，西奈山是美国首家在放射学报告方面与其合作的医疗系统。',
 
 }
