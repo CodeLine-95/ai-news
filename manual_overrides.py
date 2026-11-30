@@ -3101,6 +3101,12 @@ TITLE_OVERRIDES = {
     'Jensen Huang scheduled to testify before Congress this week': '黄仁勋（Jensen Huang）计划本周在国会上作证',
     "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison": '莱尼的播客：编码问题已经解决，接下来我们该做什么？——西蒙·威利森',
     'United Imaging Showcases AI-Enabled Imaging Portfolio at RSNA': '联影医疗在 RSNA 展示 AI 赋能的影像产品组合',
+    'Fujifilm to Embed RADPAIR’s Agentic Reporting in Synapse PACS': '富士胶片将把 RADPAIR 的智能体报告功能嵌入 Synapse PACS',
+    'Lockheed Martin Sends Robotic Welding Payload to Space Station': '洛克希德·马丁将机器人焊接载荷送往国际空间站',
+    'Circles Sets Global Growth Plan Around AI-Native Telecom Platform': 'Circles 围绕 AI 原生电信平台制定全球增长计划',
+    'MIT Framework Maps When AI Assistance Helps or Hurts Human Decisions': 'MIT 框架厘清 AI 辅助何时有益、何时损害人类决策',
+    'Microsoft Foundry Adds an Optimization Loop for Production Agents': 'Microsoft Foundry 为生产环境智能体加入优化闭环',
+    'AI Model Predicts CT Biomarkers and Disease Risk From 3D Body Shape': 'AI 模型仅凭 3D 体形即可预测 CT 生物标志物与疾病风险',
 }
 
 SUMMARY_OVERRIDES = {
@@ -6197,4 +6203,10 @@ SUMMARY_OVERRIDES = {
     'Jensen Huang scheduled to testify before Congress this week': '英伟达（Nvidia）这位「时隐时现」的首席执行官本周将在国会两院作证。英伟达总法律顾问 Tim Teter 也将在周三的闭门会议上面临部分众议院委员会成员的质询。周二，包括情报委员会和外交事务委员会在内的三个不同众议院委员会的成员将与黄仁勋举行私人会面。预计他将面临强烈质询，内容涉及他与疑似中国间谍 Alice Huang 的关系，以及公司向可能将芯片走私至中国的中间人出售芯片一事。',
     "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison": '今天早上我第二次做客莱尼·拉希茨基（Lenny Rachitsky）的播客（录制于 11 月 16 日），延续了我们 4 月份的那次对话。我们聊了过去十二个月里软件工程因编码智能体的广泛采用而发生了哪些变化。节目中莱尼问我，是否还会继续需要经验丰富的工程师。我回答说：这里涉及很多技能——理解什么可以构建、什么是值得构建的好点子、其中的权衡是什么、哪些特性最重要、如何确保性能与安全性，诸如此类。这些都属于工程师的职责。唯一正在消失的那项职责，是坐下来敲代码的能力。',
     'United Imaging Showcases AI-Enabled Imaging Portfolio at RSNA': '联影医疗（United Imaging）于 2026 年 11 月 29 日在芝加哥举行的北美放射学会（RSNA）2026 年会上宣布推出 AI 赋能的影像产品组合，其中包括首次亮相的 5T 磁共振成像（MRI）系统，以及面向动态、全身器官成像的 CT 技术。该公司在 RSNA 展会上的活动将持续至 2026 年 12 月 2 日，地点为麦考密克展览中心（McCormick Place）。',
+    'Fujifilm to Embed RADPAIR’s Agentic Reporting in Synapse PACS': 'RADPAIR 于 2026 年 11 月 29 日宣布与富士胶片医疗美洲公司（FUJIFILM Healthcare Americas Corporation）合作，将其 Genesis 智能体 AI 报告平台嵌入 Synapse Enterprise PACS。该工作流让放射科医生无需离开阅片工作区，即可查看影像并创建、编辑和定稿报告。富士胶片计划在北美放射学会年会 RSNA 2026 上演示这一嵌入式工作流，作为即将发布的 Synapse PACS 7.6 版的一部分。RADPAIR 产品页将 Genesis 标为 RSNA 2026 测试版，并称试用版即将推出，因此本次公告涉及的是即将发布与演示，而非正式全面上线。',
+    'Lockheed Martin Sends Robotic Welding Payload to Space Station': '洛克希德·马丁于 2026 年 11 月 29 日宣布，其 JOINS 机器人焊接载荷已启程前往国际空间站，将在暴露的太空环境中测试机器人金属连接技术。该项目获得美国宇航局 910 万美元资助以及公司追加投资；JOINS（在轨连接演示）硬件于上午 10:47 发射升空。',
+    'Circles Sets Global Growth Plan Around AI-Native Telecom Platform': 'Circles 于 2026 年 11 月 29 日宣布其 AI 原生电信运营平台 Circles X 的国际增长计划。该平台旨在把 AI 与自动化嵌入客户及业务流程；公司同时公布了超过 5 亿美元的平台已签约合同总额，以及 StarHub 选用该平台的消息。需注意，这一数字是已签约合同价值，并非已确认收入或已收到现金。',
+    'MIT Framework Maps When AI Assistance Helps or Hurts Human Decisions': '据 MIT News 2026 年 11 月 30 日报道，麻省理工学院研究人员构建了一个框架，用于判断 AI 辅助在何时可能改善或损害人类决策。在针对选择题答案的实证分析中，AI 辅助把正确率从无人协助时的 61.2% 提升至 82.4%；不过 GPT-4o 单独作答的得分高于其与人类搭档协作的得分。论文《相关性忽视与信任下的 AI 辅助分类》（AI-Assisted Classification under Correlation Neglect and Trust）指出，仅看模型准确率无法预测人机团队的表现。',
+    'Microsoft Foundry Adds an Optimization Loop for Production Agents': '微软为 Microsoft Foundry 加入持续改进能力：把生产环境的追踪记录、专家标注与评估结果接入智能体优化器，由优化器提出并对智能体指令、技能与模型方面的改动进行排序。「洞察」功能已正式可用，优化器与训练选项仍处于预览阶段。',
+    'AI Model Predicts CT Biomarkers and Disease Risk From 3D Body Shape': '北美放射学会（RSNA）于 2026 年 11 月 30 日公布一项研究：一种神经网络无需人口统计信息，仅凭外部 3D 体形就能预测由 CT 得出的身体成分生物标志物与疾病概率。研究摘要涵盖 48,392 次扫描，包括开发阶段测试与独立外部验证。',
 }

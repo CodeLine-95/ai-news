@@ -1,0 +1,42 @@
+{
+  "light": {
+    "entry_before_rules": 0,
+    "entry_before_content": "none",
+    "metrics_padding_all_zero": true,
+    "sync_buttons": [],
+    "entries": 2934,
+    "theme": "light"
+  },
+  "dark": {
+    "entry_before_rules": 0,
+    "entry_before_content": "none",
+    "metrics_padding_all_zero": true,
+    "sync_buttons": [],
+    "entries": 2934,
+    "theme": "dark"
+  },
+  "auto_light": {
+    "entry_before_rules": 0,
+    "entry_before_content": "none",
+    "metrics_padding_all_zero": true,
+    "sync_buttons": [],
+    "entries": 2934,
+    "theme": "light"
+  },
+  "auto_dark": {
+    "entry_before_rules": 0,
+    "entry_before_content": "none",
+    "metrics_padding_all_zero": true,
+    "sync_buttons": [],
+    "entries": 2934,
+    "theme": "dark"
+  },
+  "english": {
+    "entry_before_rules": 0,
+    "entry_before_content": "none",
+    "metrics_padding_all_zero": true,
+    "sync_buttons": [],
+    "entries": 2934,
+    "theme": "light"
+  }
+}
