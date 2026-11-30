@@ -3175,6 +3175,8 @@ TITLE_OVERRIDES = {
     'Korea Fair Trade Commission Clarifies Merger Rules for AI Acqui-Hires': '韩国公平交易委员会明确 AI 人才收购的合并申报规则',
     'Google backtracks on controversial AI training policy': 'Google 撤回备受争议的 AI 训练政策',
     'Vijay Mehta, Chief AI Officer at Experian – Interview Series': 'Experian 首席 AI 官 Vijay Mehta 访谈',
+    'HiddenLayer Adds Agent Skills Governance and Runtime Policy Tools': 'HiddenLayer 新增智能体技能治理与运行时策略工具',
+    'New AI-driven chemistry discovery points the way to ‘alien science’': 'AI 驱动的化学新发现，为「异星科学」指明方向',
 
 }
 
@@ -6346,5 +6348,7 @@ SUMMARY_OVERRIDES = {
     'Korea Fair Trade Commission Clarifies Merger Rules for AI Acqui-Hires': '韩国反垄断监管机构公平交易委员会（KFTC）于 2026 年 11 月 30 日实施《企业结合申报指南》修订案，明确涉及 AI 初创公司的人才收购（acqui-hire）何时必须申报合并审查。全球大型科技公司近期涉及 AI 初创企业的交易提供了直接背景。',
     'Google backtracks on controversial AI training policy': '此举此前受到消费者倡导团体的批评，并有一家律师事务所对 Google 的 AI 训练实践展开调查。',
     'Vijay Mehta, Chief AI Officer at Experian – Interview Series': 'Vijay Mehta 是 Experian（益博睿）的首席 AI 官，负责领导公司的 AI 战略，致力于把创新与可信数据、业务需求及负责任部署连接起来。他的经历涵盖工程、创新与全球分析，包括参与 Experian 的云和数据基础以及 Ascend 平台建设。Experian 是一家为消费者和企业提供服务的全球数据与技术公司。',
+    'HiddenLayer Adds Agent Skills Governance and Runtime Policy Tools': 'HiddenLayer 于 2026 年 11 月 30 日宣布扩展其 AI 安全平台，推出技能治理（Skills Governance）、项目（Projects）、增强的运行时安全策略管理、Databricks 集成，以及与 NVIDIA NeMo Guardrails 的集成工作。此次更新面向 AI 智能体能够访问工具、检索数据、与应用交互并采取自动操作的企业。技能治理帮助组织发现智能体具备的能力，并评估潜在安全风险。',
+    'New AI-driven chemistry discovery points the way to ‘alien science’': 'Google 与 Molecule.one 利用 AI 发现了一种具有商业价值的化学反应，展示了自动化实验室颠覆从药物发现到材料科学等一切领域的潜力。',
 
 }
