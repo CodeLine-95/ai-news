@@ -3171,5 +3171,15 @@
   "NeuBird Puts Its AI SRE in Charge of Governed Incident Response": "NeuBird 于 2026 年 11 月 30 日发布 Incident Command（事件指挥）功能，让其 AI 站点可靠性工程（SRE）智能体在调查、协调、修复与记录全流程担任事件指挥官角色。人工审批关卡决定工程师在哪个环节介入响应。此前，NeuBird 通过 Slack、Jira、终端以及网页和桌面应用交付分析结果，需要响应人员在事件通话中口头转述这些分析。",
   "Rival Security Announces $10M Seed Round and Stealth Exit": "Rival Security 于 2026 年 11 月 30 日宣布正式结束隐身状态，并由 CRV 领投完成 1000 万美元种子轮融资。Maple Capital、Guillermo Rauch 与 Squared Circle Ventures 亦参与投资。这家初创公司正在开发面向网络安全的智能体运行框架，使 AI 智能体能够适配各组织的环境、工具与流程。由于融资到位极早，公司甚至还没来得及确定名称；它的第一位付费客户也是首位使用其软件的人。",
   "Rad AI Projects 20% US Radiology Reporting Reach, Adds AI Partners": "Rad AI 于 2026 年 11 月 30 日宣布，其报告软件预计将覆盖美国放射学市场的 20%，每年逾 8000 万次检查。同时，公司公布了新的影像 AI 合作伙伴关系以及更广泛的影像系统集成，旨在把外部分析结果与测量数据直接写入放射科医生的报告中。",
-  "DoorDash Cuts LLM Search Costs by 98% by Decoupling Retrieval from Reasoning": "DoorDash 推出 Decoupled Search Grounding——一个兼容 MCP 的网关，将网页检索与 LLM 推理分离。它支持可互换的搜索服务商、精确与语义缓存、可配置的检索深度以及服务商故障回退。在生产环境的查询意图评估中，该方案在保持与原生搜索接地相当准确率的同时，将搜索成本降低逾 98%。"
+  "DoorDash Cuts LLM Search Costs by 98% by Decoupling Retrieval from Reasoning": "DoorDash 推出 Decoupled Search Grounding——一个兼容 MCP 的网关，将网页检索与 LLM 推理分离。它支持可互换的搜索服务商、精确与语义缓存、可配置的检索深度以及服务商故障回退。在生产环境的查询意图评估中，该方案在保持与原生搜索接地相当准确率的同时，将搜索成本降低逾 98%。",
+  "Google Research Details GenFocal for Local Climate Risk Assessment": "Google Research 于 2026 年 11 月 30 日发布 GenFocal——一个开源机器学习框架，可将约 150 公里网格上的每日气候模拟降尺度为约 25 公里、每两小时采样的区域天气数据，同时公开代码、训练检查点、评估资源与降尺度集合结果。",
+  "OpenAI would rather have no superintelligence than one that takes control from humanity": "OpenAI 呼吁为超级智能研发制定共同标准，提出可调节的能力上限，以及在跨越特定阈值前提供安全证明。Sam Altman、Greg Brockman 与 OpenAI 表示，他们宁愿放弃超级智能，也不愿「以一种让人类丧失掌控自身未来能力的方式去构建它」。",
+  "OpenAI Proposes Shared Limits on Superintelligence Development": "OpenAI、Sam Altman 与 Greg Brockman 于 2026 年 11 月 30 日提出超级智能的共同标准：限制其能力相对于人类的比例，并要求开发者在跨越 successive 能力阈值前证明安全防护措施。首要原则允许这些限制随着安全、安保与对齐方法的信心增强以及人类能力提升而逐步演进。",
+  "Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers": "密码学研究者 Nadim Kobeissi 表示，Anthropic 的 Claude 发现了基于格的后量子加密中的一处漏洞，影响 ML-KEM、Falcon 与 ML-DSA 等算法。目前该结果仅与量子计算机场景相关。",
+  "Anthropic Plans Disclosure on Post-Quantum Encryption Security": "路透社于 2026 年 11 月 30 日援引三名知情人士报道，Anthropic 计划就后量子加密的安全性发布一项公告。消息人士称正式公告可能于当天稍晚发布；因未获授权披露信息，这些人要求匿名。",
+  "Salesforce Brings Seller Workflows to AWS Quick with Beta Plugin": "Salesforce 与 Amazon Web Services 于 2026 年 11 月 30 日宣布推出 AWS Quick 的 Salesforce Beta 插件，把客户数据与销售动作纳入卖家工作流。此次 re:Invent 公告还包括正式可用的 Tableau 与 Informatica 插件，以及 Salesforce 在 AWS Marketplace 的销售额已突破 80 亿美元。该插件使用 AIforce——Salesforce 的接口层，用于把自身能力开放给外部 AI 工具。",
+  "People must remain in control of the future": "OpenAI 提出共享 AI 安全标准的起点，以帮助确保随着 AI 能力增强，人类仍能保持掌控。",
+  "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August": "SpaceXSI 将 Cursor 及其现有 AI 编程工具整合到新品牌 Grok Build 之下。桌面应用获得彻底重写的 Agents Window、多人协作项目与计算机使用能力。公司同时宣布计划把算力扩展至 10 GW 以上，并于 2027 年发射首颗 Starmind 卫星。",
+  "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.": "OpenAI 最新模型找出了 1808 年一本匿名速写簿背后那位鲜为人知的法国贵族。",
+  "OpenAI countersues Apple for allegedly stealing trade secrets": "Apple 数月前起诉 OpenAI 涉嫌窃取商业机密，如今 OpenAI 反击，指控 Apple 通过一名前 OpenAI 员工获取机密信息。在这份于周五提交的加州反诉状中，这家 ChatGPT 开发商还指控 Apple 阻碍竞争、削弱创新。"
 }

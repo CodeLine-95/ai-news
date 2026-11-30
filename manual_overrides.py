@@ -3183,6 +3183,16 @@ TITLE_OVERRIDES = {
     'DoorDash Cuts LLM Search Costs by 98% by Decoupling Retrieval from Reasoning': 'DoorDash 通过解耦检索与推理，将 LLM 搜索成本降低 98%',
     '3 ways AI is changing the healthcare revenue cycle': 'AI 改变医疗收入周期的三种方式',
     'Mount Sinai Chooses Sectra’s AI-Assisted Radiology Reporting': '西奈山医疗系统选用 Sectra 的 AI 辅助放射学报告方案',
+    'Google Research Details GenFocal for Local Climate Risk Assessment': 'Google Research 详解 GenFocal：面向本地气候风险评估的降尺度框架',
+    'OpenAI would rather have no superintelligence than one that takes control from humanity': 'OpenAI：宁可没有超级智能，也不要一个从人类手中夺走控制权的超级智能',
+    'OpenAI Proposes Shared Limits on Superintelligence Development': 'OpenAI 提议为超级智能研发设定共同限制',
+    'Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers': '据报道 Anthropic 用 Claude 发现后量子加密的潜在漏洞',
+    'Anthropic Plans Disclosure on Post-Quantum Encryption Security': 'Anthropic 计划披露后量子加密安全性相关进展',
+    'Salesforce Brings Seller Workflows to AWS Quick with Beta Plugin': 'Salesforce 通过 Beta 插件将卖家工作流带入 AWS Quick',
+    'People must remain in control of the future': '人类必须始终掌控未来',
+    'SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August': 'SpaceXSI 将 Cursor 并入 Grok Build，弃用其 8 月以 600 亿美元收购的品牌',
+    'OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.': 'OpenAI 最新模型破解了一桩历史悬案，这对未来是一种警示',
+    'OpenAI countersues Apple for allegedly stealing trade secrets': 'OpenAI 反诉 Apple 涉嫌窃取商业机密',
 
 }
 
@@ -6362,5 +6372,15 @@ SUMMARY_OVERRIDES = {
     'DoorDash Cuts LLM Search Costs by 98% by Decoupling Retrieval from Reasoning': 'DoorDash 推出 Decoupled Search Grounding——一个兼容 MCP 的网关，将网页检索与 LLM 推理分离。它支持可互换的搜索服务商、精确与语义缓存、可配置的检索深度以及服务商故障回退。在生产环境的查询意图评估中，该方案在保持与原生搜索接地相当准确率的同时，将搜索成本降低逾 98%。',
     '3 ways AI is changing the healthcare revenue cycle': '医疗收入周期依赖团队调查被拒赔的申诉、核对付款方规则，并判断哪些问题需要人工介入。AI 智能体可以承担其中部分工作，但更难的问题是如何把它们融入医疗系统的运作方式。以 Mount Sinai Health System（西奈山医疗系统）为例，其实践展示了落地路径。',
     'Mount Sinai Chooses Sectra’s AI-Assisted Radiology Reporting': 'Sectra 于 2026 年 11 月 4 日宣布达成一项为期七年的协议，将由其 AI 辅助的 Sectra Reporting 模块通过 Sectra One Cloud 部署到西奈山医疗系统的全部放射学服务中，每年覆盖逾 120 万次检查。该纽约医疗系统计划于 2027 年春季上线。Sectra 称，西奈山是美国首家在放射学报告方面与其合作的医疗系统。',
+    'Google Research Details GenFocal for Local Climate Risk Assessment': 'Google Research 于 2026 年 11 月 30 日发布 GenFocal——一个开源机器学习框架，可将约 150 公里网格上的每日气候模拟降尺度为约 25 公里、每两小时采样的区域天气数据，同时公开代码、训练检查点、评估资源与降尺度集合结果。',
+    'OpenAI would rather have no superintelligence than one that takes control from humanity': 'OpenAI 呼吁为超级智能研发制定共同标准，提出可调节的能力上限，以及在跨越特定阈值前提供安全证明。Sam Altman、Greg Brockman 与 OpenAI 表示，他们宁愿放弃超级智能，也不愿「以一种让人类丧失掌控自身未来能力的方式去构建它」。',
+    'OpenAI Proposes Shared Limits on Superintelligence Development': 'OpenAI、Sam Altman 与 Greg Brockman 于 2026 年 11 月 30 日提出超级智能的共同标准：限制其能力相对于人类的比例，并要求开发者在跨越 successive 能力阈值前证明安全防护措施。首要原则允许这些限制随着安全、安保与对齐方法的信心增强以及人类能力提升而逐步演进。',
+    'Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers': '密码学研究者 Nadim Kobeissi 表示，Anthropic 的 Claude 发现了基于格的后量子加密中的一处漏洞，影响 ML-KEM、Falcon 与 ML-DSA 等算法。目前该结果仅与量子计算机场景相关。',
+    'Anthropic Plans Disclosure on Post-Quantum Encryption Security': '路透社于 2026 年 11 月 30 日援引三名知情人士报道，Anthropic 计划就后量子加密的安全性发布一项公告。消息人士称正式公告可能于当天稍晚发布；因未获授权披露信息，这些人要求匿名。',
+    'Salesforce Brings Seller Workflows to AWS Quick with Beta Plugin': 'Salesforce 与 Amazon Web Services 于 2026 年 11 月 30 日宣布推出 AWS Quick 的 Salesforce Beta 插件，把客户数据与销售动作纳入卖家工作流。此次 re:Invent 公告还包括正式可用的 Tableau 与 Informatica 插件，以及 Salesforce 在 AWS Marketplace 的销售额已突破 80 亿美元。该插件使用 AIforce——Salesforce 的接口层，用于把自身能力开放给外部 AI 工具。',
+    'People must remain in control of the future': 'OpenAI 提出共享 AI 安全标准的起点，以帮助确保随着 AI 能力增强，人类仍能保持掌控。',
+    'SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August': 'SpaceXSI 将 Cursor 及其现有 AI 编程工具整合到新品牌 Grok Build 之下。桌面应用获得彻底重写的 Agents Window、多人协作项目与计算机使用能力。公司同时宣布计划把算力扩展至 10 GW 以上，并于 2027 年发射首颗 Starmind 卫星。',
+    'OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.': 'OpenAI 最新模型找出了 1808 年一本匿名速写簿背后那位鲜为人知的法国贵族。',
+    'OpenAI countersues Apple for allegedly stealing trade secrets': 'Apple 数月前起诉 OpenAI 涉嫌窃取商业机密，如今 OpenAI 反击，指控 Apple 通过一名前 OpenAI 员工获取机密信息。在这份于周五提交的加州反诉状中，这家 ChatGPT 开发商还指控 Apple 阻碍竞争、削弱创新。',
 
 }
