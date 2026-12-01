@@ -3241,5 +3241,8 @@
   "Tacit Unveils Silent-Speech Headphones for Private AI Input": "Tacit 于 2026 年 12 月 1 日宣布结束隐身状态，推出 Founder Edition 耳机，可将刻意做出的无声口型转换为文字、合成语音或计算机命令。这家旧金山初创公司还披露累计融资 9350 万美元，并开放了该设备的预订。这款头戴式耳机旨在让用户无需出声，即可在手机或电脑上起草消息、向 AI 助手发出提示、指挥智能体和编写代码。",
   "Qureight Selects CoreWeave for 3D Chest Imaging Foundation Model": "CoreWeave 于 2026 年 12 月 1 日宣布，Qureight 已选择其 AI 云平台开发用于肺部和心脏疾病研究的 3D 胸部影像基础模型。NVIDIA H100 GPU 将为这项工作提供支持，旨在加速影像生物标志物和临床试验终点的构建。两家公司在华盛顿特区 NVIDIA GTC 大会上公布了这一选择。",
   "Hugging Face Introduces Harness Adapters to Specialize Open Models for Agent Runtimes": "Hugging Face 发布了一套可复现的方案和开放 LoRA 适配器，可在模型实际运行的编码智能体内部，通过强化学习训练一个冻结的基础模型。",
-  "Where AI in Accounting Actually Has to Earn Trust": "会计行业正因各种模型而热议：更快的月末结账、交易分类的准确性，以及 AI 自动填写税务表单。这些都固然不错——尤其考虑到疫情以来会计师面临的倦怠——但这其实只是工作的一半。说这话的人，正是我自己——我一直在亲手打造一家 AI 原生会计公司。那么，我是不是在贬低我们如今所做的工作？绝非如此。"
+  "Where AI in Accounting Actually Has to Earn Trust": "会计行业正因各种模型而热议：更快的月末结账、交易分类的准确性，以及 AI 自动填写税务表单。这些都固然不错——尤其考虑到疫情以来会计师面临的倦怠——但这其实只是工作的一半。说这话的人，正是我自己——我一直在亲手打造一家 AI 原生会计公司。那么，我是不是在贬低我们如今所做的工作？绝非如此。",
+  "Hunter Schafer and Michelle Yeoh Are Sci-Fi’s New Favorite Duo": "在《银翼杀手 2099》（Blade Runner 2099）中，主演 Hunter Schafer 与 Michelle Yeoh 为一部科幻经典注入了全新活力。",
+  "The Inside Story of How ‘Blade Runner 2099’ Re-Creates One of Sci-Fi’s Most Iconic Worlds": "雷德利·斯科特（Ridley Scott）与丹尼斯·维伦纽瓦（Denis Villeneuve）拍出了两部视觉风格截然不同的电影。剧集主创 Silka Luisa 希望《银翼杀手 2099》呈现出一种“阳光黑色电影”（sunshine noir）的质感。秘诀是什么？不用 AI。",
+  "NVIDIA Expands Industrial AI Across US Factories and Supply Chains": "NVIDIA 于 2026 年 12 月 1 日宣布与软件和制造合作伙伴达成新的工业 AI 部署与制造项目，并公布了在美国生产价值最高达 5000 亿美元先进计算基础设施的计划。该公告涵盖工程软件、工厂规划与生产线检测，以及半导体制造、先进封装、光学组件、计算系统和模块化基础设施等领域。"
 }
