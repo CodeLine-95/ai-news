@@ -112,6 +112,13 @@ FIXES = {
         "专为软件工程与长时间运行的智能体任务打造。该模型也已在 Amazon Bedrock 上线，"
         "全球跨区域标准层价格为每百万输入 token 1 美元、每百万输出 token 3 美元。",
     ),
+    "Anthropic Launches Claude Managed Agents Beta on Amazon Bedrock": (
+        "Anthropic 在 Amazon Bedrock 上推出 Claude Managed Agents 测试版",
+        "Anthropic 于 2026 年 12 月 1 日在 Amazon Bedrock 上推出 Claude Managed Agents 测试版，"
+        "由 AWS 运营服务并负责用量计费，访问权限由 AWS IAM 控制。该版本让 Anthropic 的托管智能体框架"
+        "可以在 Bedrock 的 AWS 运营模式下使用：它负责管理 Claude 自主使用工具的循环及周边运行时，"
+        "开发者无需通过直接的 Messages API 自行搭建这套编排能力。",
+    ),
     "Anaconda Launches Python Vulnerability Remediation for Enterprises": (
         "Anaconda 推出面向企业的 Python 漏洞修复服务",
         "Anaconda 于 2026 年 12 月 1 日宣布，Anaconda Vulnerability Remediation 现已面向企业客户开放。"

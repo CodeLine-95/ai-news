@@ -3360,6 +3360,7 @@ TITLE_OVERRIDES = {
     'AWS and OpenAI collaborate to help customers build and scale AI apps': 'AWS 与 OpenAI 合作，帮助客户构建并规模化 AI 应用',
     'American Bitcoin Agrees to Hut 8 Buyout and Miner Removal': 'American Bitcoin 同意 Hut 8 收购要约并移除矿机',
     'Amazon Releases Open-Weight Ergo Model for Agentic Coding': 'Amazon 发布开放权重模型 Ergo，面向智能体编程',
+    'Anthropic Launches Claude Managed Agents Beta on Amazon Bedrock': 'Anthropic 在 Amazon Bedrock 上推出 Claude Managed Agents 测试版',
     'Anaconda Launches Python Vulnerability Remediation for Enterprises': 'Anaconda 推出面向企业的 Python 漏洞修复服务',
     'NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI': 'NVIDIA 与 AWS 让 Vera Rubin 在 Amazon EC2 上正式可用，推进智能体与物理 AI',
 
@@ -6718,6 +6719,7 @@ SUMMARY_OVERRIDES = {
     'AWS and OpenAI collaborate to help customers build and scale AI apps': '亚马逊云科技（AWS）与 OpenAI Group PBC 今日宣布扩大合作，帮助客户构建 AI 应用、更快修复漏洞，并通过新的联合前置部署工程服务安全上线。两家公司今年早些时候已宣布合作，将 OpenAI 的前沿模型引入 AWS 云基础设施。',
     'American Bitcoin Agrees to Hut 8 Buyout and Miner Removal': 'American Bitcoin 于 2026 年 12 月 1 日宣布与控股股东 Hut 8 达成收购协议，就其场地权益最高可获得约 4.6 亿美元，同时已初步通知从约 200 兆瓦（MW）电力容量的设施中移除矿机。其 8-K 表格显示，主收购协议签署日期为 2026 年 11 月 27 日，涉及得州阿马里洛的 Vega、艾伯塔省的 Medicine Hat 与 Drumheller，以及得州 Orla 的 Salt Creek。',
     'Amazon Releases Open-Weight Ergo Model for Agentic Coding': 'Amazon Frontier Model Research 于 2026 年 12 月 1 日推出 Ergo，开放了一款 1.1 万亿参数推理模型的权重，专为软件工程与长时间运行的智能体任务打造。该模型也已在 Amazon Bedrock 上线，全球跨区域标准层价格为每百万输入 token 1 美元、每百万输出 token 3 美元。',
+    'Anthropic Launches Claude Managed Agents Beta on Amazon Bedrock': 'Anthropic 于 2026 年 12 月 1 日在 Amazon Bedrock 上推出 Claude Managed Agents 测试版，由 AWS 运营服务并负责用量计费，访问权限由 AWS IAM 控制。该版本让 Anthropic 的托管智能体框架可以在 Bedrock 的 AWS 运营模式下使用：它负责管理 Claude 自主使用工具的循环及周边运行时，开发者无需通过直接的 Messages API 自行搭建这套编排能力。',
     'Anaconda Launches Python Vulnerability Remediation for Enterprises': 'Anaconda 于 2026 年 12 月 1 日宣布，Anaconda Vulnerability Remediation 现已面向企业客户开放。这项按需服务结合 AI 驱动的自动化与专家评审，用于修复企业已在运行的开源 Python 包版本中的漏洞，专门针对已部署软件中的定制化漏洞场景。',
     'NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI': '由 NVIDIA Vera Rubin 平台驱动的 Amazon EC2 P7 UltraServer 与实例（包括 Vera Rubin NVL72 系统）现已正式可用，进一步扩大 AWS 客户对加速计算的使用，用于模型训练、推理与智能体 AI。新的 EC2 P7 UltraServer 与实例让客户通过已在使用的 AWS 服务与运维工具访问 NVIDIA 最新基础设施。此外，两家公司还在推进推理、加快数据处理，以及企业智能体与机器人软件的集成。对于将 AI 投入生产的客户而言，这些能力满足了训练与运行模型所需的算力、智能体及时获取数据，以及涵盖仿真、训练与部署的机器人开发工作流等需求。',
 
