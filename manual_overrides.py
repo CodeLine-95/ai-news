@@ -3257,6 +3257,14 @@ TITLE_OVERRIDES = {
     'Hunter Schafer and Michelle Yeoh Are Sci-Fi’s New Favorite Duo': 'Hunter Schafer 与 Michelle Yeoh 成为科幻片新宠搭档',
     'The Inside Story of How ‘Blade Runner 2099’ Re-Creates One of Sci-Fi’s Most Iconic Worlds': '《银翼杀手 2099》如何重塑科幻最具标志性的世界之一：幕后故事',
     'NVIDIA Expands Industrial AI Across US Factories and Supply Chains': 'NVIDIA 将工业 AI 拓展至全美工厂与供应链',
+    'Hut 8 to Build 200 MW AI Data Center In-House Under 18-Year Lease': 'Hut 8 将在 18 年租约下自建 200 兆瓦 AI 数据中心',
+    'Cerebras Pairs Wafer-Scale Engines with NVIDIA for Agentic Inference': 'Cerebras 将晶圆级引擎与 NVIDIA 配对，用于智能体推理',
+    'Valve cancels indie game showcase amid a deluge of AI slop': 'AI 垃圾内容泛滥，Valve 取消独立游戏展示活动',
+    'NVIDIA Applies Groq 3 LPX to Quantum Error-Correction Decoding': 'NVIDIA 将 Groq 3 LPX 用于量子纠错解码',
+    'Akamai launches Agent Security to discover, govern and protect enterprise AI agents': 'Akamai 推出 Agent Security，用于发现、治理和保护企业 AI 智能体',
+    'AWS Redesigns Amplify Around AI Coding Agents and Managed Backends': 'AWS 围绕 AI 编码智能体与托管后端重新设计 Amplify',
+    'Malaysia Seeks US Help to Identify Nvidia AI Chip Importers': '马来西亚寻求美国协助识别英伟达 AI 芯片进口商',
+    'Megaspeed Records Detail Overseas Nvidia AI Computing Business': '内部记录披露 Megaspeed 海外英伟达 AI 计算业务',
 
 }
 
@@ -6510,5 +6518,13 @@ SUMMARY_OVERRIDES = {
     'Hunter Schafer and Michelle Yeoh Are Sci-Fi’s New Favorite Duo': '在《银翼杀手 2099》（Blade Runner 2099）中，主演 Hunter Schafer 与 Michelle Yeoh 为一部科幻经典注入了全新活力。',
     'The Inside Story of How ‘Blade Runner 2099’ Re-Creates One of Sci-Fi’s Most Iconic Worlds': '雷德利·斯科特（Ridley Scott）与丹尼斯·维伦纽瓦（Denis Villeneuve）拍出了两部视觉风格截然不同的电影。剧集主创 Silka Luisa 希望《银翼杀手 2099》呈现出一种“阳光黑色电影”（sunshine noir）的质感。秘诀是什么？不用 AI。',
     'NVIDIA Expands Industrial AI Across US Factories and Supply Chains': 'NVIDIA 于 2026 年 12 月 1 日宣布与软件和制造合作伙伴达成新的工业 AI 部署与制造项目，并公布了在美国生产价值最高达 5000 亿美元先进计算基础设施的计划。该公告涵盖工程软件、工厂规划与生产线检测，以及半导体制造、先进封装、光学组件、计算系统和模块化基础设施等领域。',
+    'Hut 8 to Build 200 MW AI Data Center In-House Under 18-Year Lease': 'Hut 8 于 2026 年 12 月 1 日宣布，已与一家未具名的前沿 AI 模型开发商签署一份为期 18 年、总额 72 亿美元的租约，并将启动其首个自建 AI 数据中心项目，依托约 200 兆瓦的现有已通电公用事业容量。该协议改变了 Hut 8 交付 AI 基础设施的方式：由一家关联公司自行完成建设，而非依赖外部承包方承担整个项目。',
+    'Cerebras Pairs Wafer-Scale Engines with NVIDIA for Agentic Inference': 'Cerebras Systems 与 NVIDIA 于 2026 年 12 月 1 日宣布达成多年合作，在两家公司的系统之间分工处理智能体 AI 推理：NVIDIA GB300 NVL72 系统负责提示词处理，Cerebras CS-3 系统负责生成 token，NVIDIA Dynamo 负责协调两个阶段。联合工程涵盖推理软件与机架级系统；两家公司希望通过结合不同计算架构的异构设计，切入推理市场的高端区间。',
+    'Valve cancels indie game showcase amid a deluge of AI slop': 'Valve 取消了原定于 2027 年 2 月举办的 Steam Next Fest 活动，原因是公司难以应对「游戏及相关内容的大幅增加」。Valve 在公告中表示，面对大量涌入的游戏投稿，它需要时间改进构建审核流程，因此将重心转移，以确保 2027 年 6 月的 Next Fest 顺利举行。Steam 为期一周的 Next Fest 是独立开发者广受欢迎的展示平台，为即将发行的游戏提供数百个可试玩 Demo。',
+    'NVIDIA Applies Groq 3 LPX to Quantum Error-Correction Decoding': 'NVIDIA 于 2026 年 12 月 1 日宣布，在其研究中，专为 AI 推理设计的硬件 Groq 3 LPX 运行量子纠错解码算法时，准确率最高提升 5 倍、性能提升近 14 倍，同时将具备实际意义的量子应用所需的物理量子比特减少了 20% 以上。',
+    'Akamai launches Agent Security to discover, govern and protect enterprise AI agents': '云计算与安全公司 Akamai Technologies Inc. 今日推出 Akamai Agent Security，这是一项新产品，旨在帮助企业发现、治理和保护其构建与运行的 AI 智能体。',
+    'AWS Redesigns Amplify Around AI Coding Agents and Managed Backends': 'AWS 于 2026 年 11 月 30 日推出重新设计的 Amplify，将网站托管、PostgreSQL 数据库、用户身份验证以及用于数据库访问的自动生成数据 API 整合到一项服务中。AWS 表示，只需一条命令，即可在不到一分钟内将代码部署为上线应用。此次重新设计在其开发者指南中被称为 Amplify Gen 3，专为使用 AI 编码智能体的开发者打造。',
+    'Malaysia Seeks US Help to Identify Nvidia AI Chip Importers': '据路透社 2026 年 12 月 1 日报道，马来西亚已要求美国提供进口先进英伟达 AI 芯片的公司名单，以协助防止这些芯片被转运至其他国家。贸易部长 Johari Abdul Ghani 在议会中披露了这一请求。Johari 表示，由于缺乏马来西亚芯片客户的完整记录，当局难以执行美国的新限制。「如果我们甚至不知道谁在进口这些芯片，他们怎么指望我们执法？」',
+    'Megaspeed Records Detail Overseas Nvidia AI Computing Business': '路透社 2026 年 12 月 1 日报道称，其审阅的内部文件详细记录了总部位于新加坡的 Megaspeed 与受美国出口管制的英伟达 AI 硬件之间约 133 亿美元的合同、交易及其他协议。此前未公开的记录涵盖 2024 年与 2025 年的 110 项内部合同审批，涉及设备订单、客户定金、数据中心协议及贷款。',
 
 }
