@@ -3206,5 +3206,6 @@
   "From copilots to autonomous agents: HPE and Deliverance AI build in governance": "趋势正从人工智能助手转向能够自主行动且受治理约束的 AI 智能体。惠普企业公司（Hewlett Packard Enterprise Co.）的 Agentic Knowledge Solution 在 Deliverance AI Ltd. 支持下，向促成复杂的智能体工作流迈出重要一步。该解决方案使智能体能够执行多步骤操作，同时始终受组织策略的严格治理。",
   "A mystery cybersecurity paper is sowing panic in the AI world": "周日凌晨（或周六深夜），Anthropic 软件工程师 Steve Weis 在 X 上发布了一条隐晦消息：「密码学事件审查组」，并附上一个简陋网站的链接。该网站列出了来自斯坦福、MIT 和 IBM Research 等机构的「一组密码学家」，他们的目标是应对该领域的进展，包括如何披露当今加密方法中重大「突破」。除此之外，唯一的额外信息只是一个指向尚未发布声明的占位链接。尽管这条帖子提供的信息极少，但其影响却呈爆炸式扩散。",
   "IBM’s watsonx Orchestrate and AWS aim to move AI agents from pilots into production": "企业 AI 的竞争早已越过模型比拼阶段。更难的问题在于将智能体、遗留应用和实时数据作为一个整体系统来运行。随着企业把试点项目转为日常运营，IBM 的 watsonx Orchestrate 等编排层正在承担这项工作。",
-  "Anthropic’s Claude Discovers Lattice Algorithms With Practical Limits": "Anthropic 于 2026 年 11 月 30 日发布了四篇关于格问题与基于格的密码学的论文，并附有一份由 AI 编写的 Lean 4 形式化证明。研究提出了新的量子算法和困难性归约，但指出这些算法对于 ML-KEM 和 ML-DSA 密码标准的参数集并不实用。据该代码仓库介绍，这些发现由 Anthropic 内部的一个研究型 Claude 模型得出，形式化证明则由 AI 模型完成。"
+  "Anthropic’s Claude Discovers Lattice Algorithms With Practical Limits": "Anthropic 于 2026 年 11 月 30 日发布了四篇关于格问题与基于格的密码学的论文，并附有一份由 AI 编写的 Lean 4 形式化证明。研究提出了新的量子算法和困难性归约，但指出这些算法对于 ML-KEM 和 ML-DSA 密码标准的参数集并不实用。据该代码仓库介绍，这些发现由 Anthropic 内部的一个研究型 Claude 模型得出，形式化证明则由 AI 模型完成。",
+  "Apple Seeks to Amend OpenAI Lawsuit with 481 Asserted Trade Secrets": "2026 年 11 月 30 日，苹果及其硬件商业秘密案的被告共同向圣何塞联邦法院申请提交修订起诉状，被告包括 OpenAI、io Products 及两名前苹果员工。该提案将苹果主张的商业秘密由 104 项扩展至至少 481 项。"
 }
