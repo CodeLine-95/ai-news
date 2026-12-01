@@ -3230,6 +3230,9 @@ TITLE_OVERRIDES = {
     'Visium Raises $9M to Scale Agentic AI for Biopharma and Specialty Chemicals': 'Visium 融资 900 万美元，扩大面向生物制药与特种化学品的智能体 AI',
     'After 8 years bootstrapped, Visium bags $9M to scale its sovereign biopharma AI agents': '八年自力更生后，Visium 获 900 万美元融资以扩展其自主生物制药 AI 智能体',
     'AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst': 'AI 整合型初创公司 Aries Global 获 General Catalyst 5 亿美元非稀释性融资',
+    'Interhuman launches Inter-2 Deep, an AI model that explains how it reads social signals': 'Interhuman 推出 Inter-2 Deep：一款解释如何读取社交信号的 AI 模型',
+    'India leads Soket’s $27M round after VCs balked at its AI model ambitions': '风投对其 AI 模型野心却步后，印度资本领投 Soket 2700 万美元融资',
+    'DoorDash AI Team Cuts LLM Search Costs 98% With an MCP Search Gateway': 'DoorDash AI 团队借助 MCP 搜索网关将 LLM 搜索成本降低 98%',
 
 }
 
@@ -6456,5 +6459,8 @@ SUMMARY_OVERRIDES = {
     'Visium Raises $9M to Scale Agentic AI for Biopharma and Specialty Chemicals': 'Visium 完成首轮机构融资，筹集 900 万美元，用于拓展将智能体 AI 引入生命科学与特种化学品领域的工作。这家瑞士公司表示，在历经八年自力更生后，其年化收入运行率已达到 2000 万美元，业务模式是围绕在科研企业既有系统中部署 AI 展开。该轮融资于今年早些时候完成，由 Columbus Venture Partners 与 Concentric 共同领投。',
     'After 8 years bootstrapped, Visium bags $9M to scale its sovereign biopharma AI agents': '瑞士 AI 初创公司 Visium SA 花了近八年时间，向部分客户展示 AI 如何改变实验室工作。如今，在首次引入外部融资后，它计划在更大的舞台上展示自己的实力。',
     'AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst': 'Aries 收购成熟软件公司并用 AI 对其进行改造，计划利用这笔新资金推进规模更大的交易。',
+    'Interhuman launches Inter-2 Deep, an AI model that explains how it reads social signals': '丹麦社交智能初创公司 Interhuman AI ApS 今日推出 Inter-2 Deep——一款新型视听人工智能模型，据称能识别犹豫、自信和参与度等社交信号。该公司表示，该模型的独特之处在于它会解释每一项判断背后的依据。',
+    'India leads Soket’s $27M round after VCs balked at its AI model ambitions': 'Soket AI 已在洽谈筹集逾 2 亿美元资金，其目标是在 2027 年开发出万亿参数人工智能模型。',
+    'DoorDash AI Team Cuts LLM Search Costs 98% With an MCP Search Gateway': 'DoorDash 工程师公开了如何将 LLM 网页搜索成本降低逾 98%：其方案 DoorDash 解耦搜索接地（DSG）把网页搜索从模型提供商的 API 中剥离，改为在兼容模型上下文协议（MCP）的共享网关后运行。在 DoorDash 的生产查询意图工作负载中，DSG 的准确率与原生搜索持平或略胜。要点：1 个 MCP 兼容网关、5 个可插拔搜索服务商（另可选原生搜索）；运行于 DoorDash 内部 GenAI 平台，可置于任意推理模型之前；未开源，硬件配置未披露；生产环境与原生搜索持平，公开问答基准接近原生——在 7,988 条零售查询上以 93.90% 对 93.40% 略胜，成本为每千次 0.110 美元对 7.90 美元。',
 
 }
