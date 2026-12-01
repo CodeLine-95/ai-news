@@ -3228,5 +3228,15 @@
   "Dell adds Nvidia GPU acceleration and agent access controls to its AI Data Platform": "戴尔为 AI 数据平台加入英伟达 GPU 加速与智能体访问控制",
   "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks": "NVIDIA 推出 Model Risk Bench，帮助识别并缓解安全风险",
   "NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction": "NVIDIA 凭 Groq 3 LPX 在量子纠错上的突破，巩固美国量子领导地位",
-  "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device": "NVIDIA 本地 AI 系统让美国用户私密、安全地访问设备端开源模型、智能体与操作系统"
+  "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device": "NVIDIA 本地 AI 系统让美国用户私密、安全地访问设备端开源模型、智能体与操作系统",
+  "NVIDIA Introduces cuPlasma to Speed Fusion Energy Simulations": "NVIDIA 推出 cuPlasma，加速聚变能源模拟",
+  "NVIDIA Launches Aerial Sense to Bring AI Sensing to Wireless Networks": "NVIDIA 推出 Aerial Sense，为无线网络带来 AI 感知能力",
+  "OpenAI warns an AI encryption breakthrough could melt the internet as Anthropic's models find a theoretical weakness": "OpenAI 警告：Anthropic 模型发现理论弱点，AI 加密突破或“熔化”互联网",
+  "NVIDIA Codesigns Kyber Galaxy for Orbital AI Data Centers With SpaceX": "NVIDIA 与 SpaceX 联合设计 Kyber Galaxy，打造轨道 AI 数据中心",
+  "NVIDIA Previews Nemotron 4 and GR00T 2 in Open-Model Expansion": "NVIDIA 预览 Nemotron 4 与 GR00T 2，扩展开放模型阵容",
+  "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually": "Anthropic 的“重磅”密码学突破，其实并无大碍",
+  "Tacit Unveils Silent-Speech Headphones for Private AI Input": "Tacit 发布“无声语音”耳机，用于私密 AI 输入",
+  "Qureight Selects CoreWeave for 3D Chest Imaging Foundation Model": "Qureight 选用 CoreWeave 开发 3D 胸部影像基础模型",
+  "Hugging Face Introduces Harness Adapters to Specialize Open Models for Agent Runtimes": "Hugging Face 推出 Harness 适配器，为智能体运行时定制开放模型",
+  "Where AI in Accounting Actually Has to Earn Trust": "AI 在会计领域真正需要赢得信任之处"
 }

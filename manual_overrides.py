@@ -3244,6 +3244,16 @@ TITLE_OVERRIDES = {
     'NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks': 'NVIDIA 推出 Model Risk Bench，帮助识别并缓解安全风险',
     'NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction': 'NVIDIA 凭 Groq 3 LPX 在量子纠错上的突破，巩固美国量子领导地位',
     'NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device': 'NVIDIA 本地 AI 系统让美国用户私密、安全地访问设备端开源模型、智能体与操作系统',
+    'NVIDIA Introduces cuPlasma to Speed Fusion Energy Simulations': 'NVIDIA 推出 cuPlasma，加速聚变能源模拟',
+    'NVIDIA Launches Aerial Sense to Bring AI Sensing to Wireless Networks': 'NVIDIA 推出 Aerial Sense，为无线网络带来 AI 感知能力',
+    "OpenAI warns an AI encryption breakthrough could melt the internet as Anthropic's models find a theoretical weakness": 'OpenAI 警告：Anthropic 模型发现理论弱点，AI 加密突破或“熔化”互联网',
+    'NVIDIA Codesigns Kyber Galaxy for Orbital AI Data Centers With SpaceX': 'NVIDIA 与 SpaceX 联合设计 Kyber Galaxy，打造轨道 AI 数据中心',
+    'NVIDIA Previews Nemotron 4 and GR00T 2 in Open-Model Expansion': 'NVIDIA 预览 Nemotron 4 与 GR00T 2，扩展开放模型阵容',
+    'Anthropic’s bombshell cryptography breakthrough is kind of fine, actually': 'Anthropic 的“重磅”密码学突破，其实并无大碍',
+    'Tacit Unveils Silent-Speech Headphones for Private AI Input': 'Tacit 发布“无声语音”耳机，用于私密 AI 输入',
+    'Qureight Selects CoreWeave for 3D Chest Imaging Foundation Model': 'Qureight 选用 CoreWeave 开发 3D 胸部影像基础模型',
+    'Hugging Face Introduces Harness Adapters to Specialize Open Models for Agent Runtimes': 'Hugging Face 推出 Harness 适配器，为智能体运行时定制开放模型',
+    'Where AI in Accounting Actually Has to Earn Trust': 'AI 在会计领域真正需要赢得信任之处',
 
 }
 
@@ -6484,5 +6494,15 @@ SUMMARY_OVERRIDES = {
     'NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks': 'NVIDIA 正在推出 Model Risk Bench——一个建立在与微软联合开展的风险管理与评估工作以及更广泛生态贡献之上的套件，帮助开发者和企业评估模型风险并衡量潜在缓解措施的效果。该套件联合开放安全 AI 联盟（Open Secure AI Alliance）及生态伙伴，汇集了统一的风险定义、评估方法与针对性的后训练手段，为开发者提供从识别弱点、到衡量缓解效果的实用路径。NVIDIA 与微软共同制定了覆盖网络安全、数据保护、内容、人机交互与偏见等维度的通用风险分类法和评估指南。',
     'NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction': 'NVIDIA 研究显示，使用 NVIDIA Groq 3 LPX 系统实现量子纠错的一种开创性方法，在运行构建实用量子超级计算机所需的关键纠错解码算法时，精度最高提升 5 倍，性能提升近 14 倍。LPX 最初为推理而设计，如今在量子计算解码方面取得突破。预计容错量子计算机将需要数万至数百万个物理（噪声）量子比特，而以高精度、低延迟完成使纠错成为可能的解码，一直是该行业的核心瓶颈。',
     'NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device': '随着智能体开始代表用户采取行动，开源技术使用户能够掌控运行哪些模型，以及在哪里、如何运行——包括在本地硬件上——让技术进步更易获取、更经济、更安全。最新的本地 AI 硬件（包括 NVIDIA RTX Spark、DGX Spark 和 DGX Station）让企业能够安全、经济地运行开放模型，按需微调并用自有数据重新训练。OpenShell 等工具则让用户安全地部署和运行智能体。在华盛顿 GTC 大会上，NVIDIA 为这一技术栈的每一层带来新能力：OpenShell 支持智能体在严格安全控制下以沙箱方式运行；这一开放、安全的智能体运行时将登陆 Perplexity 的 Portable Computer 以及 ServiceNow 的 Arc 桌面智能体。',
+    'NVIDIA Introduces cuPlasma to Speed Fusion Energy Simulations': '2026 年 12 月 1 日，NVIDIA 推出 cuPlasma——一个用于模拟等离子体如何响应磁场与辐射的 CUDA-X 库，是其参与美国能源部“创世纪任务”（Genesis Mission）的工作之一。NVIDIA 称，在单个 GPU 上二维模拟速度最高可提升 60 倍。该库正与 Pacific Fusion、Inertia Enterprises、劳伦斯利弗莫尔国家实验室、萨凡纳河国家实验室和普林斯顿等离子体物理实验室联合开发。',
+    'NVIDIA Launches Aerial Sense to Bring AI Sensing to Wireless Networks': 'NVIDIA 于 2026 年 12 月 1 日发布 Aerial Sense——一个开源产品组合，可从 5G 及未来的 6G 信号中提取信息，无需专用雷达硬件即可检测、跟踪和定位物体。开发者可使用其软件、开发工具、数据集和示例应用构建并评估感知服务。借助包括 Neural MTI（用于检测和跟踪移动目标）在内的 AI 技术，NVIDIA 估计其检测精度最高可比感知与通信相结合的非加速方法提升 1.4 倍。',
+    "OpenAI warns an AI encryption breakthrough could melt the internet as Anthropic's models find a theoretical weakness": 'Anthropic 尚未发布的 Claude 模型攻克了一个支撑格密码学、已有 14 年历史的数学难题；格密码学被认为可抵御未来量子计算机的攻击。该攻击目前尚不具备实用性，但 OpenAI 研究负责人 Mark Chen 已于 11 月要求员工停止将 AI 用于密码学问题，并警告称突破可能“熔化互联网”。',
+    'NVIDIA Codesigns Kyber Galaxy for Orbital AI Data Centers With SpaceX': 'NVIDIA 于 2026 年 12 月 1 日在华盛顿特区 GTC 大会上宣布全栈太空计算平台，其 Kyber Galaxy 基础设施与 SpaceX 联合设计，面向轨道数据中心。Kyber Galaxy 利用 NVLink 将 72 块 Rubin GPU 与 36 颗 Vera CPU 连接成单一加速系统，专为推理和卫星数据处理设计。该合作旨在为太空级 NVIDIA 系统提供参考架构，供太空生态的其他合作伙伴使用。',
+    'NVIDIA Previews Nemotron 4 and GR00T 2 in Open-Model Expansion': 'NVIDIA 在 2026 年 12 月 1 日华盛顿特区 GTC 大会上发布面向企业智能体、机器人及其他行业的开放模型，以 Nemotron 4 和 GR00T 2 为首，并预计尚未发布的 Nemotron 4 Super 在编码、数学和多语言基准上吞吐量最高可提升 5 倍。Super 预计 2027 年初推出，随后是 Ultra 和 Lightning。该系列还包括计划于 2026 年 12 月中旬发布的 80 亿参数 Nemotron 3.5 Decision，以及 Model Risk Bench。',
+    'Anthropic’s bombshell cryptography breakthrough is kind of fine, actually': 'Anthropic 公布了一项密码学新突破，可能对抵御量子计算机攻击的数据保护算法产生潜在影响。此前数日，AI 与安全研究人员一直猜测加密领域会出现“重磅”突破；这一消息对担心通信、医疗和全球金融业底层系统面临更直接风险的人来说，多少是一种宽慰。该实验室的突破在格密码学领域——将秘密隐藏在高维网格中，持有密钥时易于导航，没有密钥时则极难求解。近年来，随着密码学向能够抵御未来量子计算机攻击的方向演进，这一领域重新受到关注。',
+    'Tacit Unveils Silent-Speech Headphones for Private AI Input': 'Tacit 于 2026 年 12 月 1 日宣布结束隐身状态，推出 Founder Edition 耳机，可将刻意做出的无声口型转换为文字、合成语音或计算机命令。这家旧金山初创公司还披露累计融资 9350 万美元，并开放了该设备的预订。这款头戴式耳机旨在让用户无需出声，即可在手机或电脑上起草消息、向 AI 助手发出提示、指挥智能体和编写代码。',
+    'Qureight Selects CoreWeave for 3D Chest Imaging Foundation Model': 'CoreWeave 于 2026 年 12 月 1 日宣布，Qureight 已选择其 AI 云平台开发用于肺部和心脏疾病研究的 3D 胸部影像基础模型。NVIDIA H100 GPU 将为这项工作提供支持，旨在加速影像生物标志物和临床试验终点的构建。两家公司在华盛顿特区 NVIDIA GTC 大会上公布了这一选择。',
+    'Hugging Face Introduces Harness Adapters to Specialize Open Models for Agent Runtimes': 'Hugging Face 发布了一套可复现的方案和开放 LoRA 适配器，可在模型实际运行的编码智能体内部，通过强化学习训练一个冻结的基础模型。',
+    'Where AI in Accounting Actually Has to Earn Trust': '会计行业正因各种模型而热议：更快的月末结账、交易分类的准确性，以及 AI 自动填写税务表单。这些都固然不错——尤其考虑到疫情以来会计师面临的倦怠——但这其实只是工作的一半。说这话的人，正是我自己——我一直在亲手打造一家 AI 原生会计公司。那么，我是不是在贬低我们如今所做的工作？绝非如此。',
 
 }
