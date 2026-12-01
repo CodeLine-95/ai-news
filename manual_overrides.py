@@ -3220,6 +3220,16 @@ TITLE_OVERRIDES = {
     'IBM’s watsonx Orchestrate and AWS aim to move AI agents from pilots into production': 'IBM watsonx Orchestrate 与 AWS 联手推动 AI 智能体从试点走向生产',
     'Anthropic’s Claude Discovers Lattice Algorithms With Practical Limits': 'Anthropic 的 Claude 发现格算法，但指出其实际适用性有限',
     'Apple Seeks to Amend OpenAI Lawsuit with 481 Asserted Trade Secrets': '苹果寻求修改对 OpenAI 的诉讼，新增 481 项主张的商业秘密',
+    'FBI Launches Countershift to Defend Against Automated Intrusions': '美国联邦调查局推出 Countershift 计划，抵御自动化入侵',
+    'LG Electronics Previews Bipedal CLOiD Ahead of CES 2027 Press Event': 'LG 电子在 CES 2027 发布会前预览双足行走的 CLOiD 机器人',
+    'StepFun Releases Step 5 and Reports Higher Scores With Fewer Tokens': '阶跃星辰发布 Step 5，称以更少 token 取得更高分数',
+    'At re:Invent, AWS accelerates agentic coding with mathematical bug-hunting tools and self-learning agents': '在 re:Invent 上，AWS 借助数学化查错工具与自学习智能体加速智能体编程',
+    'AWS Gives Coding Agents Shared Memory and Concurrency Bug Checks': 'AWS 为编程智能体带来共享内存与并发缺陷检查',
+    'Meet Claude-BugHunter: An Open-Source Bug Bounty Skill Bundle for Claude Code': '认识 Claude-BugHunter：面向 Claude Code 的开源漏洞赏金技能包',
+    'XPENG Says Turing AI Chips Now Power Its Entire Vehicle Lineup': '小鹏汽车称图灵 AI 芯片已搭载其全部在售车型',
+    'Visium Raises $9M to Scale Agentic AI for Biopharma and Specialty Chemicals': 'Visium 融资 900 万美元，扩大面向生物制药与特种化学品的智能体 AI',
+    'After 8 years bootstrapped, Visium bags $9M to scale its sovereign biopharma AI agents': '八年自力更生后，Visium 获 900 万美元融资以扩展其自主生物制药 AI 智能体',
+    'AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst': 'AI 整合型初创公司 Aries Global 获 General Catalyst 5 亿美元非稀释性融资',
 
 }
 
@@ -6436,5 +6446,15 @@ SUMMARY_OVERRIDES = {
     'IBM’s watsonx Orchestrate and AWS aim to move AI agents from pilots into production': '企业 AI 的竞争早已越过模型比拼阶段。更难的问题在于将智能体、遗留应用和实时数据作为一个整体系统来运行。随着企业把试点项目转为日常运营，IBM 的 watsonx Orchestrate 等编排层正在承担这项工作。',
     'Anthropic’s Claude Discovers Lattice Algorithms With Practical Limits': 'Anthropic 于 2026 年 11 月 30 日发布了四篇关于格问题与基于格的密码学的论文，并附有一份由 AI 编写的 Lean 4 形式化证明。研究提出了新的量子算法和困难性归约，但指出这些算法对于 ML-KEM 和 ML-DSA 密码标准的参数集并不实用。据该代码仓库介绍，这些发现由 Anthropic 内部的一个研究型 Claude 模型得出，形式化证明则由 AI 模型完成。',
     'Apple Seeks to Amend OpenAI Lawsuit with 481 Asserted Trade Secrets': '2026 年 11 月 30 日，苹果及其硬件商业秘密案的被告共同向圣何塞联邦法院申请提交修订起诉状，被告包括 OpenAI、io Products 及两名前苹果员工。该提案将苹果主张的商业秘密由 104 项扩展至至少 481 项。',
+    'FBI Launches Countershift to Defend Against Automated Intrusions': '美国联邦调查局于 2026 年 11 月 30 日启动 Countershift 计划，这是一项为期 90 天的全国网络防御与韧性行动，围绕威胁态势的六大转变展开。此前 FBI 曾警告称，部分自动化入侵从最初锁定目标到获得特权访问仅需不到三小时。',
+    'LG Electronics Previews Bipedal CLOiD Ahead of CES 2027 Press Event': 'LG 电子于 2026 年 12 月 1 日发布 CES 2027 新闻发布会邀请函，称其中首次公开了公司 CLOiD 人形机器人双足站立的照片。LG World Premiere 活动定于 2027 年 1 月 5 日在拉斯维加斯举行。邀请函画面中，CLOiD 正步入客户的生活空间。',
+    'StepFun Releases Step 5 and Reports Higher Scores With Fewer Tokens': '阶跃星辰（StepFun）于 2026 年 11 月 30 日发布 Step 5，升级其面向智能体任务的旗舰模型，并通过 StepFun API 开放使用。公司称该模型在 Artificial Analysis 智能指数上得分 40，高于 Step 5 Preview 的 29 分，同时每项任务的输出 token 减少 53%。此前的 Step 5 Preview 采用稀疏混合专家架构，每 token 激活 6000 亿总参数中的 270 亿。',
+    'At re:Invent, AWS accelerates agentic coding with mathematical bug-hunting tools and self-learning agents': 'AI 智能体在短时间内取得了长足进步，但亚马逊云科技（AWS）认为仍有改进空间。',
+    'AWS Gives Coding Agents Shared Memory and Concurrency Bug Checks': '亚马逊云科技在 2026 年 11 月 30 日的 re:Invent 开发者主题演讲上宣布，重建 AWS Amplify 并推出面向团队的共享版 Kiro Crew。公司还提供了 Project C2 的受控预览访问，该项目将 AI 智能体与自动推理结合，用于发现并发缺陷。',
+    'Meet Claude-BugHunter: An Open-Source Bug Bounty Skill Bundle for Claude Code': '印度网络安全工程师 Sachin Sharma（ElementalSoul）开源了 Claude-BugHunter，这是一个用于漏洞赏金和外部红队工作的 Claude Code 技能包。2.1.0 版本包含 85 个技能和 16 个斜杠命令。其核心 hunt-* 技能提炼自 24 类漏洞的 681 份公开报告模式。它用按主题触发的技能、范围检查和验证关卡，取代了单一的庞大「安全提示词」。可通过 GPULeaderboard.com 的 Chrome 扩展查看部署选项和规格。要点：包含 85 个技能、16 个斜杠命令、58 个 hunt-* 技能、681 份报告模式（433 份单独引用）；可运行于任何装有 Claude Code、OpenCode、Codex CLI、Hermes Agent 或 Google AntiGravity 的笔记本电脑；cbh CLI 需要 Python 3.9+；Burp Suite 与 Docker 为可选项。',
+    'XPENG Says Turing AI Chips Now Power Its Entire Vehicle Lineup': '据 CNBC 2026 年 12 月 1 日报道，小鹏汽车总裁顾宏地表示，公司目前销售的每一款车型都采用其自研的图灵 AI 芯片。这家中国车企正考虑向汽车和机器人公司供应芯片、AI 模型及自动驾驶技术。相关言论出自 2026 年 11 月 13 日的一次采访，并随该报道一并发布。',
+    'Visium Raises $9M to Scale Agentic AI for Biopharma and Specialty Chemicals': 'Visium 完成首轮机构融资，筹集 900 万美元，用于拓展将智能体 AI 引入生命科学与特种化学品领域的工作。这家瑞士公司表示，在历经八年自力更生后，其年化收入运行率已达到 2000 万美元，业务模式是围绕在科研企业既有系统中部署 AI 展开。该轮融资于今年早些时候完成，由 Columbus Venture Partners 与 Concentric 共同领投。',
+    'After 8 years bootstrapped, Visium bags $9M to scale its sovereign biopharma AI agents': '瑞士 AI 初创公司 Visium SA 花了近八年时间，向部分客户展示 AI 如何改变实验室工作。如今，在首次引入外部融资后，它计划在更大的舞台上展示自己的实力。',
+    'AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst': 'Aries 收购成熟软件公司并用 AI 对其进行改造，计划利用这笔新资金推进规模更大的交易。',
 
 }
