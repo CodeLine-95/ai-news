@@ -3233,6 +3233,9 @@ TITLE_OVERRIDES = {
     'Interhuman launches Inter-2 Deep, an AI model that explains how it reads social signals': 'Interhuman 推出 Inter-2 Deep：一款解释如何读取社交信号的 AI 模型',
     'India leads Soket’s $27M round after VCs balked at its AI model ambitions': '风投对其 AI 模型野心却步后，印度资本领投 Soket 2700 万美元融资',
     'DoorDash AI Team Cuts LLM Search Costs 98% With an MCP Search Gateway': 'DoorDash AI 团队借助 MCP 搜索网关将 LLM 搜索成本降低 98%',
+    'Veridox Raises $6.5M Seed to Build AI Fraud Investigation Workspace': 'Veridox 获 650 万美元种子轮融资，打造 AI 欺诈调查工作平台',
+    'Hetzner Launches EU-Hosted Inference API With Zero Data Retention': 'Hetzner 推出欧盟托管推理 API，零数据留存',
+    'Markel Insurance Launches AI Agent for Marine War Underwriting': 'Markel 保险推出面向海运战争险承保的 AI 智能体',
 
 }
 
@@ -6462,5 +6465,8 @@ SUMMARY_OVERRIDES = {
     'Interhuman launches Inter-2 Deep, an AI model that explains how it reads social signals': '丹麦社交智能初创公司 Interhuman AI ApS 今日推出 Inter-2 Deep——一款新型视听人工智能模型，据称能识别犹豫、自信和参与度等社交信号。该公司表示，该模型的独特之处在于它会解释每一项判断背后的依据。',
     'India leads Soket’s $27M round after VCs balked at its AI model ambitions': 'Soket AI 已在洽谈筹集逾 2 亿美元资金，其目标是在 2027 年开发出万亿参数人工智能模型。',
     'DoorDash AI Team Cuts LLM Search Costs 98% With an MCP Search Gateway': 'DoorDash 工程师公开了如何将 LLM 网页搜索成本降低逾 98%：其方案 DoorDash 解耦搜索接地（DSG）把网页搜索从模型提供商的 API 中剥离，改为在兼容模型上下文协议（MCP）的共享网关后运行。在 DoorDash 的生产查询意图工作负载中，DSG 的准确率与原生搜索持平或略胜。要点：1 个 MCP 兼容网关、5 个可插拔搜索服务商（另可选原生搜索）；运行于 DoorDash 内部 GenAI 平台，可置于任意推理模型之前；未开源，硬件配置未披露；生产环境与原生搜索持平，公开问答基准接近原生——在 7,988 条零售查询上以 93.90% 对 93.40% 略胜，成本为每千次 0.110 美元对 7.90 美元。',
+    'Veridox Raises $6.5M Seed to Build AI Fraud Investigation Workspace': 'PXN Ventures 于 2026 年 12 月 1 日宣布，总部位于英国的 Veridox 已完成 650 万美元种子轮融资，用于扩展其 AI 欺诈调查业务。资金将用于商业团队招聘、协作式调查工作平台建设以及国际扩张。本轮由 NPIF II – PXN Equity Finance 领投，该基金由 PXN Ventures 管理，属于「北方动力投资基金 II」（Northern Powerhouse Investment Fund II）的一部分。',
+    'Hetzner Launches EU-Hosted Inference API With Zero Data Retention': 'Hetzner 于 2026 年 12 月 1 日宣布，其推理 API（Inference API）已从 2026 年 8 月的试验项目转为正式商用产品，首批上线四款开放权重模型。这项按用量计费的服务完全运行在 Hetzner 位于欧洲的数据中心内，不会永久存储提示词或响应内容，也不会将其用于模型训练。首批模型阵容包括 GLM 5.3、GLM 5.3 Flash、Aleph Alpha 的 Kolibri 1，以及嵌入模型 BGE M3。',
+    'Markel Insurance Launches AI Agent for Marine War Underwriting': 'Markel Group 旗下保险业务板块 Markel Insurance 于 2026 年 12 月 1 日宣布推出「海运战争险违约智能体」（Marine War Breach Agent）。当地缘政治事件影响既定航运路线时，该 AI 系统会为专业承保人汇总信息，协助其审核违约请求。',
 
 }
