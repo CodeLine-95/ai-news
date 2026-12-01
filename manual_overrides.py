@@ -3360,9 +3360,9 @@ TITLE_OVERRIDES = {
     'AWS and OpenAI collaborate to help customers build and scale AI apps': 'AWS 与 OpenAI 合作，帮助客户构建并规模化 AI 应用',
     'American Bitcoin Agrees to Hut 8 Buyout and Miner Removal': 'American Bitcoin 同意 Hut 8 收购要约并移除矿机',
     'Amazon Releases Open-Weight Ergo Model for Agentic Coding': 'Amazon 发布开放权重模型 Ergo，面向智能体编程',
-    'Anthropic Launches Claude Managed Agents Beta on Amazon Bedrock': 'Anthropic 在 Amazon Bedrock 上推出 Claude Managed Agents 测试版',
-    'Anaconda Launches Python Vulnerability Remediation for Enterprises': 'Anaconda 推出面向企业的 Python 漏洞修复服务',
     'NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI': 'NVIDIA 与 AWS 让 Vera Rubin 在 Amazon EC2 上正式可用，推进智能体与物理 AI',
+    'Anaconda Launches Python Vulnerability Remediation for Enterprises': 'Anaconda 推出面向企业的 Python 漏洞修复服务',
+    'Anthropic Launches Claude Managed Agents Beta on Amazon Bedrock': 'Anthropic 在 Amazon Bedrock 上推出 Claude Managed Agents 测试版',
     'UK AI Security Institute warns AI-driven model development is outpacing safeguards': '英国 AI 安全研究所警告：AI 驱动的模型开发正在超过安全防护',
     'Superhuman Acquires Hoop to Pair AI Task Capture With Agents': 'Superhuman 收购 Hoop，将 AI 任务捕捉与智能体结合',
     'What Happens to Your AI Storage Bill When Downloads Are Free?': '当下载免费时，你的 AI 存储账单会变成什么样？',
@@ -3373,7 +3373,14 @@ TITLE_OVERRIDES = {
     "Forget the hyperbole. Here's what Anthropic's encryption paper really means.": '别被夸张渲染带偏：Anthropic 那篇加密论文到底意味着什么',
     'Aries Global Raises $500M Financing for Acquisitions and AI Deployment': 'Aries Global 获得 5 亿美元融资，用于收购与 AI 部署',
     'AtlasEdge Secures €150M Financing Facility to Expand Vienna Campus': 'AtlasEdge 获得 1.5 亿欧元融资额度，用于扩建维也纳园区',
-
+    'AWS Strands Team Open Sources Factory Agents for Autonomously Driven Engineering Work': 'AWS Strands 团队开源 Factory Agents，面向自主驱动的工程工作',
+    'Meta’s Muse Charm is officially on sale': 'Meta 的 Muse Charm 正式开售',
+    'SpaceX wants to power Starmind data center by skirting major source air pollution regulations': 'SpaceX 拟规避主要污染源空气污染法规，为 Starmind 数据中心供电',
+    "Amazon pitches open-weight model Ergo against China's top AI, but restricts resellers above $20 million": '亚马逊推开放权重模型 Ergo 对标中国顶尖 AI，但限制营收超 2000 万美元的转售方',
+    'Google is finally showing website owners how much traffic AI-powered search actually sends them': 'Google 终于向网站所有者展示 AI 搜索究竟为他们带来多少流量',
+    'Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race': '埃隆·马斯克的 Neuralink 在脑植入物竞赛中扩大领先优势',
+    'AT Protocol: The Spaces Public Beta is Now Live': 'AT Protocol：Spaces 公开测试版现已上线',
+    'There’s a lot of open-source robotics data all of a sudden': '开源机器人数据突然大量涌现',
 }
 
 SUMMARY_OVERRIDES = {
@@ -6729,9 +6736,9 @@ SUMMARY_OVERRIDES = {
     'AWS and OpenAI collaborate to help customers build and scale AI apps': '亚马逊云科技（AWS）与 OpenAI Group PBC 今日宣布扩大合作，帮助客户构建 AI 应用、更快修复漏洞，并通过新的联合前置部署工程服务安全上线。两家公司今年早些时候已宣布合作，将 OpenAI 的前沿模型引入 AWS 云基础设施。',
     'American Bitcoin Agrees to Hut 8 Buyout and Miner Removal': 'American Bitcoin 于 2026 年 12 月 1 日宣布与控股股东 Hut 8 达成收购协议，就其场地权益最高可获得约 4.6 亿美元，同时已初步通知从约 200 兆瓦（MW）电力容量的设施中移除矿机。其 8-K 表格显示，主收购协议签署日期为 2026 年 11 月 27 日，涉及得州阿马里洛的 Vega、艾伯塔省的 Medicine Hat 与 Drumheller，以及得州 Orla 的 Salt Creek。',
     'Amazon Releases Open-Weight Ergo Model for Agentic Coding': 'Amazon Frontier Model Research 于 2026 年 12 月 1 日推出 Ergo，开放了一款 1.1 万亿参数推理模型的权重，专为软件工程与长时间运行的智能体任务打造。该模型也已在 Amazon Bedrock 上线，全球跨区域标准层价格为每百万输入 token 1 美元、每百万输出 token 3 美元。',
-    'Anthropic Launches Claude Managed Agents Beta on Amazon Bedrock': 'Anthropic 于 2026 年 12 月 1 日在 Amazon Bedrock 上推出 Claude Managed Agents 测试版，由 AWS 运营服务并负责用量计费，访问权限由 AWS IAM 控制。该版本让 Anthropic 的托管智能体框架可以在 Bedrock 的 AWS 运营模式下使用：它负责管理 Claude 自主使用工具的循环及周边运行时，开发者无需通过直接的 Messages API 自行搭建这套编排能力。',
-    'Anaconda Launches Python Vulnerability Remediation for Enterprises': 'Anaconda 于 2026 年 12 月 1 日宣布，Anaconda Vulnerability Remediation 现已面向企业客户开放。这项按需服务结合 AI 驱动的自动化与专家评审，用于修复企业已在运行的开源 Python 包版本中的漏洞，专门针对已部署软件中的定制化漏洞场景。',
     'NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI': '由 NVIDIA Vera Rubin 平台驱动的 Amazon EC2 P7 UltraServer 与实例（包括 Vera Rubin NVL72 系统）现已正式可用，进一步扩大 AWS 客户对加速计算的使用，用于模型训练、推理与智能体 AI。新的 EC2 P7 UltraServer 与实例让客户通过已在使用的 AWS 服务与运维工具访问 NVIDIA 最新基础设施。此外，两家公司还在推进推理、加快数据处理，以及企业智能体与机器人软件的集成。对于将 AI 投入生产的客户而言，这些能力满足了训练与运行模型所需的算力、智能体及时获取数据，以及涵盖仿真、训练与部署的机器人开发工作流等需求。',
+    'Anaconda Launches Python Vulnerability Remediation for Enterprises': 'Anaconda 于 2026 年 12 月 1 日宣布，Anaconda Vulnerability Remediation 现已面向企业客户开放。这项按需服务结合 AI 驱动的自动化与专家评审，用于修复企业已在运行的开源 Python 包版本中的漏洞，专门针对已部署软件中的定制化漏洞场景。',
+    'Anthropic Launches Claude Managed Agents Beta on Amazon Bedrock': 'Anthropic 于 2026 年 12 月 1 日在 Amazon Bedrock 上推出 Claude Managed Agents 测试版，由 AWS 运营服务并负责用量计费，访问权限由 AWS IAM 控制。该版本让 Anthropic 的托管智能体框架可以在 Bedrock 的 AWS 运营模式下使用：它负责管理 Claude 自主使用工具的循环及周边运行时，开发者无需通过直接的 Messages API 自行搭建这套编排能力。',
     'UK AI Security Institute warns AI-driven model development is outpacing safeguards': '英国 AI 安全研究所警告称，AI 正越来越多地被用于构建新的 AI 系统。在 OpenAI，用于研究智能体的支出已经超过员工成本。英国首相 Burnham 呼吁划定一条国际「红线」，并希望利用英国担任 G20 主席国的机会推动达成一项关于人类控制的协议。',
     'Superhuman Acquires Hoop to Pair AI Task Capture With Agents': 'Superhuman 于 2026 年 12 月 1 日宣布收购 Hoop——由三位前 Trello 高管创办的 AI 任务管理工具，团队成员将加入构建 Superhuman Tasks。这款规划中的产品将汇集 Superhuman 应用及其他工作工具中的待办承诺，再借助智能体帮助完成这些任务。Stella、Justin、Brian 和 Travis 将随团队加入。',
     'What Happens to Your AI Storage Bill When Downloads Are Free?': 'STRG 把出站传输费用包含在存储价格中。对反复搬运数据集的 AI 团队而言，真正需要关注的成本是保留版本，以及其数据管道所依赖的 S3 功能。',
@@ -6742,5 +6749,12 @@ SUMMARY_OVERRIDES = {
     "Forget the hyperbole. Here's what Anthropic's encryption paper really means.": '整个周末，安全界都在为一份 AI 辅助研究论文可能意味着「世界末日」而躁动——该论文描述了一种新的加密攻击。如今论文正式发布，让人想起另一首歌：「不过如此而已？」这种毫无根据的恐慌，是由夸张的标题和社交媒体帖子煽动起来的：这些内容暗示，一篇借助 Anthropic AI 模型撰写的 forthcoming 论文将揭示攻破当今世界所依赖密码体系的实用方法。然而论文最终发布时，描述的根本不是这样的事情。相反，它描述的是针对一种名为 MLWE（模块错误学习，module learning with errors）的后量子密码形式的纯理论攻击。MLWE 是当前两项 PQC 标准 ML-KEM 与 ML-DSA 的基础。',
     'Aries Global Raises $500M Financing for Acquisitions and AI Deployment': 'Aries Global 于 2026 年 12 月 1 日宣布，已获得由 General Catalyst 旗下 Customer Value Fund 领投的 5 亿美元增长融资，这笔资金将用于更多技术收购，并加快其集团内部的 AI 部署。资金还将支持在伦敦、纽约和柏林招聘 AI、工程与运营岗位。',
     'AtlasEdge Secures €150M Financing Facility to Expand Vienna Campus': 'AtlasEdge 于 2026 年 12 月 1 日宣布，已完成一笔由 KfW、Rabobank 和 UniCredit 支持的 1.5 亿欧元五年期融资额度，同时为 VIE002——一座 8MW 的维也纳数据中心——举行奠基仪式。该融资额度包含两个额外的一年期延期选项，将用于资助公司持续拓展维也纳的项目成本。这些成本涵盖现有 VIE001 站点及 VIE002 的建设，后者预计 2028 年投入使用。',
-
+    'AWS Strands Team Open Sources Factory Agents for Autonomously Driven Engineering Work': 'AWS 的 Strands 团队开源了 Strands Factory——一个基于 Strands Harness 与 Harness SDK 构建的「软件工厂」参考架构。Arron Bailiss 与 Murat Kaan Meral 将其描述为一套自主智能体系统，可承担日常工程工作，例如问题分类、复现缺陷、编写修复、审查拉取请求以及定期的代码库整理。',
+    'Meta’s Muse Charm is officially on sale': '这家社交媒体巨头的新系列 AI 可穿戴设备正式上市，是今年价格较高的圣诞小礼物之一。',
+    'SpaceX wants to power Starmind data center by skirting major source air pollution regulations': 'SpaceX 将采购超过 13000 套 Bloom 燃料电池为 Starmind 供电，但空气污染法规可能会阻碍该计划。',
+    "Amazon pitches open-weight model Ergo against China's top AI, but restricts resellers above $20 million": '亚马逊正将其新的开放权重模型 Ergo 定位为美国对标中国领先开放模型（如 Kimi K3.1 Pro）的答案。据亚马逊称，Ergo 在 DeepSWE（74.2%）与 FrontierSWE v2（31.5%）等编码基准上领先美国开放权重模型，但略逊于中国顶级模型。不过其许可证并非完全开放：营收超过 2000 万美元的 AI 提供商需要与亚马逊另行签订协议。',
+    'Google is finally showing website owners how much traffic AI-powered search actually sends them': 'Google 正在为搜索控制台新增四项功能，首次让发布商与品牌能够详细跟踪其内容在 AI 概览和 AI 模式中的表现。AI 查询组可展示生成式 AI 功能的展示份额、点击量与点击率。新的 AI 报告覆盖 YouTube、Instagram、TikTok 和 X，而资源组（Property Groups）可将所有渠道整合进一份总览。',
+    'Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race': '该公司已获得美国 FDA 批准，将启动首项针对可植入式脑机接口的关键性试验，这是迈向商业化的重要一步。',
+    'AT Protocol: The Spaces Public Beta is Now Live': 'AT Protocol——Bluesky 所使用的开放协议标准与网络——迎来一项重大新功能。到目前为止，你在 AT Protocol 上发布的所有内容都是公开的（并在公共网络中被广泛镜像）。这项新工作引入了一种私密及选择性共享数据的模型：Spaces 扩展了开放的社交互联网，它提供了一种构建应用的方式，让任何人都可以与特定群体（而非整个公共互联网）共享数据。一个 Space 可以像日记一样私密，也可以像数千甚至数百万人的社区一样庞大。你的数据仍存放在自己的 PDS（个人数据服务器）上，其中由 Bluesky 托管的免费 bsky.social 目前最为流行。',
+    'There’s a lot of open-source robotics data all of a sudden': '在 Hugging Face 半年度《开源现状》报告中，有一项数据格外醒目：分享机器人数据的用户数量大幅增长。',
 }
