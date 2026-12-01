@@ -5,7 +5,7 @@
   "sharecode_required": true,
   "app": "ai-news-app",
   "port": 8080,
-  "published_at": "2026-12-01T22:10:00+08:00",
+  "published_at": "2026-12-02T02:05:00+08:00",
   "stack": "FastAPI + 静态前端 + 后台定时抓取（每小时整点）+ NLLB-200 离线翻译",
   "start_cmd": "python3.11 main.py",
   "auto_sync": "后端每小时整点自动抓取并写库（对齐整点，间隔恒为 3600s），每轮术语确定性重清洗 + 人工覆盖表回写；前端每 60 秒轮询 /api/news 自动刷新，全站无手动同步按钮",
@@ -32,14 +32,14 @@
   ],
   "sources_unavailable": {
     "VentureBeat": "数据中心 IP 被封禁（全路径返回 429），已判定为失效源（sources_silent）",
-    "MIT News AI": "本轮偶发空结果，已标记 sources_flapping；系统已自动重试，下一轮观察"
+    "MIT News AI": "本轮已恢复正常（sources_flapping 清空）"
   },
   "report_file": "/workspace/ai-news/AI资讯摘要.md",
   "data_file": "/workspace/ai-news/data/news.json",
   "checks": {
-    "total_items": 3055,
-    "translated": 3055,
-    "translation_coverage": "3055/3055 (100%)",
+    "total_items": 3117,
+    "translated": 3117,
+    "translation_coverage": "3117/3117 (100%)",
     "day_groups": 32,
     "date_format": "YYYY-MM-DD",
     "timestamp_precision": "HH:MM",
@@ -61,37 +61,37 @@
     ],
     "auto_follows_system": true,
     "online_local_in_sync": true,
-    "last_update": "2026-12-01T22:06:45+08:00",
-    "next_update": "2026-12-01T23:00:00+08:00",
+    "last_update": "2026-12-02T01:59:43+08:00",
+    "next_update": "2026-12-02T02:00:00+08:00",
     "model": "NLLB-200 离线模型(bf16)",
     "screenshots": [
-      "screenshots/线上-2200-1201_默认浅色.png",
-      "screenshots/线上-2200-1201_暗黑.png",
-      "screenshots/线上-2200-1201_系统自动-跟随暗黑.png",
-      "screenshots/线上-2200-1201_英文原文.png"
+      "screenshots/线上-0200-1202_默认浅色.png",
+      "screenshots/线上-0200-1202_暗黑.png",
+      "screenshots/线上-0200-1202_系统自动-跟随暗黑.png",
+      "screenshots/线上-0200-1202_英文原文.png"
     ],
     "empty_summary_note": "1 条源站本身无摘要（iFood），标题已译，非漏译",
-    "patrol_note": "22:00例行巡检：整点自动抓取新增10条；运行 retranslate.py --limit 10 用 NLLB 重译新增10条，再人工定稿10条机翻硬伤（Mint Security/Salt Labs/Overture Maps/Missionforce Foundry/Series A/账户接管/MCP/sets and reps/$20 billion 等）；修正 last_update 未同步问题；报告重建对齐3055条；本地与线上均3055条、100%翻译；样式断言全绿。",
-    "timestamp_count": 3149,
-    "origin_annotations": "3050 条英文标题括注原文",
-    "read_original_links": "3055 条均带原文链接",
+    "patrol_note": "02:00例行巡检：远端实例01:00后自行抓取18条新资讯，本地后台调度本轮同步回来；NLLB译文有品牌误译(Muse Charm/Waymo/Harness/Orrön/Incedo/Ergo等)与语义崩坏，人工定稿18条并写入data/覆盖表+代码层覆盖表；覆盖率100%(3117/3117)；样式断言全绿(entry::before=0、metrics padding四向0、无同步按钮、三主题在线且系统自动动态跟随)；代码已提交推送GitHub(db34078)，网站已重新发布，本地与线上一致。",
+    "timestamp_count": 3213,
+    "origin_annotations": 3112,
+    "read_original_links": 3117,
     "auto_theme_follows_system": true,
-    "last_patrol": "2026-12-01T22:00:00+08:00",
-    "git_commit": "d2527cc",
+    "last_patrol": "2026-12-02T02:00:00+08:00",
+    "git_commit": "db34078",
     "known_non_cjk_titles": 5,
     "sync_btns": 0
   },
   "this_run": {
-    "time": "2026-12-01 22:00（每小时例行巡检）",
+    "time": "2026-12-02 02:00（每小时例行巡检）",
     "type": "例行巡检（每小时）",
-    "service": "在线；22:00整点自动抓取完成，22:06定稿回填后重启加载",
-    "new_items_this_cycle": 10,
-    "net_new_items": 10,
-    "translation_coverage": "3055/3055 (100%)",
+    "service": "在线；01:59重启加载定稿数据，02:04下一轮自动抓取",
+    "new_items_this_cycle": 18,
+    "net_new_items": 18,
+    "translation_coverage": "3117/3117 (100%)",
     "code_changed": true,
     "republished": true,
-    "quality_upgraded": 10,
-    "retranslate": "运行 retranslate.py --limit 10 用 NLLB 重译新增10条，再人工定稿10条机翻硬伤",
+    "quality_upgraded": 18,
+    "retranslate": "NLLB-200 离线引擎已回填新增条目；人工定稿18条专名与术语硬伤",
     "styles": {
       "entry_before_rules": 0,
       "metrics_padding_all_zero": true,
@@ -103,21 +103,21 @@
       ],
       "auto_follows_system": true
     },
-    "republish_note": "本地与线上数据一致均3055条；sharecode YM64NRHD37 完整保留；无需手动同步。",
-    "git_push": "d2527cc 已推送至 github.com/CodeLine-95/ai-news"
+    "republish_note": "本地与线上数据一致均3117条；sharecode YM64NRHD37 完整保留；无需手动同步。",
+    "git_push": "db34078 已推送至 github.com/CodeLine-95/ai-news"
   },
   "last_inspection": {
-    "time": "2026-12-01T22:00:00+08:00",
+    "time": "2026-12-02T02:00:00+08:00",
     "service_online": true,
-    "local_total": 3055,
-    "local_translated": 3055,
-    "online_total": 3055,
-    "online_translated": 3055,
+    "local_total": 3117,
+    "local_translated": 3117,
+    "online_total": 3117,
+    "online_translated": 3117,
     "coverage": "100%",
-    "new_items": 10,
-    "net_new": 10,
+    "new_items": 18,
+    "net_new": 18,
     "retranslate": true,
-    "fixed_items": 10
+    "fixed_items": 18
   },
-  "last_patrol": "2026-12-01T22:00:00+08:00"
+  "last_patrol": "2026-12-02T02:00:00+08:00"
 }
