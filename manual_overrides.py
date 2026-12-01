@@ -3266,6 +3266,13 @@ TITLE_OVERRIDES = {
     'AWS Redesigns Amplify Around AI Coding Agents and Managed Backends': 'AWS 围绕 AI 编码智能体与托管后端重新设计 Amplify',
     'Malaysia Seeks US Help to Identify Nvidia AI Chip Importers': '马来西亚寻求美国协助识别英伟达 AI 芯片进口商',
     'Megaspeed Records Detail Overseas Nvidia AI Computing Business': '内部记录披露 Megaspeed 海外英伟达 AI 计算业务',
+    'Nvidia unveils Kyber Galaxy to put 72 Rubin GPUs on solar-powered SpaceX satellites while lenders balk at orbital collateral': 'NVIDIA 发布 Kyber Galaxy：将 72 块 Rubin GPU 送上太阳能驱动的 SpaceX 卫星，贷款方对轨道抵押物持保留态度',
+    'Codex gains browser and desktop control, letting it build and test web apps autonomously': 'Codex 获得浏览器与桌面控制能力，可自主构建并测试 Web 应用',
+    'Plural Backs Cenotian’s AI Underwriting for Robotics Deployments': 'Plural 投资 Cenotian，支持其面向机器人部署的 AI 承保模式',
+    'WEKA Joins NVIDIA Data Processing Architecture as Storage Partner': 'WEKA 加入 NVIDIA 数据处理参考架构，成为存储合作伙伴',
+    'NVIDIA Introduces Verified CUDA-X Skills and Vera RTX PRO Server': 'NVIDIA 推出经认证的 CUDA-X 技能与 Vera RTX PRO 服务器',
+    'NVIDIA Expands US AI Manufacturing and Data-Center Job Training': 'NVIDIA 扩大美国 AI 制造与数据中心岗位培训',
+    'Akamai Introduces Agent Security to Govern Enterprise AI Agents': 'Akamai 推出 Agent Security，用于治理企业 AI 智能体',
 
 }
 
@@ -6528,5 +6535,12 @@ SUMMARY_OVERRIDES = {
     'AWS Redesigns Amplify Around AI Coding Agents and Managed Backends': 'AWS 于 2026 年 11 月 30 日推出重新设计的 Amplify，将网站托管、PostgreSQL 数据库、用户身份验证以及用于数据库访问的自动生成数据 API 整合到一项服务中。AWS 表示，只需一条命令，即可在不到一分钟内将代码部署为上线应用。此次重新设计在其开发者指南中被称为 Amplify Gen 3，专为使用 AI 编码智能体的开发者打造。',
     'Malaysia Seeks US Help to Identify Nvidia AI Chip Importers': '据路透社 2026 年 12 月 1 日报道，马来西亚已要求美国提供进口先进英伟达 AI 芯片的公司名单，以协助防止这些芯片被转运至其他国家。贸易部长 Johari Abdul Ghani 在议会中披露了这一请求。Johari 表示，由于缺乏马来西亚芯片客户的完整记录，当局难以执行美国的新限制。「如果我们甚至不知道谁在进口这些芯片，他们怎么指望我们执法？」',
     'Megaspeed Records Detail Overseas Nvidia AI Computing Business': '路透社 2026 年 12 月 1 日报道称，其审阅的内部文件详细记录了总部位于新加坡的 Megaspeed 与受美国出口管制的英伟达 AI 硬件之间约 133 亿美元的合同、交易及其他协议。此前未公开的记录涵盖 2024 年与 2025 年的 110 项内部合同审批，涉及设备订单、客户定金、数据中心协议及贷款。',
+    'Nvidia unveils Kyber Galaxy to put 72 Rubin GPUs on solar-powered SpaceX satellites while lenders balk at orbital collateral': 'NVIDIA 发布 Kyber Galaxy——一款基于 Vera Rubin 架构、面向太空环境的 AI 系统，计划明年与 SpaceX 一同发射入轨。芯片厂商称，该硬件的计算密度与地面机架相当，占用空间仅为后者的三分之一。不过，贷款机构反对将被用作贷款抵押品的 AI 芯片送入轨道。',
+    'Codex gains browser and desktop control, letting it build and test web apps autonomously': 'OpenAI 的编码智能体 Codex 现在可以在 Codex 云环境中控制浏览器和桌面。',
+    'Plural Backs Cenotian’s AI Underwriting for Robotics Deployments': 'Plural 于 2026 年 12 月 1 日披露对 Cenotian 的投资。这家在伦敦和都柏林设有办公室的初创公司将 AI 辅助技术评估与机器人部署融资结合起来。该公司向机器制造商和系统集成商提供贷款，让工厂可在购买前试用设备，针对的是可能拖慢工业自动化项目的营运资金约束。',
+    'WEKA Joins NVIDIA Data Processing Architecture as Storage Partner': 'WEKA 于 2026 年 12 月 1 日宣布加入 NVIDIA 数据处理参考架构，成为首批存储合作伙伴之一。早期测试中，NeuralMesh 与 WEKApod 向单台 Vera RTX PRO 服务器提供了 320 GB/s 的读取吞吐。双方将此前在 GPU 数据访问（用于训练和推理）方面的合作，进一步拓展至企业分析与智能体 AI 场景。',
+    'NVIDIA Introduces Verified CUDA-X Skills and Vera RTX PRO Server': 'NVIDIA 于 2026 年 12 月 1 日宣布推出经认证的 CUDA-X 智能体技能，称其可帮助智能体以高出 60% 的准确率完成任务。在华盛顿特区 GTC 大会上，公司还发布了 Vera RTX PRO 服务器，介绍了基于 Groq 3 LPX 的网络安全合作，并为智能体治理贡献了新的开源成果（OpenShell）。',
+    'NVIDIA Expands US AI Manufacturing and Data-Center Job Training': 'NVIDIA 于 2026 年 12 月 1 日在华盛顿特区 GTC 大会上宣布，公司及供应链合作伙伴计划扩大美国本土 AI 计算系统与组件的生产，目标是在美国生产价值最高达 5000 亿美元的先进计算基础设施。该公告还涵盖数据中心劳动力培训，以及与东北大学合作建设 6G 研究设施的计划。',
+    'Akamai Introduces Agent Security to Govern Enterprise AI Agents': 'Akamai 于 2026 年 12 月 1 日推出 Agent Security——一款独立产品，用于发现、评估和监控云平台、网关及工作负载中的 AI 智能体。公司表示，该产品将于 2027 年第一季度开售，默认不启用阻断（阻断为可选功能）。公告覆盖为运行业务工作流而构建的智能体，以及员工使用的第三方 AI 工具或智能体。',
 
 }
