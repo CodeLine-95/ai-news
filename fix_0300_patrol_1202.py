@@ -112,6 +112,12 @@ FIXES = {
         "专为软件工程与长时间运行的智能体任务打造。该模型也已在 Amazon Bedrock 上线，"
         "全球跨区域标准层价格为每百万输入 token 1 美元、每百万输出 token 3 美元。",
     ),
+    "Anaconda Launches Python Vulnerability Remediation for Enterprises": (
+        "Anaconda 推出面向企业的 Python 漏洞修复服务",
+        "Anaconda 于 2026 年 12 月 1 日宣布，Anaconda Vulnerability Remediation 现已面向企业客户开放。"
+        "这项按需服务结合 AI 驱动的自动化与专家评审，用于修复企业已在运行的开源 Python 包版本中的漏洞，"
+        "专门针对已部署软件中的定制化漏洞场景。",
+    ),
     "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI": (
         "NVIDIA 与 AWS 让 Vera Rubin 在 Amazon EC2 上正式可用，推进智能体与物理 AI",
         "由 NVIDIA Vera Rubin 平台驱动的 Amazon EC2 P7 UltraServer 与实例（包括 Vera Rubin NVL72 系统）现已正式可用，"
