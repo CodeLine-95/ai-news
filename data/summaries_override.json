@@ -3285,5 +3285,19 @@
   "Banking AI in 2027: Agents Move Into Operations Under Tighter Transaction Controls": "一名助手发现两条银行记录之间存在不一致，并提出了更正建议，其解释令人信服。真正的问题是：是什么让这项更正成为现实——一份源记录、一次审批、一项独立限额，抑或仅仅是模型对自身判断的信心。这种从「解释」到「承诺」的转变，将塑造 2027 年的银行智能体。",
   "AWS is making Anthropic Claude available on-premises for the first time": "通过成为 AWS 全托管 AI 工厂基础设施中的一个选项，Anthropic 首次将 Claude 部署到其客户自己的数据中心。",
   "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome": "这家初创公司提供一款联网呼气检测设备与应用，让用户在家即可了解自身肠道对食物的反应，同时还提供一款供全美医疗专业人员使用的临床设备。",
-  "YouTube Used AI to Make Your Year-End Recap Extremely Personal": "YouTube 的开发团队大量依赖 AI，从海量数据中构建叙事，例如在用户的观看历史中发现规律；同时他们也努力不让这种体验让人感到毛骨悚然。"
+  "YouTube Used AI to Make Your Year-End Recap Extremely Personal": "YouTube 的开发团队大量依赖 AI，从海量数据中构建叙事，例如在用户的观看历史中发现规律；同时他们也努力不让这种体验让人感到毛骨悚然。",
+  "Building the next cognitive network": "几十年来，经典二进制计算构成了现代数字技术的基础。这种确定性的规则系统高度精确、可预测，非常适合数学逻辑、电子表格和数据库管理。但如今的工作负载本质上更加模糊且充满概率性：智能体式 AI、先进机器人和分子模拟都天生不可预测、连续且近似。思科孵化引擎 Outshift 高级副总裁兼总经理 Vijoy Pandey 表示：「输入是概率性的，结果也是概率性的，因为这些是优化问题。」「从来不存在 100% 确定的二进制答案。」",
+  "Book Review: The Human-Machine Company by Lak Ananth with Kevin Maney": "Lak Ananth 与 Kevin Maney 在书中以个人视角阐述如何把人类判断与机器智能结合起来，以及这种结合对创业者意味着什么。",
+  "SailPoint Adds Real-Time AI Agent Identity Controls to AWS": "SailPoint 于 2026 年 12 月 1 日宣布与亚马逊云科技（AWS）达成五项集成，新增面向 AI 智能体的运行时控制、机器身份发现以及泄露凭证检测能力。这些工具在拉斯维加斯举行的 AWS re:Invent 2026 上亮相，还覆盖统一的人类与机器访问治理，以及跨多账户 AWS 环境的自动化配置。SailPoint 瞄准的是自主智能体与大语言模型自动化核心业务工作流的部署场景。",
+  "Jensen Huang Says NVIDIA Complied with AI Chip Export Controls": "CNBC 于 2026 年 12 月 1 日报道，NVIDIA 首席执行官黄仁勋在一份五页书面声明中表示，他认为公司遵守了出口管制与国家安全法律，且没有向任何他认为正在或将会把受限芯片转运至中国的客户出售产品。",
+  "Huang defends China chip strategy, denies national security violations": "NVIDIA 首席执行官黄仁勋在国会证词中为向中国出售 AI 芯片辩护，否认违反出口管制，并就在国家安全审查背景下其与一名疑似中国情报人员的关系作出说明。",
+  "Petual Raises $25M Series A to Expand AI Audit Automation": "Petual 于 2026 年 12 月 1 日宣布完成由 ICONIQ 领投的 2500 万美元 A 轮融资，将把其 AI 软件从自动化控制测试扩展到内部审计生命周期的更多环节。现有投资方 Andreessen Horowitz、First Round Capital 与 Cowboy Ventures 参投。此轮融资距 2026 年 4 月的 2000 万美元种子轮不远，Petual 披露的累计融资额达 4500 万美元。",
+  "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’": "NVIDIA 首席执行官黄仁勋表示，在与 Alice Huang 的「往来」中，他「并不认为」对方是间谍或中国代理人。黄仁勋周二在国会山作证时提交了这份开场陈述，议员们将就他与这位前 Megaspeed 高管的关系所带来的国家安全疑虑展开质询。声明称，他「从未收到」美国政府针对 Alice Huang 的「防御性情报简报」。",
+  "Kodiak AI Details Safety Case for Planned Driverless Highway Launch": "Kodiak AI 于 2026 年 12 月 1 日发布《2026 年自愿安全自评报告》，详细说明其在 2026 年底前推出无安全员驾驶舱的商业高速公路服务的安全论证。Kodiak 称，截至 2026 年 10 月底，其长途运营准备度指标达到 99%；安全论证未完成前不会上线。",
+  "Honeycomb Launches AI SRE Agents for Proactive Reliability Work": "Honeycomb 于 2026 年 12 月 1 日宣布，其目标智能体（Goal Agents）与个人智能体（Personal Agents）正式全面可用，将 AI 站点可靠性工程（SRE）产品从按需调查协助扩展到围绕团队设定运营目标的后台工作。个人智能体通过 Honeycomb Intelligence 向所有用户开放；目标智能体面向 Pro 与企业版套餐，客户超额后可加购目标智能体时长包。",
+  "OpenEvidence to Bring ACS Surgical Guidance to Point-of-Care AI": "美国外科医师学会（ACS）与 OpenEvidence 于 2026 年 12 月 1 日宣布合作，将通过 OpenEvidence 的临床 AI 平台提供 ACS 手术指南、质量标准与教育资源，供临床诊疗和床旁决策使用。当临床医生提出的问题相关时，平台会调取 ACS 内容与同行评审文献。",
+  "Konstantin Katsev, Venture Partner at VEYRA Capital – Interview Series": "Konstantin Katsev 是 VEYRA Capital 的风险合伙人，拥有科技、消费、教育和房地产领域的创业与投资经验。他评估 AI 公司时关注三点：能否解决高成本的业务问题、能否在真实工作流中可靠执行、能否带来可衡量的财务价值。他还会考察运营环境、客户关系与问责机制——这些决定了一家 AI 企业能否持续经营。",
+  "MCG Health Launches AI Tool to Draft Medical-Necessity Appeals": "MCG Health 于 2026 年 12 月 1 日推出 MCG Indicia Appeals——一款辅助性 AI 软件，可为医院起草针对「医疗必要性」拒赔的申诉信。MCG 表示，该软件能在五分钟内把电子健康记录（EHR）中的临床与行政信息转化为草稿，最终批准权仍由人工审核者掌握。软件直接从 EHR 提取患者就诊细节，并让每份草稿与 MCG 护理指南中的最新证据保持一致。",
+  "Tempus AI Closes Personalis Deal to Expand AI Cancer Monitoring": "Tempus AI 于 2026 年 12 月 1 日宣布完成对 Personalis 的收购，将这家癌症检测公司的「肿瘤知情微小残留病灶」技术纳入其 AI 驱动的精准肿瘤学平台。Tempus 支付约6 亿美元现金，并发行约 9 亿美元的 A 类普通股。Personalis 的 NeXT Personal 检测旨在发现循环肿瘤DNA 的微量痕迹。",
+  "Devesh Mittal, Co-Founder and Head of Engineering at Exaforce – Interview Series": "Devesh Mittal 是 Exaforce 的联合创始人兼工程负责人。他的职业经历涵盖 ASIC 设计、网络、云基础设施与应用安全，曾在爱立信、NVIDIA、Volterra 和 F5 任职。这些经验塑造了他的关注点：围绕经过验证的数据、身份上下文，以及模型推理与生产动作之间的清晰边界，构建可靠的 AI 安全系统。"
 }
