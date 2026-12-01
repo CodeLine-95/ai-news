@@ -3,7 +3,7 @@ const { chromium } = require('/root/.nvm/versions/node/v22.13.1/lib/node_modules
 const LOCAL = 'http://127.0.0.1:8080/?sharecode=YM64NRHD37';
 const ONLINE = 'https://a7888a7e046ffc95b.app.workbuddy.host/?sharecode=YM64NRHD37';
 const OUT = '/workspace/ai-news/screenshots';
-const STAMP = 'deliverable_1116_2200';
+const STAMP = '线上-2200-1201';
 
 async function checkStyles(page) {
   return await page.evaluate(() => {
@@ -62,12 +62,13 @@ async function shoot(pw, name, opts, url) {
 }
 
 (async () => {
+  const fs = require('fs');
+  if (!fs.existsSync(OUT)) fs.mkdirSync(OUT, { recursive: true });
   const r = {};
-  r.light = await shoot(chromium, 'light', { theme: 'light', colorScheme: 'light' }, LOCAL);
-  r.dark = await shoot(chromium, 'dark', { theme: 'dark', colorScheme: 'dark' }, LOCAL);
-  r.auto = await shoot(chromium, 'auto', { theme: 'auto', colorScheme: 'dark' }, LOCAL);
-  r.en = await shoot(chromium, 'en', { theme: 'light', mode: 'en', colorScheme: 'light' }, LOCAL);
-  try { r.online = await shoot(chromium, 'online', { theme: 'light', colorScheme: 'light' }, ONLINE); }
-  catch (e) { r.online = { error: String(e).slice(0, 200) }; }
+  r.light = await shoot(chromium, '默认浅色', { theme: 'light', colorScheme: 'light' }, ONLINE);
+  r.dark = await shoot(chromium, '暗黑', { theme: 'dark', colorScheme: 'dark' }, ONLINE);
+  r.auto = await shoot(chromium, '系统自动-跟随暗黑', { theme: 'auto', colorScheme: 'dark' }, ONLINE);
+  r.en = await shoot(chromium, '英文原文', { theme: 'light', mode: 'en', colorScheme: 'light' }, ONLINE);
+  fs.writeFileSync(`${OUT}/${STAMP}_checks.json`, JSON.stringify(r, null, 2));
   console.log('\nDONE', JSON.stringify(r));
-})();
+})().catch(e => { console.error('ERR', e); process.exit(1); });
