@@ -3212,6 +3212,11 @@ TITLE_OVERRIDES = {
     'MARA Closes Long Ridge Acquisition to Advance AI Campus Plans': 'MARA 完成 Long Ridge 收购，推进 AI 园区建设计划',
     'China’s new export rules may block US access to robotics hardware': '中国新出口管制或阻断美国获取机器人硬件',
     'Week Progress': '「一周进度」可视化工具',
+    'Satelyx closes Headline Asia-led round to bring a Raspberry Pi-style model to space': 'Satelyx 完成 Headline Asia 领投的融资，将把 Raspberry Pi 风格开发模型送上太空',
+    'AI-optimized processor startup Nuvacore to raise $200M+ in funding': 'AI 优化处理器初创公司 Nuvacore 拟融资超 2 亿美元',
+    'Demo isn’t production: Why Elastic is moving to the center of the AI agent stack': '演示不等于生产：Elastic 为何走向 AI 智能体技术栈的核心',
+    'From copilots to autonomous agents: HPE and Deliverance AI build in governance': '从副驾驶到自主智能体：HPE 与 Deliverance AI 内建治理机制',
+    'A mystery cybersecurity paper is sowing panic in the AI world': '一篇神秘的网络安全论文在 AI 圈引发恐慌',
 
 }
 
@@ -6420,5 +6425,10 @@ SUMMARY_OVERRIDES = {
     'MARA Closes Long Ridge Acquisition to Advance AI Campus Plans': 'MARA Holdings 于 2026 年 11 月 30 日宣布，已以约 15 亿美元的基础收购价从 FTAI Infrastructure 手中完成对 Long Ridge Energy & Power 的收购，新增一座位于俄亥俄州、装机容量 505 兆瓦的天然气电厂及可用于建设 AI 园区的土地。MARA 提交的 8-K 表格显示，交易的法律交割日为 2026 年 11 月 27 日。其子公司 MARA USA 依据 2026 年 4 月 29 日签署的协议收购了 Long Ridge 100% 股权，使该电力业务成为 MARA 的间接全资子公司。',
     'China’s new export rules may block US access to robotics hardware': '中国宣布对机器人及相关机器人硬件与软件技术实施新的出口限制，将于今年年底前生效。这些出口管制可能使外国客户更难获取中国无可比拟的机器人供应链，尽管特斯拉等美国科技公司仍在很大程度上依赖中国制造的机器人零部件。在 11 月 30 日的声明中，中国商务部以国家安全利益为由，将出口管制范围扩大至「两用物项」，例如不带电池、重量超过 143 磅（65 公斤）的足式机器人和轮式机器人，或具备「无线电或卫星通信能力」等其他特征、并能在极端冷热条件下运行的机器人。新规同样适用于具备特定速度、续航、跳跃和攀爬性能的机器人。',
     'Week Progress': '工具：一周进度。又一个非常具体的工具：我的 Anthropic 订阅额度每周三上午 11 点重置，但 Claude Code 以百分比形式报告配额。目前我已用掉 72% 的额度，而现在是周一下午 2:30——因此我做了这个小工具，把一周的进度可视化为百分比，方便与我的 Anthropic 额度做对比。',
+    'Satelyx closes Headline Asia-led round to bring a Raspberry Pi-style model to space': '太空基础设施初创公司 Satelyx Holdings Ltd. 今日宣布，已完成由 Headline Asia 领投、金额未披露的战略投资轮，用于支持其将 Raspberry Pi 风格的开发模型送入太空的计划。该公司总部位于英国。',
+    'AI-optimized processor startup Nuvacore to raise $200M+ in funding': 'Nuvacore Inc. 是一家为数据中心开发中央处理器的初创公司，正在敲定一轮规模预计超过 2 亿美元的融资。Coatue 领投本轮 A 轮融资。Nuvacore 今日表示，Arm Holdings plc 预计也将参投。',
+    'Demo isn’t production: Why Elastic is moving to the center of the AI agent stack': '将 AI 智能体投入生产的企业发现，模型很少是瓶颈。更难的问题是访问和管理企业数据，这正推动 Elasticsearch 等搜索技术走向 AI 技术栈的核心。企业数据分散在数据库、应用程序和各种云中，智能体需要快速、准确地访问这些数据。',
+    'From copilots to autonomous agents: HPE and Deliverance AI build in governance': '趋势正从人工智能助手转向能够自主行动且受治理约束的 AI 智能体。惠普企业公司（Hewlett Packard Enterprise Co.）的 Agentic Knowledge Solution 在 Deliverance AI Ltd. 支持下，向促成复杂的智能体工作流迈出重要一步。该解决方案使智能体能够执行多步骤操作，同时始终受组织策略的严格治理。',
+    'A mystery cybersecurity paper is sowing panic in the AI world': '周日凌晨（或周六深夜），Anthropic 软件工程师 Steve Weis 在 X 上发布了一条隐晦消息：「密码学事件审查组」，并附上一个简陋网站的链接。该网站列出了来自斯坦福、MIT 和 IBM Research 等机构的「一组密码学家」，他们的目标是应对该领域的进展，包括如何披露当今加密方法中重大「突破」。除此之外，唯一的额外信息只是一个指向尚未发布声明的占位链接。尽管这条帖子提供的信息极少，但其影响却呈爆炸式扩散。',
 
 }
