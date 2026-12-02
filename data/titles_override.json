@@ -3385,5 +3385,21 @@
   "SpaceX Seeks Air Permit for 4.3 GW of Bloom Energy Fuel Cells at Starmind": "SpaceX 为 Starmind 的 4.3 GW Bloom Energy 燃料电池申请空气许可",
   "TerraFirma Raises $290M Series B at $2.9B Valuation to Expand Robotic Fleet": "TerraFirma 以 29 亿美元估值完成 2.9 亿美元 B 轮融资，扩充机器人机队",
   "AWS Plans to Deploy 2 Million More NVIDIA GPUs for AI Compute": "AWS 计划再部署 200 万块 NVIDIA GPU 用于 AI 算力",
-  "Amazon Pairs Trainium3 with SRAM Chip to Accelerate AI Inference": "Amazon 将 Trainium3 与 SRAM 芯片配对，加速 AI 推理"
+  "Amazon Pairs Trainium3 with SRAM Chip to Accelerate AI Inference": "Amazon 将 Trainium3 与 SRAM 芯片配对，加速 AI 推理",
+  "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit": "NVIDIA 的 Ian Buck：美国超级智能基础设施正在本土建设，并走向轨道",
+  "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents": "NVIDIA 的 Justin Boitano：为安全可信的智能体构建技术根基",
+  "House Advances Permitting Bill on AI Data Center Power Costs": "众议院推进 AI 数据中心电力成本许可法案",
+  "Classiq and Diraq Put Quantum Resource Estimates to the Silicon Test": "Classiq 与 Diraq 将量子资源估算投入硅芯片实测",
+  "Eon raises $250M at $7B valuation to protect enterprise data and make it ready for AI": "Eon 以 70 亿美元估值融资 2.5 亿美元，保护企业数据并为 AI 做好准备",
+  "You can now use Claude by talking to your Apple Watch": "现在可以通过 Apple Watch 语音使用 Claude",
+  "Momentum in agentic AI powers Box to a comfortable earnings and revenue beat": "智能体 AI 势头强劲，Box 盈利与营收双双超预期",
+  "The AI fragmentation tax: why disconnected infrastructure is costing enterprises": "AI 碎片化税：为何彼此割裂的基础设施正在拖累企业",
+  "Large CSV imports in Datasette (Datasette Advent Day 1)": "Datasette 中的大规模 CSV 导入（Datasette 降临节日历第 1 天）",
+  "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines": "NVIDIA 的 Rev Lebaredian：美国制造业回归，人类与机器协同",
+  "Amazon Releases Ergo: 1.1T Open-Weight MoE Model for Agentic Coding": "Amazon 发布 Ergo：面向智能体编程的 1.1T 开放权重 MoE 模型",
+  "Prior Labs Releases TabPFN-4: A Tabular Foundation Model That Uses 10M Rows as Context in One Forward Pass": "Prior Labs 发布 TabPFN-4：单次前向传播即可将 1000 万行数据作为上下文的表格基础模型",
+  "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’": "NVIDIA 的 Kari Briski：开放模型正推动「软件开发与构建方式的根本转变」",
+  "AWS debuts new Amazon Bedrock tools for reducing inference costs": "AWS 推出新款 Amazon Bedrock 工具，降低推理成本",
+  "Workspace Models Give Robots Lightweight Long-Term Memory": "工作空间模型让机器人拥有轻量级长期记忆",
+  "Google will allow you to opt out of AI training without losing your search history": "Google 将允许用户退出 AI 训练，同时保留搜索历史记录"
 }
