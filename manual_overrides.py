@@ -3418,6 +3418,9 @@ TITLE_OVERRIDES = {
     'Coforge’s Nuuron ADLC Adds Seven Governance Gates for AI Agents': 'Coforge 旗下 Nuuron ADLC 为 AI 智能体新增七道治理关卡',
     'HPE expands sovereign and AI cloud infrastructure with emphasis on control and cost': 'HPE 扩展主权云与 AI 云基础设施，强调管控与成本',
     'Children, AI, and chatbots': '儿童、AI 与聊天机器人',
+    'Why the Accuracy of Medical AI Doesn’t Guarantee Product Safety': '医疗 AI 的准确率为何不足以保证产品安全',
+    'Stanford AI Study Links CT Fat Density to CKM Syndrome Stages': '斯坦福 AI 研究：CT 脂肪密度与 CKM 综合征分期相关',
+    'Sones Launches a Personal AI Agent That Can Coordinate With Other Agents': 'Sones 推出可与其它智能体协同的个人 AI 智能体',
 
 }
 
@@ -6832,5 +6835,8 @@ SUMMARY_OVERRIDES = {
     'Coforge’s Nuuron ADLC Adds Seven Governance Gates for AI Agents': 'Coforge 于 2026 年 12 月 2 日推出由 Nuuron 驱动的智能体开发生命周期（ADLC）平台。这套受治理的七阶段体系旨在将企业 AI 智能体从最初的商业意图一路带向验证、部署与上线运营，现已作为 Coforge Nuuron 企业自主化赋能套件的组成部分立即提供。此次发布瞄准的正是「能构建出智能体」与「敢把核心业务运营交给它」之间的信任鸿沟。',
     'HPE expands sovereign and AI cloud infrastructure with emphasis on control and cost': '慧与科技（Hewlett Packard Enterprise）正在扩展其主权云与人工智能基础设施产品组合，新增能力让企业对 AI 工作负载的运行位置、自主智能体的行为边界，以及组织在 AI 推理上的支出拥有更大控制权。',
     'Children, AI, and chatbots': '近期举办的阿瑟·米勒科学与伦理讲座聚焦具备人工智能能力的儿童玩具的最新进展，及其对童年与社会的影响。题为「人工伙伴：AI 玩具对童年未来意味着什么」的活动于 10 月 26 日周一在 MIT 欢迎中心举行，包含研究报告与小组讨论，由 MIT 科学、技术与社会（STS）项目教授兼负责人Eden Medina 主持。活动汇聚了来自产业界与学术界的领袖，共同探讨人工智能、AI 安全以及该技术的有效使用。Medina 在开幕致辞中描述了一个 AI 地位不容低估的世界。',
+    'Why the Accuracy of Medical AI Doesn’t Guarantee Product Safety': '2026 年 10 月 29 日，美国医学协会（AMA）发布了一份临床 AI 责任框架，阐明在借助临床 AI 作出决策时责任应如何分担。仅由医生对产品进行监督并不足以保证安全——如果产品未经充分测试，或临床医生无法正确评估 AI 给出的建议，风险依然存在。',
+    'Stanford AI Study Links CT Fat Density to CKM Syndrome Stages': '由斯坦福大学牵头、针对 23020 名成年人的研究发现，在既有 CT 扫描中，通过 AI 测得的腹部脂肪数量与密度，与心血管-肾脏-代谢（CKM）综合征的分期存在关联。北美放射学会于 2026 年 12 月 2 日在年会上公布了这一发现。CKM 综合征把心血管疾病、2 型糖尿病、肾脏疾病与肥胖联系在一起，其中一个系统的损伤可能影响其他系统。',
+    'Sones Launches a Personal AI Agent That Can Coordinate With Other Agents': '个人 AI 助手可以搜索航班、起草消息或建议会面时间。但与他人协调计划更难，因为对方有自己的偏好、约束，以及可能不愿分享的信息。伦敦初创公司 Sones 正在推出一款个人助理，据称它能与另一位用户的助理协同，同时核查各自允许披露的内容。该公司由 Max Derevy 与 Axel Talmet 创立。',
 
 }
