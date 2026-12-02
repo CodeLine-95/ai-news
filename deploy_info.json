@@ -65,12 +65,12 @@
     "next_update": "2026-12-03T01:00:00+08:00",
     "model": "NLLB-200 离线模型(bf16)",
     "screenshots": [
-      "screenshots/deliverable_2200_patrol_light.png",
-      "screenshots/deliverable_2200_patrol_dark.png",
-      "screenshots/deliverable_2200_patrol_auto_dark.png",
-      "screenshots/deliverable_2200_patrol_auto_light.png",
-      "screenshots/deliverable_2200_patrol_en.png",
-      "screenshots/deliverable_2200_patrol_online.png"
+      "screenshots/deliverable_0000_patrol_light.png",
+      "screenshots/deliverable_0000_patrol_dark.png",
+      "screenshots/deliverable_0000_patrol_auto_dark.png",
+      "screenshots/deliverable_0000_patrol_auto_light.png",
+      "screenshots/deliverable_0000_patrol_en.png",
+      "screenshots/deliverable_0000_patrol_online.png"
     ],
     "empty_summary_note": "1 条源站本身无摘要（iFood），标题已译，非漏译",
     "patrol_note": "00:00例行巡检：整点抓取27条新条目（3213→3240），NLLB机翻出现17处硬伤（Anthropic→人类、Nvidia→尼迪亚、Fish Audio→鱼音频、Motional→运动、Deepfakes→深层次泄露、Series A→A系列等），全部人工定稿写入data+titles/summaries覆盖表+manual_overrides.py；覆盖率100%(3240/3240)；报告重建3240条31天；线上断言entry::before=0、metrics padding四向0、无同步按钮、三主题在线且系统自动动态跟随；代码git push，重新发布上线。",
@@ -79,7 +79,7 @@
     "read_original_links": 3240,
     "auto_theme_follows_system": true,
     "last_patrol": "2026-12-03T00:00:00+08:00",
-    "git_commit": "86aa742",
+    "git_commit": "2523687",
     "known_non_cjk_titles": 5,
     "sync_btns": 0,
     "quality_upgraded": 17
