@@ -76,7 +76,7 @@
     "read_original_links": 3308,
     "auto_theme_follows_system": true,
     "last_patrol": "2026-12-03T06:00:00+08:00",
-    "git_commit": "4c78f5d",
+    "git_commit": "e718ce8",
     "known_non_cjk_titles": 5,
     "sync_btns": 0
   },
@@ -103,7 +103,7 @@
       ],
       "auto_follows_system": true
     },
-    "git_push": "本次新增巡检脚本，按约定 git commit + push 推送至 GitHub"
+    "git_push": "已推送：e718ce8 (patrol 2026-12-03 06:00)"
   },
   "last_inspection": {
     "time": "2026-12-03T06:00:00+08:00",
