@@ -76,7 +76,7 @@
     "read_original_links": 3311,
     "auto_theme_follows_system": true,
     "last_patrol": "2026-12-03T07:00:00+08:00",
-    "git_commit": "e718ce8",
+    "git_commit": "1ada92c",
     "known_non_cjk_titles": 5,
     "sync_btns": 0
   },
@@ -103,7 +103,7 @@
       ],
       "auto_follows_system": true
     },
-    "git_push": "待推送：patrol 2026-12-03 07:00"
+    "git_push": "已推送：1ada92c (patrol 2026-12-03 07:00)"
   },
   "last_inspection": {
     "time": "2026-12-03T07:00:00+08:00",
