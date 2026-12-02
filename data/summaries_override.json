@@ -3411,5 +3411,9 @@
   "Children, AI, and chatbots": "近期举办的阿瑟·米勒科学与伦理讲座聚焦具备人工智能能力的儿童玩具的最新进展，及其对童年与社会的影响。题为「人工伙伴：AI 玩具对童年未来意味着什么」的活动于 10 月 26 日周一在 MIT 欢迎中心举行，包含研究报告与小组讨论，由 MIT 科学、技术与社会（STS）项目教授兼负责人Eden Medina 主持。活动汇聚了来自产业界与学术界的领袖，共同探讨人工智能、AI 安全以及该技术的有效使用。Medina 在开幕致辞中描述了一个 AI 地位不容低估的世界。",
   "Why the Accuracy of Medical AI Doesn’t Guarantee Product Safety": "2026 年 10 月 29 日，美国医学协会（AMA）发布了一份临床 AI 责任框架，阐明在借助临床 AI 作出决策时责任应如何分担。仅由医生对产品进行监督并不足以保证安全——如果产品未经充分测试，或临床医生无法正确评估 AI 给出的建议，风险依然存在。",
   "Stanford AI Study Links CT Fat Density to CKM Syndrome Stages": "由斯坦福大学牵头、针对 23020 名成年人的研究发现，在既有 CT 扫描中，通过 AI 测得的腹部脂肪数量与密度，与心血管-肾脏-代谢（CKM）综合征的分期存在关联。北美放射学会于 2026 年 12 月 2 日在年会上公布了这一发现。CKM 综合征把心血管疾病、2 型糖尿病、肾脏疾病与肥胖联系在一起，其中一个系统的损伤可能影响其他系统。",
-  "Sones Launches a Personal AI Agent That Can Coordinate With Other Agents": "个人 AI 助手可以搜索航班、起草消息或建议会面时间。但与他人协调计划更难，因为对方有自己的偏好、约束，以及可能不愿分享的信息。伦敦初创公司 Sones 正在推出一款个人助理，据称它能与另一位用户的助理协同，同时核查各自允许披露的内容。该公司由 Max Derevy 与 Axel Talmet 创立。"
+  "Sones Launches a Personal AI Agent That Can Coordinate With Other Agents": "个人 AI 助手可以搜索航班、起草消息或建议会面时间。但与他人协调计划更难，因为对方有自己的偏好、约束，以及可能不愿分享的信息。伦敦初创公司 Sones 正在推出一款个人助理，据称它能与另一位用户的助理协同，同时核查各自允许披露的内容。该公司由 Max Derevy 与 Axel Talmet 创立。",
+  "Will Congress hunt Jensen Huang for sport?": "在我看来，硅谷决定借黄仁勋来兜售公司价值的「伟人史观」，在战略上相当愚蠢——不过至少能给我们提供点娱乐。自黄仁勋穿着悔罪的棉衣荣耀回归英伟达以来，我们学到了什么？他有足够的空闲时间，每天做一个半小时的心理治疗。据报道，他「向董事会披露了除已广泛报道的两起之外的其他私情，但对自己的行为表示悔过」。（请注意：私情，是复数。）",
+  "Cognizant Buys Illumifin to Bring Agentic AI to Insurance Operations": "Cognizant 于 2026 年 12 月 2 日宣布，已完成对 illumifin 的收购。这家保险科技与第三方管理服务商约有 2900 名员工（主要在美国和印度）将加入 Cognizant。公司计划把智能体 AI 与自动化应用于大量保单和理赔工作流。交易财务条款未披露。Cognizant 称 illumifin 是美国领先的保险科技与第三方管理服务商。",
+  "AI Has So Many Problems. Local AI Might Solve Them All": "厌倦了担心黑客攻击、隐私泄露，以及困扰现代 AI 的一切问题？那就把模型跑在本地——彻底摆脱企业控制。",
+  "Presentation: Refreshing Stale Code Intelligence": "Jeff Smith 探讨了智能体代码生成中的「智能鸿沟」，解释了为什么 RAG 无法检索那些未被记录的「部落知识」。他分享了关于 PR 评审疲劳、代码仓库指纹识别的具体数据，以及工程负责人如何在有限的上下文预算下提取架构约束、排定优先级，并在整个软件开发生命周期中执行持久的代码库规则。"
 }
