@@ -79,7 +79,7 @@
     "read_original_links": 3240,
     "auto_theme_follows_system": true,
     "last_patrol": "2026-12-03T00:00:00+08:00",
-    "git_commit": "d748ad2",
+    "git_commit": "86aa742",
     "known_non_cjk_titles": 5,
     "sync_btns": 0,
     "quality_upgraded": 17
@@ -107,7 +107,7 @@
       ],
       "auto_follows_system": true
     },
-    "git_push": "待推送"
+    "git_push": "86aa742 已推送至 github.com/CodeLine-95/ai-news"
   },
   "last_inspection": {
     "time": "2026-12-03T00:00:00+08:00",
