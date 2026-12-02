@@ -3502,6 +3502,10 @@ TITLE_OVERRIDES = {
     'Pre-AI prize rules leave the Clay Mathematics Institute unsure who gets $1 million for the Riemann proof': 'AI 参与黎曼猜想证明，旧奖金规则让克莱数学研究所难判 100 万美元归属',
     'Enchanted Tools Seeks Buyer for Mirokaï Robot Business in Liquidation': 'Enchanted Tools 进入司法清算，为其 Mirokaï 机器人业务寻找买家',
     'CFOs rethink AI investments to capture cross-enterprise returns': '首席财务官重新思考 AI 投资，以获取全企业范围的回报',
+    'Shrinking platform teams swap million-alert days for root causes delivered in minutes': '平台团队人越减越少：用「几分钟定位根因」取代「每天数百万条告警」',
+    'AI shopping agents push retailers to rethink their data foundations': 'AI 购物智能体倒逼零售商重做数据底座',
+    'BonusX relies on graphs and AI to help users uncover public benefits and navigate bureaucracies': 'BonusX 用图谱与 AI 帮用户发现公共福利、穿越官僚流程',
+    'AI agents are rewriting the rules of enterprise data, and Dell is adapting its infrastructure': 'AI 智能体正在改写企业数据规则，戴尔调整基础设施应对',
 }
 
 SUMMARY_OVERRIDES = {
@@ -6999,4 +7003,8 @@ SUMMARY_OVERRIDES = {
     'Pre-AI prize rules leave the Clay Mathematics Institute unsure who gets $1 million for the Riemann proof': '由于 Anthropic 的 Claude 深度参与了证明过程，克莱数学研究所（Clay Mathematics Institute）正在审查这份黎曼猜想解答是否仍有资格获得 100 万美元奖金。数学家 Levent Alpöge 提供了核心思路，AI 负责执行推演。该奖项在 AI 出现之前制定的规则，并未涵盖这种情况。',
     'Enchanted Tools Seeks Buyer for Mirokaï Robot Business in Liquidation': 'Enchanted Tools 在 2026 年 12 月 2 日的 LinkedIn 声明中表示，因未能完成维持运营所需的融资，公司已进入司法清算程序。这家巴黎机器人公司正为其 Mirokaï 社交机器人业务寻找买家，收购报价须于 2026 年 12 月 11 日前提交。公司计划运营至 12 月中旬，团队在出售期间仍保持运转。',
     'CFOs rethink AI investments to capture cross-enterprise returns': 'AI 投资策略越来越要求首席财务官（CFO）跳出单个项目，评估技术如何在整个企业范围内创造价值。随着 AI 融入运营工作流，传统的预算周期与部门级回报衡量方式，可能已无法反映其全部影响。',
+    'Shrinking platform teams swap million-alert days for root causes delivered in minutes': '云资产规模增长快于运维团队扩张，沿用多年的事故指挥「电话桥会」模式开始失灵。AI 站点可靠性工程（SRE）智能体正试图成为应急响应中的第一顺位主角。',
+    'AI shopping agents push retailers to rethink their data foundations': '随着 AI 智能体开始替消费者购物，数据协调（data harmonization）正成为零售商的入场门槛。原本为人类购物者打造的系统必须开始服务智能体，而智能体商务正在改写这些系统的要求。一次购买决策，可能取决于分散在多个系统中的商品、价格、库存和配送信息。',
+    'BonusX relies on graphs and AI to help users uncover public benefits and navigate bureaucracies': '「简单」与「官僚程序」很少同时出现，但意大利的一款个人助理正是为了简化公共福利的获取而设计。BonusX 开发了一个平台，帮助人们发现自己有资格享受的税务与福利，并从头到尾管理申请流程。',
+    'AI agents are rewriting the rules of enterprise data, and Dell is adapting its infrastructure': 'AI 智能体正在改变企业访问、管理与保护数据的方式，暴露出为传统应用构建的存储基础设施的局限。当企业走出 AI 试验阶段，挑战已不再是简单地提供数据，而是确保智能体在不牺牲安全性、也无需付出高昂数据搬迁成本的前提下，拿到正确的信息。',
 }
