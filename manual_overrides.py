@@ -3414,6 +3414,10 @@ TITLE_OVERRIDES = {
     'AWS debuts new Amazon Bedrock tools for reducing inference costs': 'AWS 推出新款 Amazon Bedrock 工具，降低推理成本',
     'Workspace Models Give Robots Lightweight Long-Term Memory': '工作空间模型让机器人拥有轻量级长期记忆',
     'Google will allow you to opt out of AI training without losing your search history': 'Google 将允许用户退出 AI 训练，同时保留搜索历史记录',
+    'Cloudflare Open-Sources Its Kitesurf Browser Engine for AI Agents': 'Cloudflare 开源其面向 AI 智能体的 Kitesurf 浏览器引擎',
+    'Coforge’s Nuuron ADLC Adds Seven Governance Gates for AI Agents': 'Coforge 旗下 Nuuron ADLC 为 AI 智能体新增七道治理关卡',
+    'HPE expands sovereign and AI cloud infrastructure with emphasis on control and cost': 'HPE 扩展主权云与 AI 云基础设施，强调管控与成本',
+    'Children, AI, and chatbots': '儿童、AI 与聊天机器人',
 
 }
 
@@ -6824,5 +6828,9 @@ SUMMARY_OVERRIDES = {
     'AWS debuts new Amazon Bedrock tools for reducing inference costs': 'Amazon Web Services Inc. 今日推出两款工具，帮助客户降低推理开支。这些技术在云巨头一年一度的 AWS re:Invent 大会上亮相。这家 Amazon.com 旗下公司还推出了新的云服务、一个开源大语言模型以及其最新芯片。',
     'Workspace Models Give Robots Lightweight Long-Term Memory': '据 MIT News 于 2026 年 12 月 1 日报道，MIT 与卡内基梅隆大学的研究人员开发了「工作空间模型」（Workspace Models），将视觉语言推理从部署阶段前移到训练阶段，使机器人能够回忆先前的观察并快速反应。在仿真与真实世界的机械臂测试中，该系统拾取并收纳方块的成功率约为 92%，解决了内存密集型操作中的一项权衡难题。',
     'Google will allow you to opt out of AI training without losing your search history': '据 TechCrunch 早前报道，Google 正在推出一项新设置，允许用户阻止其 AI 模型基于自己的活动数据进行训练，而无需关闭搜索历史记录。今年早些时候的政策要求用户关闭「搜索服务历史」选项才能阻止 Google 将其数据用于训练，新设置改变了这一做法。',
+    'Cloudflare Open-Sources Its Kitesurf Browser Engine for AI Agents': 'Cloudflare 已按三个月前的承诺，在 GitHub 上以 Apache 2.0 许可开源 Kitesurf——其基于 Rust 与 WebAssembly、面向 AI 智能体的浏览器引擎。该引擎支持 Chrome DevTools 协议，可配合 Wrangler 在本地运行，并能部署到 Workers 付费套餐，自身不提供任何身份验证机制。Reddit 上的智能体开发者提出疑问：一家以拦截机器人著称的公司的浏览器，能否通过机器人检测？',
+    'Coforge’s Nuuron ADLC Adds Seven Governance Gates for AI Agents': 'Coforge 于 2026 年 12 月 2 日推出由 Nuuron 驱动的智能体开发生命周期（ADLC）平台。这套受治理的七阶段体系旨在将企业 AI 智能体从最初的商业意图一路带向验证、部署与上线运营，现已作为 Coforge Nuuron 企业自主化赋能套件的组成部分立即提供。此次发布瞄准的正是「能构建出智能体」与「敢把核心业务运营交给它」之间的信任鸿沟。',
+    'HPE expands sovereign and AI cloud infrastructure with emphasis on control and cost': '慧与科技（Hewlett Packard Enterprise）正在扩展其主权云与人工智能基础设施产品组合，新增能力让企业对 AI 工作负载的运行位置、自主智能体的行为边界，以及组织在 AI 推理上的支出拥有更大控制权。',
+    'Children, AI, and chatbots': '近期举办的阿瑟·米勒科学与伦理讲座聚焦具备人工智能能力的儿童玩具的最新进展，及其对童年与社会的影响。题为「人工伙伴：AI 玩具对童年未来意味着什么」的活动于 10 月 26 日周一在 MIT 欢迎中心举行，包含研究报告与小组讨论，由 MIT 科学、技术与社会（STS）项目教授兼负责人Eden Medina 主持。活动汇聚了来自产业界与学术界的领袖，共同探讨人工智能、AI 安全以及该技术的有效使用。Medina 在开幕致辞中描述了一个 AI 地位不容低估的世界。',
 
 }
