@@ -1,0 +1,85 @@
+{
+  "默认浅色": {
+    "entry_before_rules": 0,
+    "entry_before_content": "none",
+    "metrics_padding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "metrics_padding_all_zero": true,
+    "sync_buttons": [],
+    "theme_btns": [
+      "dark",
+      "light",
+      "auto"
+    ],
+    "view_btns": [
+      "zh",
+      "en"
+    ],
+    "data_theme": "light",
+    "entries": 3184,
+    "body_bg": "rgb(244, 247, 251)",
+    "body_color": "rgb(15, 26, 46)",
+    "total_text": "\n      \n        111\n        今日新增\n      \n      \n        3184\n        信号总数\n      \n      \n        3184\n        已中译\n      \n      \n        32\n        覆盖天数\n      \n      \n        19\n        数据源\n      \n    "
+  },
+  "暗黑": {
+    "entry_before_rules": 0,
+    "entry_before_content": "none",
+    "metrics_padding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "metrics_padding_all_zero": true,
+    "sync_buttons": [],
+    "theme_btns": [
+      "dark",
+      "light",
+      "auto"
+    ],
+    "view_btns": [
+      "zh",
+      "en"
+    ],
+    "data_theme": "dark",
+    "entries": 3184,
+    "body_bg": "rgb(7, 12, 22)",
+    "body_color": "rgb(230, 237, 247)",
+    "total_text": "\n      \n        111\n        今日新增\n      \n      \n        3184\n        信号总数\n      \n      \n        3184\n        已中译\n      \n      \n        32\n        覆盖天数\n      \n      \n        19\n        数据源\n      \n    "
+  },
+  "系统自动": {
+    "dark_follow": "dark",
+    "light_follow": "light"
+  },
+  "英文原文视图": {
+    "entry_before_rules": 0,
+    "entry_before_content": "none",
+    "metrics_padding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "metrics_padding_all_zero": true,
+    "sync_buttons": [],
+    "theme_btns": [
+      "dark",
+      "light",
+      "auto"
+    ],
+    "view_btns": [
+      "zh",
+      "en"
+    ],
+    "data_theme": "light",
+    "entries": 3184,
+    "body_bg": "rgb(244, 247, 251)",
+    "body_color": "rgb(15, 26, 46)",
+    "total_text": "\n      \n        111\n        今日新增\n      \n      \n        3184\n        信号总数\n      \n      \n        3184\n        已中译\n      \n      \n        32\n        覆盖天数\n      \n      \n        19\n        数据源\n      \n    "
+  },
+  "page_errors": []
+}
