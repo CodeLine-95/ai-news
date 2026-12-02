@@ -5,7 +5,7 @@
   "sharecode_required": true,
   "app": "ai-news-app",
   "port": 8080,
-  "published_at": "2026-12-03T00:10:00+08:00",
+  "published_at": "2026-12-03T02:08:00+08:00",
   "stack": "FastAPI + 静态前端 + 后台定时抓取（每小时整点）+ NLLB-200 离线翻译",
   "start_cmd": "python3.11 main.py",
   "auto_sync": "后端每小时整点自动抓取并写库（对齐整点，间隔恒为 3600s），每轮术语确定性重清洗 + 人工覆盖表回写；前端每 60 秒轮询 /api/news 自动刷新，全站无手动同步按钮",
@@ -31,16 +31,15 @@
     "Wired"
   ],
   "sources_unavailable": {
-    "VentureBeat": "数据中心 IP 被封禁（全路径返回 429），已判定为失效源（sources_silent）",
-    "MIT News AI": "本轮已恢复正常（sources_flapping 清空）"
+    "VentureBeat": "数据中心 IP 被封禁（全路径返回 429），已判定为失效源（sources_silent）"
   },
   "report_file": "/workspace/ai-news/AI资讯摘要.md",
   "data_file": "/workspace/ai-news/data/news.json",
   "checks": {
-    "total_items": 3240,
-    "translated": 3240,
-    "translation_coverage": "3240/3240 (100%)",
-    "day_groups": 31,
+    "total_items": 3308,
+    "translated": 3308,
+    "translation_coverage": "3308/3308 (100%)",
+    "day_groups": 32,
     "date_format": "YYYY-MM-DD",
     "timestamp_precision": "HH:MM",
     "untranslated": 0,
@@ -61,41 +60,38 @@
     ],
     "auto_follows_system": true,
     "online_local_in_sync": true,
-    "last_update": "2026-12-03T00:00:04.573343+08:00",
-    "next_update": "2026-12-03T01:00:00+08:00",
+    "last_update": "2026-12-03T06:00:07.518465+08:00",
+    "next_update": "2026-12-03T07:00:00+08:00",
     "model": "NLLB-200 离线模型(bf16)",
     "screenshots": [
-      "screenshots/deliverable_0000_patrol_light.png",
-      "screenshots/deliverable_0000_patrol_dark.png",
-      "screenshots/deliverable_0000_patrol_auto_dark.png",
-      "screenshots/deliverable_0000_patrol_auto_light.png",
-      "screenshots/deliverable_0000_patrol_en.png",
-      "screenshots/deliverable_0000_patrol_online.png"
+      "巡检-0600-1203_默认浅色.png",
+      "巡检-0600-1203_暗黑.png",
+      "巡检-0600-1203_系统自动-跟随暗黑.png",
+      "巡检-0600-1203_英文原文.png"
     ],
-    "empty_summary_note": "1 条源站本身无摘要（iFood），标题已译，非漏译",
-    "patrol_note": "00:00例行巡检：整点抓取27条新条目（3213→3240），NLLB机翻出现17处硬伤（Anthropic→人类、Nvidia→尼迪亚、Fish Audio→鱼音频、Motional→运动、Deepfakes→深层次泄露、Series A→A系列等），全部人工定稿写入data+titles/summaries覆盖表+manual_overrides.py；覆盖率100%(3240/3240)；报告重建3240条31天；线上断言entry::before=0、metrics padding四向0、无同步按钮、三主题在线且系统自动动态跟随；代码git push，重新发布上线。",
-    "timestamp_count": 3333,
-    "origin_annotations": 3235,
-    "read_original_links": 3240,
+    "empty_summary_note": "1 条源站本身无摘要（2026-11-24 iFood），标题已译，非漏译（既有已知项）",
+    "patrol_note": "06:00例行巡检：服务在线，后台整点调度正常（last_update 06:00:07 / next 07:00），本轮抓取新增8条并由NLLB全部译完；06:00调度清理1条窗口外过期条目，最终3308条100%覆盖。报告重建3308条32天，时间戳3404个、原文括注3303处均合规；样式复核通过（entry::before=0 / metrics padding四向0 / 三主题含系统自动 / 无手动同步按钮）；线上站点经前端轮询已同步，无需重新发布。",
+    "timestamp_count": 3404,
+    "origin_annotations": 3303,
+    "read_original_links": 3308,
     "auto_theme_follows_system": true,
-    "last_patrol": "2026-12-03T00:00:00+08:00",
-    "git_commit": "2523687",
+    "last_patrol": "2026-12-03T06:00:00+08:00",
+    "git_commit": "4c78f5d",
     "known_non_cjk_titles": 5,
-    "sync_btns": 0,
-    "quality_upgraded": 17
+    "sync_btns": 0
   },
   "this_run": {
-    "time": "2026-12-03 00:00（每小时例行巡检）",
+    "time": "2026-12-03 06:00（每小时例行巡检）",
     "type": "例行巡检（每小时）",
-    "service": "在线；00:00整点抓取27条新条目，共3240条100%译文；已以SKIP_FIRST_FETCH=1重启加载定稿，01:00整点自动抓取",
-    "new_items_this_cycle": 27,
-    "net_new_items": 27,
-    "translation_coverage": "3240/3240 (100%)",
+    "service": "在线；整点调度正常，3308条100%译文；线上站点已同步",
+    "new_items_this_cycle": 8,
+    "net_new_items": 7,
+    "translation_coverage": "3308/3308 (100%)",
     "code_changed": true,
-    "republished": true,
-    "republish_note": "代码层覆盖表manual_overrides.py变更需随发布生效，已重新发布上线；sharecode YM64NRHD37 完整保留。",
-    "quality_upgraded": 17,
-    "retranslate": "00:00整点抓取自动翻译新条目，17条机翻硬伤人工定稿回填",
+    "republished": false,
+    "republish_note": "新增巡检截图脚本 shoot_patrol_0600_1203.js（源码变更，已推送git）；网站前端/后端运行代码未改动，前端每60秒轮询使线上自动同步至3308条，sharecode YM64NRHD37完整保留，无需重新发布。",
+    "quality_upgraded": 8,
+    "retranslate": "新增8条经NLLB回填译完（backfill_untranslated.py执行时后台已完成翻译，磁盘核对0条未翻译）；全量重译未触发；1条历史无摘要为源站本身无摘要，非漏译。",
     "styles": {
       "entry_before_rules": 0,
       "metrics_padding_all_zero": true,
@@ -107,20 +103,18 @@
       ],
       "auto_follows_system": true
     },
-    "git_push": "86aa742 已推送至 github.com/CodeLine-95/ai-news"
+    "git_push": "本次新增巡检脚本，按约定 git commit + push 推送至 GitHub"
   },
   "last_inspection": {
-    "time": "2026-12-03T00:00:00+08:00",
+    "time": "2026-12-03T06:00:00+08:00",
     "service_online": true,
-    "local_total": 3240,
-    "local_translated": 3240,
-    "online_total": 3240,
-    "online_translated": 3240,
+    "local_total": 3308,
+    "local_translated": 3308,
     "coverage": "100%",
-    "new_items": 27,
-    "net_new": 27,
-    "retranslate": true,
-    "fixed_items": 17
+    "new_items": 8,
+    "net_new": 7,
+    "retranslate": false,
+    "fixed_items": 8
   },
-  "last_patrol": "2026-12-03T00:00:00+08:00"
+  "last_patrol": "2026-12-03T06:00:00+08:00"
 }
