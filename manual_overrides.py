@@ -3495,6 +3495,13 @@ TITLE_OVERRIDES = {
     'AI software factories still need human help, says Sonar CEO Tariq Shaukat': 'Sonar 首席执行官 Tariq Shaukat：AI 软件工厂仍需人类协助',
     'femtoAI Expands Edge AI Platform to Digilent FPGA Developers': 'femtoAI 将边缘 AI 平台扩展至 Digilent FPGA 开发者',
     'RealSenseID launches with $19M to develop intelligent facial authentication access solutions': 'RealSenseID 正式成立，获 1900 万美元开发智能面部识别门禁方案',
+    'Context layers put the graph back at the center of the enterprise data stack': '上下文层让「图」重新成为企业数据栈的核心',
+    'Anthropic Study Links Intentional Claude Use to Higher Wellbeing': 'Anthropic 研究：有意识地使用 Claude 与更高幸福感相关',
+    'Novarc to Add Adaptive Welding AI to Valstad’s Shipbuilding Robots': 'Novarc 将为 Valstad 的造船机器人引入自适应焊接 AI',
+    'AWS Context Goes Generally Available With Free Shared Graphs for Business Agents': 'AWS Context 正式可用，为企业智能体提供免费共享图谱',
+    'Pre-AI prize rules leave the Clay Mathematics Institute unsure who gets $1 million for the Riemann proof': 'AI 参与黎曼猜想证明，旧奖金规则让克莱数学研究所难判 100 万美元归属',
+    'Enchanted Tools Seeks Buyer for Mirokaï Robot Business in Liquidation': 'Enchanted Tools 进入司法清算，为其 Mirokaï 机器人业务寻找买家',
+    'CFOs rethink AI investments to capture cross-enterprise returns': '首席财务官重新思考 AI 投资，以获取全企业范围的回报',
 }
 
 SUMMARY_OVERRIDES = {
@@ -6985,4 +6992,11 @@ SUMMARY_OVERRIDES = {
     'AI software factories still need human help, says Sonar CEO Tariq Shaukat': '「至少在可预见的未来，人类在确保编码智能体获得正确信息与恰当上下文方面仍扮演着重要角色。」',
     'femtoAI Expands Edge AI Platform to Digilent FPGA Developers': 'femtoAI 于 2026 年 12 月 2 日宣布与美国国家仪器公司（NI）合作，将其 AI 芯片与模型压缩工具引入 Digilent 基于 FPGA 的开发平台，预计超过 10 万名开发者将能使用其稀疏处理单元（Sparse Processing Unit）技术。Digilent 用户可访问 femtoAI 的开发者社区，包括压缩模型、编译器，以及用于测量、仿真与文档化的 Sparsity Studio。',
     'RealSenseID launches with $19M to develop intelligent facial authentication access solutions': '智能视觉人工智能生物识别门禁解决方案公司 RealSenseID Inc. 今日正式成立。该公司从 RealSense Inc. 分拆而来，获得最高 1900 万美元资金，用于支持产品开发与拓展商业运营。',
+    'Context layers put the graph back at the center of the enterprise data stack': '图嵌入正在揪出那些躲过传统分析引擎的欺诈团伙，这是关系数据重塑企业 AI 的早期迹象。随着智能体从回答问题转向采取行动，连接客户、交易与系统的上下文，正变得与模型本身同样珍贵。',
+    'Anthropic Study Links Intentional Claude Use to Higher Wellbeing': 'Anthropic 于 2026 年 12 月 2 日发布一项观察性研究，发现在 2,192 名 Claude 用户中，「有意识地使用 AI」比使用量本身与自述幸福感关联更紧密。对 624 名参与者为期六个月的随访还发现，他们对自己技能的信心出现轻微但具统计显著性的下降。Anthropic 所说的「意向性」涵盖主动选择、对使用过程的掌控，以及在不依赖 AI 的情况下完成任务的能力。',
+    'Novarc to Add Adaptive Welding AI to Valstad’s Shipbuilding Robots': 'Novarc Technologies 于 2026 年 12 月 2 日宣布，已与 Valstad 签署谅解备忘录（MOU），将其 NovAI 自适应焊接平台集成到用于海事与国防领域的机器人造船系统中。该消息是在新奥尔良举行的国际工作船展（International WorkBoat Show）上公布的。',
+    'AWS Context Goes Generally Available With Free Shared Graphs for Business Agents': 'AWS 宣布 AWS Context 正式商用（GA）。这项服务会构建一张共享的上下文图谱，描述组织内数据、术语与规则之间的关联，让智能体查询这张图谱，而非仅依赖手写的提示词与技能。据 AWS 称，对符合条件的第一方数据库与分析服务，创建和存储这类图谱不额外收费。',
+    'Pre-AI prize rules leave the Clay Mathematics Institute unsure who gets $1 million for the Riemann proof': '由于 Anthropic 的 Claude 深度参与了证明过程，克莱数学研究所（Clay Mathematics Institute）正在审查这份黎曼猜想解答是否仍有资格获得 100 万美元奖金。数学家 Levent Alpöge 提供了核心思路，AI 负责执行推演。该奖项在 AI 出现之前制定的规则，并未涵盖这种情况。',
+    'Enchanted Tools Seeks Buyer for Mirokaï Robot Business in Liquidation': 'Enchanted Tools 在 2026 年 12 月 2 日的 LinkedIn 声明中表示，因未能完成维持运营所需的融资，公司已进入司法清算程序。这家巴黎机器人公司正为其 Mirokaï 社交机器人业务寻找买家，收购报价须于 2026 年 12 月 11 日前提交。公司计划运营至 12 月中旬，团队在出售期间仍保持运转。',
+    'CFOs rethink AI investments to capture cross-enterprise returns': 'AI 投资策略越来越要求首席财务官（CFO）跳出单个项目，评估技术如何在整个企业范围内创造价值。随着 AI 融入运营工作流，传统的预算周期与部门级回报衡量方式，可能已无法反映其全部影响。',
 }
