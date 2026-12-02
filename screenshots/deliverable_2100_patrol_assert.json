@@ -1,5 +1,5 @@
 {
-  "time": "2026-11-29 21:00",
+  "time": "2026-12-02 21:00",
   "url": "https://a7888a7e046ffc95b.app.workbuddy.host/?sharecode=YM64NRHD37",
   "auto_follows_dark": true,
   "auto_follows_light": true,
@@ -14,9 +14,9 @@
     "light",
     "auto"
   ],
-  "local_entries": 2933,
-  "online_entries": 2933,
-  "online_metric": "18",
+  "local_entries": 3202,
+  "online_entries": 3202,
+  "online_metric": "131",
   "shots": {
     "light": "/workspace/ai-news/screenshots/deliverable_2100_patrol_light.png",
     "dark": "/workspace/ai-news/screenshots/deliverable_2100_patrol_dark.png",
