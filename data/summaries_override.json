@@ -3587,5 +3587,22 @@
   "Marc Theermann, Co-Founder and CEO of Dynamic Creatures – Interview Series": "Marc Theermann 是 Dynamic Creatures 的联合创始人兼首席执行官，正在为酒店与娱乐行业打造交互式角色机器人。此前他担任波士顿动力公司（Boston Dynamics）首席战略官，参与组建公司商业组织并将先进机器人系统投入客户部署。他的职业经历还包括在 Google、Millennial Media 和 AdMeld 担任高级领导职务。",
   "DeepSeek Requires Safety Margin for Frontier Open-Weight Releases": "根据 DeepSeek 于 2026 年 12 月 3 日披露的 2026 年 12 月系统性风险政策，当模型在所覆盖的风险领域达到前沿水平、却缺乏充分记录的安全余量时，公司可能暂缓开放权重发布。政策对开放许可下公开下载参数（目前为 MIT 许可）与托管在 DeepSeek 网页及 API 服务上的模型分别设定了测试标准。",
   "‘The board did not ask me to leave,’ Jensen Huang says": "Nvidia 首席执行官黄仁勋作证称，他因与一名高级员工发生关系、违反公司行为准则而从 Nvidia 辞职。",
-  "Bank Customers Want AI Disclosure and a Way to Reach a Person": "Alchemer 发现，使用 AI 的客户愿意将部分银行业务委托给 AI，但大多数受访者希望银行在使用 AI 时予以披露。"
+  "Bank Customers Want AI Disclosure and a Way to Reach a Person": "Alchemer 发现，使用 AI 的客户愿意将部分银行业务委托给 AI，但大多数受访者希望银行在使用 AI 时予以披露。",
+  "Introducing mid-conversation instructions in the Gemini API": "在对话过程中更新系统指令与工具，同时保留提示缓存。",
+  "Google tapped the studio behind Monument Valley for its new AI game-making tool": "Google 宣布推出实验性 AI 游戏制作工具 Pillowfort，《纪念碑谷》开发商 Ustwo 已率先使用。这款 Google Labs 网页工具支持构建、迭代并发布 2D 与 3D 游戏，主打「与 AI 共同创作」，由 Gemini 4 模型家族驱动。Google 表示，Ustwo、Plai 等工作室已用 Pillowfort 制作游戏。",
+  "Chalk Brings Live Context to Snowflake Models and Agents": "Snowflake Marketplace 上的这一方案，将受治理的历史数据与决策时刻的实时信号相结合。",
+  "Atif Khan, Co-Founder and CTO of Alkira – Interview Series": "Atif Khan 是 Alkira 联合创始人兼首席技术官，负责公司的技术愿景、工程与产品开发。他是网络行业资深人士，曾为 Viptela 创始团队成员，专注于通过云交付的基础设施与自动化简化大型企业网络的设计与运营。",
+  "From Customer Zero to the agentic enterprise: Dell charts the economics of AI": "随着企业从生成式 AI 实验走向自主智能体，挑战已从生产力提升扩展到规模化运行 AI 的成本。组织必须考量不断上升的 token 消耗、变化的基础设施需求，以及将智能体融入日常运营所需的管理层承诺。",
+  "Google Announces Pillowfort for AI-Assisted Game Creation": "The Verge 于 2026 年 12 月 3 日报道，Google 推出实验性 Google Labs 网页工具 Pillowfort，可用 AI 构建并发布 2D 与 3D 游戏。《纪念碑谷》开发商 Ustwo 等工作室已使用。Pillowfort 主打协同创作，用户可在单一网页产品中开发、修改并发布游戏，由 Google Gemini 4 模型家族驱动。",
+  "8 insights from AWS executives: Provable trust is moving AI agents into production": "亚马逊云科技（AWS）正围绕一类新客户——AI 智能体——重构云。AWS 高管如今将智能体视为其基础设施最重度的使用者。让大多数智能体停留在试点的不再是模型能力，而是信任。下一阶段将由证据而非承诺定义。",
+  "Google Adds Mid-Conversation Instructions to Gemini API, Preserving Cache": "Google 于 2026 年 12 月 3 日推出公开预览，允许 Gemini API 开发者在对话中途更新系统指令与函数工具，而不会使已缓存的提示 token 失效。该功能通过 Interactions API 实现，为运行规则与权限会随会话变化的智能体增添系统级控制。长时间运行的智能体可能跨越数十乃至数百轮，其间支出限额、账户权限和可用功能都可能变化。",
+  "Salesforce releases open-weight AI model that turns spoken requests into actions": "Salesforce 今日发布一款开放权重 AI 模型，融合语音识别、推理与智能体工具调用，使开发者能构建不仅响应语音指令、更能据此采取行动的语音应用。该模型名为 SOV-Omni-1-Mini，已以宽松的 Apache 2.0 许可在 Hugging Face 上提供。",
+  "Roger Healthcare raises $30M to give home health workers breathing room": "Roger Labs Inc. 今日宣布完成 3000 万美元融资，由 M13 领投。其旗下 AI 家庭护理平台 Roger Healthcare 旨在减轻护理人员的时间负担。许多美国人在家接受护理，但护理人员常被堆积如山的文书工作压得喘不过气。",
+  "Black Forest Labs Releases FLUX 3.1 Image with 4K Editing": "Black Forest Labs 于 2026 年 12 月 3 日发布 FLUX 3.1 Image，该图像生成与编辑模型已在 Image Studio 及 BFL API 中上线。公司称其在 1MP 分辨率下约 3 秒即可生成，并支持最高 4K（16MP）的生成与编辑；在最高分辨率下生成耗时不到 15 秒。在其引用的第三方 Elo 排名中，质量较 FLUX 3 Image 提升 14 位，得分高于 Nano Banana 2.1。此次更新还加入了在反复修改时保留已有作品的控件。",
+  "Salesforce Releases Open-Weight SOV-Omni-1-Mini for Voice Agents": "Salesforce 旗下 Missionforce Sovereign AI 团队于 2026 年 12 月 3 日发布 SOV-Omni-1-Mini——一个 314 亿参数的开放权重模型，可将语音输入转化为文本回复或结构化工具调用。该模型采用 Apache 2.0 许可，专为需要对请求进行推理并完成任务的语音智能体打造。",
+  "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing": "Jason Hernandez 5 岁的女儿在自己唯一熟悉的家中失眠。自从微软与企业合作、在距其新泽西州住所不到一英里处建设颇具争议的 DataOne 数据中心后，24 小时噪音不仅震动墙壁，也震动了她的床。Hernandez 已向县卫生部门投诉，援引旨在保护居民免受此类持续干扰的噪音条例。但部门回应称，对来自数据中心 62 台燃气发电机、排气系统与冷却风扇的噪音无能为力。",
+  "Supabase rebuilds its backend for agent-native governance": "AI 智能体与非技术员工如今都在构建软件，而支撑这些软件的后端正难以跟上。在 Supabase，创建数据库已以机器速度进行，这让智能体原生治理成为安全优先事项。销售、人力资源等部门员工如今也能交付过去需要资深工程师才能完成的应用。",
+  "Cognition Raises Over $3B at $78B Valuation to Scale AI Agents": "Cognition 于 2026 年 12 月 3 日宣布，已以 780 亿美元估值完成逾 30 亿美元融资。这家 Devin 开发商正打造可像团队一样协作的智能体，并扩展其软件安全工具。Founders Fund、General Catalyst、Lightspeed、Khosla Ventures 与 Avenir 领投。此前，Cognition 于 2026 年 9 月 8 日完成 E 轮融资，以 480 亿美元估值募得逾 20 亿美元。",
+  "LangChain Adds Engine Goals to Tie Agent Fixes to Business Outcomes": "LangChain 于 2026 年 12 月 3 日推出 Engine Goals，让 LangSmith Engine 用户可将智能体改进工作对准业务成果。团队可描述目标，例如提高首次解决的支持工单比例或合并更多拉取请求，Engine 据此选择调查方向与建议。该功能扩展了现有的 LangSmith Engine——一个持续运行的智能体，可调查生产环境追踪记录，并随智能体演进而推荐变更。",
+  "Agent orchestration becomes the harder AI problem as agents multiply": "企业 AI 已走过试点阶段。随着员工创建智能体的速度超过 IT 团队的追踪能力，智能体编排正成为更棘手的难题。数据、安全与成本压力如今汇聚到一个问题：智能体进入生产环境后，由谁来掌控它们？"
 }
