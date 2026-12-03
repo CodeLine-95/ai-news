@@ -3496,5 +3496,15 @@
   "Shrinking platform teams swap million-alert days for root causes delivered in minutes": "云资产规模增长快于运维团队扩张，沿用多年的事故指挥「电话桥会」模式开始失灵。AI 站点可靠性工程（SRE）智能体正试图成为应急响应中的第一顺位主角。",
   "AI shopping agents push retailers to rethink their data foundations": "随着 AI 智能体开始替消费者购物，数据协调（data harmonization）正成为零售商的入场门槛。原本为人类购物者打造的系统必须开始服务智能体，而智能体商务正在改写这些系统的要求。一次购买决策，可能取决于分散在多个系统中的商品、价格、库存和配送信息。",
   "BonusX relies on graphs and AI to help users uncover public benefits and navigate bureaucracies": "「简单」与「官僚程序」很少同时出现，但意大利的一款个人助理正是为了简化公共福利的获取而设计。BonusX 开发了一个平台，帮助人们发现自己有资格享受的税务与福利，并从头到尾管理申请流程。",
-  "AI agents are rewriting the rules of enterprise data, and Dell is adapting its infrastructure": "AI 智能体正在改变企业访问、管理与保护数据的方式，暴露出为传统应用构建的存储基础设施的局限。当企业走出 AI 试验阶段，挑战已不再是简单地提供数据，而是确保智能体在不牺牲安全性、也无需付出高昂数据搬迁成本的前提下，拿到正确的信息。"
+  "AI agents are rewriting the rules of enterprise data, and Dell is adapting its infrastructure": "AI 智能体正在改变企业访问、管理与保护数据的方式，暴露出为传统应用构建的存储基础设施的局限。当企业走出 AI 试验阶段，挑战已不再是简单地提供数据，而是确保智能体在不牺牲安全性、也无需付出高昂数据搬迁成本的前提下，拿到正确的信息。",
+  "New Human Rights Complaint Targets OpenAI’s Emissions": "一份提交给联合国的投诉估计，到 2030 年，OpenAI 的碳排放量可能相当于一个中等规模国家的水平。",
+  "Character.ai Selects Smirks and Pangs as Platform Buyer": "Character.ai 于 2026 年 12 月 2 日宣布，在法院监督的破产拍卖中，Smirks and Pangs Acquisition LLC 赢得其消费者平台，Disney Worldwide Services, Inc. 则赢得另外的资产。两笔出价分别为逾 3200 万美元现金及其他有价值对价、2000 万美元。中标通知记录了 2026 年 12 月 1 日的现场拍卖，并逐项列明平台出价为 2470 万美元加非现金对价。",
+  "Databases and on-prem models: AWS builds out AI strategy with data management, context and Anthropic": "在前一天发布一系列支持 AI 智能体作为企业客户的公告之后，Amazon Web Services Inc. 今天进一步详解了它将如何应对围绕这一路径的诸多棘手技术问题。",
+  "Forward-deployed engineering helps AWS move physical AI into production": "前置部署工程已成为连接前景可期的物理 AI 原型与能在真实世界中安全运行的机器之间的桥梁。弥合这一差距正是 Amazon Web Services Inc. 的关注重点。",
+  "Salesforce Puts CRM Actions and Proactive Agents in ChatGPT": "Salesforce 与 OpenAI 于 2026 年 12 月 2 日宣布推出 ChatGPTforce，这是一项扩展的合作伙伴关系，把实时客户记录与业务工作流程接入 ChatGPT 的语音界面和主动式 AI 智能体。增强版 Salesforce in ChatGPT 插件现已上线，Salesforce 称 ChatGPT 每周用户已超过 12 亿。这项合作不止于 Salesforce in ChatGPT 插件。",
+  "AI brings new intelligence to legacy industrial automation systems": "工业自动化依赖可编程逻辑控制器（PLC），即控制制造设备与流程的工业计算机。PLCs.ai Inc. 正把人工智能应用到这些系统中，让底层代码更容易被制造人员理解和使用。该公司成立于 2024 年，利用知识图谱建立工业设备、软件与制造流程之间的关系。",
+  "Zeta Global Agrees to Acquire Tealium for AI Data Infrastructure": "Zeta Global 于 2026 年 12 月 2 日宣布，已达成最终协议，以 5.25 亿美元的前期现金加股票收购 Tealium，旨在把这家客户数据公司的实时采集、身份识别与同意管理能力纳入其 AthenaOS AI 平台。前期对价包括 1.75 亿美元现金和交割时交付的 3.50 亿美元 Zeta A 类普通股，可按惯例调整。",
+  "Ayar Labs and MediaTek Tape Out Optical Engines for AI Scale-Up": "Ayar Labs 于 2026 年 12 月 2 日宣布，它与 MediaTek 已在台积电 COUPE 平台上完成一组联合开发光引擎的流片，使面向定制 AI 芯片的一套光接口迈向首片硅并进入客户评估阶段。该产品组合涵盖多代光计算互连多源协议（OCI-MSA）规范。",
+  "Anthropic Finds Agentic Code Review Beats Fuzzing on Logic Bug Tests": "Anthropic 于 2026 年 12 月 2 日发布研究显示，一个简单的智能体代码审查配置在没有提示的情况下，重新发现了 21 个历史软件逻辑缺陷中的 11 个，而 LLM 辅助的模糊测试和符号执行一个也没找到。该研究还记录了 Caliptra、macOS、Rust 编译器和 eBPF 中此前未知的问题。",
+  "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’": "这位参议员的警告发出之际，AI 正是国会山的焦点话题——NVIDIA 首席执行官黄仁勋正在向多位议员作证。"
 }
