@@ -3576,6 +3576,12 @@ TITLE_OVERRIDES = {
     'Majestic Labs Books Orders for Memory-First Prometheus AI Server': 'Majestic Labs 斩获内存优先型 Prometheus AI 服务器订单',
     'Roger Healthcare Raises $30M Series A to Expand Home Health AI': 'Roger Healthcare 完成 3000 万美元 A 轮融资，扩展家庭健康 AI',
     'SANS Survey Finds Low Confidence in Industrial AI Threat Detection': 'SANS 调查发现：工业界对 AI 威胁检测信心不足',
+    'Pangram Raises $50M Series A at $250M Valuation to Expand AI Detection': 'Pangram 以 2.5 亿美元估值完成 5000 万美元 A 轮融资，扩展 AI 检测能力',
+    'Warren tears into Nvidia’s Huang over China chip sales and Trump ties': '沃伦就对华芯片销售及与特朗普政府关联猛烈抨击英伟达黄仁勋',
+    'Huang Says NVIDIA Is Investigating Megaspeed Diversion Questions': '黄仁勋称 NVIDIA 正在调查 Megaspeed 芯片转运问题',
+    'Dew’s new web browser is an Arc alternative with AI agents': 'Dew 推出新网页浏览器，作为搭载 AI 智能体的 Arc 替代品',
+    'Vendavo Connects Gong Calls to Quoting and Adds AI Rebate Analysis': 'Vendavo 将 Gong 通话接入报价流程，并新增 AI 返利分析',
+    'Ford Details In-House Hands-Free Driving System for Fathom Truck': '福特详解 Fathom 卡车自研的免手驾驶系统',
 }
 
 SUMMARY_OVERRIDES = {
@@ -7147,4 +7153,10 @@ SUMMARY_OVERRIDES = {
     'Majestic Labs Books Orders for Memory-First Prometheus AI Server': 'Majestic Labs 于 2026 年 12 月 3 日宣布，其内存优先型 AI 服务器 Prometheus 已获得超过 6 亿美元的客户订单，并预计在智能体 AI 工作负载下，每个活跃智能体的成本将显著低于 Nvidia 硬件。客户均为正在准备新部署、寻求更经济地运行更大模型的 AI 基础设施运营商。该公告涉及的是订单，而非新一轮融资。',
     'Roger Healthcare Raises $30M Series A to Expand Home Health AI': 'Roger Healthcare 于 2026 年 12 月 3 日宣布，已完成由 M13 领投的 3000 万美元 A 轮融资，用于扩展一个为家庭健康机构自动化文档、编码与接诊流程的 AI 平台。SignalFire、Digital Health Venture Partners、Underdog Labs、Berkeley SkyDeck 和 Alumni Ventures 也参与本轮。M13 投资人 Karl Alomar 与 Morgan Blumberg 随本轮加入 Roger 董事会。',
     'SANS Survey Finds Low Confidence in Industrial AI Threat Detection': '由 OPSWAT 赞助的 SANS 调查发现，工业团队正在试点 AI，但对检测和应对 AI 驱动的攻击的信心仍然有限。',
+    'Pangram Raises $50M Series A at $250M Valuation to Expand AI Detection': 'AI 检测公司 Pangram 于 2026 年 12 月 3 日宣布，已由 Andreessen Horowitz 领投完成 5000 万美元 A 轮融资，估值达 2.5 亿美元。Menlo Ventures、Haystack、ScOp、Script Capital 和 Cadenza 亦参与本轮。联合创始人兼首席执行官 Max Spero 表示，资金将用于推进文本、图像和视频的 AI 检测技术。Pangram 由来自 Tesla 与 Google 的 AI 研究人员于 2023 年在布鲁克林创立。',
+    'Warren tears into Nvidia’s Huang over China chip sales and Trump ties': '参议员伊丽莎白·沃伦（马萨诸塞州民主党人）猛烈抨击英伟达首席执行官黄仁勋，指责其在对华芯片销售中存在欺诈行为，并与特朗普政府存在关联，将这一争议定性为国家安全与政治腐败丑闻。',
+    'Huang Says NVIDIA Is Investigating Megaspeed Diversion Questions': '在 2026 年 12 月 3 日参议院银行委员会听证会的书面证词中，NVIDIA 首席执行官黄仁勋表示，公司将继续调查有关 Megaspeed 以及可能向中国转运芯片的问题，并配合任何政府调查。这场名为「保护美国 AI 优势：美国出口管制监督」的全体委员会听证会以公开会议与混合形式举行，黄仁勋被列为主要证人。',
+    'Dew’s new web browser is an Arc alternative with AI agents': 'Dew 的新浏览器是一款搭载 AI 智能体、可替代 Arc 的产品，目前仅支持 Mac，后续计划支持 Linux 和 Windows。',
+    'Vendavo Connects Gong Calls to Quoting and Adds AI Rebate Analysis': 'Vendavo 于 2026 年 12 月 3 日发布 12 月产品更新，推出原生集成，使销售代表能够根据 Gong 通话转录内容创建报价，并新增 AI 返利助手用于排查利润流失问题。本次更新还把 AI 与自动化能力扩展到价格优化、渠道数据管理和分析等领域。Vendavo Quoting 与 Gong 的集成可将通话中讨论的产品、数量和条款直接转入 Vendavo 报价。',
+    'Ford Details In-House Hands-Free Driving System for Fathom Truck': '福特于 2026 年 12 月 3 日宣布，其 2027 款 Fathom 电动卡车起售价计划为 28,350 美元，并将搭载由全资子公司 Latitude AI 主导开发的自有先进驾驶系统。在上市时，Fathom 可在符合条件的蓝色区域（Blue Zones）内实现高速公路从入口到出口的免手驾驶。该起售价不含 1,595 美元的目的地及配送费、税费和其他费用。',
 }
