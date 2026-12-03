@@ -3551,6 +3551,16 @@ TITLE_OVERRIDES = {
     'GPTZero Flags 41.6% of LinkedIn Posts Scanned as AI-Written': 'GPTZero：所扫描的 LinkedIn 帖子中 41.6% 被判定为 AI 生成',
     'Scale AI Develops Custom Side-Letter Tool for Simpson Thacher': 'Scale AI 为 Simpson Thacher 律所定制私募基金附函工具',
     'Cloudflare Accelerates Full Post-Quantum Migration by Two Years': 'Cloudflare 将全面后量子迁移目标提前两年',
+    'Exclusive: 0G Labs unveils 0GM-2.0 AI model with 120 times the memory of leading AI models': '独家：0G Labs 发布 0GM-2.0 AI 模型，记忆容量达主流模型的 120 倍',
+    'Koah Labs and Sail Research try to fix AI’s broken economics with free, ad-supported compute': 'Koah Labs 与 Sail Research 试图以广告支持的免费算力修复 AI 商业模式',
+    'Cyrebro AI raises $25M to become a security platform for managed service providers': 'Cyrebro AI 融资 2500 万美元，转型为托管服务商安全平台',
+    'DigitalOcean MicroVMs Simplify Agentic Workflows with Isolated, Resumable Virtual Machines': 'DigitalOcean MicroVMs 以隔离、可恢复的虚拟机简化智能体工作流',
+    'How AI Is Expanding the Possibilities of Spatial Computing': 'AI 如何拓展空间计算的可能性',
+    'Elsevier Adds ADA Standards and Journals to ClinicalKey AI': 'Elsevier 将美国糖尿病协会标准与期刊接入 ClinicalKey AI',
+    'Anthropic Plans Frontier AI Lab in India for Public-Sector Work': 'Anthropic 计划在印度设立前沿 AI 实验室，服务公共部门',
+    'Cato Research Finds Three Patched Data Exposure Flaws in Microsoft 365 Copilot': 'Cato 研究发现 Microsoft 365 Copilot 中三个已修复的数据暴露漏洞',
+    'Salesforce Opens AIforce Ecosystem to AI-Native App Builders': 'Salesforce 向 AI 原生应用开发者开放 AIforce 生态',
+    'Salesforce Introduces Agent Identity and Agent Memory for Enterprises': 'Salesforce 为企业推出智能体身份与智能体记忆',
 }
 
 SUMMARY_OVERRIDES = {
@@ -7097,4 +7107,14 @@ SUMMARY_OVERRIDES = {
     'GPTZero Flags 41.6% of LinkedIn Posts Scanned as AI-Written': 'GPTZero 于 2026 年 12 月 3 日报告，其 AI Vision 工具在 2026 年 6 月至 10 月扫描的 550 万条 LinkedIn 帖子中，将 41.6% 标记为 AI 生成，为受检五个社交平台中占比最高。Facebook 以 24.8% 居次，其后为 X（13.1%）、YouTube（5.1%）和 Reddit（4.4%）。另有 5.4% 的 LinkedIn 帖子被标记为人机混合创作。',
     'Scale AI Develops Custom Side-Letter Tool for Simpson Thacher': 'Scale AI 于 2026 年 12 月 3 日宣布与律师事务所 Simpson Thacher & Bartlett 合作，为其打造定制 AI 产品，首款是私募基金设立用的附函（side-letter）工具。公司初步估计，该工具可将首稿撰写时间缩短最多 50%。首批产品面向私募股权基金募集过程中文档工作量大的环节。',
     'Cloudflare Accelerates Full Post-Quantum Migration by Two Years': 'Cloudflare 于 2026 年 12 月 3 日宣布，将在 2027 年底前让所有产品与内部基础设施全面完成后量子化，较此前设定的 2029 年目标提前两年。关键供应商也将被要求采用后量子密码保护 Cloudflare 的数据。公司将此次加速归因于自身风险评估及政府 2026 年12 月 2 日的声明。',
+    'Exclusive: 0G Labs unveils 0GM-2.0 AI model with 120 times the memory of leading AI models': '人工智能实验室兼区块链开发商 Zero Gravity Labs Inc.（0G Labs）于 2026 年 12 月 3 日发布 0GM-2.0：一款拥有 350 亿参数的 AI 模型，可调用多达 1.2 亿 token 的记忆。这相当于当前主流 AI 模型 100 万 token 上下文窗口的 120 倍。',
+    'Koah Labs and Sail Research try to fix AI’s broken economics with free, ad-supported compute': '人工智能初创公司 Koah Labs Inc. 与 Sail Research Inc. 已结成联盟，试图将广告支持的上下文广告模式引入 AI 应用，以降低用户使用成本。',
+    'Cyrebro AI raises $25M to become a security platform for managed service providers': '智能体安全运营初创公司 Cyrebro AI 于 2026 年 12 月 3 日宣布获得 2500 万美元战略投资，用于推动其从托管安全服务商转型为平台，供托管服务商（MSP）与托管安全服务商（MSSP）构建自有安全业务。',
+    'DigitalOcean MicroVMs Simplify Agentic Workflows with Isolated, Resumable Virtual Machines': 'DigitalOcean MicroVMs 现已正式可用，提供快速、隔离、按需的虚拟机，专为 AI 智能体、编码平台及其他需要安全计算环境的工作负载设计，可暂停与恢复，且无需为空闲算力付费。',
+    'How AI Is Expanding the Possibilities of Spatial Computing': '空间计算是一组让用户能在与三维物理世界的关系中（包括通过传统 2D 屏幕）与内容交互的技术。随着 AI 能力不断进步，空间计算正变得更具适应性、互动性，并在更广泛的应用场景中具备实用价值。这些技术结合有望改变人们获取信息、在复杂环境中导航以及与数字体验互动的方式。',
+    'Elsevier Adds ADA Standards and Journals to ClinicalKey AI': 'Elsevier 于 2026 年 12 月 3 日宣布，与美国糖尿病协会（ADA）达成的内容协议将糖尿病与肥胖相关资源接入其临床级 AI 工作空间 ClinicalKey AI；该工作空间可从约 1000 种期刊的全文文章中提取答案。',
+    'Anthropic Plans Frontier AI Lab in India for Public-Sector Work': '路透社 2026 年 12 月 3 日报道，Anthropic 计划于 2027 年初在印度设立应用前沿 AI 实验室，扩大与政府机构、研究机构及非营利组织的合作。实验室初期将由一小队工程师组成，直接与中央和邦政府机构、国家机构及非营利组织合作，把 Anthropic 现有 AI 模型应用于公共部门挑战。',
+    'Cato Research Finds Three Patched Data Exposure Flaws in Microsoft 365 Copilot': 'Cato 表示，Microsoft 已修复其报告的 Microsoft 365 Copilot 三个漏洞。该研究指出，对 AI 助手而言，权限与审计控制仍然至关重要。',
+    'Salesforce Opens AIforce Ecosystem to AI-Native App Builders': 'Salesforce 于 2026 年 12 月 3 日宣布扩展其 AIforce 生态，允许 Legora、Lovable、Gamma、Replit、Vercel 等合作伙伴将 Salesforce 的客户智能、业务流程与受治理的操作带入自己的AI 应用。此扩展延续了 ChatGPTforce 以及 Salesforce 与 Claude、Microsoft Copilot、AWS Quick 和 Grok Bot 现有集成的思路。',
+    'Salesforce Introduces Agent Identity and Agent Memory for Enterprises': 'Salesforce 于 2026 年 12 月 3 日推出智能体身份（Agent Identity）与智能体记忆（Agent Memory）基础设施，为企业 AI 智能体提供独立身份、限定权限与共享业务上下文。公司称已有超过 100 家早期采用客户使用这些能力，可支持 Salesforce 及第三方 AI 体验中的智能体。此次发布旨在解决企业智能体部署中基础设施重复建设的问题。',
 }
