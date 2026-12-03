@@ -3521,6 +3521,11 @@ TITLE_OVERRIDES = {
     'Telegram Debuts Dictator for Mac and an Algorithmic News Feed': 'Telegram 推出 Mac 版 Dictator 与算法新闻流',
     'How Leave a Nest’s CIO caught an outdated slide with his dot': 'Leave a Nest 首席信息官如何用 dot 发现一张过时的幻灯片',
     'GoDaddy Uses OpenAI Daybreak to Automate Security Testing': 'GoDaddy 使用 OpenAI Daybreak 实现安全测试自动化',
+    'NSA urges faster post-quantum cryptography rollouts amid AI advances': 'NSA 敦促在 AI 进展下加快后量子密码部署',
+    'Outset Raises $80M Series C to Expand Its Simulations Lab and Research': 'Outset 完成 8000 万美元 C 轮融资，扩建模拟实验室与研究业务',
+    'Momentic Uses OpenAI Models to Maintain Tests and Find Bugs': 'Momentic 用 OpenAI 模型维护测试并发现 Bug',
+    'How GoDaddy brings OpenAI Daybreak into everyday security work': 'GoDaddy 如何将 OpenAI Daybreak 融入日常安全工作',
+    'Momentic builds software tests that adapt as products change': 'Momentic 打造随产品变化而自适应的软件测试',
 }
 
 SUMMARY_OVERRIDES = {
@@ -7037,4 +7042,9 @@ SUMMARY_OVERRIDES = {
     'Telegram Debuts Dictator for Mac and an Algorithmic News Feed': '活动主办方透露，Telegram 创始人 Pavel Durov 于 2026 年 12 月 2 日在迪拜 Blockchain Life 2026 大会上发布了 macOS AI 智能体 Dictator，以及算法驱动的新闻信息流（News Feed）。他还推出面向机器人与迷你应用（Mini Apps）的免费 Serverless 托管，并带来包括支持 100 多种语言翻译在内的 AI 消息功能。',
     'How Leave a Nest’s CIO caught an outdated slide with his dot': '在一场研讨会的前一天，George Yoshida 的 dot 发现了一张过时的幻灯片。这位 Leave a Nest 的首席信息官分享了 dot 如何帮助他处理 Slack 中的 IT 请求。',
     'GoDaddy Uses OpenAI Daybreak to Automate Security Testing': 'OpenAI 在 2026 年 12 月 2 日发布的客户案例中表示，GoDaddy 正使用 OpenAI Daybreak 支撑一个 AI 辅助渗透测试平台。该系统会自动测试每一款新产品和重大功能改进，把安全检查融入交付流程。GoDaddy 帮助数百万创业者保护域名、建立网络存在并接受付款，这套安全方案旨在保护基于这些服务建立的企业。',
+    'NSA urges faster post-quantum cryptography rollouts amid AI advances': '美国国家安全局（NSA）今日敦促联邦政府更快采用后量子密码学。NSA 在官网发布的通知中分享了这一指导，备忘录面向运营国家安全系统的政府机构、其技术人员及供应商。',
+    'Outset Raises $80M Series C to Expand Its Simulations Lab and Research': 'Outset 于 2026 年 12 月 2 日宣布完成由 Scale Venture Partners 领投的 8000 万美元 C 轮融资，累计融资额达 1.31 亿美元，用于扩展 AI 辅助的客户调研与数字孪生（Digital Twins）模拟业务。新资金将用于扩建 Outset 模拟实验室（Simulations Lab）、壮大研究与客户体验产品线，并扩充全球市场进入团队。此轮融资距该公司上一轮 3000 万美元 B 轮融资不到一年。',
+    'Momentic Uses OpenAI Models to Maintain Tests and Find Bugs': 'OpenAI 在 2026 年 12 月 2 日发布的客户案例中称，Momentic 使用 GPT-6.2 Sol 与 GPT-6 Luna 实现软件测试的自我维护，并借助其 AI 质量保证工程师 Mo。该案例称，2026 年 9 月至 11 月共测试了 120 万次代码提交；同期记录了超过 360 万次客户测试，以及覆盖 2,400 多家机构的 1.5 万余次 Mo 会话。',
+    'How GoDaddy brings OpenAI Daybreak into everyday security work': 'GoDaddy 使用 OpenAI Daybreak 加速代码审查与漏洞分类，强化红队演练，并把安全测试嵌入产品开发流程。',
+    'Momentic builds software tests that adapt as products change': 'Momentic 借助 GPT-6.2 Sol 与 GPT-6 Luna，让智能体测试工作流、排查应用 Bug、诊断故障等，把工程师从重复测试中解放出来，专注于功能开发。',
 }

@@ -36,9 +36,9 @@
   "report_file": "/workspace/ai-news/AI资讯摘要.md",
   "data_file": "/workspace/ai-news/data/news.json",
   "checks": {
-    "total_items": 3311,
-    "translated": 3311,
-    "translation_coverage": "3311/3311 (100%)",
+    "total_items": 3321,
+    "translated": 3321,
+    "translation_coverage": "3321/3321 (100%)",
     "day_groups": 32,
     "date_format": "YYYY-MM-DD",
     "timestamp_precision": "HH:MM",
@@ -60,38 +60,39 @@
     ],
     "auto_follows_system": true,
     "online_local_in_sync": true,
-    "last_update": "2026-12-03T07:04:00+08:00",
-    "next_update": "2026-12-03T08:00:00+08:00",
+    "last_update": "2026-12-03T10:04:29.597327+08:00",
+    "next_update": "2026-12-03T11:00:00+08:00",
     "model": "NLLB-200 离线模型(bf16)",
     "screenshots": [
-      "巡检-0700-1203_默认浅色.png",
-      "巡检-0700-1203_暗黑.png",
-      "巡检-0700-1203_系统自动-跟随暗黑.png",
-      "巡检-0700-1203_英文原文.png"
+      "巡检-1000-1203_默认浅色.png",
+      "巡检-1000-1203_暗黑.png",
+      "巡检-1000-1203_系统自动-跟随暗黑.png",
+      "巡检-1000-1203_英文原文.png",
+      "巡检-1000-1203_移动端.png"
     ],
     "empty_summary_note": "1 条源站本身无摘要（2026-11-24 iFood），标题已译，非漏译（既有已知项）",
-    "patrol_note": "07:00例行巡检：服务在线，整点调度正常（last_update 07:04:00 / next 08:00），本轮3311条100%覆盖；4条新增NLLB硬伤（BonusX→斯 X、incident command→现象指挥、bridge-call→旧桥接模式、price of entry→入口价格）已人工定稿并写入JSON覆盖表与代码层manual_overrides.py；报告重建3311条32天、时间戳3411个、原文括注3306处均合规；样式复核通过（entry::before=0 / metrics padding四向0 / 三主题含系统自动 / 无手动同步按钮）；SKIP_FIRST_FETCH=1重启后线上本地同步，sharecode完整保留，无需重新发布。",
-    "timestamp_count": 3411,
-    "origin_annotations": 3306,
-    "read_original_links": 3311,
+    "patrol_note": "10:00例行巡检：服务在线，10:04后台自动抓取新增5条（含2条回补12-02条目）；5条NLLB硬伤（Momentic→时刻、Outset→海外公司、GoDaddy→高达迪、Series C→C系列资金、commits→测试的承诺、NSA源站摘要截断）全部人工定稿并写入JSON覆盖表与代码层manual_overrides.py；报告重建3321条32天、时间戳3417个、原文括注3316处；样式复核全绿（entry::before=0 / metrics padding四向0 / 三主题含系统自动动态跟随 / 无手动同步按钮）；SKIP_FIRST_FETCH=1重启加载定稿后线上本地同步，sharecode完整保留，无需重新发布。",
+    "timestamp_count": 3417,
+    "origin_annotations": 3316,
+    "read_original_links": 3321,
     "auto_theme_follows_system": true,
-    "last_patrol": "2026-12-03T07:00:00+08:00",
+    "last_patrol": "2026-12-03T10:00:00+08:00",
     "git_commit": "1ada92c",
     "known_non_cjk_titles": 5,
     "sync_btns": 0
   },
   "this_run": {
-    "time": "2026-12-03 07:00（每小时例行巡检）",
+    "time": "2026-12-03 10:00（每小时例行巡检）",
     "type": "例行巡检（每小时）",
-    "service": "在线；整点调度正常，3311条100%译文；线上站点与本地同步",
-    "new_items_this_cycle": 4,
-    "net_new_items": 3,
-    "translation_coverage": "3311/3311 (100%)",
+    "service": "在线；10:04后台自动抓取新增5条并翻译完成；线上站点与本地同步（3321条100%译文）",
+    "new_items_this_cycle": 5,
+    "net_new_items": 5,
+    "translation_coverage": "3321/3321 (100%)",
     "code_changed": true,
     "republished": false,
-    "republish_note": "新增 fix_0700_patrol_1203.py 与 shoot_patrol_0700_1203.js、更新人工覆盖表/manual_overrides.py（源码变更，已推送git）；线上经同一服务进程重启加载定稿与前端60秒轮询自动同步，sharecode YM64NRHD37完整保留，无需重新发布。",
-    "quality_upgraded": 4,
-    "retranslate": "4条新增已由NLLB译完并人工定稿回填；全量重译未触发；1条历史无摘要为源站本身无摘要，非漏译。",
+    "republish_note": "新增 fix_1000_patrol_1203.py、重写 shoot_patrol_1000.py，更新人工覆盖表与 manual_overrides.py（源码变更，走git推送）；线上域名反向代理到本地同一服务进程，SKIP_FIRST_FETCH=1重启后定稿即时生效，前端60秒轮询自动同步，sharecode YM64NRHD37完整保留，无需重新发布。",
+    "quality_upgraded": 5,
+    "retranslate": "5条新增已由NLLB译完并全部人工定稿回填；全量重译未触发；1条历史无摘要为源站本身无摘要，非漏译。",
     "styles": {
       "entry_before_rules": 0,
       "metrics_padding_all_zero": true,
@@ -103,18 +104,18 @@
       ],
       "auto_follows_system": true
     },
-    "git_push": "已推送：1ada92c (patrol 2026-12-03 07:00)"
+    "git_push": "待推送"
   },
   "last_inspection": {
-    "time": "2026-12-03T07:00:00+08:00",
+    "time": "2026-12-03T10:00:00+08:00",
     "service_online": true,
-    "local_total": 3311,
-    "local_translated": 3311,
+    "local_total": 3321,
+    "local_translated": 3321,
     "coverage": "100%",
-    "new_items": 4,
-    "net_new": 3,
+    "new_items": 5,
+    "net_new": 5,
     "retranslate": false,
-    "fixed_items": 4
+    "fixed_items": 5
   },
-  "last_patrol": "2026-12-03T07:00:00+08:00"
+  "last_patrol": "2026-12-03T10:00:00+08:00"
 }
