@@ -1703,7 +1703,7 @@
   "Australia's central bank finds AI hitting young workers first, especially in software and customer service": "澳大利亚央行发现，人工智能首先打击年轻工人，特别是软件和客户服务领域",
   "Bland Launches Tofu-1, a Full-Duplex Speech-to-Speech Model for Calls": "布兰德推出了 Tofu-1，这是通话的全双语语到语音模型",
   "Meituan releases a 1.6-trillion-parameter agent model that never touched an Nvidia GPU": "梅图安发布了 16 万亿参数的智能体模型，该模型从未触及过 Nvidia GPU",
-  "Anthropic Outlines Its AI-Powered Code Review Process for Claude Code": "人类论坛概述了其对 Claude 代码的人工智能驱动代码审查过程",
+  "Anthropic Outlines Its AI-Powered Code Review Process for Claude Code": "Anthropic 介绍 Claude Code 的 AI 驱动代码审查流程",
   "Megaspeed Retains Counsel to Probe Reports on Its AI Cloud Business": "梅加斯佩德保留了对其 AI 云业务的调查报告的顾问",
   "datasette-apps 0.4a0": "数据集应用程序 0.4a0",
   "datasette-agent 0.6a0": "数据组智能体 0.6a0",
@@ -1838,7 +1838,7 @@
   "4 insights from Block Builderlab Launch Event 2026: AI agents join the team as working colleagues": "4 个见解从 Block Builderlab 发布会 2026:AI 智能体加入团队作为工作同事",
   "Ambience Prepare Surfaces Evidence and Open Questions Before Visits": "在访问之前，准备表面证据和开放问题",
   "Anthropic Launches Claude Meetings Beta for Live Video Calls": "Anthropic 推出 Claude Meetings 测试版，支持实时视频通话",
-  "Claude Meetings lets Anthropic's AI join your video calls": "Claude 会议让人类的 AI 加入您的视频通话",
+  "Claude Meetings lets Anthropic's AI join your video calls": "Claude Meetings 让 Anthropic 的 AI 加入你的视频会议",
   "Google DeepMind Union Campaign Says Government Will Facilitate Ballot": "Google DeepMind 联盟运动表示，政府将促进投票",
   "Google retools Kubernetes for AI agents instead of building a new stack": "Google 为 AI 智能体提供了 Kubernetes 的重组，而不是建立一个新的堆",
   "How Amplitude ships product improvements in 1–2 days with OpenAI": "Amplitude 如何借助 OpenAI 在 1–2 天内交付产品改进",
@@ -2761,7 +2761,7 @@
   "Andrei Kulik, Co-Founder of XENOM – Interview Series": "安德烈·库利克，XENOM 的联合创始人面试系列",
   "UK Home Office Sets Out Police Facial Recognition Oversight Plans": "英国内政办公室制定了警察面部识别监督计划",
   "Google faces backlash for plan that would turn off Search for schools that restrict AI": "Google 将对关闭 AI 限制 AI 学校的计划进行反击",
-  "TeraWulf Lines Up Google Backstop for Anthropic’s Kentucky AI Campus": "泰拉武尔夫排队在 Google 为人类的后台，肯塔基人工智能校园",
+  "TeraWulf Lines Up Google Backstop for Anthropic’s Kentucky AI Campus": "TeraWulf 为 Anthropic 肯塔基 AI 园区引入 Google 提供担保支持",
   "Tencent releases Hy4, powerful frontier LLM introducing visual understanding and computer use": "腾讯发布 Hy4：强大的前沿大模型，引入视觉理解与计算机操作能力",
   "Data centers lost the midterms": "数据中心失去了中期",
   "Finpilot Secures $10M Series A to Build AI for Institutional Investors": "芬飞洛确保了 1000 万美元的 A 轮，以为机构投资者构建 AI",
@@ -2956,7 +2956,7 @@
   "Goldman Sachs pulls AI coding tools from traders and bankers": "戈德曼萨克斯从交易者和银行家那里抽取了人工智能编码工具",
   "Powering up for a pivotal moment": "在一个关键时刻动力",
   "Web host Squarespace lays off 19% of its employees": "网站主机 Squarespace 裁员了 19%的员工",
-  "On theCUBE Pod: Stock market gets the jitters and Anthropic files IPO": "在 CUBE Pod 上：股市得到了动荡和人类文件的 IPO",
+  "On theCUBE Pod: Stock market gets the jitters and Anthropic files IPO": "On theCUBE Pod：股市动荡不安，Anthropic 提交 IPO 申请",
   "Scaling Git at OpenAI": "在 OpenAI 上扩展 Git",
   "Google finds ‘LLMjacking’ attackers running up $100K a day in fraudulent cloud charges": "Google 发现，攻击者每天都会到 10 万美元的欺诈性云计算费用",
   "The U.S. Census Bureau and “Super Intelligence”": "美国人口普查局和超级情报局",
@@ -3516,5 +3516,6 @@
   "Momentic builds software tests that adapt as products change": "Momentic 打造随产品变化而自适应的软件测试",
   "OpenAI reverses Cursor cutoff after new deal with SpaceX": "OpenAI 与 SpaceX 达成新协议，撤回终止 Cursor 模型供应的决定",
   "Google’s Gemini 4 Live and Gemini 4 Live Translate models are much faster and smarter": "Google 的 Gemini 4 Live 与 Gemini 4 Live Translate 模型速度更快、更智能",
-  "Joint statement on transition to post-quantum cryptography": "关于向后量子密码学过渡的联合声明"
+  "Joint statement on transition to post-quantum cryptography": "关于向后量子密码学过渡的联合声明",
+  "Quoting Matthew Prince": "引用马修·普林斯：加密系统亟需迁移至后量子标准"
 }
