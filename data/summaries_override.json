@@ -3506,5 +3506,10 @@
   "Zeta Global Agrees to Acquire Tealium for AI Data Infrastructure": "Zeta Global 于 2026 年 12 月 2 日宣布，已达成最终协议，以 5.25 亿美元的前期现金加股票收购 Tealium，旨在把这家客户数据公司的实时采集、身份识别与同意管理能力纳入其 AthenaOS AI 平台。前期对价包括 1.75 亿美元现金和交割时交付的 3.50 亿美元 Zeta A 类普通股，可按惯例调整。",
   "Ayar Labs and MediaTek Tape Out Optical Engines for AI Scale-Up": "Ayar Labs 于 2026 年 12 月 2 日宣布，它与 MediaTek 已在台积电 COUPE 平台上完成一组联合开发光引擎的流片，使面向定制 AI 芯片的一套光接口迈向首片硅并进入客户评估阶段。该产品组合涵盖多代光计算互连多源协议（OCI-MSA）规范。",
   "Anthropic Finds Agentic Code Review Beats Fuzzing on Logic Bug Tests": "Anthropic 于 2026 年 12 月 2 日发布研究显示，一个简单的智能体代码审查配置在没有提示的情况下，重新发现了 21 个历史软件逻辑缺陷中的 11 个，而 LLM 辅助的模糊测试和符号执行一个也没找到。该研究还记录了 Caliptra、macOS、Rust 编译器和 eBPF 中此前未知的问题。",
-  "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’": "这位参议员的警告发出之际，AI 正是国会山的焦点话题——NVIDIA 首席执行官黄仁勋正在向多位议员作证。"
+  "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’": "这位参议员的警告发出之际，AI 正是国会山的焦点话题——NVIDIA 首席执行官黄仁勋正在向多位议员作证。",
+  "Automattic Buys Miles to Add an AI Design Agent for WordPress": "Automattic 于 2026 年 12 月 2 日宣布收购 Miles——一款专为设计、重新设计 WordPress 网站而打造的 AI 智能体。Miles 创始人 Andy Peatling 将重返公司，这笔交易为 Automattic 现有的网站构建 AI 工具增添了专注设计的产品。该智能体是为开源 WordPress 项目开发的。",
+  "OpenAI Reaches SpaceX Agreement to Keep Models in Grok Build": "OpenAI 于 2026 年 12 月 2 日宣布与 SpaceX 达成新协议，使 OpenAI 模型继续在 Grok Build（此前名为 Cursor 的编程产品）中可用，并让更多开发者与企业能够使用 Astra 模型。该协议取代了 OpenAI 逐步终止 Cursor 模型合同、不再提供未来模型的计划。Grok Build 在 X 上的一篇帖子中表示，OpenAI 模型现已可用，包括其所称的完整 GPT-6 家族（命名为 Astra 和 Sol 6.2），同时继续支持各类第三方模型。",
+  "Telegram Debuts Dictator for Mac and an Algorithmic News Feed": "活动主办方透露，Telegram 创始人 Pavel Durov 于 2026 年 12 月 2 日在迪拜 Blockchain Life 2026 大会上发布了 macOS AI 智能体 Dictator，以及算法驱动的新闻信息流（News Feed）。他还推出面向机器人与迷你应用（Mini Apps）的免费 Serverless 托管，并带来包括支持 100 多种语言翻译在内的 AI 消息功能。",
+  "How Leave a Nest’s CIO caught an outdated slide with his dot": "在一场研讨会的前一天，George Yoshida 的 dot 发现了一张过时的幻灯片。这位 Leave a Nest 的首席信息官分享了 dot 如何帮助他处理 Slack 中的 IT 请求。",
+  "GoDaddy Uses OpenAI Daybreak to Automate Security Testing": "OpenAI 在 2026 年 12 月 2 日发布的客户案例中表示，GoDaddy 正使用 OpenAI Daybreak 支撑一个 AI 辅助渗透测试平台。该系统会自动测试每一款新产品和重大功能改进，把安全检查融入交付流程。GoDaddy 帮助数百万创业者保护域名、建立网络存在并接受付款，这套安全方案旨在保护基于这些服务建立的企业。"
 }
