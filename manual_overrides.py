@@ -3526,6 +3526,7 @@ TITLE_OVERRIDES = {
     'Momentic Uses OpenAI Models to Maintain Tests and Find Bugs': 'Momentic 用 OpenAI 模型维护测试并发现 Bug',
     'How GoDaddy brings OpenAI Daybreak into everyday security work': 'GoDaddy 如何将 OpenAI Daybreak 融入日常安全工作',
     'Momentic builds software tests that adapt as products change': 'Momentic 打造随产品变化而自适应的软件测试',
+    'OpenAI reverses Cursor cutoff after new deal with SpaceX': 'OpenAI 与 SpaceX 达成新协议，撤回终止 Cursor 模型供应的决定',
 }
 
 SUMMARY_OVERRIDES = {
@@ -7047,4 +7048,5 @@ SUMMARY_OVERRIDES = {
     'Momentic Uses OpenAI Models to Maintain Tests and Find Bugs': 'OpenAI 在 2026 年 12 月 2 日发布的客户案例中称，Momentic 使用 GPT-6.2 Sol 与 GPT-6 Luna 实现软件测试的自我维护，并借助其 AI 质量保证工程师 Mo。该案例称，2026 年 9 月至 11 月共测试了 120 万次代码提交；同期记录了超过 360 万次客户测试，以及覆盖 2,400 多家机构的 1.5 万余次 Mo 会话。',
     'How GoDaddy brings OpenAI Daybreak into everyday security work': 'GoDaddy 使用 OpenAI Daybreak 加速代码审查与漏洞分类，强化红队演练，并把安全测试嵌入产品开发流程。',
     'Momentic builds software tests that adapt as products change': 'Momentic 借助 GPT-6.2 Sol 与 GPT-6 Luna，让智能体测试工作流、排查应用 Bug、诊断故障等，把工程师从重复测试中解放出来，专注于功能开发。',
+    'OpenAI reverses Cursor cutoff after new deal with SpaceX': '尽管两家公司领导人此前关系长期紧张且一波三折，OpenAI 最终还是决定不放弃 Cursor。',
 }

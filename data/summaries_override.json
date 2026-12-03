@@ -3516,5 +3516,6 @@
   "Outset Raises $80M Series C to Expand Its Simulations Lab and Research": "Outset 于 2026 年 12 月 2 日宣布完成由 Scale Venture Partners 领投的 8000 万美元 C 轮融资，累计融资额达 1.31 亿美元，用于扩展 AI 辅助的客户调研与数字孪生（Digital Twins）模拟业务。新资金将用于扩建 Outset 模拟实验室（Simulations Lab）、壮大研究与客户体验产品线，并扩充全球市场进入团队。此轮融资距该公司上一轮 3000 万美元 B 轮融资不到一年。",
   "Momentic Uses OpenAI Models to Maintain Tests and Find Bugs": "OpenAI 在 2026 年 12 月 2 日发布的客户案例中称，Momentic 使用 GPT-6.2 Sol 与 GPT-6 Luna 实现软件测试的自我维护，并借助其 AI 质量保证工程师 Mo。该案例称，2026 年 9 月至 11 月共测试了 120 万次代码提交；同期记录了超过 360 万次客户测试，以及覆盖 2,400 多家机构的 1.5 万余次 Mo 会话。",
   "How GoDaddy brings OpenAI Daybreak into everyday security work": "GoDaddy 使用 OpenAI Daybreak 加速代码审查与漏洞分类，强化红队演练，并把安全测试嵌入产品开发流程。",
-  "Momentic builds software tests that adapt as products change": "Momentic 借助 GPT-6.2 Sol 与 GPT-6 Luna，让智能体测试工作流、排查应用 Bug、诊断故障等，把工程师从重复测试中解放出来，专注于功能开发。"
+  "Momentic builds software tests that adapt as products change": "Momentic 借助 GPT-6.2 Sol 与 GPT-6 Luna，让智能体测试工作流、排查应用 Bug、诊断故障等，把工程师从重复测试中解放出来，专注于功能开发。",
+  "OpenAI reverses Cursor cutoff after new deal with SpaceX": "尽管两家公司领导人此前关系长期紧张且一波三折，OpenAI 最终还是决定不放弃 Cursor。"
 }
