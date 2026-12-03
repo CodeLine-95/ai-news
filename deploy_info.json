@@ -77,7 +77,7 @@
     "read_original_links": 3321,
     "auto_theme_follows_system": true,
     "last_patrol": "2026-12-03T10:00:00+08:00",
-    "git_commit": "1ada92c",
+    "git_commit": "0a1c63f",
     "known_non_cjk_titles": 5,
     "sync_btns": 0
   },
@@ -104,7 +104,7 @@
       ],
       "auto_follows_system": true
     },
-    "git_push": "待推送"
+    "git_push": "已推送：0a1c63f (patrol 2026-12-03 10:00)"
   },
   "last_inspection": {
     "time": "2026-12-03T10:00:00+08:00",
@@ -117,5 +117,6 @@
     "retranslate": false,
     "fixed_items": 5
   },
-  "last_patrol": "2026-12-03T10:00:00+08:00"
+  "last_patrol": "2026-12-03T10:00:00+08:00",
+  "git_commit": "0a1c63f"
 }
