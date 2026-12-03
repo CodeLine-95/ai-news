@@ -1,0 +1,107 @@
+{
+  "light": {
+    "entry_before_rules": 0,
+    "entry_before_content": "none",
+    "metrics_padding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "metrics_padding_all_zero": true,
+    "sync_buttons": [],
+    "theme_modes": [
+      "dark",
+      "light",
+      "auto"
+    ],
+    "active_theme": "light",
+    "entries": 3323,
+    "title": "AI 信号站 · AI News Signal",
+    "screenshot": "/workspace/ai-news/巡检-1200-1203_默认浅色.png"
+  },
+  "dark": {
+    "entry_before_rules": 0,
+    "entry_before_content": "none",
+    "metrics_padding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "metrics_padding_all_zero": true,
+    "sync_buttons": [],
+    "theme_modes": [
+      "dark",
+      "light",
+      "auto"
+    ],
+    "active_theme": "dark",
+    "entries": 3323,
+    "title": "AI 信号站 · AI News Signal",
+    "screenshot": "/workspace/ai-news/巡检-1200-1203_暗黑.png"
+  },
+  "auto_dark": {
+    "entry_before_rules": 0,
+    "entry_before_content": "none",
+    "metrics_padding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "metrics_padding_all_zero": true,
+    "sync_buttons": [],
+    "theme_modes": [
+      "dark",
+      "light",
+      "auto"
+    ],
+    "active_theme": "dark",
+    "entries": 3323,
+    "title": "AI 信号站 · AI News Signal",
+    "screenshot": "/workspace/ai-news/巡检-1200-1203_系统自动-跟随暗黑.png"
+  },
+  "en": {
+    "entry_before_rules": 0,
+    "entry_before_content": "none",
+    "metrics_padding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "metrics_padding_all_zero": true,
+    "sync_buttons": [],
+    "theme_modes": [
+      "dark",
+      "light",
+      "auto"
+    ],
+    "active_theme": "light",
+    "entries": 3323,
+    "title": "AI 信号站 · AI News Signal",
+    "screenshot": "/workspace/ai-news/巡检-1200-1203_英文原文.png"
+  },
+  "mobile": {
+    "entry_before_rules": 0,
+    "entry_before_content": "none",
+    "metrics_padding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "metrics_padding_all_zero": true,
+    "sync_buttons": [],
+    "theme_modes": [
+      "dark",
+      "light",
+      "auto"
+    ],
+    "active_theme": "light",
+    "entries": 3323,
+    "title": "AI 信号站 · AI News Signal",
+    "screenshot": "/workspace/ai-news/巡检-1200-1203_移动端.png"
+  }
+}
