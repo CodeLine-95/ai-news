@@ -3520,5 +3520,9 @@
   "OpenAI reverses Cursor cutoff after new deal with SpaceX": "尽管两家公司领导人此前关系长期紧张且一波三折，OpenAI 最终还是决定不放弃 Cursor。",
   "Google’s Gemini 4 Live and Gemini 4 Live Translate models are much faster and smarter": "Google 一直在持续更新其旗舰 AI 产品：继 10 月推出 Gemini 4 Argon 文本生成模型后，如今将重心转向音频模型。",
   "Joint statement on transition to post-quantum cryptography": "Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI 和 Oracle 支持美国加快采用 NIST 后量子密码标准的呼吁。",
-  "Quoting Matthew Prince": "Simon Willison 引用 Cloudflare CEO 马修·普林斯（Matthew Prince）对 Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI 与 Oracle 联合声明的评论：「不要忽视这件事，也不要低估它。是的，我们已就某事听取了简报；是的，这非同小可；不，我们暂时还不能给出全部细节。但把加密系统迁移到后量子（也许更恰当地说是『后 AI』）标准已刻不容缓。」"
+  "Quoting Matthew Prince": "Simon Willison 引用 Cloudflare CEO 马修·普林斯（Matthew Prince）对 Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI 与 Oracle 联合声明的评论：「不要忽视这件事，也不要低估它。是的，我们已就某事听取了简报；是的，这非同小可；不，我们暂时还不能给出全部细节。但把加密系统迁移到后量子（也许更恰当地说是『后 AI』）标准已刻不容缓。」",
+  "Silent Waves Raises €8 Million to Scale Quantum Readout Hardware": "这家法国公司正在格勒诺布尔附近建设洁净室，预计将低噪声量子比特读出放大器的产能提升五倍。",
+  "Article: Beyond Pass Rate: Scoring AI Test Automation on Reliability, Perception, and Intent": "PRISM 从三个维度为 AI 测试自动化打分：可靠性（时序是否正确）、感知（是否操作了正确的控件）与意图（判定结果是否与预期一致），而非单一的通过率。2026 年第四季度，六套 AI 系统在可靠性上全部达到或超过 Playwright，但没有一套做到完美的感知，且每套工具的意图维度都是最弱项。误修复（False Heals）需要单独统计上报。",
+  "NVIDIA Open-Sources Kumo Engine to Train GNNs on Relational Databases": "NVIDIA 开源了 Kumo Engine——一款直接在关系型数据上训练预测模型的引擎。Kumo Engine 是采用 Apache 2.0 许可的加速器，将相互关联的数据表以磁盘图形式存储；对每个实体，它会采样预测时间点之前的相关记录。其 Rust 核心 DiskGraph 从本地 NVMe SSD（而非内存）读取这些邻域数据。当前 PyPI 版本为 kumo-engine 1.2.0。性能方面：在 2 至 4 跳查询下，热邻域检索比预热的 DuckDB 2.0.0 快 2.4 至 8.9 倍。",
+  "Ai2 Releases MolmoWeb 2: Open Visual Web Agents Trained With Reinforcement Learning RL": "Ai2 发布了 MolmoWeb 2——包含 4B、9B 与 27B 三种规模的开放视觉网络智能体家族。MolmoWeb 2 读取浏览器截图并输出下一步操作，同时开放了模型权重、训练数据、训练代码与评估框架。对开发者而言，这意味着可以在 Apache 2.0 许可下审查、重新训练并自托管一个浏览器智能体。其 27B 与 9B 版本基于 Qwen 3.5 微调。运行要求：27B 在 BF16 下需 80GB 显存（Ai2 在 2 张 H100 上评估），9B 需 32GB，4B 需 16 至 24GB；官方未提供量化版本。"
 }
