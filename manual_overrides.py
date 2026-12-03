@@ -3528,6 +3528,7 @@ TITLE_OVERRIDES = {
     'Momentic builds software tests that adapt as products change': 'Momentic 打造随产品变化而自适应的软件测试',
     'OpenAI reverses Cursor cutoff after new deal with SpaceX': 'OpenAI 与 SpaceX 达成新协议，撤回终止 Cursor 模型供应的决定',
     'Google’s Gemini 4 Live and Gemini 4 Live Translate models are much faster and smarter': 'Google 的 Gemini 4 Live 与 Gemini 4 Live Translate 模型速度更快、更智能',
+    'Joint statement on transition to post-quantum cryptography': '关于向后量子密码学过渡的联合声明',
 }
 
 SUMMARY_OVERRIDES = {
@@ -7051,4 +7052,5 @@ SUMMARY_OVERRIDES = {
     'Momentic builds software tests that adapt as products change': 'Momentic 借助 GPT-6.2 Sol 与 GPT-6 Luna，让智能体测试工作流、排查应用 Bug、诊断故障等，把工程师从重复测试中解放出来，专注于功能开发。',
     'OpenAI reverses Cursor cutoff after new deal with SpaceX': '尽管两家公司领导人此前关系长期紧张且一波三折，OpenAI 最终还是决定不放弃 Cursor。',
     'Google’s Gemini 4 Live and Gemini 4 Live Translate models are much faster and smarter': 'Google 一直在持续更新其旗舰 AI 产品：继 10 月推出 Gemini 4 Argon 文本生成模型后，如今将重心转向音频模型。',
+    'Joint statement on transition to post-quantum cryptography': 'Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI 和 Oracle 支持美国加快采用 NIST 后量子密码标准的呼吁。',
 }
