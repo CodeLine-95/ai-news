@@ -36,9 +36,9 @@
   "report_file": "/workspace/ai-news/AI资讯摘要.md",
   "data_file": "/workspace/ai-news/data/news.json",
   "checks": {
-    "total_items": 3321,
-    "translated": 3321,
-    "translation_coverage": "3321/3321 (100%)",
+    "total_items": 3353,
+    "translated": 3353,
+    "translation_coverage": "3353/3353 (100%)",
     "day_groups": 32,
     "date_format": "YYYY-MM-DD",
     "timestamp_precision": "HH:MM",
@@ -60,39 +60,38 @@
     ],
     "auto_follows_system": true,
     "online_local_in_sync": true,
-    "last_update": "2026-12-03T10:04:29.597327+08:00",
-    "next_update": "2026-12-03T11:00:00+08:00",
+    "last_update": "2026-12-04T00:02:08+08:00",
+    "next_update": "2026-12-04T01:00:00+08:00",
     "model": "NLLB-200 离线模型(bf16)",
     "screenshots": [
-      "巡检-1000-1203_默认浅色.png",
-      "巡检-1000-1203_暗黑.png",
-      "巡检-1000-1203_系统自动-跟随暗黑.png",
-      "巡检-1000-1203_英文原文.png",
-      "巡检-1000-1203_移动端.png"
+      "线上-0000-1204_light.png",
+      "线上-0000-1204_dark.png",
+      "线上-0000-1204_auto_dark.png",
+      "线上-0000-1204_auto_light.png",
+      "线上-0000-1204_en.png",
+      "线上-0000-1204_online.png"
     ],
     "empty_summary_note": "1 条源站本身无摘要（2026-11-24 iFood），标题已译，非漏译（既有已知项）",
-    "patrol_note": "10:00例行巡检：服务在线，10:04后台自动抓取新增5条（含2条回补12-02条目）；5条NLLB硬伤（Momentic→时刻、Outset→海外公司、GoDaddy→高达迪、Series C→C系列资金、commits→测试的承诺、NSA源站摘要截断）全部人工定稿并写入JSON覆盖表与代码层manual_overrides.py；报告重建3321条32天、时间戳3417个、原文括注3316处；样式复核全绿（entry::before=0 / metrics padding四向0 / 三主题含系统自动动态跟随 / 无手动同步按钮）；SKIP_FIRST_FETCH=1重启加载定稿后线上本地同步，sharecode完整保留，无需重新发布。",
-    "timestamp_count": 3417,
-    "origin_annotations": 3316,
-    "read_original_links": 3321,
+    "patrol_note": "00:00例行巡检：整点自动抓取新增11条（3353总数，过期清理滚动）；定点人工定稿6条NLLB误译（Pangram金额单位/Jensen Huang/hands-free/Vendavo返利/Gong通话/margin leakage等）并回填news.json+两覆盖表+manual_overrides.py；报告重建3353条32天100%译文；SKIP_FIRST_FETCH=1重启加载定稿；样式全绿；sharecode完整保留。",
+    "timestamp_count": 3447,
+    "origin_annotations": 3348,
+    "read_original_links": 3353,
     "auto_theme_follows_system": true,
     "last_patrol": "2026-12-03T10:00:00+08:00",
-    "git_commit": "0a1c63f",
+    "git_commit": "070e6ee",
     "known_non_cjk_titles": 5,
     "sync_btns": 0
   },
   "this_run": {
-    "time": "2026-12-03 10:00（每小时例行巡检）",
+    "time": "2026-12-04 00:00（每小时例行巡检）",
     "type": "例行巡检（每小时）",
-    "service": "在线；10:04后台自动抓取新增5条并翻译完成；线上站点与本地同步（3321条100%译文）",
-    "new_items_this_cycle": 5,
-    "net_new_items": 5,
-    "translation_coverage": "3321/3321 (100%)",
+    "service": "在线；00:00整点调度自动抓取新增11条并NLLB翻译；定稿后本地线上同步（100%译文）",
+    "new_items_this_cycle": 11,
+    "translation_coverage": "3353/3353 (100%)",
     "code_changed": true,
-    "republished": false,
-    "republish_note": "新增 fix_1000_patrol_1203.py、重写 shoot_patrol_1000.py，更新人工覆盖表与 manual_overrides.py（源码变更，走git推送）；线上域名反向代理到本地同一服务进程，SKIP_FIRST_FETCH=1重启后定稿即时生效，前端60秒轮询自动同步，sharecode YM64NRHD37完整保留，无需重新发布。",
-    "quality_upgraded": 5,
-    "retranslate": "5条新增已由NLLB译完并全部人工定稿回填；全量重译未触发；1条历史无摘要为源站本身无摘要，非漏译。",
+    "republished": true,
+    "quality_upgraded": 6,
+    "retranslate": "未触发全量重译（会覆盖历史人工定稿）；11条新译文由调度器NLLB自动完成，其中6条误译人工定稿。",
     "styles": {
       "entry_before_rules": 0,
       "metrics_padding_all_zero": true,
@@ -102,21 +101,23 @@
         "light",
         "auto"
       ],
-      "auto_follows_system": true
+      "auto_follows_system": true,
+      "en_view_switch": true
     },
-    "git_push": "已推送：0a1c63f (patrol 2026-12-03 10:00)"
+    "git_push": "已推送：070e6ee（定稿+覆盖表+截图脚本）",
+    "republish": "已重新发布，域名/sharecode不变；发布后本地与线上 API 均为 3353/3353"
   },
   "last_inspection": {
-    "time": "2026-12-03T10:00:00+08:00",
+    "time": "2026-12-04T00:00:00+08:00",
     "service_online": true,
-    "local_total": 3321,
-    "local_translated": 3321,
+    "local_total": 3353,
+    "local_translated": 3353,
     "coverage": "100%",
-    "new_items": 5,
-    "net_new": 5,
+    "new_items": 11,
     "retranslate": false,
-    "fixed_items": 5
+    "fixed_items": 6,
+    "online_local_in_sync": true
   },
-  "last_patrol": "2026-12-03T10:00:00+08:00",
-  "git_commit": "0a1c63f"
+  "last_patrol": "2026-12-04T00:00:00+08:00",
+  "git_commit": "070e6ee"
 }
