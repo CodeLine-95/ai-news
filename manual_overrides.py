@@ -3648,6 +3648,10 @@ TITLE_OVERRIDES = {
     'Baseten Raises $3B Series G at $30B Valuation to Build Durable AI': 'Baseten 以 300 亿美元估值完成 30 亿美元 G 轮融资，打造可持续 AI 平台',
     'Qwen4-35B-A3B Brings 1M-Token Multimodal AI to Local Machines': 'Qwen4-35B-A3B 将 100 万 Token 上下文的多模态 AI 带到本地机器',
     'Anthropic Set for December Nasdaq-100 Debut Under Accelerated Rules': 'Anthropic 或将按加速规则于 12 月纳入纳斯达克 100 指数',
+    'Three holes and a truck: What the PGA Tour’s AI playbook can teach enterprise IT': '三个球洞与一辆卡车：PGA 巡回赛的 AI 打法能给企业 IT 带来什么启示',
+    'DoorDash Discloses User Data Breach Involving Automated AI Tools': 'DoorDash 披露涉及自动化 AI 工具的用户数据泄露事件',
+    'Flyme AIOS to Add Three Cloud AI Agents to Mobile Work Mode': 'Flyme AIOS 将在移动工作模式中接入三个云端 AI 智能体',
+    'NVIDIA Outlines Four-Pillar Chip Safeguards After Senate Testimony': '参议院作证后，英伟达提出四大芯片保障措施',
 }
 
 SUMMARY_OVERRIDES = {
@@ -7290,4 +7294,8 @@ SUMMARY_OVERRIDES = {
     'Baseten Raises $3B Series G at $30B Valuation to Build Durable AI': 'Baseten 于 2026 年 12 月 3 日宣布，公司以 300 亿美元估值完成 30 亿美元 G 轮融资，支持其为企业打造训练、服务和优化自有 AI 模型的统一平台。Sands Capital 与 Altimeter Capital 领投本轮。G 轮融资紧随 2026 年初的 F 轮之后，后者为 Baseten 的企业扩张提供了资金。',
     'Qwen4-35B-A3B Brings 1M-Token Multimodal AI to Local Machines': 'Hugging Face 于 2026 年 12 月 4 日宣布，阿里巴巴 Qwen 团队以 Apache-2.0 许可发布 Qwen4-35B-A3B。该模型可接受文本、图像和视频并生成文本，原生支持 100 万 token 上下文窗口，同时在本地与生产推理框架中获得上线支持。该版本结合约 350 亿主参数与每 token 约 38 亿激活参数，另有 205 亿参数构成逐层 n-gram 嵌入表，总参数量约 560 亿。量化版本以及按需读取该嵌入表（而非将其全部载入内存）的选项，使部分 Mac 电脑也能运行该模型。',
     'Anthropic Set for December Nasdaq-100 Debut Under Accelerated Rules': '纳斯达克于 2026 年 12 月 3 日宣布，AI 公司 Anthropic, PBC 将于 2026 年 12 月 21 日开盘前纳入纳斯达克 100 指数，适用针对符合条件的新上市公司的「快速纳入」条款。此次纳入属于年度 12 月指数成分股调整，而非单独的指数变动。包括其他新增与剔除在内的完整调整结果，计划于 2026 年 12 月 11 日收盘后公布。',
+    'Three holes and a truck: What the PGA Tour’s AI playbook can teach enterprise IT': '在本周于拉斯维加斯举行的 AWS re:Invent 大会之前，亚马逊云科技（Amazon Web Services Inc.）与 PGA 巡回赛邀请媒体和分析师来到 TPC Summerlin。我们打了三个洞，每个洞都设为一个展示站点，呈现双方合作建成的不同成果，随后还参观了巡回赛的 ShotLink 卡车。',
+    'DoorDash Discloses User Data Breach Involving Automated AI Tools': 'DoorDash 在 2026 年 12 月 3 日发布的安全通知中披露，公司在 2026 年 11 月发现的一起事件中，未经授权的行为者使用自动化 AI 工具访问了用户信息。被访问的数据因用户而异，绝大多数为联系信息；支付卡信息与密码均未被获取。此次披露涉及美国、加拿大、澳大利亚和新西兰的用户。',
+    'Flyme AIOS to Add Three Cloud AI Agents to Mobile Work Mode': 'ECARX 于 2026 年 12 月 3 日宣布，Flyme AIOS 的一次空中升级（OTA）将把腾讯云 WorkBuddy、阿里巴巴 QwenWork 和百度 DuMate 引入 Flyme AI 助理。中国范围的全量推送计划于 2026 年 12 月初启动，为这款移动操作系统新增专注办公的「工作模式」。',
+    'NVIDIA Outlines Four-Pillar Chip Safeguards After Senate Testimony': 'CNBC 于 2026 年 12 月 4 日报道称，英伟达在听证会后的声明中，将黄仁勋 2026 年 12 月 3 日的参议院证词描述为公司致力于与政府合作维护国家安全与美国技术领导力的体现。声明概述了出口合规与防止芯片被未经授权转移的「四大支柱」战略。',
 }
