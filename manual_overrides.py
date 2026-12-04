@@ -3687,6 +3687,13 @@ TITLE_OVERRIDES = {
     'Multiverse Computing Releases Compact Ash Models for 8 GB Edge Boards': 'Multiverse Computing 发布面向 8 GB 边缘板的紧凑型 Ash 模型',
     'AWS reinvents the cloud for its newest customers: AI agents': 'AWS 为最新客户——AI 智能体——重塑云基础设施',
     'Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures them': '比尔·盖茨警告：在 AI 编写的代码筑牢防线之前，空前规模的 AI 网络攻击将先波及银行与医院',
+    'OpenAI Announces ChatGPT Enterprise Discounts for California Agencies': 'OpenAI 宣布为加州政府机构提供 ChatGPT 企业版折扣',
+    'Google Research Uses Gradient Amplification to Skip Rationale Warmups': 'Google Research 用梯度放大跳过推理依据预热',
+    'Siadhal Magos, Co-Founder and CEO of Metaview – Interview Series': 'Metaview 联合创始人兼 CEO Siadhal Magos 访谈',
+    'Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model': 'Mistral AI 发布 15 亿参数碰撞模拟基础模型 Crashtral',
+    'Rishabh Pande, ML and AI Researcher – Interview Series': '机器学习与 AI 研究员 Rishabh Pande 访谈',
+    'Continuous Batching and Scheduling: An Introduction': '连续批处理与调度：入门介绍',
+    'Expanding AI access for California’s public servants': '扩大加州公务员对 AI 的使用范围',
 }
 
 SUMMARY_OVERRIDES = {
@@ -7368,4 +7375,11 @@ SUMMARY_OVERRIDES = {
     'Multiverse Computing Releases Compact Ash Models for 8 GB Edge Boards': 'Multiverse Computing 于 2026 年 12 月 4 日发布 Ash 系列：Ash-Droid 与 Ash-Libero 两款紧凑模型，均由 Physical Intelligence 的 π0.5 模型精简而来，参数量分别为 15.1 亿与 14.6 亿。在该公司的测试中，两者均可在配备 8 GB 内存的 NVIDIA Jetson Orin Nano Super 上运行。两款模型均为视觉-语言-动作模型，可将摄像头画面与书面指令转换为机器人动作。',
     'AWS reinvents the cloud for its newest customers: AI agents': '几年前，OpenAI、Anthropic 乃至 Google 等更直接的竞争对手在生成式 AI 领域抢得先机，Amazon 有时确实被认为落在了后面。如今它正努力扭转这一局面。',
     'Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures them': '盖茨表示，AI 生成的代码将在五到六年内取代人类编写的不安全代码，让网络安全恢复稳定。但在那之前，人类还得面对一个难题。',
+    'OpenAI Announces ChatGPT Enterprise Discounts for California Agencies': 'OpenAI 于 2026 年 12 月 4 日宣布，符合条件的加州州与地方政府机构可通过全州协议获得 ChatGPT Enterprise：免收每位用户的每月平台费，符合条件的按量使用费用享 5 折优惠，且没有最低席位数或支出承诺。预期用途包括审阅复杂文件、管理预算与减少日常行政事务。',
+    'Google Research Uses Gradient Amplification to Skip Rationale Warmups': 'Google Research 于 2026 年 12 月 4 日推出承诺度调优（commitment tuning）。这项后训练方法可直接从问答对训练推理模型，无需标注推理依据；其梯度放大强化学习算法在三个文本基准上，于足够高的承诺度下摆脱了「冷启动」——而在无提示的强化学习设置中，这些基准的得分为零。',
+    'Siadhal Magos, Co-Founder and CEO of Metaview – Interview Series': 'Siadhal Magos 是 AI 招聘公司 Metaview 的联合创始人兼首席执行官，该公司由他与 Shahriar Tajbakhsh 于 2018 年创立。创办 Metaview 前，他曾在 Betfair、Tesco、Osper 和 Uber 担任产品职务，专注于司机支付。看到招聘决策往往依赖碎片化的面试反馈后，他着手开发工具，帮助组织从招聘对话与招聘历史中学习。',
+    'Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model': 'Mistral AI 发布了 Mistral Crash Dynamics（又称 Crashtral）——可预测整车在正面碰撞中如何变形的碰撞模拟基础模型。这是 Mistral 首个物理学基础模型，也是 Forged 家族的最新成员，与 Timestral、Clipstral 并列。研究团队表明，一个在多种车型上训练的模型可胜过各自的专用模型。对 CAE 团队而言，关键在于数据：微调所需的昂贵求解器运行次数远少于从头训练。速览：参数规模 15 亿（L 版），另有 S 版（2900 万）与 M 版（3.58 亿）；预训练输入网格约 70 万至 270 万节点；运行于 NVIDIA 数据中心 GPU——单张 H200 可在 3000 万节点网格上训练 M 版模型，2000 万节点网格单帧在单张 H200 上耗时 9 秒；量化版本未披露。',
+    'Rishabh Pande, ML and AI Researcher – Interview Series': 'Rishabh Pande 是机器学习与 AI 研究员，研究重点是欺诈检测、身份验证以及欺诈模型在生产环境中的表现。他以个人身份接受 Unite.AI 采访，讨论了欺诈系统如何区分合法的 AI 购物智能体与恶意自动化，以及身份与委托授权如何帮助界定智能体被允许执行的操作。',
+    'Continuous Batching and Scheduling: An Introduction': '本文概述分为三部分：从静态批处理到连续批处理、迭代级调度器、Token 预算与预填充策略。静态批处理会在执行前将请求分组，并让整组请求一直共同等待，直到全部完成。',
+    'Expanding AI access for California’s public servants': '符合条件的加州州与地方机构可获得 ChatGPT Enterprise：免收每位用户的每月平台费，使用费用享 5 折优惠。了解如何申请报价。',
 }
