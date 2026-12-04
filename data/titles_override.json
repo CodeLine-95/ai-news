@@ -3643,5 +3643,12 @@
   "Panthalassa Raises $250M Series B Plus to Speed Ocean Node Deployment": "Panthalassa 完成 2.5 亿美元 B+ 轮融资，加速海上清洁能源节点部署",
   "Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits": "MiniMax M4 登场：为算力受限芯片打造的 2.74T 开源权重 MoE 模型",
   "My AI shopping agent failed me on Black Friday": "黑色星期五，我的 AI 购物智能体让我失望了",
-  "Koah and Sail Open an Alpha for Ad-Funded AI Inference": "Koah 与 Sail 开放广告资助 AI 推理服务的限量测试"
+  "Koah and Sail Open an Alpha for Ad-Funded AI Inference": "Koah 与 Sail 开放广告资助 AI 推理服务的限量测试",
+  "Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context": "阿里巴巴发布 Qwen4-35B-A3B：支持 100 万 token 上下文的开放权重 MoE 模型",
+  "AWS Introduces Greenlight to Draft and Formally Verify Policies for AI Agents": "AWS 推出 Greenlight，用于起草并正式验证 AI 智能体策略",
+  "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI": "AI 生成的数学解答问题百出，人类正尝试用 AI 加以修正",
+  "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor": "阿里巴巴新开放 Qwen 模型每项任务成本 0.55 美元，约为前代的六分之一",
+  "The Missing Layer in the Agentic AI Stack: Resilience": "智能体 AI 技术栈中缺失的一层：韧性",
+  "Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling": "Google AI 发布 MedGemma 2：支持工具调用的开放医疗 AI 模型",
+  "Azure HorizonDB Reaches General Availability with Vector Search and AI Functions Inside PostgreSQ": "Azure HorizonDB 正式可用，在 PostgreSQL 中集成向量搜索与 AI 功能"
 }
