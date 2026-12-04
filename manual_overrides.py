@@ -3694,6 +3694,13 @@ TITLE_OVERRIDES = {
     'Rishabh Pande, ML and AI Researcher – Interview Series': '机器学习与 AI 研究员 Rishabh Pande 访谈',
     'Continuous Batching and Scheduling: An Introduction': '连续批处理与调度：入门介绍',
     'Expanding AI access for California’s public servants': '扩大加州公务员对 AI 的使用范围',
+
+    'Chalk Brings AI Agent Evaluations Into Its Execution Platform': 'Chalk 将 AI 智能体评估引入其执行平台',
+    'Ming Wu, CTO and Co-Founder of 0G Labs – Interview Series': '0G Labs 联合创始人兼 CTO Ming Wu 访谈',
+    'EU and eight major corporations launch chip and industrial AI push to catch up with the US and China': '欧盟与八家企业启动芯片与工业 AI 计划，追赶中美',
+    'Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model': '阿里巴巴 Qwen3.8-27B 成为 Hugging Face 获赞最多的模型',
+    'NVIDIA Expected to Delay Quarterly Filing After CFO Reassurance': 'CFO 安抚后，NVIDIA 预计将延迟提交季度报告',
+    'Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015': 'Black Forest Labs 发布 FLUX 3.1 Image：3 秒完成 100 万像素编辑，起价 0.015 美元',
 }
 
 SUMMARY_OVERRIDES = {
@@ -7382,4 +7389,11 @@ SUMMARY_OVERRIDES = {
     'Rishabh Pande, ML and AI Researcher – Interview Series': 'Rishabh Pande 是机器学习与 AI 研究员，研究重点是欺诈检测、身份验证以及欺诈模型在生产环境中的表现。他以个人身份接受 Unite.AI 采访，讨论了欺诈系统如何区分合法的 AI 购物智能体与恶意自动化，以及身份与委托授权如何帮助界定智能体被允许执行的操作。',
     'Continuous Batching and Scheduling: An Introduction': '本文概述分为三部分：从静态批处理到连续批处理、迭代级调度器、Token 预算与预填充策略。静态批处理会在执行前将请求分组，并让整组请求一直共同等待，直到全部完成。',
     'Expanding AI access for California’s public servants': '符合条件的加州州与地方机构可获得 ChatGPT Enterprise：免收每位用户的每月平台费，使用费用享 5 折优惠。了解如何申请报价。',
+
+    'Chalk Brings AI Agent Evaluations Into Its Execution Platform': 'Chalk Evaluations 让团队在模型与智能体工作流中运行相同测试，检查执行轨迹，并在部署前比较质量、延迟与成本。',
+    'Ming Wu, CTO and Co-Founder of 0G Labs – Interview Series': 'Ming Wu 是 0G Labs 的首席技术官兼联合创始人。他拥有近 20 年经验，致力于为新的计算时代构建基础设施，包括在微软研究院从事分布式机器学习与 AI 系统研究。此后他联合创立 Conflux 并担任 CTO。在 0G，他主导分布式计算、机密执行与可验证推理方面的工作。',
+    'EU and eight major corporations launch chip and industrial AI push to catch up with the US and China': '在巴黎科技创作者峰会上，欧盟与 ASML、SAP、西门子及 Mistral 等八家企业宣布了八个芯片与工业 AI 项目。其中一个由产业界出资的芯片制造商预计于 2028 年推出首批设计。资金规模尚未披露，但参与方预计 2030 至 2035 年间每年可新增高达 1500 亿欧元的产出。',
+    'Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model': 'Hugging Face 秋季报告指出，开放模型在基准测试上仍落后专有对手两到五个月。该平台最受欢迎的五个模型中，有三个来自中国，阿里巴巴的 Qwen3.8-27B 位列第一。编码智能体在 9 月创建了每七个新仓库中的一个，机器人数据集上传速度达到去年的 15 倍。',
+    'NVIDIA Expected to Delay Quarterly Filing After CFO Reassurance': 'Semafor 记者 Rohan Goswami 于 2026 年 12 月 4 日援引消息人士报道称，AI 芯片制造商 NVIDIA 预计将推迟向美国证券交易委员会提交季度报告，该报道由路透社转载。消息传出后 NVIDIA 股价下跌 8%，预计延迟的原因仍不明朗。',
+    'Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015': 'Black Forest Labs 表示，FLUX 3.1 Image 可在三秒内生成或编辑 100 万像素图像，并在 15 秒内处理高达 1600 万像素。其两种模式每张 100 万像素图像起价 1.5 美分。广告主可使用遮罩进行定向编辑，并让图像中的人物保持外观一致。',
 }
