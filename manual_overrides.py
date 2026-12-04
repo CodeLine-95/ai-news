@@ -3679,6 +3679,9 @@ TITLE_OVERRIDES = {
     'Beyond Efficiency: How AI Could Enable a New Era of BioProsperity': '超越效率：AI 如何开启「生物繁荣」新时代',
     'Fabric Buys PlushCare to Pair AI with Ongoing Primary Care': 'Fabric 收购 PlushCare，将 AI 与持续初级护理相结合',
     'The biggest obstacle to runaway AI is paying for compute': '失控 AI 的最大障碍：谁来为算力买单',
+    'South Korea’s Science Ministry Opens AI Agent Marketplace': '韩国科学技术信息通信部开设 AI 智能体市场',
+    'MiniMax Shares Rally After M4 Release but Finish Below Intraday Peak': 'MiniMax 股价在 M4 发布后上涨，但收于日内高点下方',
+    'Quantum Computing in 2027: AI Decoders Face the Real-Time Test': '2027 年量子计算：AI 解码器迎来实时考验',
 }
 
 SUMMARY_OVERRIDES = {
@@ -7352,4 +7355,7 @@ SUMMARY_OVERRIDES = {
     'Beyond Efficiency: How AI Could Enable a New Era of BioProsperity': '如果人工智能的下一个前沿不只是创造更多价值，而是重新思考我们所珍视之物，以及繁荣如何被创造、分享与维系，会怎样？我们关于人工智能的大多数讨论，都围绕着技术能让我们更快、更好、更大规模地做什么。但随着这些能力不断扩展，或许我们也该提出另一个问题：我们正变得在哪方面更高效，目的又是什么？',
     'Fabric Buys PlushCare to Pair AI with Ongoing Primary Care': 'Fabric 于 2026 年 12 月 4 日宣布收购 PlushCare——一家已为超过 140 万名患者提供服务的全国性虚拟初级护理机构，由此将成熟的医生网络纳入其 AI 支持的护理业务。PlushCare 将继续以自有品牌运营。患者可自主选择医生并持续就诊，护理团队则在就诊间隙提供预防与慢病管理服务。',
     'The biggest obstacle to runaway AI is paying for compute': '一个出人意料却十分现实的障碍，或许正阻止 AI 智能体不受控制地蔓延：找到并支付其生存所需的算力。',
+    'South Korea’s Science Ministry Opens AI Agent Marketplace': '韩国科学技术信息通信部与国家信息社会研究院于 2026 年 12 月 4 日开设 AI 智能体市场，并同步推出与 Nol Universe 合作开发的旅行智能体。该平台由 Kakao 联盟构建，负责智能体及其配套工具的注册与分发。在政府 AI 智能体基础设施与生态项目框架下，此次上线把面向开发者的分发平台与面向消费者的应用结合在了一起。',
+    'MiniMax Shares Rally After M4 Release but Finish Below Intraday Peak': '港交所市场数据显示，2026 年 12 月 4 日 MiniMax 集团股价在香港收涨 17.19%，前一天该公司刚发布 M4 人工智能模型。该股收于 155.40 港元，较前收盘价 132.60 港元上涨 22.80 港元，但收盘仅保留了盘中部分涨幅。该股开盘报 152.40 港元，日内在 145.90 至 195.80 港元之间交易，最终低于日内高点。成交额达 142.3 亿港元，成交量 8429 万股；港交所数据显示公司市值约 547.7 亿港元。',
+    'Quantum Computing in 2027: AI Decoders Face the Real-Time Test': '量子硬件持续产出测量结果，而解码器还在判断此前那些测量意味着什么。一个再聪明却迟到太久的答案，可能让系统落后。这在很现实的意义上，让时间成为正确性的一部分。',
 }
