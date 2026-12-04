@@ -3662,5 +3662,11 @@
   "The Finance Organization of the Future Needs AI Automation Through the Full Invoice-to-Pay Lifecycle": "财务团队在发票处理与审批自动化方面已取得显著进展。尽管如此，在资金划转之前，宝贵的发票情报往往流失，使企业各系统彼此割裂，制约了 AI 驱动的财务自动化潜力。",
   "Reframing reality": "本文作者 Bo Moore 在自己的客厅里，以现实中根本不存在的机位完成了取景——图片由 Bo Moore / The Verge 提供。AI 生成的视频并不真实，但如果一段视频以真实镜头开场、向你展示真实人物，却用虚构的机位来呈现他们，你会作何感受？在 2026 年，这不再是假设。最新的视频工具可以利用现实世界拍摄的真实素材作为锚点，生成既不完全真实、也不完全是 AI 伪造的内容。如今，一个人只需用iPhone 在三脚架上拍一段自拍视频，丢进 AI 视频平台，就能生成多个机位甚至航拍镜头，而无需移动相机。",
   "CircleCI Expands Smarter Testing to Reduce CI/CD Costs and Accelerate AI-Driven Development": "CircleCI 正在扩展其 Smarter Testing（智能测试）能力，帮助工程团队缩短 CI/CD 流水线耗时、降低计算成本——因为 AI 编码智能体带来的代码产出量正在增加。",
-  "Model Routing for AI Agents: Send Each Step to the Right LLM in Python": "在本文中，你将学习如何把 AI 智能体的每一步交给合适的模型：当廉价模型未能通过检查时升级到更强的模型，并衡量每项被接受任务的成本。"
+  "Model Routing for AI Agents: Send Each Step to the Right LLM in Python": "在本文中，你将学习如何把 AI 智能体的每一步交给合适的模型：当廉价模型未能通过检查时升级到更强的模型，并衡量每项被接受任务的成本。",
+  "Anthropic’s Claude Still Falls For Old Jailbreak Exploits": "上个月，我怀着敬畏与忐忑关注 Anthropic 首次公开募股的消息。敬畏是因为这是史上规模最大的 IPO，公司估值达 1.5 万亿美元；忐忑则是因为我对聊天机器人、尤其是 Claude 的安全问题心存担忧。Anthropic 一直将自己定位为负责任、重视安全的 AI 公司，然而依据我的专业经验，他们对软件安全问题的重视程度与同行并无二致：几乎为零。我是一名专注 AI 模型安全与可解释性的研究者，早在 7 月便撰文介绍过自己的研究——发现了大量被称为「漏洞利用」的策略，可绕过聊天机器人内置的防护，诱使其向用户输出危险信息。",
+  "From chatbots to AI agents: Banco Guayaquil’s next chapter in banking": "作为厄瓜多尔资产规模第二大的私人贷款机构，Banco Guayaquil S.A. 的使命是巩固客户关系，并推动其所在各金融业务板块的增长。据该行产品工程负责人 Franz Zambrano（图中）表示，AI 的部署将成为这一战略的关键要素。",
+  "DoorDash systems were hacked using ‘automated AI tools’": "DoorDash 披露了一起数据泄露事件：在 11 月遭受网络攻击后，用户地址与联系信息被曝光。根据 DoorDash 发布的通知，黑客利用自动化 AI 工具访问了其系统，并已直接联系信息被泄露的用户。DoorDash 表示：「受影响的用户数据各不相同，但绝大多数是联系信息，例如姓名、电子邮件地址、电话号码，以及配送地址或投递地点。」",
+  "Beyond Efficiency: How AI Could Enable a New Era of BioProsperity": "如果人工智能的下一个前沿不只是创造更多价值，而是重新思考我们所珍视之物，以及繁荣如何被创造、分享与维系，会怎样？我们关于人工智能的大多数讨论，都围绕着技术能让我们更快、更好、更大规模地做什么。但随着这些能力不断扩展，或许我们也该提出另一个问题：我们正变得在哪方面更高效，目的又是什么？",
+  "Fabric Buys PlushCare to Pair AI with Ongoing Primary Care": "Fabric 于 2026 年 12 月 4 日宣布收购 PlushCare——一家已为超过 140 万名患者提供服务的全国性虚拟初级护理机构，由此将成熟的医生网络纳入其 AI 支持的护理业务。PlushCare 将继续以自有品牌运营。患者可自主选择医生并持续就诊，护理团队则在就诊间隙提供预防与慢病管理服务。",
+  "The biggest obstacle to runaway AI is paying for compute": "一个出人意料却十分现实的障碍，或许正阻止 AI 智能体不受控制地蔓延：找到并支付其生存所需的算力。"
 }
