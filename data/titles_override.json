@@ -1532,7 +1532,7 @@
   "GoMirra Combines 18 AI Companions With Persistent Memory and Multiple Perspectives": "戈米拉结合了 18 位具有持久记忆和多种观点的 AI 公司",
   "NVIDIA Introduces DGX Spark HPC Developer Kit for Scientific Computing": "NVIDIA 介绍了 DGX Spark HPC 开发工具包用于科学计算",
   "NVIDIA DGX Spark Developer Kit Turns a Desk Into a Supercomputing Lab": "NVIDIA DGX Spark 开发套件将桌子转化为超级计算机实验室",
-  "Robo-soldier startup backed by Eric Trump misses payroll, may collapse": "由埃里克·特朗普支持的机器人士兵初创公司错过了薪水，可能会崩",
+  "Robo-soldier startup backed by Eric Trump misses payroll, may collapse": "埃里克·特朗普支持的「机器人士兵」初创公司拖欠薪资，或将倒闭",
   "Harvey Discloses PROTECTED IRAP Assessment for Australian Agencies": "哈维披露了澳大利亚机构的保护 IRAP 评估",
   "Preferred Networks Targets Faster AI Inference with MN-Core L2000": "首选网络目标与 MN-Core L2000 更快的 AI 推理",
   "All the questions Nvidia should answer on Tuesday — but probably won’t": "Nvidia 周二应该回答的所有问题，但可能不会",
@@ -3697,5 +3697,8 @@
   "AWS IAM Previews SPIFFE Identities for AI Agents and Workloads": "AWS IAM 预览面向 AI 智能体与工作负载的 SPIFFE 身份",
   "Anthropic Shares Loss Curve and Proposes Multi-Metric AI Pacing": "Anthropic 公开预训练损失曲线，提议用多指标把控前沿 AI 节奏",
   "World's wealthiest investors are putting AI at the center of their riskiest future bets": "全球最富有的投资者将 AI 置于风险最高的未来押注核心",
-  "IBM Research Finds Benign Activation Steering Raises Jailbreak Risk": "IBM 研究：良性激活引导也会提高越狱风险"
+  "IBM Research Finds Benign Activation Steering Raises Jailbreak Risk": "IBM 研究：良性激活引导也会提高越狱风险",
+  "OpenAI Memo Prioritizes Revenue Over User Growth Before Possible IPO": "IPO 前备忘录：OpenAI 将营收置于用户增长之上",
+  "Robo-soldier startup imploding after co-founder firing, missed payrolls": "联合创始人被解雇、拖欠薪资后，「机器人士兵」初创公司濒临崩盘",
+  "Anthropic Adds Pre-Storage File Checks to Claude Enterprise": "Anthropic 为 Claude Enterprise 新增存储前文件检查"
 }
