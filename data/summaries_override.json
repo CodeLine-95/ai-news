@@ -3626,5 +3626,9 @@
   "Jensen Huang’s Story Keeps Changing": "英伟达首席执行官黄仁勋周四花了三个小时，试图说服美国参议员：他既非不诚实，也不是危险地天真。",
   "Vibe-coding startups look to advertising for growth, but spam risks loom": "谷歌支持的初创公司 Emergent 与硅谷初创公司 Replit 正在把 Google Ads 集成进各自的 AI 编程平台，以帮助用户吸引客户。",
   "MIT Study Identifies Where AI Pregnancy Risk Prediction Could Help": "麻省理工学院于 2026 年 12 月 3 日报告称，其研究人员与 Kaiser Permanente 北加州分部利用常规产前数据，评估了机器学习对妊娠并发症的预测能力。该研究基于 10 年间逾 40 万例妊娠的去标识化记录，识别出部分预测结果的潜在临床用途，但这一早期模型尚不适用于日常诊疗场景。",
-  "Rumors of the encryption AI apocalypse keep coming": "警告的措辞愈发严厉。Cloudflare 首席执行官 Matthew Prince 在 X 上写道：「不要忽视这件事，不要低估它。」一篇热门帖子称：「听说了吗……[比特币]恐怕要完了。」一群全球最具影响力的科技公司宣称，亟需「尽快」采用更先进的加密标准。加密技术终结的传闻似乎并未平息。上周末，外界一度担忧 Anthropic 一项尚未公布的研究将攻破基础加密技术；事实证明，事情并未立刻演变成灾难。"
+  "Rumors of the encryption AI apocalypse keep coming": "警告的措辞愈发严厉。Cloudflare 首席执行官 Matthew Prince 在 X 上写道：「不要忽视这件事，不要低估它。」一篇热门帖子称：「听说了吗……[比特币]恐怕要完了。」一群全球最具影响力的科技公司宣称，亟需「尽快」采用更先进的加密标准。加密技术终结的传闻似乎并未平息。上周末，外界一度担忧 Anthropic 一项尚未公布的研究将攻破基础加密技术；事实证明，事情并未立刻演变成灾难。",
+  "F5 Plans Zenity Acquisition to Add AI Agent Intent Controls": "F5 于 2026 年 12 月 3 日宣布，计划以约 7 亿美元收购 Zenity，意在为其 AI 安全控制引入智能体意图上下文。这项拟议交易将把 Zenity 的安全与治理平台整合进 F5 AI 安全平台。F5 的管控措施在应用、API 和模型前端强制执行安全策略，而 Zenity 的行为分析方法则会学习智能体的身份、可访问资源、通信内容及预期任务。",
+  "Silicon Valley, is this your king?": "「这家伙是天才？他？」——Bloomberg via Getty Images。要知道，很多 AI 鼓吹者都跟我说过，黄仁勋是不可或缺的天才，英伟达——不，整个 AI 行业——都离不开他；他能力极强，还谈成了别人根本拿不下的供应链协议。而我在参议院银行委员会的证词中看到的，却是一个声称对自己创立并领导的公司几乎一无所知的人：一个「小可怜」，闹了点「小小的风流错事」，还辩称自己不可能知道英伟达的芯片流向何处，因为他忙着……呃……跟下属乱搞？买皮夹克？给唐纳德·特朗普总统拍马屁？",
+  "Google launches Pillowfort, a browser-based AI canvas for building 2D and 3D games": "谷歌今日推出 Pillowfort——由其 Google Labs 部门开发的实验性浏览器画布，可借助人工智能构建 2D 和 3D 游戏。Pillowfort 面向那些希望 AI 承担开发中繁琐工作、同时不放弃创意掌控的游戏制作者。",
+  "Could AI be used to predict pregnancy complications?": "在高收入国家中，美国的孕产妇死亡率最高，这一数字在美国各地的边缘群体中尤为突出。如今，随着人工智能工具在全美医院逐步推广，用于记录病历和辅助治疗建议等，研究人员开始思考能否构建可分析并识别风险的模型。来自麻省理工学院 Abdul Latif Jameel 医疗机器学习诊所（MIT Jameel Clinic）与北加州 Kaiser Permanente 的研究团队，近日探讨了 AI 能否更准确地识别孕期母亲面临的风险。"
 }
