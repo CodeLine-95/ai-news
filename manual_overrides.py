@@ -3704,6 +3704,12 @@ TITLE_OVERRIDES = {
     'Trump is flip-flopping on Jensen Huang — or is he?': '特朗普在黄仁勋问题上反复横跳——还是说并非如此？',
     'November sponsors-only newsletter': '11 月赞助人专属通讯',
     'IBM Open-Sources CoFrNets for Parameter-Efficient AI Models': 'IBM 开源 CoFrNets，助力参数高效的 AI 模型',
+    'Ars Live: How to make sure AI benefits society': 'Ars Live：如何确保 AI 造福社会',
+    'Post-quantum encryption upgrades could fall to cloud AI agents': '后量子加密升级或交由云端 AI 智能体完成',
+    'AWS IAM Previews SPIFFE Identities for AI Agents and Workloads': 'AWS IAM 预览面向 AI 智能体与工作负载的 SPIFFE 身份',
+    'Anthropic Shares Loss Curve and Proposes Multi-Metric AI Pacing': 'Anthropic 公开预训练损失曲线，提议用多指标把控前沿 AI 节奏',
+    "World's wealthiest investors are putting AI at the center of their riskiest future bets": '全球最富有的投资者将 AI 置于风险最高的未来押注核心',
+    'IBM Research Finds Benign Activation Steering Raises Jailbreak Risk': 'IBM 研究：良性激活引导也会提高越狱风险',
 }
 
 SUMMARY_OVERRIDES = {
@@ -7402,4 +7408,10 @@ SUMMARY_OVERRIDES = {
     'Trump is flip-flopping on Jensen Huang — or is he?': '9 月，特朗普总统在白宫外的一场 AI 简报会上与英伟达 CEO 黄仁勋同框（图：Getty Images）。目前特朗普仍在力挺陷入风波的英伟达 CEO 黄仁勋——至少暂时如此。周五上午，在黄仁勋接受参议院银行委员会为期两天的质询后，特朗普对记者表示，他认为听证会「没有任何犯罪行为，当然没有」。而就在前一天，特朗普还告诉《纽约时报》「共和党人想怎么做、怎么舒服就怎么做」，并质疑黄仁勋，引发外界猜测他正与黄仁勋划清界限。特朗普说：「我希望全部真相浮出水面，无论真相是什么，我都希望它被公开。」不过特朗普目前还没有放弃黄仁勋。',
     'November sponsors-only newsletter': "我刚刚发出了 11 月版的赞助人专属月度通讯。如果你是赞助人（或现在开始赞助），可以在这里阅读。本期内容包括：AIE 代码峰会上的 LLM 拐点、Lenny's Podcast 上关于 LLM 工程影响的讨论、我的 Claude 使用月、Fable 5.2、面向编码智能体的外部沙箱、Claude 帮助解决黎曼猜想、11 月的模型发布。我的 10 月通讯现在也可在这里查看，让你先睹为快。每月 10 美元，即可比免费版提前一个月阅读！",
     'IBM Open-Sources CoFrNets for Parameter-Efficient AI Models': 'IBM Research 于 2026 年 12 月 4 日宣布开源 CoFrNets——一种受连分数启发的神经网络层的 PyTorch 实现。在近期的语言模型实验中，该方案以少 30% 至 50% 的参数量取得了有竞争力甚至更优的性能。该代码可替换语言模型中的前馈层或注意力层。',
+    'Ars Live: How to make sure AI benefits society': '大型 AI 公司彼此竞争激烈，在许多事情上未必能达成一致。但有一件事他们众口一词：他们正在开发的技术将颠覆整个社会。然而到目前为止，社会在制定具体计划或政策方面的回应出奇缓慢，这种行动缺失与普遍反监管的特朗普政府的治理理念十分契合。情况未必非得如此。拜登政府曾发布《AI 权利法案》路线图，随后据此签署行政命令，以规范其对快速发展的行业的监管方式。这些文件旨在推动这样的理念：除其他事项外，这些系统的用户应受到保护，免受歧视和其他伤害，其隐私也应得到保护。',
+    'Post-quantum encryption upgrades could fall to cloud AI agents': '有警告称人工智能可能削弱当今的加密技术，这已将后量子加密从一项长远规划任务变成紧迫的工程任务。难点与其说是新的数学原理，不如说是必须改造的系统数量之庞大。',
+    'AWS IAM Previews SPIFFE Identities for AI Agents and Workloads': '亚马逊云科技（AWS）于 2026 年 12 月 4 日推出 IAM 智能体与工作负载身份预览版，为每个受支持的 AI 智能体和工作负载赋予唯一身份。AWS 安全博客公告称，AWS 安全令牌服务（STS）在签发短期凭证前会核验证明材料，从而让基于工作负载自身的身份取代长期有效的密钥。该预览版采用「人人可用的安全生产身份框架」（SPIFFE），配合 JSON Web 令牌（JWT）与 X.509 证书使用。',
+    'Anthropic Shares Loss Curve and Proposes Multi-Metric AI Pacing': 'Anthropic 于 2026 年 12 月 4 日公布其预训练损失曲线，并提议用多项能力与风险指标——而非仅凭预训练损失——来把控前沿 AI 的发展节奏。联合创始人兼首席科学官 Jared Kaplan 表示，若只限制损失而不约束强化学习（RL），就会忽略训练后的能力增长，并可能助长更多的强化学习投入。',
+    "World's wealthiest investors are putting AI at the center of their riskiest future bets": '根据瑞银（UBS）《亿万富翁抱负报告》，全球亿万富翁的财富增长了近 25%，达到创纪录的 19.7 万亿美元。440 位所谓的「登月」亿万富翁正将近 40% 的资本投入 AI。他们的财富增速是全体亿万富翁的两倍，近四分之三的人计划向高风险的未来项目投入更多资金。',
+    'IBM Research Finds Benign Activation Steering Raises Jailbreak Risk': 'IBM Research 于 2026 年 12 月 4 日报告，其与香港中文大学的联合研究发现，良性激活引导可能削弱语言模型的安全防护。在一项实验中，顺从性引导将 Llama-3-8B-Instruct 对直接有害请求的攻击成功率从 4% 提高到 36%。这篇 NeurIPS 2026 论文将这类意外的安全退化称为「引导外部性」。',
 }
