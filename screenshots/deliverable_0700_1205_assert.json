@@ -1,0 +1,80 @@
+{
+  "dark": {
+    "theme": "dark",
+    "active": "dark",
+    "entry_before": 0,
+    "metrics_padding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "sync_buttons": 0,
+    "pass": true
+  },
+  "light": {
+    "theme": "light",
+    "active": "light",
+    "entry_before": 0,
+    "metrics_padding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "sync_buttons": 0,
+    "pass": true
+  },
+  "auto-light": {
+    "theme": "light",
+    "active": "auto",
+    "entry_before": 0,
+    "metrics_padding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "sync_buttons": 0,
+    "pass": true
+  },
+  "auto-dark": {
+    "theme": "dark",
+    "active": "auto",
+    "entry_before": 0,
+    "metrics_padding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "sync_buttons": 0,
+    "pass": true
+  },
+  "en": {
+    "theme": "light",
+    "active": "light",
+    "entry_before": 0,
+    "metrics_padding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "sync_buttons": 0,
+    "pass": true
+  },
+  "online": {
+    "theme": "light",
+    "active": "auto",
+    "entry_before": 0,
+    "metrics_padding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "sync_buttons": 0,
+    "pass": true
+  }
+}

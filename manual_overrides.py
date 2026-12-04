@@ -3716,6 +3716,9 @@ TITLE_OVERRIDES = {
     'Second Circuit Clears Amended DMCA Claim Against OpenAI to Proceed': '第二巡回上诉法院准许对 OpenAI 的 DMCA 修订指控继续审理',
     'Agentic coding outruns the processes meant to govern it': '智能体编程的发展速度已超出旨在约束它的治理流程',
     'OpenAI is restricting its independent evaluators, Apollo Research exec says': 'OpenAI 正在限制其独立评估方，Apollo Research 高管称',
+    'AWS re:Invent takeaways: Provable security could unlock enterprise agents': 'AWS re:Invent 要点：可证明的安全性或可解锁企业智能体',
+    'TSMC Announces New Arizona Investment at Fab 5 Groundbreaking': '台积电在 Fab 5 开工仪式上宣布新的亚利桑那州投资',
+    'TSMC adds $100B to Arizona factory because everyone is thirsty for chips': '芯片需求旺盛，台积电再向亚利桑那州工厂追加 1000 亿美元',
 }
 
 SUMMARY_OVERRIDES = {
@@ -7426,4 +7429,7 @@ SUMMARY_OVERRIDES = {
     'Second Circuit Clears Amended DMCA Claim Against OpenAI to Proceed': '美国第二巡回上诉法院于 2026 年 12 月 4 日撤销了一审对 Raw Story Media 与 AlterNet Media 起诉 OpenAI 案件的驳回，并指示初审法院允许这两家出版商修改其有关 ChatGPT 训练数据的《数字千年版权法》（DMCA）指控。多数法官认为，拟议的修订起诉状合理主张了宪法第三条（Article III）的诉讼资格，即提起联邦诉讼的宪法门槛。',
     'Agentic coding outruns the processes meant to govern it': '智能体编程正以机器编写的代码涌入企业开发流程，其速度快于沿用数十年的治理流程所能吸收的限度。对银行、联邦机构及其他受监管组织而言，问题正从「是否部署编码智能体」转向「控制措施应落在何处」。',
     'OpenAI is restricting its independent evaluators, Apollo Research exec says': 'Apollo Research 高管表示，OpenAI 正在限制其独立评估方。OpenAI 在其实验室容纳独立评估方的试点项目已开始收到投诉。',
+    'AWS re:Invent takeaways: Provable security could unlock enterprise agents': '今年 AWS re:Invent 最鲜明的要点之一：智能体已取代人类开发者，成为云中最重要的新客户。不过，企业只有在能够证明智能体仍处于掌控之下时，才会放手让它们投入使用。',
+    'TSMC Announces New Arizona Investment at Fab 5 Groundbreaking': '据白宫发布的仪式官方网络直播，台积电董事长兼首席执行官魏哲家（C.C. Wei）于 2026 年 12 月 4 日在凤凰城举行的仪式上宣布，再向亚利桑那州投资 1000 亿美元，标志着 Fab 5 半导体工厂破土动工以及占地 900 英亩的南园区启动。美国总统唐纳德·特朗普表示，这一承诺将台积电计划在亚利桑那州的投资从 2650 亿美元提高到 3650 亿美元。',
+    'TSMC adds $100B to Arizona factory because everyone is thirsty for chips': '想要芯片？台积电将向其位于亚利桑那州的新芯片工厂再投入 1000 亿美元。',
 }
