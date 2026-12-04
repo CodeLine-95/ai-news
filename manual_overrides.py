@@ -3644,6 +3644,7 @@ TITLE_OVERRIDES = {
     'Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate': '英伟达 CEO 黄仁勋在参议院遭遇信誉危机',
     'Jensen Huang lied to Congress and should be prosecuted, Warren says': '沃伦称黄仁勋对国会撒谎，应受到起诉',
     'llm-glm 0.1': 'llm-glm 0.1 发布',
+    'AI cloud provider Baseten raises $3B more in funding': 'AI 云提供商 Baseten 再获 30 亿美元融资',
 }
 
 SUMMARY_OVERRIDES = {
@@ -7282,4 +7283,5 @@ SUMMARY_OVERRIDES = {
     'Analysts Weigh the Business Case for Amazon’s Open-Weight AI Push': 'CNBC 于 2026 年 12 月 3 日报道称，分析师认为亚马逊首个开放权重模型与英伟达计划中的 Nemotron 扩容，意在争夺开发者工作负载。当前 OpenRouter 每周付费 token 量在 2026 年增长 44 倍，支出仅增长 7.6 倍，暴露出使用量与收入之间不断扩大的差距。',
     'Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate': '两党参议员均对英伟达首席执行官黄仁勋的可信度提出质疑，围绕芯片走私至中国、他与特朗普的关系，以及他与前 Megaspeed 高管的私情展开追问。',
     'Jensen Huang lied to Congress and should be prosecuted, Warren says': '参议院银行委员会首席民主党议员表示，她将与同事商议，把黄仁勋移交司法部，以考虑提起刑事诉讼。',
+    'AI cloud provider Baseten raises $3B more in funding': '在上轮融资完成六个月后，AI 云提供商 Baseten 于今日披露，公司又从投资者处获得 30 亿美元资金。G 轮融资分两批进行，公司估值分别达 260 亿美元和 300 亿美元。Sands Capital 与 Altimeter Capital 领投。',
 }
