@@ -3646,6 +3646,8 @@ TITLE_OVERRIDES = {
     'llm-glm 0.1': 'llm-glm 0.1 发布',
     'AI cloud provider Baseten raises $3B more in funding': 'AI 云提供商 Baseten 再获 30 亿美元融资',
     'Baseten Raises $3B Series G at $30B Valuation to Build Durable AI': 'Baseten 以 300 亿美元估值完成 30 亿美元 G 轮融资，打造可持续 AI 平台',
+    'Qwen4-35B-A3B Brings 1M-Token Multimodal AI to Local Machines': 'Qwen4-35B-A3B 将 100 万 Token 上下文的多模态 AI 带到本地机器',
+    'Anthropic Set for December Nasdaq-100 Debut Under Accelerated Rules': 'Anthropic 或将按加速规则于 12 月纳入纳斯达克 100 指数',
 }
 
 SUMMARY_OVERRIDES = {
@@ -7286,4 +7288,6 @@ SUMMARY_OVERRIDES = {
     'Jensen Huang lied to Congress and should be prosecuted, Warren says': '参议院银行委员会首席民主党议员表示，她将与同事商议，把黄仁勋移交司法部，以考虑提起刑事诉讼。',
     'AI cloud provider Baseten raises $3B more in funding': '在上轮融资完成六个月后，AI 云提供商 Baseten 于今日披露，公司又从投资者处获得 30 亿美元资金。G 轮融资分两批进行，公司估值分别达 260 亿美元和 300 亿美元。Sands Capital 与 Altimeter Capital 领投。',
     'Baseten Raises $3B Series G at $30B Valuation to Build Durable AI': 'Baseten 于 2026 年 12 月 3 日宣布，公司以 300 亿美元估值完成 30 亿美元 G 轮融资，支持其为企业打造训练、服务和优化自有 AI 模型的统一平台。Sands Capital 与 Altimeter Capital 领投本轮。G 轮融资紧随 2026 年初的 F 轮之后，后者为 Baseten 的企业扩张提供了资金。',
+    'Qwen4-35B-A3B Brings 1M-Token Multimodal AI to Local Machines': 'Hugging Face 于 2026 年 12 月 4 日宣布，阿里巴巴 Qwen 团队以 Apache-2.0 许可发布 Qwen4-35B-A3B。该模型可接受文本、图像和视频并生成文本，原生支持 100 万 token 上下文窗口，同时在本地与生产推理框架中获得上线支持。该版本结合约 350 亿主参数与每 token 约 38 亿激活参数，另有 205 亿参数构成逐层 n-gram 嵌入表，总参数量约 560 亿。量化版本以及按需读取该嵌入表（而非将其全部载入内存）的选项，使部分 Mac 电脑也能运行该模型。',
+    'Anthropic Set for December Nasdaq-100 Debut Under Accelerated Rules': '纳斯达克于 2026 年 12 月 3 日宣布，AI 公司 Anthropic, PBC 将于 2026 年 12 月 21 日开盘前纳入纳斯达克 100 指数，适用针对符合条件的新上市公司的「快速纳入」条款。此次纳入属于年度 12 月指数成分股调整，而非单独的指数变动。包括其他新增与剔除在内的完整调整结果，计划于 2026 年 12 月 11 日收盘后公布。',
 }
