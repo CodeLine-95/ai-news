@@ -3689,5 +3689,9 @@
   "EU and eight major corporations launch chip and industrial AI push to catch up with the US and China": "在巴黎科技创作者峰会上，欧盟与 ASML、SAP、西门子及 Mistral 等八家企业宣布了八个芯片与工业 AI 项目。其中一个由产业界出资的芯片制造商预计于 2028 年推出首批设计。资金规模尚未披露，但参与方预计 2030 至 2035 年间每年可新增高达 1500 亿欧元的产出。",
   "Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model": "Hugging Face 秋季报告指出，开放模型在基准测试上仍落后专有对手两到五个月。该平台最受欢迎的五个模型中，有三个来自中国，阿里巴巴的 Qwen3.8-27B 位列第一。编码智能体在 9 月创建了每七个新仓库中的一个，机器人数据集上传速度达到去年的 15 倍。",
   "NVIDIA Expected to Delay Quarterly Filing After CFO Reassurance": "Semafor 记者 Rohan Goswami 于 2026 年 12 月 4 日援引消息人士报道称，AI 芯片制造商 NVIDIA 预计将推迟向美国证券交易委员会提交季度报告，该报道由路透社转载。消息传出后 NVIDIA 股价下跌 8%，预计延迟的原因仍不明朗。",
-  "Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015": "Black Forest Labs 表示，FLUX 3.1 Image 可在三秒内生成或编辑 100 万像素图像，并在 15 秒内处理高达 1600 万像素。其两种模式每张 100 万像素图像起价 1.5 美分。广告主可使用遮罩进行定向编辑，并让图像中的人物保持外观一致。"
+  "Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015": "Black Forest Labs 表示，FLUX 3.1 Image 可在三秒内生成或编辑 100 万像素图像，并在 15 秒内处理高达 1600 万像素。其两种模式每张 100 万像素图像起价 1.5 美分。广告主可使用遮罩进行定向编辑，并让图像中的人物保持外观一致。",
+  "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger": "黄仁勋前往国会山，本想平息一桩芯片走私传闻，结果却适得其反。",
+  "Trump is flip-flopping on Jensen Huang — or is he?": "9 月，特朗普总统在白宫外的一场 AI 简报会上与英伟达 CEO 黄仁勋同框（图：Getty Images）。目前特朗普仍在力挺陷入风波的英伟达 CEO 黄仁勋——至少暂时如此。周五上午，在黄仁勋接受参议院银行委员会为期两天的质询后，特朗普对记者表示，他认为听证会「没有任何犯罪行为，当然没有」。而就在前一天，特朗普还告诉《纽约时报》「共和党人想怎么做、怎么舒服就怎么做」，并质疑黄仁勋，引发外界猜测他正与黄仁勋划清界限。特朗普说：「我希望全部真相浮出水面，无论真相是什么，我都希望它被公开。」不过特朗普目前还没有放弃黄仁勋。",
+  "November sponsors-only newsletter": "我刚刚发出了 11 月版的赞助人专属月度通讯。如果你是赞助人（或现在开始赞助），可以在这里阅读。本期内容包括：AIE 代码峰会上的 LLM 拐点、Lenny's Podcast 上关于 LLM 工程影响的讨论、我的 Claude 使用月、Fable 5.2、面向编码智能体的外部沙箱、Claude 帮助解决黎曼猜想、11 月的模型发布。我的 10 月通讯现在也可在这里查看，让你先睹为快。每月 10 美元，即可比免费版提前一个月阅读！",
+  "IBM Open-Sources CoFrNets for Parameter-Efficient AI Models": "IBM Research 于 2026 年 12 月 4 日宣布开源 CoFrNets——一种受连分数启发的神经网络层的 PyTorch 实现。在近期的语言模型实验中，该方案以少 30% 至 50% 的参数量取得了有竞争力甚至更优的性能。该代码可替换语言模型中的前馈层或注意力层。"
 }
