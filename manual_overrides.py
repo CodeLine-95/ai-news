@@ -3684,6 +3684,9 @@ TITLE_OVERRIDES = {
     'Quantum Computing in 2027: AI Decoders Face the Real-Time Test': '2027 年量子计算：AI 解码器迎来实时考验',
     'How AI and emerging applications are reshaping enterprise software procurement: Inside the AWS Marketplace Series': 'AI 与新兴应用如何重塑企业软件采购：走进 AWS Marketplace 系列',
     'Anthropic’s CEO is still calling for someone to put the brakes on AI': 'Anthropic 首席执行官仍在呼吁有人为 AI 踩下刹车',
+    'Multiverse Computing Releases Compact Ash Models for 8 GB Edge Boards': 'Multiverse Computing 发布面向 8 GB 边缘板的紧凑型 Ash 模型',
+    'AWS reinvents the cloud for its newest customers: AI agents': 'AWS 为最新客户——AI 智能体——重塑云基础设施',
+    'Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures them': '比尔·盖茨警告：在 AI 编写的代码筑牢防线之前，空前规模的 AI 网络攻击将先波及银行与医院',
 }
 
 SUMMARY_OVERRIDES = {
@@ -7362,4 +7365,7 @@ SUMMARY_OVERRIDES = {
     'Quantum Computing in 2027: AI Decoders Face the Real-Time Test': '量子硬件持续产出测量结果，而解码器还在判断此前那些测量意味着什么。一个再聪明却迟到太久的答案，可能让系统落后。这在很现实的意义上，让时间成为正确性的一部分。',
     'How AI and emerging applications are reshaping enterprise software procurement: Inside the AWS Marketplace Series': 'AWS Marketplace 让企业能够查找并部署来自 Amazon Web Services Inc. 合作伙伴的解决方案，它也为软件增长的方向提供了路线图。2025 年 7 月，AWS 在 Marketplace 中新增了 AI 智能体与工具专区，这一品类随即快速增长。',
     'Anthropic’s CEO is still calling for someone to put the brakes on AI': 'Anthropic 首席执行官达里奥·阿莫迪（Dario Amodei）再次呼吁放缓 AI 开发，尽管该公司仍在稳步发布新的前沿模型。在周一发布的一篇长文中，阿莫迪提出了监管前沿 AI 的立法设想，其中包括对使用 AI 开发下一代模型设置「速度限制」。阿莫迪表示，这一速度限制有助于防止所谓的递归自我改进——即 AI 模型在「无需任何人类干预与理解」的情况下自主创造出下一代模型。',
+    'Multiverse Computing Releases Compact Ash Models for 8 GB Edge Boards': 'Multiverse Computing 于 2026 年 12 月 4 日发布 Ash 系列：Ash-Droid 与 Ash-Libero 两款紧凑模型，均由 Physical Intelligence 的 π0.5 模型精简而来，参数量分别为 15.1 亿与 14.6 亿。在该公司的测试中，两者均可在配备 8 GB 内存的 NVIDIA Jetson Orin Nano Super 上运行。两款模型均为视觉-语言-动作模型，可将摄像头画面与书面指令转换为机器人动作。',
+    'AWS reinvents the cloud for its newest customers: AI agents': '几年前，OpenAI、Anthropic 乃至 Google 等更直接的竞争对手在生成式 AI 领域抢得先机，Amazon 有时确实被认为落在了后面。如今它正努力扭转这一局面。',
+    'Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures them': '盖茨表示，AI 生成的代码将在五到六年内取代人类编写的不安全代码，让网络安全恢复稳定。但在那之前，人类还得面对一个难题。',
 }
