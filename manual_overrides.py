@@ -1292,7 +1292,7 @@ TITLE_OVERRIDES = {
     'Google Adds Computer Use to Gemini on Mac for Multi-Step Tasks': 'Google 在 Mac 上为多步骤任务添加了 Gemini 的计算机使用',
     'Walter Isaacson on curiosity and creativity in the AI age.': '沃尔特·艾萨克森谈到了人工智能时代的好奇心和创造力',
     'Anthropic starts trading on Wall Street': 'Anthropic 开始在华尔街交易',
-    'K4Connect Raises $8M Funding Round to Expand Senior Living AI Tools': 'K4Connect 筹集了 800 万美元的资金轮，以扩大高级生活人工智能工具',
+    'K4Connect Raises $8M Funding Round to Expand Senior Living AI Tools': 'K4Connect 完成 800 万美元融资，扩展老年生活 AI 工具',
     'Ezurio Extends Full Support to the GW16168 Edge AI Accelerator': '埃兹奥里奥扩展了对 GW16168 Edge AI 加速器的全面支持',
     'The Easily Persuadable AI Doctor': '这位容易说服的人工智能医生',
     'With the biggest IPO of all time, Anthropic’s ‘good guy’ reputation is on the line': '随着有史以来最大的 IPO，Anthropic 的声誉就在危险之中',
@@ -3682,6 +3682,8 @@ TITLE_OVERRIDES = {
     'South Korea’s Science Ministry Opens AI Agent Marketplace': '韩国科学技术信息通信部开设 AI 智能体市场',
     'MiniMax Shares Rally After M4 Release but Finish Below Intraday Peak': 'MiniMax 股价在 M4 发布后上涨，但收于日内高点下方',
     'Quantum Computing in 2027: AI Decoders Face the Real-Time Test': '2027 年量子计算：AI 解码器迎来实时考验',
+    'How AI and emerging applications are reshaping enterprise software procurement: Inside the AWS Marketplace Series': 'AI 与新兴应用如何重塑企业软件采购：走进 AWS Marketplace 系列',
+    'Anthropic’s CEO is still calling for someone to put the brakes on AI': 'Anthropic 首席执行官仍在呼吁有人为 AI 踩下刹车',
 }
 
 SUMMARY_OVERRIDES = {
@@ -4975,7 +4977,7 @@ SUMMARY_OVERRIDES = {
     'Google Adds Computer Use to Gemini on Mac for Multi-Step Tasks': '2026 年 11 月 19 日，Google 宣布在 Mac 的 Gemini 应用程序中将推出计算机使用，允许助理在本地文件，桌面应用程序和网站上进行多步的工作。用户描述所需的工作流程后，Gemini 在应用程序中的菜单，点击和类型中移动，填写表格而不是仅仅提供指示。双胞胎在一个孤立的背景窗口中执行工作，在聊天中进行现场预览。',
     'Walter Isaacson on curiosity and creativity in the AI age.': '沃尔特·艾萨克森加入 Google，讨论历史上最伟大的创新者如何在人工智能时代激发创造力和人类判断力。',
     'Anthropic starts trading on Wall Street': 'Anthropic 首席执行官达里奥·阿莫迪在公司公开亮相前在纳斯达克上演讲。照片由迈克尔·纳格尔/布鲁姆伯格通过盖蒂图像正式上市。Anthropic 正式上市。它开始在纳斯达克上交易，标签符号「ANT」以每股 111.50 美元的价格，从最初的每股 83 美元的价格上升，使公司的价值达到大约 1.5 万亿美元。这项上市是在 Anthropic 披露上市计划的近一个月后。在其漫长的 S-1 文件中，AI 公司报告说，今年上半年，该公司的净亏损为 807 亿美元，其中大部分来自不反映其业务的会计费用，以及 163 亿美元的收入。',
-    'K4Connect Raises $8M Funding Round to Expand Senior Living AI Tools': '2026 年 11 月 19 日，K4Connect 宣布筹集了由 Memento Growth Partners 领导的 800 万美元融资轮。这笔融资将支持产品开发，客户增长和 AI 能力，旨在帮助高级生活团队将信息转化为行动。这轮比赛是 K4Connect 在费城举行的 LeadingAge 年度会议上推出了其第六个互动 AI 智能体。',
+    'K4Connect Raises $8M Funding Round to Expand Senior Living AI Tools': 'K4Connect 于 2026 年 11 月 19 日宣布完成由 Memento Growth Partners 领投的 800 万美元融资。这笔资金将用于产品开发、客户增长以及 AI 能力建设，帮助老年生活服务团队把信息转化为行动。此前，K4Connect 在费城举行的 LeadingAge 年会上推出了首批六款交互式 AI 智能体。',
     'Ezurio Extends Full Support to the GW16168 Edge AI Accelerator': '在 2026 年 11 月 19 日的公告中，Ezurio 表示，在 Gateworks 收购后，它现在完全支持 GW16168，并列出了美国制造的 M.2AI 加速器和两个 GW11062 开发套件，并将基于 NXP Ara240 的卡片评分为每秒高达 40 次相当的 tera 操作（eTOPS）。这是一个支持过渡，而不是一个新的硬件首次亮相。',
     'The Easily Persuadable AI Doctor': '2026 年错过：这就是研究领域在 11 月和 12 月的最后几次会议之后的质量和数量下降和升的年度时间。为了克服这些零星的饥荒，我们正在研究一些更有趣的论文，这些论文几乎在 2026 年获得了裁员，但在更具竞争力的提交期内被其他作品推翻。',
     'With the biggest IPO of all time, Anthropic’s ‘good guy’ reputation is on the line': '今天是 Anthropic 的新开始：这是一项多年的 IPO，它击败了 SpaceX，成为有史以来最有价值的公司，筹集了 813 亿美元，并为未来的其他公众人工智能实验室首次亮相奠定了重要先例。但这不仅仅是财务里程碑。Anthropic 建立在于它优先考虑安全比其他实验室的想法上；然而，随着人工智能竞赛的加速，其高管们强调，人类只能通过第一位完成这一使命，需要大量的钱和计算。',
@@ -7358,4 +7360,6 @@ SUMMARY_OVERRIDES = {
     'South Korea’s Science Ministry Opens AI Agent Marketplace': '韩国科学技术信息通信部与国家信息社会研究院于 2026 年 12 月 4 日开设 AI 智能体市场，并同步推出与 Nol Universe 合作开发的旅行智能体。该平台由 Kakao 联盟构建，负责智能体及其配套工具的注册与分发。在政府 AI 智能体基础设施与生态项目框架下，此次上线把面向开发者的分发平台与面向消费者的应用结合在了一起。',
     'MiniMax Shares Rally After M4 Release but Finish Below Intraday Peak': '港交所市场数据显示，2026 年 12 月 4 日 MiniMax 集团股价在香港收涨 17.19%，前一天该公司刚发布 M4 人工智能模型。该股收于 155.40 港元，较前收盘价 132.60 港元上涨 22.80 港元，但收盘仅保留了盘中部分涨幅。该股开盘报 152.40 港元，日内在 145.90 至 195.80 港元之间交易，最终低于日内高点。成交额达 142.3 亿港元，成交量 8429 万股；港交所数据显示公司市值约 547.7 亿港元。',
     'Quantum Computing in 2027: AI Decoders Face the Real-Time Test': '量子硬件持续产出测量结果，而解码器还在判断此前那些测量意味着什么。一个再聪明却迟到太久的答案，可能让系统落后。这在很现实的意义上，让时间成为正确性的一部分。',
+    'How AI and emerging applications are reshaping enterprise software procurement: Inside the AWS Marketplace Series': 'AWS Marketplace 让企业能够查找并部署来自 Amazon Web Services Inc. 合作伙伴的解决方案，它也为软件增长的方向提供了路线图。2025 年 7 月，AWS 在 Marketplace 中新增了 AI 智能体与工具专区，这一品类随即快速增长。',
+    'Anthropic’s CEO is still calling for someone to put the brakes on AI': 'Anthropic 首席执行官达里奥·阿莫迪（Dario Amodei）再次呼吁放缓 AI 开发，尽管该公司仍在稳步发布新的前沿模型。在周一发布的一篇长文中，阿莫迪提出了监管前沿 AI 的立法设想，其中包括对使用 AI 开发下一代模型设置「速度限制」。阿莫迪表示，这一速度限制有助于防止所谓的递归自我改进——即 AI 模型在「无需任何人类干预与理解」的情况下自主创造出下一代模型。',
 }
