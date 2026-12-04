@@ -3667,6 +3667,12 @@ TITLE_OVERRIDES = {
     'Confidential Anthropic and OpenAI research prompted the call to move to post-quantum cryptography': 'Anthropic 与 OpenAI 的机密研究促使业界呼吁转向后量子密码学',
     'GA-Alliance Plans Gradual Rollout of Harvey’s Legal AI in 80 Countries': 'GA-Alliance 计划在 80 个国家逐步推广 Harvey 法律 AI',
     'OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says': '报道称：潜在 IPO 前，OpenAI 营收较自身预测低近 20%',
+    'Douyin Launches CLIs for AI Agents to Manage Accounts and AI Avatars': '抖音推出面向 AI 智能体的 CLI，用于管理账号与 AI 虚拟形象',
+    'Google is forcing websites to upgrade their encryption by March 2027 or face full-screen Chrome warnings': '谷歌要求网站在 2027 年 3 月前升级加密，否则将面临 Chrome 全屏警告',
+    'The Finance Organization of the Future Needs AI Automation Through the Full Invoice-to-Pay Lifecycle': '未来财务组织需要在「发票到付款」全流程实现 AI 自动化',
+    'Reframing reality': '重构现实',
+    'CircleCI Expands Smarter Testing to Reduce CI/CD Costs and Accelerate AI-Driven Development': 'CircleCI 扩展「智能测试」能力，降低 CI/CD 成本并加速 AI 驱动开发',
+    'Model Routing for AI Agents: Send Each Step to the Right LLM in Python': 'AI 智能体的模型路由：用 Python 将每一步交给合适的大模型',
 }
 
 SUMMARY_OVERRIDES = {
@@ -7328,4 +7334,10 @@ SUMMARY_OVERRIDES = {
     'Confidential Anthropic and OpenAI research prompted the call to move to post-quantum cryptography': '据《金融时报》报道，OpenAI 与 Anthropic 尚未发表的研究引发了美国机构最新一轮加密警告。AI 可能比预期更早威胁现有加密标准。报道称，目前广泛使用的 RSA-2048 尚未受到影响，但美国国家安全局（NSA）已要求两家公司暂停相关研究，并把后续工作限制在小型团队范围内。',
     'GA-Alliance Plans Gradual Rollout of Harvey’s Legal AI in 80 Countries': 'GA-Alliance 于 2026 年 12 月 4 日宣布，已选择 Harvey 的法律 AI 平台，在其国际法律与税务网络中逐步推广。该部署将服务于覆盖六大洲 80 个国家、逾 2,600 名专业人员的网络。两家公司称，这项分阶段推广计划可能是同类法律 AI 中地理覆盖范围最广的部署之一；GA-Alliance 的网络正朝着 100 个国家的规模扩张。',
     'OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says': 'OpenAI 的营收比内部预测低了近 20%。由于 GPT-6.2 发布表现疲软，其年化收入停滞在500 亿美元。与此同时，竞争对手 Anthropic 在 IPO 中融资 810 亿美元。',
+    'Douyin Launches CLIs for AI Agents to Manage Accounts and AI Avatars': '抖音开放平台于 2026 年 12 月 4 日宣布推出命令行界面（CLI）工具，为兼容的 AI 智能体提供三项能力：分析并管理已授权的个人抖音账号、创建并运营 AI 虚拟形象，以及构建互动式兴趣卡片项目。这些工具可配合能够执行命令行指令的通用智能体平台使用，包括 Trae 与 Doubao Work。',
+    'Google is forcing websites to upgrade their encryption by March 2027 or face full-screen Chrome warnings': '自 2027 年 3 月 15 日起，Chrome 将不再信任在根证书或中间证书中使用 ECDSA P-256 密钥的证书链。受影响网站的访客将看到整页警告。谷歌表示，此举将加快向后量子密码学的过渡。美国国家安全局（NSA）、网络安全与基础设施安全局（CISA）以及德国联邦信息安全办公室（BSI）均警告称，AI 可能使现有加密系统面临风险；包括 Anthropic、OpenAI 和微软在内的科技公司也支持这一转型。',
+    'The Finance Organization of the Future Needs AI Automation Through the Full Invoice-to-Pay Lifecycle': '财务团队在发票处理与审批自动化方面已取得显著进展。尽管如此，在资金划转之前，宝贵的发票情报往往流失，使企业各系统彼此割裂，制约了 AI 驱动的财务自动化潜力。',
+    'Reframing reality': '本文作者 Bo Moore 在自己的客厅里，以现实中根本不存在的机位完成了取景——图片由 Bo Moore / The Verge 提供。AI 生成的视频并不真实，但如果一段视频以真实镜头开场、向你展示真实人物，却用虚构的机位来呈现他们，你会作何感受？在 2026 年，这不再是假设。最新的视频工具可以利用现实世界拍摄的真实素材作为锚点，生成既不完全真实、也不完全是 AI 伪造的内容。如今，一个人只需用iPhone 在三脚架上拍一段自拍视频，丢进 AI 视频平台，就能生成多个机位甚至航拍镜头，而无需移动相机。',
+    'CircleCI Expands Smarter Testing to Reduce CI/CD Costs and Accelerate AI-Driven Development': 'CircleCI 正在扩展其 Smarter Testing（智能测试）能力，帮助工程团队缩短 CI/CD 流水线耗时、降低计算成本——因为 AI 编码智能体带来的代码产出量正在增加。',
+    'Model Routing for AI Agents: Send Each Step to the Right LLM in Python': '在本文中，你将学习如何把 AI 智能体的每一步交给合适的模型：当廉价模型未能通过检查时升级到更强的模型，并衡量每项被接受任务的成本。',
 }
