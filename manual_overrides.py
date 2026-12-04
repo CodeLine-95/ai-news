@@ -3663,6 +3663,10 @@ TITLE_OVERRIDES = {
     'The Missing Layer in the Agentic AI Stack: Resilience': '智能体 AI 技术栈中缺失的一层：韧性',
     'Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling': 'Google AI 发布 MedGemma 2：支持工具调用的开放医疗 AI 模型',
     'Azure HorizonDB Reaches General Availability with Vector Search and AI Functions Inside PostgreSQ': 'Azure HorizonDB 正式可用，在 PostgreSQL 中集成向量搜索与 AI 功能',
+    'Meta blocks unlabeled AI content from Instagram recommendations as synthetic influencers flood the platform': '随着合成网红涌入平台，Meta 将未标注的 AI 内容排除出 Instagram 推荐',
+    'Confidential Anthropic and OpenAI research prompted the call to move to post-quantum cryptography': 'Anthropic 与 OpenAI 的机密研究促使业界呼吁转向后量子密码学',
+    'GA-Alliance Plans Gradual Rollout of Harvey’s Legal AI in 80 Countries': 'GA-Alliance 计划在 80 个国家逐步推广 Harvey 法律 AI',
+    'OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says': '报道称：潜在 IPO 前，OpenAI 营收较自身预测低近 20%',
 }
 
 SUMMARY_OVERRIDES = {
@@ -7320,4 +7324,8 @@ SUMMARY_OVERRIDES = {
     'The Missing Layer in the Agentic AI Stack: Resilience': '设想一个智能体已在公司一线支持队列工作六个月。此时它清楚哪些客户仍在使用旧合同、工程部门在何时批准了哪些变通方案，以及各类升级问题该由谁处理。随后一次区域性宕机使其运行环境瘫痪，团队将代码重新部署到别处并让智能体恢复运行，希望一切如常。它仍能回答问题，却几乎忘掉了所有记忆。',
     'Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling': 'Google 发布 MedGemma 2，称其为面向健康 AI 开发者最先进的开放模型。MedGemma 2 是 Google 基于 Gemma 4 构建的开放医疗模型家族，可读取临床文本、影像与病历并调用工具。它提供两种规格：面向服务器的 26B 混合专家模型，以及面向手机与笔记本电脑的轻量 E4B 模型。实际转变在于从医疗问答迈向智能体工作流，例如 FHIR 病历查询、基于指南的评分编码，以及附带来源引用的回答。要点速览：26B MoE（总参数 252 亿、激活 38 亿）与 E4B（总参数约 80 亿、有效 45 亿）；已在 12.8 万 token 上下文下验证，26B 架构最高支持25.6 万 token。26B 在 BF16 下约需 58 GB 显存（建议 80 GB 以上 GPU）。',
     'Azure HorizonDB Reaches General Availability with Vector Search and AI Functions Inside PostgreSQ': '微软宣布 Azure HorizonDB 在 13 个区域正式可用。该数据库兼容 PostgreSQL，采用计算与存储分离架构，距 Ignite 2025 预览发布已有一年。此次正式版新增数据库内 AI 函数与混合搜索能力；无服务器版 Fabric HorizonDB 进入预览，仍有若干运维功能尚未提供。',
+    'Meta blocks unlabeled AI content from Instagram recommendations as synthetic influencers flood the platform': 'Meta 将把 Instagram 上未标注的、照片级逼真的 AI 内容排除出推荐流，并把标注要求扩大到 AI 生成的图片。重复违规者的整个账号资料将从推荐中移除。不过 Meta 也承认，其自身的检测技术仍容易出错。',
+    'Confidential Anthropic and OpenAI research prompted the call to move to post-quantum cryptography': '据《金融时报》报道，OpenAI 与 Anthropic 尚未发表的研究引发了美国机构最新一轮加密警告。AI 可能比预期更早威胁现有加密标准。报道称，目前广泛使用的 RSA-2048 尚未受到影响，但美国国家安全局（NSA）已要求两家公司暂停相关研究，并把后续工作限制在小型团队范围内。',
+    'GA-Alliance Plans Gradual Rollout of Harvey’s Legal AI in 80 Countries': 'GA-Alliance 于 2026 年 12 月 4 日宣布，已选择 Harvey 的法律 AI 平台，在其国际法律与税务网络中逐步推广。该部署将服务于覆盖六大洲 80 个国家、逾 2,600 名专业人员的网络。两家公司称，这项分阶段推广计划可能是同类法律 AI 中地理覆盖范围最广的部署之一；GA-Alliance 的网络正朝着 100 个国家的规模扩张。',
+    'OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says': 'OpenAI 的营收比内部预测低了近 20%。由于 GPT-6.2 发布表现疲软，其年化收入停滞在500 亿美元。与此同时，竞争对手 Anthropic 在 IPO 中融资 810 亿美元。',
 }
