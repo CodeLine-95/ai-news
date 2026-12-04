@@ -36,9 +36,9 @@
   "report_file": "/workspace/ai-news/AI资讯摘要.md",
   "data_file": "/workspace/ai-news/data/news.json",
   "checks": {
-    "total_items": 3387,
-    "translated": 3387,
-    "translation_coverage": "3387/3387 (100%)",
+    "total_items": 3338,
+    "translated": 3338,
+    "translation_coverage": "3338/3338 (100%)",
     "day_groups": 32,
     "date_format": "YYYY-MM-DD",
     "timestamp_precision": "HH:MM",
@@ -48,7 +48,7 @@
     "date_format_error": 0,
     "time_format_error": 0,
     "duplicate_ids": 0,
-    "no_cjk": 5,
+    "no_cjk": 4,
     "entry_before_rules": 0,
     "entry_before_content": "none",
     "metrics_padding": "0px (四向)",
@@ -60,8 +60,8 @@
     ],
     "auto_follows_system": true,
     "online_local_in_sync": true,
-    "last_update": "2026-12-04T07:00:49+08:00",
-    "next_update": "2026-12-04T08:00:00+08:00",
+    "last_update": "2026-12-05T04:59:44.661385+08:00",
+    "next_update": "2026-12-05T06:00:00+08:00",
     "model": "NLLB-200 离线模型(bf16)",
     "screenshots": [
       "巡检-0700-1204-默认浅色.png",
@@ -71,9 +71,9 @@
     ],
     "empty_summary_note": "1 条源站本身无摘要（2026-11-24 iFood），标题已译，非漏译（既有已知项）",
     "patrol_note": "07:00巡检：整点抓取新增4条(净增1条)，4条NLLB机翻硬伤人工定稿并沉淀覆盖表；报告3387条/100%译；本地线上一致，git push f091425 并重新发布",
-    "timestamp_count": 3483,
-    "origin_annotations": 3382,
-    "read_original_links": 3387,
+    "timestamp_count": 3434,
+    "origin_annotations": 3334,
+    "read_original_links": 3339,
     "auto_theme_follows_system": true,
     "last_patrol": "2026-12-04T07:12:00+08:00",
     "git_commit": "f091425",
@@ -81,16 +81,27 @@
     "sync_btns": 0
   },
   "this_run": {
-    "time": "2026-12-04 07:00（每小时例行巡检）",
+    "time": "2026-12-05 05:00（每小时例行巡检）",
     "type": "例行巡检（每小时）",
-    "service": "在线；07:00整点抓取新增4条(净增1条)；本地线上同步 3387/3387（100%译文）",
-    "new_items_this_cycle": 4,
-    "net_items_change": 1,
-    "translation_coverage": "3387/3387 (100%)",
+    "service": "在线；05:00整点抓取后过期裁剪至3338条/32天，100%翻译；NLLB-200离线引擎就绪；SKIP_FIRST_FETCH=1重启加载定稿",
+    "new_items_this_cycle": 3,
+    "new_items_detail": [
+      "04:05 Anthropic存储前文件检查",
+      "04:37机器人士兵创业公司崩盘",
+      "04:45 OpenAI营收优先于用户增长"
+    ],
+    "expired_pruned": 10,
+    "translation_coverage": "3338/3338 (100%)",
     "code_changed": true,
     "republished": true,
     "quality_upgraded": 4,
-    "retranslate": "未触发全量重译（会覆盖历史人工定稿）；4条机翻硬伤人工定稿并写入覆盖表",
+    "retranslate": "未触发全量重译（会覆盖历史人工定稿）；改为定点定稿3条新增+1条历史坏覆盖表",
+    "fixed_titles": [
+      "IPO 前备忘录：OpenAI 将营收置于用户增长之上",
+      "联合创始人被解雇、拖欠薪资后，「机器人士兵」初创公司濒临崩盘",
+      "Anthropic 为 Claude Enterprise 新增存储前文件检查",
+      "埃里克·特朗普支持的「机器人士兵」初创公司拖欠薪资，或将倒闭"
+    ],
     "styles": {
       "entry_before_rules": 0,
       "metrics_padding_all_zero": true,
@@ -103,27 +114,20 @@
       "auto_follows_system": true,
       "en_view_switch": true
     },
-    "git_push": "已推送 f091425（4条定稿+覆盖表+巡检脚本）",
-    "republish": "已重新发布，域名/sharecode 不变；本地与线上 API 均 3387/3387",
+    "browser_assertions": "六态全通过（light/dark/auto_light/auto_dark/en/online）",
+    "git_push": "0a1a423 已推送至 https://github.com/CodeLine-95/ai-news.git",
+    "republish": "已重新发布；线上API与本地均3338/3338，sharecode YM64NRHD37 完整保留",
     "screenshots": [
-      "巡检-0700-1204-默认浅色.png",
-      "巡检-0700-1204-暗黑.png",
-      "巡检-0700-1204-系统自动.png",
-      "巡检-0700-1204-英文原文视图.png"
+      "deliverable_0500_1205_light.png",
+      "deliverable_0500_1205_dark.png",
+      "deliverable_0500_1205_auto_light.png",
+      "deliverable_0500_1205_auto_dark.png",
+      "deliverable_0500_1205_en.png",
+      "deliverable_0500_1205_online.png"
     ]
   },
-  "last_inspection": {
-    "time": "2026-12-04T07:12:00+08:00",
-    "service_online": true,
-    "local_total": 3387,
-    "local_translated": 3387,
-    "coverage": "100%",
-    "new_items": 4,
-    "net_items": 1,
-    "retranslate": false,
-    "fixed_items": 4,
-    "online_local_in_sync": true
-  },
-  "last_patrol": "2026-12-04T07:12:00+08:00",
-  "git_commit": "f091425"
+  "last_inspection": "2026-12-05T05:00:00+08:00",
+  "last_patrol": "2026-12-05T05:00:00+08:00",
+  "git_commit": "0a1a423",
+  "patrol_note": "05点巡检：05:00整点抓取后过期裁剪至3338条/32天；3条新增NLLB机翻有语义硬伤（营收优先译反、imploding译为爆发、missed payrolls译为错过薪水），已定点人工定稿并同步manual_overrides.py+两JSON覆盖表，SKIP_FIRST_FETCH=1重启加载；另修正1条历史坏覆盖表；git push 0a1a423并重新发布；sharecode完整保留；六态浏览器断言全通过。"
 }
