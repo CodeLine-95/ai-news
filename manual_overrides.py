@@ -3722,6 +3722,8 @@ TITLE_OVERRIDES = {
     'F5 to acquire AI agent security specialist Zenity for $700M': 'F5 将以 7 亿美元收购 AI 智能体安全专家 Zenity',
     'Sierra completes 3 months of work in 2 days with Codex': 'Sierra 借助 Codex 两天完成三个月的工作',
     'Talk Python: Hello Python 3.15, now we can use 3.11': 'Talk Python 播客：你好 Python 3.15，现在我们能用 Python 3.11 了',
+    'OpenAI’s annualized revenue reportedly hovers at $50B': '据报道，OpenAI 的年化营收徘徊在 500 亿美元左右',
+    'NVIDIA Delays 10-Q Over Financial Reporting Control Weaknesses': '因财务报告内控缺陷，NVIDIA 推迟提交 10-Q 报表',
 }
 
 SUMMARY_OVERRIDES = {
@@ -7438,4 +7440,6 @@ SUMMARY_OVERRIDES = {
     'F5 to acquire AI agent security specialist Zenity for $700M': 'F5 正在收购 Zenity——一家帮助企业防止其 AI 智能体滥用业务数据的初创公司。两家公司周四表示，这笔交易价值约 7 亿美元。据 CTech 报道，这比 Zenity 上一轮估值高出 2 亿美元。',
     'Sierra completes 3 months of work in 2 days with Codex': 'Sierra 使用 Codex 构建并扩展了一个内部 AI 平台，帮助员工查找答案、准备会议、交付代码等。',
     'Talk Python: Hello Python 3.15, now we can use 3.11': '我作为嘉宾参加了与 Michael Kennedy 主持的最新一期 Talk Python 播客。我们聊了许多话题——Datasette Lite 和 Datasette Agent、我写的关于「为什么 Python 3.15 意味着我可以开始使用 Python 3.11」的文章，以及其他许多有趣的延伸话题。结尾我还顺便为 PSF 年度募捐活动和 PyCon US 2027 征稿（截止日期 12 月 19 日）做了宣传。',
+    'OpenAI’s annualized revenue reportedly hovers at $50B': '据报道，本季度营收停滞不前，但该公司称其两款新的前沿模型出现了计费问题，广告收入可能正在改善。',
+    'NVIDIA Delays 10-Q Over Financial Reporting Control Weaknesses': 'NVIDIA 在 2026 年 12 月 4 日提交的延迟申报通知中称，因发现财务报告内部控制存在重大缺陷，无法按时提交截至 2026 年 10 月 25 日季度的 10-Q 表格。此外，此前若干管理层控制结论及普华永道（PricewaterhouseCoopers）的相关报告也不应再被依赖。',
 }
