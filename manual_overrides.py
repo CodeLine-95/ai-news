@@ -3736,6 +3736,7 @@ TITLE_OVERRIDES = {
     'Cloud 2.0 builds AI primitives as agents become developers': '云 2.0 兴起：随着智能体成为开发者，AI 基础构件逐步成形',
     'YouTube cuts "fully AI" songs from music subscription payouts and adds voice-mimicry detection for artists': 'YouTube 将「纯 AI」歌曲排除出音乐订阅分成，并为艺术家新增声音模仿检测',
     'Workplace AI in 2027: Companies Will Redesign Jobs Around Tasks Agents Can Do': '2027 年职场 AI：企业将围绕智能体能完成的任务重新设计岗位',
+    'Doordash confirms hackers used AI tools to breach customer data across four countries': 'DoorDash 证实黑客利用 AI 工具窃取四个国家的客户数据',
 }
 
 SUMMARY_OVERRIDES = {
@@ -7466,4 +7467,5 @@ SUMMARY_OVERRIDES = {
     'Cloud 2.0 builds AI primitives as agents become developers': '云 2.0 的到来正重演首个公共云时代的剧本：开发者推动采用，安全成为关键门槛，一批新型初创公司在 Amazon Web Services（AWS）之上构建服务。',
     'YouTube cuts "fully AI" songs from music subscription payouts and adds voice-mimicry detection for artists': 'YouTube 今后将把完全由 AI 生成的歌曲排除在音乐订阅分成之外，让更多收入流向人类艺术家。新工具还能检测参与艺术家的歌声是否被 AI 复制。环球音乐（Universal Music）高管迈克尔·纳什（Michael Nash）对这一举措表示欢迎，称粉丝订阅是为了艺术家，而不是为了 AI。',
     'Workplace AI in 2027: Companies Will Redesign Jobs Around Tasks Agents Can Do': '拿走初级员工一天里的「初稿」工作，其他事情也会随之改变。员工可能获得更多时间投入更棘手的工作，但也会失去通过反复起草学会识别优质初稿的过程。自动化在改变任务的同时，也改变了练兵场。这使得 2027 年的劳动力规划，比单纯计算节省了多少工时更复杂。',
+    'Doordash confirms hackers used AI tools to breach customer data across four countries': 'DoorDash 披露一起数据泄露事件：黑客利用 AI 工具访问了美国、加拿大、澳大利亚和新西兰的用户数据。姓名、电子邮箱和收货地址被泄露，但支付数据未受影响，该公司表示。DoorDash 计划扩大其自研 AI 驱动的漏洞扫描范围。',
 }

@@ -3725,5 +3725,6 @@
   "Anthropic delays AI model training to address safety, \"self improvement\" concerns": "9 月，Anthropic 首席执行官达里奥·阿莫迪（Dario Amodei）坚称，AI 行业可能需要放慢前沿模型开发，以应对安全和「对齐」担忧。在今天早上的一篇后续博客文章中，阿莫迪详细阐述了这些想法，并解释了新宣布的将公司下一个模型预训练推迟六周的原因。阿莫迪表示，这次推迟（Anthropic 称将使该模型的训练周期从 11 月推迟到次年 1 月）并非针对任何具体的安全事件，而是一项「主动」举措，让公司有更多时间修复内部系统中新发现的安全问题、用内部开发的代码替换第三方依赖，并总体上达到「比以往更高的对齐与安全标准」。",
   "Cloud 2.0 builds AI primitives as agents become developers": "云 2.0 的到来正重演首个公共云时代的剧本：开发者推动采用，安全成为关键门槛，一批新型初创公司在 Amazon Web Services（AWS）之上构建服务。",
   "YouTube cuts \"fully AI\" songs from music subscription payouts and adds voice-mimicry detection for artists": "YouTube 今后将把完全由 AI 生成的歌曲排除在音乐订阅分成之外，让更多收入流向人类艺术家。新工具还能检测参与艺术家的歌声是否被 AI 复制。环球音乐（Universal Music）高管迈克尔·纳什（Michael Nash）对这一举措表示欢迎，称粉丝订阅是为了艺术家，而不是为了 AI。",
-  "Workplace AI in 2027: Companies Will Redesign Jobs Around Tasks Agents Can Do": "拿走初级员工一天里的「初稿」工作，其他事情也会随之改变。员工可能获得更多时间投入更棘手的工作，但也会失去通过反复起草学会识别优质初稿的过程。自动化在改变任务的同时，也改变了练兵场。这使得 2027 年的劳动力规划，比单纯计算节省了多少工时更复杂。"
+  "Workplace AI in 2027: Companies Will Redesign Jobs Around Tasks Agents Can Do": "拿走初级员工一天里的「初稿」工作，其他事情也会随之改变。员工可能获得更多时间投入更棘手的工作，但也会失去通过反复起草学会识别优质初稿的过程。自动化在改变任务的同时，也改变了练兵场。这使得 2027 年的劳动力规划，比单纯计算节省了多少工时更复杂。",
+  "Doordash confirms hackers used AI tools to breach customer data across four countries": "DoorDash 披露一起数据泄露事件：黑客利用 AI 工具访问了美国、加拿大、澳大利亚和新西兰的用户数据。姓名、电子邮箱和收货地址被泄露，但支付数据未受影响，该公司表示。DoorDash 计划扩大其自研 AI 驱动的漏洞扫描范围。"
 }
