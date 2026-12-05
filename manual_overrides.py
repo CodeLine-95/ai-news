@@ -3719,6 +3719,9 @@ TITLE_OVERRIDES = {
     'AWS re:Invent takeaways: Provable security could unlock enterprise agents': 'AWS re:Invent 要点：可证明的安全性或可解锁企业智能体',
     'TSMC Announces New Arizona Investment at Fab 5 Groundbreaking': '台积电在 Fab 5 开工仪式上宣布新的亚利桑那州投资',
     'TSMC adds $100B to Arizona factory because everyone is thirsty for chips': '芯片需求旺盛，台积电再向亚利桑那州工厂追加 1000 亿美元',
+    'F5 to acquire AI agent security specialist Zenity for $700M': 'F5 将以 7 亿美元收购 AI 智能体安全专家 Zenity',
+    'Sierra completes 3 months of work in 2 days with Codex': 'Sierra 借助 Codex 两天完成三个月的工作',
+    'Talk Python: Hello Python 3.15, now we can use 3.11': 'Talk Python 播客：你好 Python 3.15，现在我们能用 Python 3.11 了',
 }
 
 SUMMARY_OVERRIDES = {
@@ -7432,4 +7435,7 @@ SUMMARY_OVERRIDES = {
     'AWS re:Invent takeaways: Provable security could unlock enterprise agents': '今年 AWS re:Invent 最鲜明的要点之一：智能体已取代人类开发者，成为云中最重要的新客户。不过，企业只有在能够证明智能体仍处于掌控之下时，才会放手让它们投入使用。',
     'TSMC Announces New Arizona Investment at Fab 5 Groundbreaking': '据白宫发布的仪式官方网络直播，台积电董事长兼首席执行官魏哲家（C.C. Wei）于 2026 年 12 月 4 日在凤凰城举行的仪式上宣布，再向亚利桑那州投资 1000 亿美元，标志着 Fab 5 半导体工厂破土动工以及占地 900 英亩的南园区启动。美国总统唐纳德·特朗普表示，这一承诺将台积电计划在亚利桑那州的投资从 2650 亿美元提高到 3650 亿美元。',
     'TSMC adds $100B to Arizona factory because everyone is thirsty for chips': '想要芯片？台积电将向其位于亚利桑那州的新芯片工厂再投入 1000 亿美元。',
+    'F5 to acquire AI agent security specialist Zenity for $700M': 'F5 正在收购 Zenity——一家帮助企业防止其 AI 智能体滥用业务数据的初创公司。两家公司周四表示，这笔交易价值约 7 亿美元。据 CTech 报道，这比 Zenity 上一轮估值高出 2 亿美元。',
+    'Sierra completes 3 months of work in 2 days with Codex': 'Sierra 使用 Codex 构建并扩展了一个内部 AI 平台，帮助员工查找答案、准备会议、交付代码等。',
+    'Talk Python: Hello Python 3.15, now we can use 3.11': '我作为嘉宾参加了与 Michael Kennedy 主持的最新一期 Talk Python 播客。我们聊了许多话题——Datasette Lite 和 Datasette Agent、我写的关于「为什么 Python 3.15 意味着我可以开始使用 Python 3.11」的文章，以及其他许多有趣的延伸话题。结尾我还顺便为 PSF 年度募捐活动和 PyCon US 2027 征稿（截止日期 12 月 19 日）做了宣传。',
 }
