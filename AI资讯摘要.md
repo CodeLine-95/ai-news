@@ -1,23 +1,23 @@
 # AI 领域重点资讯摘要
 
-> 共 **3250** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-06 01:59**
+> 共 **3252** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-06 01:59**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3250/3250 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3252/3252 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 515 · **融资** 298 · **大模型** 278 · **NVIDIA** 246 · **Google** 205 · **OpenAI** 203 · **Anthropic** 198 · **AI 编程** 130
+**AI Agent** 515 · **融资** 298 · **大模型** 278 · **NVIDIA** 246 · **Google** 205 · **OpenAI** 204 · **Anthropic** 199 · **AI 编程** 130
 
 
-## 2026-12-06（周日）· 4 条
+## 2026-12-06（周日）· 6 条
 
 **当日要点**
 
 - `00:07` **Anthropic 与 OpenAI 收紧模型后，中国 AI 开发者转向对 Google Gemini 4 进行模型蒸馏** — *The Decoder*
+- `02:13` **引述 OpenAI 与 Anthropic 的联合声明** — *Simon Willison*
 - `01:46` **AI 发现弱点后，Anthropic 与 OpenAI 提前后量子加密迁移** — *Unite.AI*
-- `00:45` **黄仁勋在国会闭门证词中被问及关键问题时表示「不记得」** — *TechCrunch*
 
 **全部资讯**
 
@@ -29,6 +29,10 @@
   - 英伟达首席执行官黄仁勋在其国会闭门证词中，有 138 次回答「我不记得」，另有 122 次回答「我不知道」。
 - `00:07` **Anthropic 与 OpenAI 收紧模型后，中国 AI 开发者转向对 Google Gemini 4 进行模型蒸馏**（原文：Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models） — *The Decoder* · [阅读原文](https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/)
   - 据 The Information 报道，在 OpenAI 与 Anthropic 收紧其最新模型的安全措施后，中国 AI 开发者越来越多地以 Google 新款 Gemini 4 Carbon 与 Gemini 4 Neon 模型为蒸馏目标。
+- `02:51` **YouTube 称将停止向「完全由 AI 生成」的曲目支付订阅分成**（原文：YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/)
+  - YouTube 表示并未删除 AI 生成的音乐，也没有对其完全取消变现。
+- `02:13` **引述 OpenAI 与 Anthropic 的联合声明**（原文：Quoting Joint statement from OpenAI and Anthropic） — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/)
+  - 近几个月，OpenAI 与 Anthropic 的研究人员在测试未发布模型时，分别发现保护互联网的部分加密技术存在弱点。这些弱点源于底层数学，且一直存在。相关发现不影响 NIST 的后量子标准，也不会对公众构成直接威胁。［……］我们强烈支持政府加快转向后量子密码学的呼吁——新标准基于不同的数学原理，不存在相同弱点。这些弱点也与 Anthropic 近期关于格密码的论文无关。
 
 ## 2026-12-05（周六）· 54 条
 
@@ -6867,15 +6871,15 @@
 
 - *Unite.AI* 1509 条 `████████████████████`
 - *SiliconANGLE* 359 条 `█████`
-- *TechCrunch* 288 条 `████`
+- *TechCrunch* 289 条 `████`
 - *The Decoder* 240 条 `███`
 - *The Verge* 188 条 `██`
 - *Wired* 104 条 `█`
 - *Marktechpost* 99 条 `█`
 - *OpenAI* 89 条 `█`
 - *InfoQ AI* 82 条 `█`
+- *Simon Willison* 56 条 `█`
 - *Ars Technica* 56 条 `█`
-- *Simon Willison* 55 条 `█`
 - *NVIDIA Blog* 40 条 `█`
 - *ML Mastery* 34 条 `█`
 - *MIT News AI* 28 条 `█`

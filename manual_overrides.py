@@ -3740,6 +3740,8 @@ TITLE_OVERRIDES = {
     'Jensen Huang does not recall': '黄仁勋在国会闭门证词中被问及关键问题时表示「不记得」',
     "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models": 'Anthropic 与 OpenAI 收紧模型后，中国 AI 开发者转向对 Google Gemini 4 进行模型蒸馏',
     'Anthropic and OpenAI Move Up Post-Quantum Migration After AI Discoveries': 'AI 发现弱点后，Anthropic 与 OpenAI 提前后量子加密迁移',
+    'Quoting Joint statement from OpenAI and Anthropic': '引述 OpenAI 与 Anthropic 的联合声明',
+    'YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts': 'YouTube 称将停止向「完全由 AI 生成」的曲目支付订阅分成',
 }
 
 SUMMARY_OVERRIDES = {
@@ -7475,4 +7477,6 @@ SUMMARY_OVERRIDES = {
     "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models": '据 The Information 报道，在 OpenAI 与 Anthropic 收紧其最新模型的安全措施后，中国 AI 开发者越来越多地以 Google 新款 Gemini 4 Carbon 与 Gemini 4 Neon 模型为蒸馏目标。',
     'AWS and the economics of expertise': '人工智能智能体是一类全新的计算元素——与确定性运行的传统应用不同，它们具备适应性。它们已经在独立任务中创造价值。但要将它们部署到构成企业管理活动的复杂、跨职能工作中，仍需要目前尚不存在的共享基础设施。',
     'Anthropic and OpenAI Move Up Post-Quantum Migration After AI Discoveries': 'Anthropic 与 OpenAI 在 2026 年 12 月 5 日的联合声明中表示，研究人员在分别测试未发布模型时，发现了保护互联网的部分加密技术中的弱点。两家公司都将各自系统向后量子加密的迁移计划从数年之后提前到 2027 年上半年，其中关键系统将更早完成。',
+    'Quoting Joint statement from OpenAI and Anthropic': '近几个月，OpenAI 与 Anthropic 的研究人员在测试未发布模型时，分别发现保护互联网的部分加密技术存在弱点。这些弱点源于底层数学，且一直存在。相关发现不影响 NIST 的后量子标准，也不会对公众构成直接威胁。［……］我们强烈支持政府加快转向后量子密码学的呼吁——新标准基于不同的数学原理，不存在相同弱点。这些弱点也与 Anthropic 近期关于格密码的论文无关。',
+    'YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts': 'YouTube 表示并未删除 AI 生成的音乐，也没有对其完全取消变现。',
 }
