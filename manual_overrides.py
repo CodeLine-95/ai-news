@@ -3739,6 +3739,7 @@ TITLE_OVERRIDES = {
     'Doordash confirms hackers used AI tools to breach customer data across four countries': 'DoorDash 证实黑客利用 AI 工具窃取四个国家的客户数据',
     'Jensen Huang does not recall': '黄仁勋在国会闭门证词中被问及关键问题时表示「不记得」',
     "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models": 'Anthropic 与 OpenAI 收紧模型后，中国 AI 开发者转向对 Google Gemini 4 进行模型蒸馏',
+    'Anthropic and OpenAI Move Up Post-Quantum Migration After AI Discoveries': 'AI 发现弱点后，Anthropic 与 OpenAI 提前后量子加密迁移',
 }
 
 SUMMARY_OVERRIDES = {
@@ -7472,4 +7473,6 @@ SUMMARY_OVERRIDES = {
     'Doordash confirms hackers used AI tools to breach customer data across four countries': 'DoorDash 披露一起数据泄露事件：黑客利用 AI 工具访问了美国、加拿大、澳大利亚和新西兰的用户数据。姓名、电子邮箱和收货地址被泄露，但支付数据未受影响，该公司表示。DoorDash 计划扩大其自研 AI 驱动的漏洞扫描范围。',
     'Jensen Huang does not recall': '英伟达首席执行官黄仁勋在其国会闭门证词中，有 138 次回答「我不记得」，另有 122 次回答「我不知道」。',
     "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models": '据 The Information 报道，在 OpenAI 与 Anthropic 收紧其最新模型的安全措施后，中国 AI 开发者越来越多地以 Google 新款 Gemini 4 Carbon 与 Gemini 4 Neon 模型为蒸馏目标。',
+    'AWS and the economics of expertise': '人工智能智能体是一类全新的计算元素——与确定性运行的传统应用不同，它们具备适应性。它们已经在独立任务中创造价值。但要将它们部署到构成企业管理活动的复杂、跨职能工作中，仍需要目前尚不存在的共享基础设施。',
+    'Anthropic and OpenAI Move Up Post-Quantum Migration After AI Discoveries': 'Anthropic 与 OpenAI 在 2026 年 12 月 5 日的联合声明中表示，研究人员在分别测试未发布模型时，发现了保护互联网的部分加密技术中的弱点。两家公司都将各自系统向后量子加密的迁移计划从数年之后提前到 2027 年上半年，其中关键系统将更早完成。',
 }

@@ -1,19 +1,92 @@
 {
-  "metricsPadding": [
-    "0px",
-    "0px",
-    "0px",
-    "0px"
-  ],
-  "metricsPaddingAllZero": true,
-  "entryBefore": false,
-  "entryBeforeContent": "none",
-  "syncButtons": 0,
-  "entries": 2936,
-  "themeModes": [
-    "dark",
-    "light",
-    "auto"
-  ],
-  "autoResolvedBg": ""
+  "light": {
+    "entry_before_rules": 0,
+    "entry_before_content": "none",
+    "metrics_padding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "metrics_padding_all_zero": true,
+    "sync_buttons": [],
+    "entries": 3250,
+    "data_theme": "light",
+    "bg": "rgb(244, 247, 251)"
+  },
+  "dark": {
+    "entry_before_rules": 0,
+    "entry_before_content": "none",
+    "metrics_padding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "metrics_padding_all_zero": true,
+    "sync_buttons": [],
+    "entries": 3250,
+    "data_theme": "dark",
+    "bg": "rgb(7, 12, 22)"
+  },
+  "auto_light": {
+    "entry_before_rules": 0,
+    "entry_before_content": "none",
+    "metrics_padding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "metrics_padding_all_zero": true,
+    "sync_buttons": [],
+    "entries": 3250,
+    "data_theme": "light",
+    "bg": "rgb(244, 247, 251)"
+  },
+  "auto_dark": {
+    "entry_before_rules": 0,
+    "entry_before_content": "none",
+    "metrics_padding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "metrics_padding_all_zero": true,
+    "sync_buttons": [],
+    "entries": 3250,
+    "data_theme": "dark",
+    "bg": "rgb(7, 12, 22)"
+  },
+  "en": {
+    "entry_before_rules": 0,
+    "entry_before_content": "none",
+    "metrics_padding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "metrics_padding_all_zero": true,
+    "sync_buttons": [],
+    "entries": 3250,
+    "data_theme": "light",
+    "bg": "rgb(244, 247, 251)"
+  },
+  "online": {
+    "entry_before_rules": 0,
+    "entry_before_content": "none",
+    "metrics_padding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "metrics_padding_all_zero": true,
+    "sync_buttons": [],
+    "entries": 3250,
+    "data_theme": "light",
+    "bg": "rgb(244, 247, 251)"
+  }
 }
