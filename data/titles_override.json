@@ -1669,7 +1669,7 @@
   "Detectify’s Agentic Tooling lets AI agents test suspected flaws in running applications": "检测智能体工具允许 AI 智能体在运行应用程序中测试疑似缺陷",
   "Flagship Pioneering Launches London Lab to Build AI-Native Companies": "Flagship Pioneering 在伦敦设立实验室，孵化 AI 原生公司",
   "Mercari Plans AI-Led US Venture for Japanese Pop Culture Goods": "商家计划为日本流行文化商品的 AI-led 美国企业",
-  "Experts Question Anthropic’s IPO Safeguards for Public Benefit": "专家问，人类的 IPO 保障措施是为了公共利益",
+  "Experts Question Anthropic’s IPO Safeguards for Public Benefit": "专家质疑 Anthropic 为公共利益设立的 IPO 保障措施",
   "Daisytuner Raises €6M Seed to Expand Daisyflow and Compiler Technology": "戴西图纳公司筹集了 600 万欧元的种子，以扩大戴西流和编译器技术",
   "Advancing computer-use agents for healthcare teams": "为医疗团队提供先进的计算机使用智能体",
   "More ways to move care forward with ChatGPT for Healthcare": "更多方法可以通过 ChatGPT 医疗保健推进护理",
@@ -1723,7 +1723,7 @@
   "Beware the New AI-Fueled Ransomware Boom": "警新型人工智能驱动的 Ransomware 繁荣",
   "What Is the NIST AI Risk Management Framework? A Guide for AI Teams": "尼斯特人工智能风险管理框架是什么？人工智能团队的指南",
   "OpenAI reassigns robotics researchers to other teams as general-purpose models might make specialized robotics AI unnecessary": "OpenAI 将机器人研究人员 reassigns 给其他球队，因为一般用途模型可能会使专业化机器人 AI 不必要",
-  "Anthropic can already retrain Mythos with \"a fraction of the compute originally needed,\" says former researcher Coxon": "「人类」已经可以用「最初需要的计算的微小部分」重新训练神话「，前研究员科克森说」",
+  "Anthropic can already retrain Mythos with \"a fraction of the compute originally needed,\" says former researcher Coxon": "前研究员科克森称：Anthropic 如今只需「原始算力的一小部分」即可重新训练 Mythos",
   "Anakapalli MoU Maps 400 MW And 1,400 MW AirTrunk Campus Proposals": "安卡帕利谅解备忘录地图 400 兆瓦和 1,400 兆瓦的 AirTrunk 校园提案",
   "No Pilots. Few Air Traffic Controllers. What Could Go Wrong?": "没有飞行员，很少有空中交通管制员，什么可能会发生错误？",
   "Stanford Research Open-Sources Memorilla, a Latent Memory Module for Frozen LLMs": "斯坦福研究开源备忘录，一个冷的 LLMs 的潜伏记忆模块",
@@ -2214,7 +2214,7 @@
   "Intel and Altera Develop Modular Sensor Bridges for Physical AI": "Intel 和 Altera 开发了物理 AI 的模块化传感器桥梁",
   "Google Expands Adobe Integrations Across Drive, Gemini and Search": "Google 扩大了 Adobe 整合在驱动器，Gemini 和搜索中",
   "Commvault Partners with Zscaler to Govern and Recover Enterprise AI Agents": "康沃尔特与 Zscaler 合作，管理和恢复企业 AI 智能体",
-  "Anthropic's Fable 5.2 completes 41 percent of real freelance jobs, up from 2.5 percent a year ago": "人类的 5.2 传奇完成了 41%的真实自由职业工作，高于一年前的 2.5%",
+  "Anthropic's Fable 5.2 completes 41 percent of real freelance jobs, up from 2.5 percent a year ago": "Anthropic 的 Fable 5.2 完成 41% 的真实自由职业任务，高于一年前的 2.5%",
   "Anthropic targets $1.4 trillion IPO": "Anthropic 的目标是 1.4 万亿美元的 IPO",
   "Adobe brings AI agents and new creative tools to Photoshop, Premiere, and Firefly": "亚多贝将 AI 智能体和新的创意工具带来 Photoshop，Premiere 和 Firefly",
   "Anthropic sets IPO price range of $70 to $78 per share to reach an implied valuation of $1.404 trillion": "Anthropic 设定 IPO 价格范围为每股 70 至 78 美元，以实现暗示估值 1.404 万亿美元",
@@ -3714,5 +3714,7 @@
   "NVIDIA Delays 10-Q Over Financial Reporting Control Weaknesses": "因财务报告内控缺陷，NVIDIA 推迟提交 10-Q 报表",
   "In new SEC filing, Nvidia faults its own bosses as Huang probe continues": "随着对黄仁勋的调查持续，NVIDIA 在最新 SEC 文件中归咎于自家高管",
   "OpenAI Reports Six Manuscripts Disprove 4D Smooth Poincaré Conjecture": "OpenAI 报告六份手稿驳斥四维光滑庞加莱猜想",
-  "House Panels Release Jensen Huang Transcript on Chip Diversion": "众议院委员会公布黄仁勋关于芯片转移的问询笔录"
+  "House Panels Release Jensen Huang Transcript on Chip Diversion": "众议院委员会公布黄仁勋关于芯片转移的问询笔录",
+  "Liam Byrne Seeks Confidential METR Report After Anthropic Refusal": "Anthropic 拒绝后，利亚姆·伯恩寻求保密的 METR 报告",
+  "Anthropic Model Finds 18-Year-Old Pre-Boot Firmware Flaw": "Anthropic 模型发现存在 18 年的启动前固件漏洞"
 }
