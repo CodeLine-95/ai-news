@@ -1,0 +1,224 @@
+[
+  {
+    "shot": "巡检截图-0500_1206_默认浅色.png",
+    "ok": true,
+    "checks": {
+      "theme_ok": true,
+      "metrics_padding_zero": true,
+      "entry_before_zero": true,
+      "no_sync_btn": true,
+      "three_themes": true,
+      "two_views": true,
+      "entries_rendered": true,
+      "en_view": true
+    },
+    "data": {
+      "theme": "light",
+      "metricsPadding": [
+        "0px",
+        "0px",
+        "0px",
+        "0px"
+      ],
+      "entryBefore": 0,
+      "syncBtns": 0,
+      "themeBtns": [
+        "dark",
+        "light",
+        "auto"
+      ],
+      "viewBtns": [
+        "zh",
+        "en"
+      ],
+      "entries": 3226,
+      "total": "3226",
+      "firstTitle": "OpenAI 与 Anthropic 称新发现的加密漏洞「并非迫在眉睫的威胁」"
+    }
+  },
+  {
+    "shot": "巡检截图-0500_1206_暗黑.png",
+    "ok": true,
+    "checks": {
+      "theme_ok": true,
+      "metrics_padding_zero": true,
+      "entry_before_zero": true,
+      "no_sync_btn": true,
+      "three_themes": true,
+      "two_views": true,
+      "entries_rendered": true,
+      "en_view": true
+    },
+    "data": {
+      "theme": "dark",
+      "metricsPadding": [
+        "0px",
+        "0px",
+        "0px",
+        "0px"
+      ],
+      "entryBefore": 0,
+      "syncBtns": 0,
+      "themeBtns": [
+        "dark",
+        "light",
+        "auto"
+      ],
+      "viewBtns": [
+        "zh",
+        "en"
+      ],
+      "entries": 3226,
+      "total": "3226",
+      "firstTitle": "OpenAI 与 Anthropic 称新发现的加密漏洞「并非迫在眉睫的威胁」"
+    }
+  },
+  {
+    "shot": "巡检截图-0500_1206_系统自动_浅色.png",
+    "ok": true,
+    "checks": {
+      "theme_ok": true,
+      "metrics_padding_zero": true,
+      "entry_before_zero": true,
+      "no_sync_btn": true,
+      "three_themes": true,
+      "two_views": true,
+      "entries_rendered": true,
+      "en_view": true
+    },
+    "data": {
+      "theme": "light",
+      "metricsPadding": [
+        "0px",
+        "0px",
+        "0px",
+        "0px"
+      ],
+      "entryBefore": 0,
+      "syncBtns": 0,
+      "themeBtns": [
+        "dark",
+        "light",
+        "auto"
+      ],
+      "viewBtns": [
+        "zh",
+        "en"
+      ],
+      "entries": 3226,
+      "total": "3226",
+      "firstTitle": "OpenAI 与 Anthropic 称新发现的加密漏洞「并非迫在眉睫的威胁」"
+    }
+  },
+  {
+    "shot": "巡检截图-0500_1206_系统自动_暗黑.png",
+    "ok": true,
+    "checks": {
+      "theme_ok": true,
+      "metrics_padding_zero": true,
+      "entry_before_zero": true,
+      "no_sync_btn": true,
+      "three_themes": true,
+      "two_views": true,
+      "entries_rendered": true,
+      "en_view": true
+    },
+    "data": {
+      "theme": "dark",
+      "metricsPadding": [
+        "0px",
+        "0px",
+        "0px",
+        "0px"
+      ],
+      "entryBefore": 0,
+      "syncBtns": 0,
+      "themeBtns": [
+        "dark",
+        "light",
+        "auto"
+      ],
+      "viewBtns": [
+        "zh",
+        "en"
+      ],
+      "entries": 3226,
+      "total": "3226",
+      "firstTitle": "OpenAI 与 Anthropic 称新发现的加密漏洞「并非迫在眉睫的威胁」"
+    }
+  },
+  {
+    "shot": "巡检截图-0500_1206_英文原文视图.png",
+    "ok": true,
+    "checks": {
+      "theme_ok": true,
+      "metrics_padding_zero": true,
+      "entry_before_zero": true,
+      "no_sync_btn": true,
+      "three_themes": true,
+      "two_views": true,
+      "entries_rendered": true,
+      "en_view": true
+    },
+    "data": {
+      "theme": "light",
+      "metricsPadding": [
+        "0px",
+        "0px",
+        "0px",
+        "0px"
+      ],
+      "entryBefore": 0,
+      "syncBtns": 0,
+      "themeBtns": [
+        "dark",
+        "light",
+        "auto"
+      ],
+      "viewBtns": [
+        "zh",
+        "en"
+      ],
+      "entries": 3226,
+      "total": "3226",
+      "firstTitle": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’"
+    }
+  },
+  {
+    "shot": "巡检截图-0500_1206_线上.png",
+    "ok": true,
+    "checks": {
+      "theme_ok": true,
+      "metrics_padding_zero": true,
+      "entry_before_zero": true,
+      "no_sync_btn": true,
+      "three_themes": true,
+      "two_views": true,
+      "entries_rendered": true,
+      "en_view": true
+    },
+    "data": {
+      "theme": "light",
+      "metricsPadding": [
+        "0px",
+        "0px",
+        "0px",
+        "0px"
+      ],
+      "entryBefore": 0,
+      "syncBtns": 0,
+      "themeBtns": [
+        "dark",
+        "light",
+        "auto"
+      ],
+      "viewBtns": [
+        "zh",
+        "en"
+      ],
+      "entries": 3226,
+      "total": "3226",
+      "firstTitle": "OpenAI 与 Anthropic 称新发现的加密漏洞「并非迫在眉睫的威胁」"
+    }
+  }
+]

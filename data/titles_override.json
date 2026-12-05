@@ -2429,7 +2429,7 @@
   "Amazon Builds Home Robotics Team for New-to-World Robot": "Amazon 为新世界机器人建立了家庭机器人团队",
   "What Is AI Red Teaming? How Experts Stress-Test Models and Agents": "专家如何测试压力模型和智能体？",
   "I Used NYT Cooking’s New AI-Powered Recipe Modifier, and It’s Actually Pretty Good": "我使用了 NYT Cooking 的新人工智能驱动的食谱修改器，它实际上很好",
-  "The inventor of the bitter lesson has a bitter lesson for LLM scaling enthusiasts": "苦课的发明者对 LLM 规模化爱好者有一个苦课",
+  "The inventor of the bitter lesson has a bitter lesson for LLM scaling enthusiasts": "「苦涩的教训」的提出者给 LLM 规模化拥趸上了一课",
   "Google AI Releases Elephant-Goldfish Model Plugin for Spec-First Coding": "Google 人工智能发布了 Elephant-Goldfish Model Plugin 对于 Spec-First Coding 进行了测量",
   "Which Routing Does Each MoE Model Use? DeepSeek, Qwen, Mixtral, Llama 4, gpt-oss Compared": "每个 MoE 模型使用哪种路由？DeepSeek，Qwen，Mixtral，Llama 4,gpt-oss Compared",
   "World Models Will Soon Be Inescapable. Here’s What You Need to Know": "世界模型很快就会成为不可避免的。这里是你需要知道的东西",
@@ -3730,5 +3730,10 @@
   "Anthropic and OpenAI Move Up Post-Quantum Migration After AI Discoveries": "AI 发现弱点后，Anthropic 与 OpenAI 提前后量子加密迁移",
   "Quoting Joint statement from OpenAI and Anthropic": "引述 OpenAI 与 Anthropic 的联合声明",
   "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts": "YouTube 称将停止向「完全由 AI 生成」的曲目支付订阅分成",
-  "Odyssey CEO Details Few-Shot Adaptation Across Robot Bodies": "奥迪赛 CEO 详解跨机器人本体的少样本适应"
+  "Odyssey CEO Details Few-Shot Adaptation Across Robot Bodies": "奥迪赛 CEO 详解跨机器人本体的少样本适应",
+  "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’": "OpenAI 与 Anthropic 称新发现的加密漏洞「并非迫在眉睫的威胁」",
+  "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade": "OpenAI 与 Anthropic 证实：未发布的 AI 模型发现互联网加密弱点，推动 2027 年年中升级",
+  "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography": "OpenAI 与 Anthropic 发现互联网加密「弱点」",
+  "Joint statement from OpenAI and Anthropic on recent advances in cryptography": "OpenAI 与 Anthropic 关于密码学近期进展的联合声明",
+  "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents": "「苦涩的教训」如今同样适用于运行 AI 智能体的软件"
 }

@@ -1,26 +1,34 @@
 # AI 领域重点资讯摘要
 
-> 共 **3231** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-06 03:59**
+> 共 **3226** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-06 04:59**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3231/3231 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3226/3226 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 511 · **融资** 298 · **大模型** 276 · **NVIDIA** 246 · **Google** 202 · **OpenAI** 200 · **Anthropic** 197 · **AI 编程** 127
+**AI Agent** 511 · **融资** 298 · **大模型** 277 · **NVIDIA** 246 · **OpenAI** 203 · **Anthropic** 199 · **Google** 199 · **AI 编程** 127
 
 
-## 2026-12-06（周日）· 7 条
+## 2026-12-06（周日）· 11 条
 
 **当日要点**
 
-- `03:21` **奥迪赛 CEO 详解跨机器人本体的少样本适应** — *Unite.AI*
-- `02:13` **引述 OpenAI 与 Anthropic 的联合声明** — *Simon Willison*
-- `00:07` **Anthropic 与 OpenAI 收紧模型后，中国 AI 开发者转向对 Google Gemini 4 进行模型蒸馏** — *The Decoder*
+- `04:22` **OpenAI 与 Anthropic 称新发现的加密漏洞「并非迫在眉睫的威胁」** — *TechCrunch*
+- `04:04` **OpenAI 与 Anthropic 证实：未发布的 AI 模型发现互联网加密弱点，推动 2027 年年中升级** — *The Decoder*
+- `03:49` **OpenAI 与 Anthropic 发现互联网加密「弱点」** — *The Verge*
 
 **全部资讯**
 
+- `04:22` **OpenAI 与 Anthropic 称新发现的加密漏洞「并非迫在眉睫的威胁」**（原文：OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/)
+  - OpenAI 与 Anthropic 发布联合声明，讨论近期研究——相关研究显然已在联邦安全机构敲响警钟。
+- `04:04` **OpenAI 与 Anthropic 证实：未发布的 AI 模型发现互联网加密弱点，推动 2027 年年中升级**（原文：OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade） — *The Decoder* · [阅读原文](https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/)
+  - 在一份联合声明中，OpenAI 和 Anthropic 首次正式证实，其未发布的模型在互联网加密部分中发现了漏洞。新的一点是具体的截止日期：双方都计划在 2027 年中旬之前将自己的系统转换到 NIST 后量子标准。受到影响的算法仍然是秘密。
+- `04:00` **「苦涩的教训」如今同样适用于运行 AI 智能体的软件**（原文：The "Bitter Lesson" lesson now applies to the software that runs AI agents） — *The Decoder* · [阅读原文](https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/)
+  - Freehand 为语言模型提供 Bash 外壳，并让它们自行管理记忆。在针对 OpenAI、Anthropic 和 Google 顶级模型的测试中，它以约一半的单任务平均成本，在全部 11 项对比中击败了开发者自研的测试框架。较小的模型在使用固定指令时得分更高。
+- `03:49` **OpenAI 与 Anthropic 发现互联网加密「弱点」**（原文：OpenAI and Anthropic found ‘weaknesses’ in internet cryptography） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography)
+  - OpenAI 与 Anthropic 发布联合声明，称双方分别发现了支撑互联网安全的加密技术中的弱点。这些缺陷根植于现行加密系统的数学基础之中。两家公司表示，他们已立即向美国政府披露这些弱点，并承认自己正是 12 月 2 日美国国家安全局（NSA）公告中所提到的「前沿 SI 企业」；该公告建议加快向后量子加密标准过渡。
 - `03:21` **奥迪赛 CEO 详解跨机器人本体的少样本适应**（原文：Odyssey CEO Details Few-Shot Adaptation Across Robot Bodies） — *Unite.AI* · [阅读原文](https://www.unite.ai/odyssey-ceo-details-few-shot-adaptation-across-robot-bodies/)
   - The Verge 于 2026 年 12 月 5 日刊发 Nilay Patel 对奥迪赛（Odyssey）CEO 奥利弗·卡梅伦（Oliver Cameron）的访谈，内容涵盖机械臂、人形机器人、汽车与无人机之间的少样本适应，以及一场 140 亿参数的台灯演示——卡梅伦估计其推理成本约为 20 美分。
 - `02:51` **YouTube 称将停止向「完全由 AI 生成」的曲目支付订阅分成**（原文：YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/)
@@ -72,8 +80,8 @@
   - 英国人工智能安全研究所花了五个月的时间构建了迄今为止最艰难的模拟网络。OpenAI 的 GPT-6 Astra 和 GPT-6.2 Astra 都在第一次尝试上没有人帮助的情况下破解了它。GPT-6.2 Astra 在所有 12 个运行中都取得了成功。其最快的运行时间仅仅花了五个小时，成本约为 50 美元。GPT-5.6 Sol 每次都失败了。
 - `18:12` **Anthropic 拒绝向英国议会提交未经编辑的 METR 安全报告**（原文：Anthropic refuses to give the UK Parliament an unredacted METR safety report） — *The Decoder* · [阅读原文](https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/)
   - Anthropic 拒绝向英国议会提供 METR 关于人工智能加速的安全报告的未删除版本，并援引可能有利于竞争对手的商业秘密。委员会主席 Liam Byrne 再次在保密基础上要求该报告，并认为争端是证明需要新的人工智能安全法律的证据。
-- `17:00` **来自 OpenAI 和 Anthropic 的联合声明关于加密技术近期取得的进步**（原文：Joint statement from OpenAI and Anthropic on recent advances in cryptography） — *OpenAI* · [阅读原文](https://openai.com/index/joint-statement-recent-advances-cryptography)
-  - OpenAI 和人类报告一些在线使用的加密技术的弱点，并支持更快地采用 NIST 的量子后标准，这些标准不受影响。
+- `17:00` **OpenAI 与 Anthropic 关于密码学近期进展的联合声明**（原文：Joint statement from OpenAI and Anthropic on recent advances in cryptography） — *OpenAI* · [阅读原文](https://openai.com/index/joint-statement-recent-advances-cryptography)
+  - OpenAI 与 Anthropic 报告了部分在线使用的加密技术存在的弱点，并支持加快采用不受影响的 NIST 后量子标准。
 - `14:14` **引用了劳伦斯·莱西格**（原文：Quoting Lawrence Lessig） — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Dec/5/lawrence-lessig/)
   - 事实上，我们生活在一个社会中，各种重要人物不断地利用他人来做他们的写作，演讲和演讲准备，我们都通过忽视写作不仅仅是写作的人来适应这种现实。我们都明白这些重要的人有其他人为他们工作。所以为什么普通人不享有同样的特权呢？[...]或者至少如果我们作为一个文化，开始羞辱普通人因为他们使用 AI，那么我们至少要保持一致。如果相对无能者会因为使用人工智能而感到羞耻，那么让我们让相对强大的使用员工而感到羞耻。
 - `10:17` **OpenAI 报告六份手稿驳斥四维光滑庞加莱猜想**（原文：OpenAI Reports Six Manuscripts Disprove 4D Smooth Poincaré Conjecture） — *Unite.AI* · [阅读原文](https://www.unite.ai/openai-reports-six-manuscripts-disprove-4d-smooth-poincare-conjecture/)
@@ -6173,8 +6181,8 @@
   - 人工智能（AI）红团队组合是对抗性的测试，积极寻找模型或人工智能系统可能失败，被滥用或违反其预期的边界的方法。本指南解释了实际上重要的机制，权衡，评估和控制。
 - `20:00` **我使用了 NYT Cooking 的新人工智能驱动的食谱修改器，它实际上很好**（原文：I Used NYT Cooking’s New AI-Powered Recipe Modifier, and It’s Actually Pretty Good） — *Wired* · [阅读原文](https://www.wired.com/story/nyt-cooking-new-ai-powered-recipe-modifier-is-pretty-good/)
   - 「纽约时报」在其「」应用程序中添加了一个 beta 功能，帮助读者交换食材或调整食谱以适应他们的需求。它主要达到标志。
-- `19:44` **苦课的发明者对 LLM 规模化爱好者有一个苦课**（原文：The inventor of the bitter lesson has a bitter lesson for LLM scaling enthusiasts） — *The Decoder* · [阅读原文](https://the-decoder.com/the-inventor-of-the-bitter-lesson-has-a-bitter-lesson-for-llm-scaling-enthusiasts/)
-  - 图灵奖获奖者理查德·萨顿重申，单独的原始计算不足为智能，需要基本上新的学习方法。Ex-OpenAI 研究员 Tworek 同意，说盲变压器扩展「已经奖励了一代科学家的黑客大脑」。一波越来越多的初创公司已经投注了这一差距。
+- `19:44` **「苦涩的教训」的提出者给 LLM 规模化拥趸上了一课**（原文：The inventor of the bitter lesson has a bitter lesson for LLM scaling enthusiasts） — *The Decoder* · [阅读原文](https://the-decoder.com/the-inventor-of-the-bitter-lesson-has-a-bitter-lesson-for-llm-scaling-enthusiasts/)
+  - 图灵奖得主理查德·萨顿重申，仅靠原始算力不足以实现智能，需要根本性的新学习方法。前 OpenAI 研究员 Tworek 表示赞同，称盲目扩展 Transformer「已经让整整一代科学家的思维被奖励机制劫持」。已有越来越多初创公司正押注于这一空白。
 - `18:46` **Google 人工智能发布了 Elephant-Goldfish Model Plugin 对于 Spec-First Coding 进行了测量**（原文：Google AI Releases Elephant-Goldfish Model Plugin for Spec-First Coding） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/11/08/google-elephant-goldfish-model-plugin-spec-review-coding-agents/)
   - Google 已经开源了 Elephant-Goldfish Model（EGM）插件，这是人工智能编码智能体的设计和审查层。The Elephant-Goldfish Model 插件让智能体在编写代码之前编写规格。没有对话历史的新型副客则攻击该规格。Google 说有成千上万的工程师使用它。它很简单：在 Markdown 文件中捕获错误的假设，而不是在拉取请求中。
 - `18:27` **每个 MoE 模型使用哪种路由？DeepSeek，Qwen，Mixtral，Llama 4,gpt-oss Compared**（原文：Which Routing Does Each MoE Model Use? DeepSeek, Qwen, Mixtral, Llama 4, gpt-oss Compared） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/11/08/moe-model-routing-comparison/)
@@ -6608,7 +6616,7 @@
 - `00:00` **从每个字节中获得更多性能：如何完整堆代码设计解决 AI 的记忆挑战**（原文：More Performance From Every Byte: How Full-Stack Codesign Solves AI’s Memory Challenge） — *NVIDIA Blog* · [阅读原文](https://blogs.nvidia.com/blog/memory-full-stack-codesign/)
   - 较大的模型，更长的背景和智能体应用正在增加 GPU 内存压力，而供应紧缩和价格上，预计这一趋势将持续近期。NVIDIA 与内存合作伙伴密切合作，以快速采用最新的内存技术。NVIDIA 是第一个将 HBM3e 和 HBM4 技术采用到加速计算堆中。但是，这种方法不仅仅是将更多的内存放到 GPU 上。它是完整的代码设计。
 
-## 2026-11-05（周四）· 103 条
+## 2026-11-05（周四）· 94 条
 
 **当日要点**
 
@@ -6806,38 +6814,20 @@
   - 启动允许软件工程师部署团队的智能体，同时在项目各个方面工作。
 - `05:01` **Ricursive AI 发布 Ripple-65B 预览版：一款在 Terminal-Bench 2.1 上得分 80.5 的 650 亿参数稠密开放权重模型**（原文：Ricursive AI Releases Ripple-65B Preview: A 65B Dense Open-Weight Model Scoring 80.5 on Terminal-Bench 2.1） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/11/04/ricursive-ripple-65b-preview-open-weight-model/)
   - Ricursive Intelligence 刚刚发布 Ripple-65B 预览版。这是 Ricursive 推出的一款 650 亿参数稠密开放权重模型，从零开始针对智能体编程进行预训练，是其 AI 芯片设计平台背后专有模型的通用版本。
-- `04:55` **大科技声称选民的 AI 反响是反特朗普的，不是反科技的**（原文：Big Tech claims voters’ AI backlash is “anti-Trump” not “anti-tech”） — *Ars Technica* · [阅读原文](https://arstechnica.com/tech-policy/2026/11/big-tech-claims-voters-ai-backlash-is-anti-trump-not-anti-tech/)
-  - 唐纳德·特朗普的美国人工智能建设现在面临着重大放缓，因为昨天的选举的选民压倒性的支持候选人和措施，有利于全国范围内对人工智能和数据中心的限制。调查公司 Redbud Consulting 的一份资源跟踪了投票中数据中心的举措，并报告说，在 10 个州的 44 项措施中，迄今为止已经通过了 38 项，其中包括数十项暂停和禁令。
-- `04:49` **AT&T 为 Connected Life 新增 Gemini 视频搜索与每日摘要**（原文：AT&T Adds Gemini Video Search and Daily Summaries to Connected Life） — *Unite.AI* · [阅读原文](https://www.unite.ai/at-and-t-adds-gemini-video-search-and-daily-summaries-to-connected-life/)
-  - AT&T 于 2026 年 11 月 4 日宣布，其 Connected Life 家庭安防服务推出 Gemini for Home 功能，可描述录制事件、支持对话式视频搜索并把家庭活动生成每日摘要。AT&T 称 Connected Life 是首款集成 Google Home Premium 高级能力的家庭安防产品，并作为新客户安防服务的一部分提供。
-- `04:41` **最大的 Pro-AI 超级 Pac 网络并没有真正影响中期**（原文：The Biggest Pro-AI Super Pac Network Didn't Really Impact the Midterms） — *Wired* · [阅读原文](https://www.wired.com/story/the-biggest-pro-ai-super-pac-network-didnt-really-impact-the-midterms/)
-  - 领先未来，由硅谷最大的亿万富翁支持，拥有 1 亿美元的资金和反对人工智能监管的积极立场。所有这些都没有什么值周二晚上。
-- `04:40` **研究预测：从数字银行业务转向人工智能驱动的金融业务将在 2027 年改变金融服务**（原文：Research prediction: Shift from digital banking to AI-driven finance will transform financial services in 2027） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/04/financial-services-forrester-research-ai-predictions-thecube/)
-  - 未来一年将标志着从数字银行业务到智能金融业务的突然转型，因为 AI 智能体和运营模式将重塑金融公司收购客户和提供建议的方式。这是 Forrester Research 新报告的核心论点，预测 2027：银行和投资。
-- `04:23` **现在，Gemini 对于家庭而言已经插入了 AT&T 的智能安全系统**（原文：Gemini for Home now plugs into AT&T’s smart security system） — *The Verge* · [阅读原文](https://www.theverge.com/tech/1026787/att-gemini-for-home-connected-life-security-system)
-  - AT&T 的智能家居安全系统现在与 Gemini 对于家庭而言集成。该公司表示，其连接生活系统是「第一个」与 Google Home Premium 集成的家居安全产品，使得许多 Gemini 驱动的功能够总结家居事件，搜索您的视频历史以及更多。随着更新，Gemini 对于家庭而言可以提供您的安全摄像头捕获的事件的详细描述，例如谁交付了包裹和他们放下了多少物品。
-- `04:22` **Oracle 将人工智能驱动的测试与数据库安全的新方法联系起来**（原文：Oracle connects AI-driven testing with a new approach to database security） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/04/real-application-testing-keeps-ai-driven-security-patches-safe-oracleaiworld/)
-  - 发现数百个软件缺陷的边界人工智能模型正在迫使数据库提供商进入更大，更快的补丁周期，实际应用程序测试正在成为防止这些修复破坏生产系统的保障措施。同样的人工智能浪潮也在破坏应用程序中写入的安全规则。Oracle Corp。
-- `04:18` **认知启动 SWE-2 Flash 对于更快的，低成本编码智能体**（原文：Cognition Launches SWE-2 Flash for Faster, Lower-Cost Coding Agents） — *Unite.AI* · [阅读原文](https://www.unite.ai/cognition-launches-swe-2-flash-for-faster-lower-cost-coding-agents/)
-  - 认知在 2026 年 11 月 4 日宣布了 SWE-2 Flash，并报告说编码模型的速度是其较大的 SWE-2 兄弟姐妹的三倍，价格是五分之一。可在 Devin Desktop 和 CLI 中使用，它旨在日常软件智能体工作而不是统一的基准领导。预期的工作包括自动化，代码审查，功能开发和文档更新，免费使用到 2026 年 11 月 30 日。
-- `04:12` **Anthropic 借助 Claude 展示细菌与噬菌体蛋白可组装成「穹窿体」**（原文：Anthropic Uses Claude to Show Bacterial and Phage Proteins Form Vaults） — *Unite.AI* · [阅读原文](https://www.unite.ai/anthropic-uses-claude-to-show-bacterial-and-phage-proteins-form-vaults/)
-  - Anthropic 于 2026 年 11 月 4 日公布了研究结果：主要穹窿蛋白（major vault protein）在原核生物与噬菌体中的同源蛋白，在大肠杆菌中表达时可自组装成穹窿颗粒。Claude 帮助团队以 3.2 埃的标称分辨率解析了一种噬菌体来源的壳层结构。穹窿体是大型中空蛋白壳，其生物学功能至今仍未被探明。
-- `04:06` **Google 正在课堂上强迫人工智能概论。学校正在寻找出路**（原文：Google Is Forcing AI Overviews in Classrooms. Schools Are Searching for a Way Out） — *Wired* · [阅读原文](https://www.wired.com/story/google-is-forcing-ai-overviews-in-classrooms-schools-are-searching-for-a-way-out/)
-  - Google 正在将人工智能概述与传统搜索结合起来，让父母和教育工作者感到愤怒，因为他们担心，简单的机器生成答案会让孩子不太有能力。
 
 ## 信源分布
 
-- *Unite.AI* 1502 条 `████████████████████`
-- *SiliconANGLE* 356 条 `█████`
-- *TechCrunch* 286 条 `████`
-- *The Decoder* 237 条 `███`
+- *Unite.AI* 1499 条 `████████████████████`
+- *SiliconANGLE* 354 条 `█████`
+- *TechCrunch* 287 条 `████`
+- *The Decoder* 239 条 `███`
 - *The Verge* 185 条 `██`
-- *Wired* 103 条 `█`
+- *Wired* 101 条 `█`
 - *Marktechpost* 99 条 `█`
 - *OpenAI* 89 条 `█`
 - *InfoQ AI* 82 条 `█`
 - *Simon Willison* 56 条 `█`
-- *Ars Technica* 56 条 `█`
+- *Ars Technica* 55 条 `█`
 - *NVIDIA Blog* 40 条 `█`
 - *ML Mastery* 34 条 `█`
 - *MIT News AI* 28 条 `█`
