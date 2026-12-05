@@ -1,0 +1,158 @@
+{
+  "light": {
+    "entry_before_rules": 0,
+    "entry_before_content": "none",
+    "metrics_padding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "metrics_padding_all_zero": true,
+    "sync_buttons": [],
+    "entries": 3321,
+    "data_theme": "light",
+    "data_view": "zh",
+    "theme_buttons": [
+      "dark",
+      "light",
+      "auto"
+    ],
+    "view_buttons": [
+      "zh",
+      "en"
+    ],
+    "body_bg": "rgb(244, 247, 251)",
+    "first_title": "随着对黄仁勋的调查持续，NVIDIA 在最新 SEC 文件中归咎于自家高管"
+  },
+  "dark": {
+    "entry_before_rules": 0,
+    "entry_before_content": "none",
+    "metrics_padding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "metrics_padding_all_zero": true,
+    "sync_buttons": [],
+    "entries": 3321,
+    "data_theme": "dark",
+    "data_view": "zh",
+    "theme_buttons": [
+      "dark",
+      "light",
+      "auto"
+    ],
+    "view_buttons": [
+      "zh",
+      "en"
+    ],
+    "body_bg": "rgb(7, 12, 22)",
+    "first_title": "随着对黄仁勋的调查持续，NVIDIA 在最新 SEC 文件中归咎于自家高管"
+  },
+  "auto_light": {
+    "entry_before_rules": 0,
+    "entry_before_content": "none",
+    "metrics_padding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "metrics_padding_all_zero": true,
+    "sync_buttons": [],
+    "entries": 3321,
+    "data_theme": "light",
+    "data_view": "zh",
+    "theme_buttons": [
+      "dark",
+      "light",
+      "auto"
+    ],
+    "view_buttons": [
+      "zh",
+      "en"
+    ],
+    "body_bg": "rgb(244, 247, 251)",
+    "first_title": "随着对黄仁勋的调查持续，NVIDIA 在最新 SEC 文件中归咎于自家高管"
+  },
+  "auto_dark": {
+    "entry_before_rules": 0,
+    "entry_before_content": "none",
+    "metrics_padding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "metrics_padding_all_zero": true,
+    "sync_buttons": [],
+    "entries": 3321,
+    "data_theme": "dark",
+    "data_view": "zh",
+    "theme_buttons": [
+      "dark",
+      "light",
+      "auto"
+    ],
+    "view_buttons": [
+      "zh",
+      "en"
+    ],
+    "body_bg": "rgb(7, 12, 22)",
+    "first_title": "随着对黄仁勋的调查持续，NVIDIA 在最新 SEC 文件中归咎于自家高管"
+  },
+  "en": {
+    "entry_before_rules": 0,
+    "entry_before_content": "none",
+    "metrics_padding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "metrics_padding_all_zero": true,
+    "sync_buttons": [],
+    "entries": 3321,
+    "data_theme": "light",
+    "data_view": "en",
+    "theme_buttons": [
+      "dark",
+      "light",
+      "auto"
+    ],
+    "view_buttons": [
+      "zh",
+      "en"
+    ],
+    "body_bg": "rgb(244, 247, 251)",
+    "first_title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues"
+  },
+  "online": {
+    "entry_before_rules": 0,
+    "entry_before_content": "none",
+    "metrics_padding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "metrics_padding_all_zero": true,
+    "sync_buttons": [],
+    "entries": 3321,
+    "data_theme": "light",
+    "data_view": "zh",
+    "theme_buttons": [
+      "dark",
+      "light",
+      "auto"
+    ],
+    "view_buttons": [
+      "zh",
+      "en"
+    ],
+    "body_bg": "rgb(244, 247, 251)",
+    "first_title": "随着对黄仁勋的调查持续，NVIDIA 在最新 SEC 文件中归咎于自家高管"
+  }
+}

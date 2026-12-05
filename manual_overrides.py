@@ -3724,6 +3724,7 @@ TITLE_OVERRIDES = {
     'Talk Python: Hello Python 3.15, now we can use 3.11': 'Talk Python 播客：你好 Python 3.15，现在我们能用 Python 3.11 了',
     'OpenAI’s annualized revenue reportedly hovers at $50B': '据报道，OpenAI 的年化营收徘徊在 500 亿美元左右',
     'NVIDIA Delays 10-Q Over Financial Reporting Control Weaknesses': '因财务报告内控缺陷，NVIDIA 推迟提交 10-Q 报表',
+    'In new SEC filing, Nvidia faults its own bosses as Huang probe continues': '随着对黄仁勋的调查持续，NVIDIA 在最新 SEC 文件中归咎于自家高管',
 }
 
 SUMMARY_OVERRIDES = {
@@ -7442,4 +7443,5 @@ SUMMARY_OVERRIDES = {
     'Talk Python: Hello Python 3.15, now we can use 3.11': '我作为嘉宾参加了与 Michael Kennedy 主持的最新一期 Talk Python 播客。我们聊了许多话题——Datasette Lite 和 Datasette Agent、我写的关于「为什么 Python 3.15 意味着我可以开始使用 Python 3.11」的文章，以及其他许多有趣的延伸话题。结尾我还顺便为 PSF 年度募捐活动和 PyCon US 2027 征稿（截止日期 12 月 19 日）做了宣传。',
     'OpenAI’s annualized revenue reportedly hovers at $50B': '据报道，本季度营收停滞不前，但该公司称其两款新的前沿模型出现了计费问题，广告收入可能正在改善。',
     'NVIDIA Delays 10-Q Over Financial Reporting Control Weaknesses': 'NVIDIA 在 2026 年 12 月 4 日提交的延迟申报通知中称，因发现财务报告内部控制存在重大缺陷，无法按时提交截至 2026 年 10 月 25 日季度的 10-Q 表格。此外，此前若干管理层控制结论及普华永道（PricewaterhouseCoopers）的相关报告也不应再被依赖。',
+    'In new SEC filing, Nvidia faults its own bosses as Huang probe continues': '在解释季度报告为何延迟提交时，该公司将原因指向「高层基调」（tone at the top）存在问题——这是内控与公司治理领域的术语，指管理层为合规与道德行为定下的基调。',
 }
