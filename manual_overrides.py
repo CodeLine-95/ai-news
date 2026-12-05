@@ -3733,6 +3733,9 @@ TITLE_OVERRIDES = {
     'Vagueposting Is Fueling AI-Related Encryption Panic': '含糊其辞的爆料正在助长与 AI 相关的加密恐慌',
     'Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat': '放心，Anthropic 大概没有攻破加密，但它可能构成后量子威胁',
     'Anthropic delays AI model training to address safety, "self improvement" concerns': 'Anthropic 推迟 AI 模型训练，以应对安全与「自我改进」担忧',
+    'Cloud 2.0 builds AI primitives as agents become developers': '云 2.0 兴起：随着智能体成为开发者，AI 基础构件逐步成形',
+    'YouTube cuts "fully AI" songs from music subscription payouts and adds voice-mimicry detection for artists': 'YouTube 将「纯 AI」歌曲排除出音乐订阅分成，并为艺术家新增声音模仿检测',
+    'Workplace AI in 2027: Companies Will Redesign Jobs Around Tasks Agents Can Do': '2027 年职场 AI：企业将围绕智能体能完成的任务重新设计岗位',
 }
 
 SUMMARY_OVERRIDES = {
@@ -7460,4 +7463,7 @@ SUMMARY_OVERRIDES = {
     'Vagueposting Is Fueling AI-Related Encryption Panic': '经历了一周令人困惑的表态、误导性的猜测，以及科技界重要人物予人无益的沉默，你觉得对「加密已被攻破」的传言感到恐慌也情有可原——但事实并非如此。',
     'Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat': '尽管有末日论式的传言，Anthropic 即将发布的研究似乎影响的是可能支撑后量子密码学的系统，而非当今广泛使用的加密。',
     'Anthropic delays AI model training to address safety, "self improvement" concerns': '9 月，Anthropic 首席执行官达里奥·阿莫迪（Dario Amodei）坚称，AI 行业可能需要放慢前沿模型开发，以应对安全和「对齐」担忧。在今天早上的一篇后续博客文章中，阿莫迪详细阐述了这些想法，并解释了新宣布的将公司下一个模型预训练推迟六周的原因。阿莫迪表示，这次推迟（Anthropic 称将使该模型的训练周期从 11 月推迟到次年 1 月）并非针对任何具体的安全事件，而是一项「主动」举措，让公司有更多时间修复内部系统中新发现的安全问题、用内部开发的代码替换第三方依赖，并总体上达到「比以往更高的对齐与安全标准」。',
+    'Cloud 2.0 builds AI primitives as agents become developers': '云 2.0 的到来正重演首个公共云时代的剧本：开发者推动采用，安全成为关键门槛，一批新型初创公司在 Amazon Web Services（AWS）之上构建服务。',
+    'YouTube cuts "fully AI" songs from music subscription payouts and adds voice-mimicry detection for artists': 'YouTube 今后将把完全由 AI 生成的歌曲排除在音乐订阅分成之外，让更多收入流向人类艺术家。新工具还能检测参与艺术家的歌声是否被 AI 复制。环球音乐（Universal Music）高管迈克尔·纳什（Michael Nash）对这一举措表示欢迎，称粉丝订阅是为了艺术家，而不是为了 AI。',
+    'Workplace AI in 2027: Companies Will Redesign Jobs Around Tasks Agents Can Do': '拿走初级员工一天里的「初稿」工作，其他事情也会随之改变。员工可能获得更多时间投入更棘手的工作，但也会失去通过反复起草学会识别优质初稿的过程。自动化在改变任务的同时，也改变了练兵场。这使得 2027 年的劳动力规划，比单纯计算节省了多少工时更复杂。',
 }
