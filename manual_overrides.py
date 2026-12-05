@@ -3737,6 +3737,8 @@ TITLE_OVERRIDES = {
     'YouTube cuts "fully AI" songs from music subscription payouts and adds voice-mimicry detection for artists': 'YouTube 将「纯 AI」歌曲排除出音乐订阅分成，并为艺术家新增声音模仿检测',
     'Workplace AI in 2027: Companies Will Redesign Jobs Around Tasks Agents Can Do': '2027 年职场 AI：企业将围绕智能体能完成的任务重新设计岗位',
     'Doordash confirms hackers used AI tools to breach customer data across four countries': 'DoorDash 证实黑客利用 AI 工具窃取四个国家的客户数据',
+    'Jensen Huang does not recall': '黄仁勋在国会闭门证词中被问及关键问题时表示「不记得」',
+    "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models": 'Anthropic 与 OpenAI 收紧模型后，中国 AI 开发者转向对 Google Gemini 4 进行模型蒸馏',
 }
 
 SUMMARY_OVERRIDES = {
@@ -7468,4 +7470,6 @@ SUMMARY_OVERRIDES = {
     'YouTube cuts "fully AI" songs from music subscription payouts and adds voice-mimicry detection for artists': 'YouTube 今后将把完全由 AI 生成的歌曲排除在音乐订阅分成之外，让更多收入流向人类艺术家。新工具还能检测参与艺术家的歌声是否被 AI 复制。环球音乐（Universal Music）高管迈克尔·纳什（Michael Nash）对这一举措表示欢迎，称粉丝订阅是为了艺术家，而不是为了 AI。',
     'Workplace AI in 2027: Companies Will Redesign Jobs Around Tasks Agents Can Do': '拿走初级员工一天里的「初稿」工作，其他事情也会随之改变。员工可能获得更多时间投入更棘手的工作，但也会失去通过反复起草学会识别优质初稿的过程。自动化在改变任务的同时，也改变了练兵场。这使得 2027 年的劳动力规划，比单纯计算节省了多少工时更复杂。',
     'Doordash confirms hackers used AI tools to breach customer data across four countries': 'DoorDash 披露一起数据泄露事件：黑客利用 AI 工具访问了美国、加拿大、澳大利亚和新西兰的用户数据。姓名、电子邮箱和收货地址被泄露，但支付数据未受影响，该公司表示。DoorDash 计划扩大其自研 AI 驱动的漏洞扫描范围。',
+    'Jensen Huang does not recall': '英伟达首席执行官黄仁勋在其国会闭门证词中，有 138 次回答「我不记得」，另有 122 次回答「我不知道」。',
+    "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models": '据 The Information 报道，在 OpenAI 与 Anthropic 收紧其最新模型的安全措施后，中国 AI 开发者越来越多地以 Google 新款 Gemini 4 Carbon 与 Gemini 4 Neon 模型为蒸馏目标。',
 }
