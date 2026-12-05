@@ -3742,6 +3742,7 @@ TITLE_OVERRIDES = {
     'Anthropic and OpenAI Move Up Post-Quantum Migration After AI Discoveries': 'AI 发现弱点后，Anthropic 与 OpenAI 提前后量子加密迁移',
     'Quoting Joint statement from OpenAI and Anthropic': '引述 OpenAI 与 Anthropic 的联合声明',
     'YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts': 'YouTube 称将停止向「完全由 AI 生成」的曲目支付订阅分成',
+    'Odyssey CEO Details Few-Shot Adaptation Across Robot Bodies': '奥迪赛 CEO 详解跨机器人本体的少样本适应',
 }
 
 SUMMARY_OVERRIDES = {
@@ -7479,4 +7480,5 @@ SUMMARY_OVERRIDES = {
     'Anthropic and OpenAI Move Up Post-Quantum Migration After AI Discoveries': 'Anthropic 与 OpenAI 在 2026 年 12 月 5 日的联合声明中表示，研究人员在分别测试未发布模型时，发现了保护互联网的部分加密技术中的弱点。两家公司都将各自系统向后量子加密的迁移计划从数年之后提前到 2027 年上半年，其中关键系统将更早完成。',
     'Quoting Joint statement from OpenAI and Anthropic': '近几个月，OpenAI 与 Anthropic 的研究人员在测试未发布模型时，分别发现保护互联网的部分加密技术存在弱点。这些弱点源于底层数学，且一直存在。相关发现不影响 NIST 的后量子标准，也不会对公众构成直接威胁。［……］我们强烈支持政府加快转向后量子密码学的呼吁——新标准基于不同的数学原理，不存在相同弱点。这些弱点也与 Anthropic 近期关于格密码的论文无关。',
     'YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts': 'YouTube 表示并未删除 AI 生成的音乐，也没有对其完全取消变现。',
+    'Odyssey CEO Details Few-Shot Adaptation Across Robot Bodies': 'The Verge 于 2026 年 12 月 5 日刊发 Nilay Patel 对奥迪赛（Odyssey）CEO 奥利弗·卡梅伦（Oliver Cameron）的访谈，内容涵盖机械臂、人形机器人、汽车与无人机之间的少样本适应，以及一场 140 亿参数的台灯演示——卡梅伦估计其推理成本约为 20 美分。卡梅伦称，Odyssey-3 目前采用的是少样本方式：模型在操控某个具身载体之前，先接收该载体摄像头视角的示例及其可执行的任务示例。',
 }

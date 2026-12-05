@@ -1,26 +1,32 @@
 # AI 领域重点资讯摘要
 
-> 共 **3252** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-06 01:59**
+> 共 **3231** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-06 03:59**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3252/3252 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3231/3231 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 515 · **融资** 298 · **大模型** 278 · **NVIDIA** 246 · **Google** 205 · **OpenAI** 204 · **Anthropic** 199 · **AI 编程** 130
+**AI Agent** 511 · **融资** 298 · **大模型** 276 · **NVIDIA** 246 · **Google** 202 · **OpenAI** 200 · **Anthropic** 197 · **AI 编程** 127
 
 
-## 2026-12-06（周日）· 6 条
+## 2026-12-06（周日）· 7 条
 
 **当日要点**
 
-- `00:07` **Anthropic 与 OpenAI 收紧模型后，中国 AI 开发者转向对 Google Gemini 4 进行模型蒸馏** — *The Decoder*
+- `03:21` **奥迪赛 CEO 详解跨机器人本体的少样本适应** — *Unite.AI*
 - `02:13` **引述 OpenAI 与 Anthropic 的联合声明** — *Simon Willison*
-- `01:46` **AI 发现弱点后，Anthropic 与 OpenAI 提前后量子加密迁移** — *Unite.AI*
+- `00:07` **Anthropic 与 OpenAI 收紧模型后，中国 AI 开发者转向对 Google Gemini 4 进行模型蒸馏** — *The Decoder*
 
 **全部资讯**
 
+- `03:21` **奥迪赛 CEO 详解跨机器人本体的少样本适应**（原文：Odyssey CEO Details Few-Shot Adaptation Across Robot Bodies） — *Unite.AI* · [阅读原文](https://www.unite.ai/odyssey-ceo-details-few-shot-adaptation-across-robot-bodies/)
+  - The Verge 于 2026 年 12 月 5 日刊发 Nilay Patel 对奥迪赛（Odyssey）CEO 奥利弗·卡梅伦（Oliver Cameron）的访谈，内容涵盖机械臂、人形机器人、汽车与无人机之间的少样本适应，以及一场 140 亿参数的台灯演示——卡梅伦估计其推理成本约为 20 美分。
+- `02:51` **YouTube 称将停止向「完全由 AI 生成」的曲目支付订阅分成**（原文：YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/)
+  - YouTube 表示并未删除 AI 生成的音乐，也没有对其完全取消变现。
+- `02:13` **引述 OpenAI 与 Anthropic 的联合声明**（原文：Quoting Joint statement from OpenAI and Anthropic） — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/)
+  - 近几个月，OpenAI 与 Anthropic 的研究人员在测试未发布模型时，分别发现保护互联网的部分加密技术存在弱点。这些弱点源于底层数学，且一直存在。相关发现不影响 NIST 的后量子标准，也不会对公众构成直接威胁。［……］我们强烈支持政府加快转向后量子密码学的呼吁——新标准基于不同的数学原理，不存在相同弱点。这些弱点也与 Anthropic 近期关于格密码的论文无关。
 - `01:49` **AWS 和专业知识经济**（原文：AWS and the economics of expertise） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/05/aws-and-the-economics-of-expertise/)
   - 人工智能智能体是一类全新的计算元素——与确定性运行的传统应用不同，它们具备适应性。它们已经在独立任务中创造价值。但要将它们部署到构成企业管理活动的复杂、跨职能工作中，仍需要目前尚不存在的共享基础设施。
 - `01:46` **AI 发现弱点后，Anthropic 与 OpenAI 提前后量子加密迁移**（原文：Anthropic and OpenAI Move Up Post-Quantum Migration After AI Discoveries） — *Unite.AI* · [阅读原文](https://www.unite.ai/anthropic-and-openai-move-up-post-quantum-migration-after-ai-discoveries/)
@@ -29,10 +35,6 @@
   - 英伟达首席执行官黄仁勋在其国会闭门证词中，有 138 次回答「我不记得」，另有 122 次回答「我不知道」。
 - `00:07` **Anthropic 与 OpenAI 收紧模型后，中国 AI 开发者转向对 Google Gemini 4 进行模型蒸馏**（原文：Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models） — *The Decoder* · [阅读原文](https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/)
   - 据 The Information 报道，在 OpenAI 与 Anthropic 收紧其最新模型的安全措施后，中国 AI 开发者越来越多地以 Google 新款 Gemini 4 Carbon 与 Gemini 4 Neon 模型为蒸馏目标。
-- `02:51` **YouTube 称将停止向「完全由 AI 生成」的曲目支付订阅分成**（原文：YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/)
-  - YouTube 表示并未删除 AI 生成的音乐，也没有对其完全取消变现。
-- `02:13` **引述 OpenAI 与 Anthropic 的联合声明**（原文：Quoting Joint statement from OpenAI and Anthropic） — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/)
-  - 近几个月，OpenAI 与 Anthropic 的研究人员在测试未发布模型时，分别发现保护互联网的部分加密技术存在弱点。这些弱点源于底层数学，且一直存在。相关发现不影响 NIST 的后量子标准，也不会对公众构成直接威胁。［……］我们强烈支持政府加快转向后量子密码学的呼吁——新标准基于不同的数学原理，不存在相同弱点。这些弱点也与 Anthropic 近期关于格密码的论文无关。
 
 ## 2026-12-05（周六）· 54 条
 
@@ -6606,13 +6608,13 @@
 - `00:00` **从每个字节中获得更多性能：如何完整堆代码设计解决 AI 的记忆挑战**（原文：More Performance From Every Byte: How Full-Stack Codesign Solves AI’s Memory Challenge） — *NVIDIA Blog* · [阅读原文](https://blogs.nvidia.com/blog/memory-full-stack-codesign/)
   - 较大的模型，更长的背景和智能体应用正在增加 GPU 内存压力，而供应紧缩和价格上，预计这一趋势将持续近期。NVIDIA 与内存合作伙伴密切合作，以快速采用最新的内存技术。NVIDIA 是第一个将 HBM3e 和 HBM4 技术采用到加速计算堆中。但是，这种方法不仅仅是将更多的内存放到 GPU 上。它是完整的代码设计。
 
-## 2026-11-05（周四）· 125 条
+## 2026-11-05（周四）· 103 条
 
 **当日要点**
 
+- `20:00` **敏捷机器人公司的纳斯达克上市邀请了对人类机器人市场进行审查** — *Ars Technica*
 - `23:49` **人工智能正在自动化 Org 图，而不是现金循环融资** — *Unite.AI*
 - `10:33` **OpenAI 的企业销售占多数，因为布洛克曼认为 IPO 准备好了** — *Unite.AI*
-- `05:14` **OpenAI 收购开发人员工具创业公司 Pierre Computer** — *SiliconANGLE*
 
 **全部资讯**
 
@@ -6822,59 +6824,15 @@
   - Anthropic 于 2026 年 11 月 4 日公布了研究结果：主要穹窿蛋白（major vault protein）在原核生物与噬菌体中的同源蛋白，在大肠杆菌中表达时可自组装成穹窿颗粒。Claude 帮助团队以 3.2 埃的标称分辨率解析了一种噬菌体来源的壳层结构。穹窿体是大型中空蛋白壳，其生物学功能至今仍未被探明。
 - `04:06` **Google 正在课堂上强迫人工智能概论。学校正在寻找出路**（原文：Google Is Forcing AI Overviews in Classrooms. Schools Are Searching for a Way Out） — *Wired* · [阅读原文](https://www.wired.com/story/google-is-forcing-ai-overviews-in-classrooms-schools-are-searching-for-a-way-out/)
   - Google 正在将人工智能概述与传统搜索结合起来，让父母和教育工作者感到愤怒，因为他们担心，简单的机器生成答案会让孩子不太有能力。
-- `03:57` **随着人工智能接管编码，Oracle 重新思考应用程序是如何构建的**（原文：As AI takes over coding, Oracle rethinks how applications are built） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/04/vibe-coding-meets-governance-apexlang-abstraction-oracleaiworld/)
-  - 随着振动编码从新奇到日常的实践中移动，企业面临着一个新的问题：机器生成的软件仍然必须由人维护，管理和理解。低代码平台是为了加快应用程序开发，而人工智能现在正在重写这一使命。Oracle Corp。
-- `03:51` **费尔马卡宣布为拉丁美洲的墨西哥基于 AI 工厂平台**（原文：Fermaca Announces Mexico-Based AI Factory Platform for Latin America） — *Unite.AI* · [阅读原文](https://www.unite.ai/fermaca-announces-mexico-based-ai-factory-platform-for-latin-america/)
-  - 2026 年 11 月 4 日，Fermaca 宣布，它已被指定为第一个位于墨西哥的 NVIDIA 云合作伙伴，并推出了为墨西哥和拉丁美洲的阶段人工智能工厂平台，从墨西哥城的 Fermaca Digital Origins 开始。该计划将 Fermaca 的基础设施开发和运营经验与 NVIDIA 加速计算结合在一起，旨在扩大企业和机构的访问计算能力。
-- `03:51` **玛丽亚 DB 推出了 2027 年智能体工作负载企业平台**（原文：MariaDB Launches Enterprise Platform 2027 for Agent Workloads） — *Unite.AI* · [阅读原文](https://www.unite.ai/mariadb-launches-enterprise-platform-2027-for-agent-workloads/)
-  - 玛丽亚 DB 于 2026 年 11 月 4 日宣布了企业平台 2027，使其结合的交易，分析，内存和人工智能平台普遍可用。该发布增加了智能体内存，检索和响应缓存工具，该公司报告了企业服务器 12.3 的峰值吞吐量比 11.8 版本在赞助测试中高达 56%。发布的包装包括企业服务器 12.3 与 Exa，GridGain，MaxScale，企业经理和企业 Kubernetes 运营商。
-- `03:44` **ChatGPT 现在可以用 OpenAI 的图像 2.6 模型将文字提示和照片转化为动画 GIF**（原文：ChatGPT can now turn text prompts and photos into animated GIFs with OpenAI's Images 2.6 model） — *The Decoder* · [阅读原文](https://the-decoder.com/chatgpt-can-now-turn-text-prompts-and-photos-into-animated-gifs-with-openais-images-2-6-model/)
-  - OpenAI 正在为 ChatGPT 添加一个 GIF 功能。通过新的图像 2.6 模型，用户可以从文本提示或照片中创建动画 GIF，然后调整速度和单个框架。该模型的图像一致性足够强大，使字符在框架中可识别，使翻页式动画成为可能。根据 OpenAI 的数据，用户现在每周产生超过 40 亿图像。ChatGPT 的文章现在可以使用 OpenAI 的图像 2。将文字提示和照片转化为动画 GIF。
-- `03:39` **客户正在将数据带回 Oracle 数据库，因为智能体要求实时访问**（原文：Customers are pulling data back into the Oracle database as agents demand real-time access） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/04/semantic-layer-turns-lakehouses-ai-decision-backbones-oracleaiworld/)
-  - 一个共享的语义层正在迅速成为用于报告和人工智能构建的湖泊之间的分界线。随着 AI 智能体加入人类分析师来查询企业数据，企业需要能够理解云，格式和竞争对手系统中分散的信息平台。Oracle Corp。
-- `03:36` **Oracle 敦促数据库客户为量子安全风险做好准备**（原文：Oracle urges database customers to prepare for quantum security risks） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/04/quantum-resistant-cryptography-oracle-says-act-now-oracleaiworld/)
-  - 攻击者今天可以复制加密的流量，并在量子计算机成熟后将其解密，使得抗量子加密成为当今关注的问题。根据 Oracle 软件工程高级副总裁，数据库安全的高级副总裁 Vipin Samar（图）表示，在 AI 智能体下的安全控制背后的理念正在应用到数据库机队中的加密。
-- `03:30` **开源 AI 蓬勃发展，Hugging Face 解析谁在获利**（原文：Open source AI is booming. Hugging Face explains who profits.） — *TechCrunch* · [阅读原文](https://techcrunch.com/video/open-source-ai-is-booming-hugging-face-explains-who-profits/)
-  - 随着企业、政府和初创公司都看重更低成本、更强掌控与更高灵活性的承诺，开源模型正日益成为主流。但当能力越来越强的模型变得愈发触手可及，公司如何从中获取价值？随着中国开源模型不断取得进展，美国厂商能否跟上？
-- `03:30` **Anthropic 扩大了 Claude 市场，其合作伙伴智能体和产品**（原文：Anthropic Expands Claude Marketplace with Partner Agents and Products） — *Unite.AI* · [阅读原文](https://www.unite.ai/anthropic-expands-claude-marketplace-with-partner-agents-and-products/)
-  - 于 2026 年 11 月 4 日，Anthropic 宣布将 Claude Marketplace 扩展到安全，开发者基础设施，创意工作和生产力方面的合作伙伴智能体和产品。该市场包含 25 多个合作伙伴智能体和产品。有资格的企业客户可以将他们承诺的 Anthropic 支出的一部分用于这些购买，使用 Claude 和合作伙伴软件的一项承诺。
-- `03:29` **杜克戈在 Google 的人工智能政策中向学校提出了反对意见**（原文：DuckDuckGo pitches itself to schools amid backlash over Google’s AI policy） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/04/duckduckgo-pitches-itself-to-schools-amid-backlash-over-googles-ai-policy/)
-  - DuckDuckGo 正在吸引受 Google 人工智能限制而丧的学校，向教育工作者指向其搜索引擎和禁用人工智能功能的选项。
-- `03:16` **拥 Hugging Face 的首席执行官说他的 P（Doom）是接近零**（原文：Hugging Face’s CEO Says His P(Doom) Is ‘Close to Zero’） — *Wired* · [阅读原文](https://www.wired.com/story/wired-world-fair-2026-clement-delangue-hugging-face/)
-  - 大部分风险实际上是由一对玩家在封闭门后构建的造成的，克莱门·德兰古说，对开源人工智能的必要性。
-- `03:03` **Anthropic 的文本水标很容易绕过几个旧的 Claude 模型**（原文：Anthropic's text watermark is easy to bypass on several older Claude models） — *The Decoder* · [阅读原文](https://the-decoder.com/anthropics-text-watermark-is-easy-to-bypass-on-several-older-claude-models/)
-  - 在欧盟人工智能法案的 12 月截止日期之前，Anthropic 正在向四个 Claude 模型推出文本水标。但在像 Claude Opus 4.6 和 Sonnet 4.6 这样的较旧模型上，API 用户可以通过更改单个样本参数来禁用水标。Anthropic 对漏洞的反应？一个合规警告。
-- `02:50` **德克萨斯州是人工智能数据中心建设的新中心。这可能是 kaput**（原文：Texas was the new epicenter of the AI data center buildout. That might be kaput.） — *MIT Tech Review* · [阅读原文](https://www.technologyreview.com/2026/11/04/1148043/texas-was-the-new-epicenter-of-the-ai-data-center-buildout-that-might-be-kaput/)
-  - 德克萨斯州是美国增长最快的数据中心市场，也是大科技最大的人工智能构建的零点。但席卷 Lone Star 州的蓝波可能会危及这一立场。民主党人詹姆斯·塔拉里科赢得了美国参议院席位与肯·帕克斯顿。吉娜·希诺索萨赢得了州长竞选与共和党执政党格雷格·阿博特。在州层面，民主党人将在 24 年内首次控制德克萨斯州议会。塔拉里科和希诺莎将数据中心作为一个核心问题，在竞选期间不断讨论这些问题。
-- `02:44` **建立在开源人工智能基础上吗？拥 Hugging Face 的政策负责人对成本，风险和折衷进行了分析**（原文：Building on open source AI? Hugging Face’s policy chief on the costs, risks, and trade-offs） — *TechCrunch* · [阅读原文](https://techcrunch.com/podcast/building-on-open-source-ai-hugging-faces-policy-chief-on-the-costs-risks-and-trade-offs/)
-  - 随着开源模型的普及，企业，政府和初创公司都依赖于更低成本，更大的控制和更大的灵活性的承诺。但随着越来越具能力的模型变得越来越自由，公司如何获得价值？随着中国开源模型的增长，美国玩家能跟上吗？
-- `02:44` **Baseten 推出了网络路线和管理企业人工智能编码的网络**（原文：Baseten Launches Grid to Route and Govern Enterprise AI Coding） — *Unite.AI* · [阅读原文](https://www.unite.ai/baseten-launches-grid-to-route-and-govern-enterprise-ai-coding/)
-  - Baseten 在 2026 年 11 月 4 日宣布了 Grid，并向公众展示其企业人工智能编码的路由，门口和防护层。该公司报告说，Baseten 路由器在初步基准中实现了每项任务成本的近 70%的节省，与 Opus 5.5 相比 0.9 个百分点的质量交易；早期访问通过等待清单来处理。
-- `02:43` **导体加入 Meta，将关闭其编码智能体云**（原文：Conductor Joins Meta and Will Shut Down Its Coding-Agent Cloud） — *Unite.AI* · [阅读原文](https://www.unite.ai/conductor-joins-meta-and-will-shut-down-its-coding-agent-cloud/)
-  - 2026 年 11 月 4 日，Conductor 宣布加入 Meta，并将于 2026 年 11 月 20 日关闭 Conductor Cloud。该代码智能体初创公司将继续支持其本地 Mac 应用程序，以新的模型和关键 bug fixes，直到 2027 年初，那个应用程序也将开始收缩。在公告中，创始人查理·霍尔茨表示，该团队有计划推出下一个接口，并希望在 2027 年初为用户提供新的东西。
-- `02:41` **OpenAI 收购了皮埃尔计算机公司，让 Git 跟上 AI 编码智能体**（原文：OpenAI acquires Pierre Computer Company to make Git keep up with AI coding agents） — *The Decoder* · [阅读原文](https://the-decoder.com/openai-acquires-pierre-computer-company-to-make-git-keep-up-with-ai-coding-agents/)
-  - OpenAI 正在购买皮埃尔计算机公司，该公司的初创公司，其图书馆已经为编码智能体 Codex 提供了动力。与 OpenAI 最近推出的 Git 后端 Pando 相结合，该交易显示了该公司正在为开发人员和 AI 智能体一起开发其基础设施。
-- `02:33` **Google 研究将人类辩论带到主观的 AI 分类器**（原文：Google Research Brings Human Deliberation to Subjective AI Classifiers） — *Unite.AI* · [阅读原文](https://www.unite.ai/google-research-brings-human-deliberation-to-subjective-ai-classifiers/)
-  - 2026 年 11 月 4 日，Google 研究发布了 Agile Deliberation，这是围绕主观类别构建图像分类器的互动框架，并附有开源代码和笔记本电脑演示。在 18 次用户研究中，研究人员报告了更强大的分类器结果和较低的努力，而不是手动提示改进。
-- `02:26` **没有什么在下个月推出之前刺无屏幕人工智能设备**（原文：Nothing teases a screen-free AI device ahead of launch next month） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1026586/nothing-screen-free-ai-device-carl-pei)
-  - 没有什么的首席执行官卡尔·佩伊在 X 上发表的一篇文章中说，该公司将于 12 月推出其第一个人工智能设备。这是在佩伊宣布「人工智能本土」设备和人工智能操作系统的计划一年多后。他并没有透露更多关于新设备的具体内容，只有一个功能是屏幕：「我们的第一个人工智能本土产品将于下个月发货。」这是一款工具，但用了定义了「Nothing」产品的个性和关心，它没有新的屏幕，也不可能是应用程序。
-- `02:23` **ChatGPT 添加动画 GIF 创建和编辑图像 2.6**（原文：ChatGPT Adds Animated GIF Creation and Editing with Images 2.6） — *Unite.AI* · [阅读原文](https://www.unite.ai/chatgpt-adds-animated-gif-creation-and-editing-with-images-2-6/)
-  - 2026 年 11 月 4 日，The Verge 报道说，OpenAI 正在 ChatGPT 中推出原生动画 GIF 创建，并将图像 2.6 一起推出。该更新可以将书面提示或上传照片转化为 GIF，将聊天机的图像生成工作流程扩展到可编辑的动画。在生成后，用户可以改变动画播放速度，修改特定的框架，单独检查这些框架，并分享完成的 GIF。
-- `02:05` **Jobber 连接 Google 人工智能模式到服务预订工作流**（原文：Jobber Connects Google AI Mode to Service Booking Workflows） — *Unite.AI* · [阅读原文](https://www.unite.ai/jobber-connects-google-ai-mode-to-service-booking-workflows/)
-  - 乔伯于 2026 年 11 月 4 日宣布，有资格的美国家庭和商业服务企业可以通过 Google 搜索的 AI 模式发现和预订。客户的请求和约会流入现有乔伯工作流程，没有领先费用。通过 Jobber 的 Google 人工智能模式集成，Google 可以推参与的企业，并将客户直接送到其分配的请求或预订表格。
-- `02:00` **我的治疗师认为我应该把 Amazon 蜜蜂边境子扔出窗口**（原文：My therapist thinks I should chuck the Amazon Bee Frontier out a window） — *The Verge* · [阅读原文](https://www.theverge.com/column/1026464/optimizer-amazon-bee-frontier-ambient-listening-wearables)
-  - 此外，我可以说这个 LED 指示灯太小了，没有人能注意到吗？这是优化器，来自 Verge 高级评论员维多利亚歌的每周新闻稿，它分析和讨论了最新的和药物，这些药物发誓将改变你的生活。请选择优化器。「这让你感觉如何？」我经常在治疗中被问到这个问题。三周前，我不得不向我的治疗师询问她的同意，因为我在我们的研讨会期间穿着 Amazon 蜜蜂边缘。那个第一周，我没有真正的答案。
-- `02:00` **ChatGPT 现在将为您制作动画 GIF**（原文：ChatGPT will now make you animated GIFs） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1026474/openai-chatgpt-animated-gifs-images-2-6)
-  - ChatGPT 现在可以使用提示或上传到 AI 聊天机器人的照片来创建 GIF。与 OpenAI 新的图像 2.6 模型一起推出的更新，允许您调整 GIF 的动画速度，编辑单个框架，并与他人分享。此前，ChatGPT 无法在单个步骤中原生生成 GIF。该公司分享的一个例子显示了 ChatGPT 如何在响应「你能拍一张舞蹈猫的 GIF 吗？
 
 ## 信源分布
 
-- *Unite.AI* 1509 条 `████████████████████`
-- *SiliconANGLE* 359 条 `█████`
-- *TechCrunch* 289 条 `████`
-- *The Decoder* 240 条 `███`
-- *The Verge* 188 条 `██`
-- *Wired* 104 条 `█`
+- *Unite.AI* 1502 条 `████████████████████`
+- *SiliconANGLE* 356 条 `█████`
+- *TechCrunch* 286 条 `████`
+- *The Decoder* 237 条 `███`
+- *The Verge* 185 条 `██`
+- *Wired* 103 条 `█`
 - *Marktechpost* 99 条 `█`
 - *OpenAI* 89 条 `█`
 - *InfoQ AI* 82 条 `█`
@@ -6883,7 +6841,7 @@
 - *NVIDIA Blog* 40 条 `█`
 - *ML Mastery* 34 条 `█`
 - *MIT News AI* 28 条 `█`
-- *MIT Tech Review* 25 条 `█`
+- *MIT Tech Review* 24 条 `█`
 - *IEEE Spectrum AI* 21 条 `█`
 - *Google Blog* 19 条 `█`
 - *Google DeepMind* 14 条 `█`
