@@ -1,14 +1,14 @@
 # AI 领域重点资讯摘要
 
-> 共 **3226** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-06 04:59**
+> 共 **3215** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-06 06:00**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3226/3226 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3215/3215 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 511 · **融资** 298 · **大模型** 277 · **NVIDIA** 246 · **OpenAI** 203 · **Anthropic** 199 · **Google** 199 · **AI 编程** 127
+**AI Agent** 509 · **融资** 298 · **大模型** 276 · **NVIDIA** 246 · **OpenAI** 201 · **Anthropic** 199 · **Google** 199 · **AI 编程** 125
 
 
 ## 2026-12-06（周日）· 11 条
@@ -6616,7 +6616,7 @@
 - `00:00` **从每个字节中获得更多性能：如何完整堆代码设计解决 AI 的记忆挑战**（原文：More Performance From Every Byte: How Full-Stack Codesign Solves AI’s Memory Challenge） — *NVIDIA Blog* · [阅读原文](https://blogs.nvidia.com/blog/memory-full-stack-codesign/)
   - 较大的模型，更长的背景和智能体应用正在增加 GPU 内存压力，而供应紧缩和价格上，预计这一趋势将持续近期。NVIDIA 与内存合作伙伴密切合作，以快速采用最新的内存技术。NVIDIA 是第一个将 HBM3e 和 HBM4 技术采用到加速计算堆中。但是，这种方法不仅仅是将更多的内存放到 GPU 上。它是完整的代码设计。
 
-## 2026-11-05（周四）· 94 条
+## 2026-11-05（周四）· 83 条
 
 **当日要点**
 
@@ -6792,38 +6792,16 @@
   - 虽然尚不清楚智能手机初创公司正在制作什么产品，但 Nothing 的首席执行官表示，该产品旨在利用人工智能来提高生产力。
 - `06:05` **UCB 增加了 Cradles AI 平台到抗体发现项目中**（原文：UCB Adds Cradle’s AI Platform to Antibody Discovery Projects） — *Unite.AI* · [阅读原文](https://www.unite.ai/ucb-adds-cradles-ai-platform-to-antibody-discovery-projects/)
   - 2026 年 11 月 4 日，Cradle 和 UCB 宣布了战略合作，将 Cradles 的 AI 蛋白质设计和工程平台应用到 UCB 的选定的抗体发现项目中，从打击生成到率优化和临床前备好。这项合作将 Cradles 的端到端系统添加到 UCB 的扩大数字抗体发现和工程计划中。
-- `05:56` **几乎没有人使用 AI 智能体预订他们的 Uber，公司说**（原文：Almost no one uses AI agents to book their Uber, company says） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/04/almost-no-one-uses-ai-agents-to-book-their-uber-company-says/)
-  - 在上个季度最繁忙的周中，Uber 表示只有 4 人使用 AI 智能体预订了乘坐。
-- `05:55` **塞蒂尼亚将 AI 带入专业服务工作流**（原文：Certinia brings AI into professional services workflows） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/04/professional-services-certinia-thecube-ai-agents-certinia-signal/)
-  - 塞蒂尼亚公司正在将人工智能引入软件公司用于销售项目，分配员工，交付工作和收费客户的软件中。人工智能够立即从深层次的信息中获取信息并提供几乎任何专业领域的指导，已经改变了专业服务的范式。对于塞蒂尼亚公司，其业务促进了 7。
-- `05:55` **AI 智能体会遇到可收费的时间，因为 Certinia 回顾了服务交付**（原文：AI agents meet billable hours as Certinia rethinks services delivery） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/04/professional-services-ai-agents-certinia/)
-  - 塞蒂尼亚公司正在将人工智能引入软件公司用于销售项目，分配员工，交付工作和收费客户的软件中。人工智能够立即从深层次的信息中获取信息，并在几乎任何专业领域提供指导，已经改变了专业服务的范式。对于塞蒂尼亚公司来说，其业务促进了 7。
-- `05:53` **阿里斯塔的创纪录季度显示，网络已成为 AI 的核心**（原文：Arista’s record quarter shows the network has become central to AI） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/04/aristas-record-quarter-shows-the-network-has-become-central-to-ai/)
-  - 人工智能构建正在进行中，重点集中在和计算硬件上。网络被视为管道，这是你在做重要决定后连接的东西。Arista Networks Inc。
-- `05:47` **敏捷机器人公司关闭了 NASDAQ 交易前的 SPAC 交易**（原文：Agility Robotics Closes SPAC Deal Ahead of Nasdaq Trading） — *Unite.AI* · [阅读原文](https://www.unite.ai/agility-robotics-closes-spac-deal-ahead-of-nasdaq-trading/)
-  - 敏捷机器人于 2026 年 11 月 4 日宣布，它已经完成了与特种收购公司 Churchill Capital Corp XI 的业务合并。该合并公司的股票和订单预计将于 2026 年 11 月 5 日开始在纳斯达克交易。敏捷公司预计上市将使其成为唯一的美国股票。一家公开上市的纯动人形机器人公司，拥有经过验证的，积极的商业部署。
-- `05:45` **埃隆·马斯克可以浪费 4.46 亿美元的 17 种更好的方法**（原文：17 better ways Elon Musk could have wasted $446 million） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1026878/not-even-good-at-being-rich)
-  - 梦想更大，宝贝。图片：Cath Virginia / The Verge, Getty Images 社交媒体上花费太多时间的一个基本问题是，通过阅读一群寻求关注的疯子的帖子，你正在自己的大脑。如果你喜欢的社交媒体是以前被称为推特的网站，它是你与外界接触的主要来源，你可能会像伊隆·马斯克一样错觉地扔掉近 5 亿美元的中期选举。
-- `05:25` **OpenAI 已经试图塑造 2028 年选举**（原文：OpenAI is already trying to shape the 2028 election） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/04/openai-is-already-trying-to-shape-the-2028-election/)
-  - OpenAI 的 Chris Lehane 希望 AI 定义 2028 年选举，提出一个新的社会合同，可以使美国人受益，同时促进 AI 巨头自己的商业利益。
-- `05:22` **迷性添加了 Live Web Grounding 到其决策 API**（原文：Perplexity Adds Live Web Grounding to Its Decisions API） — *Unite.AI* · [阅读原文](https://www.unite.ai/perplexity-adds-live-web-grounding-to-its-decisions-api/)
-  - Perplexity 于 2026 年 11 月 4 日宣布，Web grounding 即可用于其决策 API，在模型返回概率之前添加可选的现场网页搜索。该功能针对在培训后可能发生变化的决策，包括一个人的执行角色，软件包的最新版本或是否仍有计划的事件。决策 API 将内容作为状态接受，并返回结构化的数字答案，而不是散文。
-- `05:14` **OpenAI 收购开发人员工具创业公司 Pierre Computer**（原文：OpenAI to acquire developer tooling startup Pierre Computer） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/04/openai-to-acquire-developer-tooling-startup-pierre-computer/)
-  - OpenAI 集团 PBC 今天宣布计划收购 Pierre Computer Company Inc.，一个低调开发者工具创业公司。交易的条款未被披露。观察员认为这是针对 AI 智能体时代的 Microsoft 开源软件库 GitHub 的投篮。
-- `05:10` **Meta 收购了人工智能编码初创公司 Conductor**（原文：Meta acquires AI coding startup Conductor） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/04/meta-acquires-ai-coding-startup-conductor/)
-  - 启动允许软件工程师部署团队的智能体，同时在项目各个方面工作。
-- `05:01` **Ricursive AI 发布 Ripple-65B 预览版：一款在 Terminal-Bench 2.1 上得分 80.5 的 650 亿参数稠密开放权重模型**（原文：Ricursive AI Releases Ripple-65B Preview: A 65B Dense Open-Weight Model Scoring 80.5 on Terminal-Bench 2.1） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/11/04/ricursive-ripple-65b-preview-open-weight-model/)
-  - Ricursive Intelligence 刚刚发布 Ripple-65B 预览版。这是 Ricursive 推出的一款 650 亿参数稠密开放权重模型，从零开始针对智能体编程进行预训练，是其 AI 芯片设计平台背后专有模型的通用版本。
 
 ## 信源分布
 
-- *Unite.AI* 1499 条 `████████████████████`
-- *SiliconANGLE* 354 条 `█████`
-- *TechCrunch* 287 条 `████`
+- *Unite.AI* 1497 条 `████████████████████`
+- *SiliconANGLE* 350 条 `█████`
+- *TechCrunch* 284 条 `████`
 - *The Decoder* 239 条 `███`
-- *The Verge* 185 条 `██`
+- *The Verge* 184 条 `██`
 - *Wired* 101 条 `█`
-- *Marktechpost* 99 条 `█`
+- *Marktechpost* 98 条 `█`
 - *OpenAI* 89 条 `█`
 - *InfoQ AI* 82 条 `█`
 - *Simon Willison* 56 条 `█`
