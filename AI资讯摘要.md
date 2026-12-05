@@ -1,17 +1,17 @@
 # AI 领域重点资讯摘要
 
-> 共 **3215** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-06 06:00**
+> 共 **3208** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-06 07:00**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3215/3215 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3208/3208 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 509 · **融资** 298 · **大模型** 276 · **NVIDIA** 246 · **OpenAI** 201 · **Anthropic** 199 · **Google** 199 · **AI 编程** 125
+**AI Agent** 507 · **融资** 298 · **大模型** 275 · **NVIDIA** 246 · **OpenAI** 201 · **Anthropic** 199 · **Google** 199 · **AI 编程** 124
 
 
-## 2026-12-06（周日）· 11 条
+## 2026-12-06（周日）· 12 条
 
 **当日要点**
 
@@ -21,6 +21,8 @@
 
 **全部资讯**
 
+- `06:46` **布鲁克林艺术空间在举办 Palantir 假日派对后面面临了反响**（原文：Brooklyn art space faces backlash after hosting Palantir holiday party） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party)
+  - 布鲁克林市红区的非营利性艺术场所 Pioneer Works 正面临激烈的反响，并被迫在举办 Plantir 的节日派对后道歉。包括像 DJHaram 这样的居民在内的数十名艺术家已经反对 Pioneer Works。据报道，大多数工作人员才知道谁正在租这个空间，因为帕兰蒂尔开始为其党支付费用，导致至少一名员工辞职。
 - `04:22` **OpenAI 与 Anthropic 称新发现的加密漏洞「并非迫在眉睫的威胁」**（原文：OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/)
   - OpenAI 与 Anthropic 发布联合声明，讨论近期研究——相关研究显然已在联邦安全机构敲响警钟。
 - `04:04` **OpenAI 与 Anthropic 证实：未发布的 AI 模型发现互联网加密弱点，推动 2027 年年中升级**（原文：OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade） — *The Decoder* · [阅读原文](https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/)
@@ -6616,7 +6618,7 @@
 - `00:00` **从每个字节中获得更多性能：如何完整堆代码设计解决 AI 的记忆挑战**（原文：More Performance From Every Byte: How Full-Stack Codesign Solves AI’s Memory Challenge） — *NVIDIA Blog* · [阅读原文](https://blogs.nvidia.com/blog/memory-full-stack-codesign/)
   - 较大的模型，更长的背景和智能体应用正在增加 GPU 内存压力，而供应紧缩和价格上，预计这一趋势将持续近期。NVIDIA 与内存合作伙伴密切合作，以快速采用最新的内存技术。NVIDIA 是第一个将 HBM3e 和 HBM4 技术采用到加速计算堆中。但是，这种方法不仅仅是将更多的内存放到 GPU 上。它是完整的代码设计。
 
-## 2026-11-05（周四）· 83 条
+## 2026-11-05（周四）· 75 条
 
 **当日要点**
 
@@ -6776,32 +6778,16 @@
   - 从股权研究开始，Franklin Templeton 正在开发人工智能工作流程，以帮助投资组合经理比较研究观点并检查投资风险。
 - `07:13` **蓝波有技术兄弟在太空中寻找数据中心**（原文：The Blue Wave Has Tech Bros Scrambling for Data Centers in Space） — *Wired* · [阅读原文](https://www.wired.com/story/the-blue-wave-has-tech-bros-scrambling-for-data-centers-in-space/)
   - 在民主党周二在德克萨斯州和其他人工智能基础设施热点取得大胜利后，数据中心爱好者在低地球轨道上寻找舒适。
-- `06:48` **气体人工智能确保了 1000 万美元的采购模型推种子**（原文：Atmospheric AI Secures $10M Seed for Procurement Modeling Push） — *Unite.AI* · [阅读原文](https://www.unite.ai/atmospheric-ai-secures-10m-seed-for-procurement-modeling-push/)
-  - 2026 年 11 月 5 日，大气人工智能宣布，它已经筹集了由 DBL 合作伙伴领导的 1000 万美元的种子资金，以扩大其原材料供应链的计算模型。DBL 合作伙伴于 2026 年 11 月 4 日发布了其投资组合页面。该初创公司计划超越塑料转化为化学品，纸质和金属，而 DBL 公司的 Vinnie Caruso 加入其董事会。此外，资金还将加深与大约 100 家制造商的初始集团的合作。
-- `06:45` **人工智能（AI）组织花费了数百万美元试图塑造国会**（原文：AI PACs spent millions trying to shape Congress — here’s how they fared） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/04/ai-pacs-spent-millions-trying-to-shape-congress-heres-how-they-fared/)
-  - 人工智能行业的 PAC 花费了数百万美元影响 2026 年中期选举，结果不一致。政治团体已经展望了下一次选举周期。
-- `06:42` **Qualcomm 公司正在投注数据中心，因为智能手机销售量下降**（原文：Qualcomm is betting big on data centers as smartphone sales sink） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1026867/qualcomm-earnings-data-centers)
-  - 随着智能手机销售量比 2025 年增长约 20%，Qualcomm 正在寻找数据中心来帮助提升其底线。在 2026 年第四季度的收益调用中，该公司通过今年早些时候宣布与 Amazon 和 Meta 等公司的合作伙伴关系，在 AI 数据中心业务中提出了计划。
-- `06:28` **Uber 表示，AI 智能体在万圣节周内预订了仅四次乘坐**（原文：Uber Says AI Agents Booked Just Four Rides During Halloween Week） — *Unite.AI* · [阅读原文](https://www.unite.ai/uber-says-ai-agents-booked-just-four-rides-during-halloween-week/)
-  - 据 TechCrunch 在 2026 年 11 月 4 日报道，Uber 在 10 月份最繁忙的 Halloween 周内仅记录了四次 AI 智能体预订的乘坐和约 500 个智能体 Uber Eats 订单，而首席执行官 Dara Khosrowshahi 仍然认为外部助理是潜在的需求来源。
-- `06:25` **网络 AI 发布了 TwIL-8B，一个 8.8B 推理模型，在 MATH-500 上得分为 98.2**（原文：webAI Releases TwIL-8B, an 8.8B Reasoning Model Scoring 98.2 on MATH-500） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/11/04/webai-twil-8b-reasoning-model/)
-  - 网络 AI 发布了 8.8B 推理模型，用于数学，代码和指令遵循。TwIL-8B 推理模型是从 IBMs Granite 4.2 8B 后训练的。重量在非商业许可下在 Hugging Face 上。webAIs 发射帖子在每项任务的成本周围框架，而不是原始规模。4-位构建为 4.98 GiB，适用于 CPU 或适度 VRAM GPU 推断。TL;DR 尺寸：8.79B 参数，密集。
-- `06:20` **Meta 收购了人工智能编码初创公司 Conductor，该公司的应用程序同时运行了多个编码智能体**（原文：Meta acquires AI coding startup Conductor, whose app runs several coding agents at once） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/04/meta-acquires-ai-coding-startup-conductor-whose-app-runs-several-coding-agents-at-once/)
-  - Meta Platforms Inc. 收购了人工智能编码初创公司 Conductor，这是 Axios 今天首次报道的交易。Conductor 在网站上发表的一篇文章中确认它将加入 Meta。没有披露条款。
-- `06:13` **首席执行官说没有什么公司的神秘人工智能第一设备将在下个月推出**（原文：Nothing CEO says company’s mysterious AI-first device is dropping next month） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/04/nothing-ceo-says-companys-mysterious-ai-first-device-is-dropping-next-month/)
-  - 虽然尚不清楚智能手机初创公司正在制作什么产品，但 Nothing 的首席执行官表示，该产品旨在利用人工智能来提高生产力。
-- `06:05` **UCB 增加了 Cradles AI 平台到抗体发现项目中**（原文：UCB Adds Cradle’s AI Platform to Antibody Discovery Projects） — *Unite.AI* · [阅读原文](https://www.unite.ai/ucb-adds-cradles-ai-platform-to-antibody-discovery-projects/)
-  - 2026 年 11 月 4 日，Cradle 和 UCB 宣布了战略合作，将 Cradles 的 AI 蛋白质设计和工程平台应用到 UCB 的选定的抗体发现项目中，从打击生成到率优化和临床前备好。这项合作将 Cradles 的端到端系统添加到 UCB 的扩大数字抗体发现和工程计划中。
 
 ## 信源分布
 
-- *Unite.AI* 1497 条 `████████████████████`
-- *SiliconANGLE* 350 条 `█████`
-- *TechCrunch* 284 条 `████`
+- *Unite.AI* 1494 条 `████████████████████`
+- *SiliconANGLE* 349 条 `█████`
+- *TechCrunch* 282 条 `████`
 - *The Decoder* 239 条 `███`
 - *The Verge* 184 条 `██`
 - *Wired* 101 条 `█`
-- *Marktechpost* 98 条 `█`
+- *Marktechpost* 97 条 `█`
 - *OpenAI* 89 条 `█`
 - *InfoQ AI* 82 条 `█`
 - *Simon Willison* 56 条 `█`
