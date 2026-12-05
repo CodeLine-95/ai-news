@@ -36,9 +36,9 @@
   "report_file": "/workspace/ai-news/AI资讯摘要.md",
   "data_file": "/workspace/ai-news/data/news.json",
   "checks": {
-    "total_items": 3325,
-    "translated": 3325,
-    "translation_coverage": "3325/3325 (100%)",
+    "total_items": 3321,
+    "translated": 3321,
+    "translation_coverage": "3321/3321 (100%)",
     "day_groups": 32,
     "date_format": "YYYY-MM-DD",
     "timestamp_precision": "HH:MM",
@@ -60,8 +60,8 @@
     ],
     "auto_follows_system": true,
     "online_local_in_sync": true,
-    "last_update": "2026-12-05T08:05:45.287044+08:00",
-    "next_update": "2026-12-05T09:00:00+08:00",
+    "last_update": "2026-12-05T12:00:36+08:00",
+    "next_update": "2026-12-05T13:00:00+08:00",
     "model": "NLLB-200 离线模型(bf16)",
     "screenshots": [
       "deliverable_0800_1205_light.png",
@@ -73,7 +73,7 @@
     ],
     "empty_summary_note": "1 条源站本身无摘要（2026-11-24 iFood），标题已译，非漏译（既有已知项）",
     "patrol_note": "02点巡检：01:59整点抓取后3352条/32天；01:00后新增6条NLLB机翻有专名硬伤（Chalk→alk、Ming Wu→明、Hugging Face→拥抱面孔等），已定点人工定稿并同步manual_overrides.py+两JSON覆盖表，重启加载（SKIP_FIRST_FETCH=1）；git push ce25299并重新发布；sharecode完整保留；六态浏览器断言全通过。",
-    "timestamp_count": 3328,
+    "timestamp_count": 3418,
     "origin_annotations": 3328,
     "read_original_links": 3328,
     "auto_theme_follows_system": true,
@@ -81,25 +81,28 @@
     "git_commit": "ce25299",
     "known_non_cjk_titles": 4,
     "sync_btns": 0,
-    "en_view_switch": true
+    "en_view_switch": true,
+    "browser_assertions": "六态全通过（light/dark/auto_light/auto_dark/en，线上视图另验）；entry::before=0、metrics padding 四向全零、同步按钮=0、auto 跟随系统、英文视图正常、渲染 3321 条"
   },
   "this_run": {
-    "time": "2026-12-05 08:00（每小时例行巡检）",
+    "time": "2026-12-05 12:00（每小时例行巡检）",
     "type": "例行巡检（每小时）",
-    "service": "在线；服务08:05自动完成整点抓取并滚动32天窗口，本地3325条/32天，100%翻译；NLLB-200离线引擎就绪；重启加载定稿",
-    "new_items_this_cycle": 3,
-    "translation_coverage": "3325/3325 (100%)",
-    "code_changed": true,
-    "republished": true,
-    "quality_upgraded": 3,
-    "retranslate": "未触发全量重译（会覆盖历史人工定稿）；改为定点定稿3条并同步覆盖表",
-    "fixed_titles": [
-      "F5 将以 7 亿美元收购 AI 智能体安全专家 Zenity",
-      "Sierra 借助 Codex 两天完成三个月的工作",
-      "Talk Python 播客：你好 Python 3.15，现在我们能用 Python 3.11 了"
-    ],
+    "service": "在线；服务于 12:00:21 由平台重新拉起，NLLB-200 预热后执行首轮整点抓取",
+    "local_total": 3321,
+    "local_translated": 3321,
+    "online_total": 3321,
+    "online_translated": 3321,
+    "online_local_in_sync": true,
+    "new_items_this_cycle": 0,
+    "net_change": "-1（3322→3321，32 天窗口滚动淘汰 1 条旧数据）",
+    "translation_coverage": "3321/3321 (100%)",
+    "quality_check": "抽查已知 NLLB 硬伤词 0 命中；空摘要 1 条为源站本身无摘要（2026-11-24 iFood，已知项），非漏译；未触发全量 retranslate（会覆盖历史人工定稿）",
+    "retranslate": "未触发（0 真未译、0 硬伤命中）",
+    "last_update": "2026-12-05T12:00:36+08:00",
+    "next_update": "2026-12-05T13:00:00+08:00",
     "styles": {
       "entry_before_rules": 0,
+      "entry_before_content": "none",
       "metrics_padding_all_zero": true,
       "sync_buttons": 0,
       "theme_modes": [
@@ -110,12 +113,13 @@
       "auto_follows_system": true,
       "en_view_switch": true
     },
-    "browser_assertions": "六态全通过（light/dark/auto_light/auto_dark/en/online）",
-    "git_push": "408e38b 已推送至 https://github.com/CodeLine-95/ai-news.git",
-    "republish": "已重新发布；sharecode YM64NRHD37 完整保留"
+    "browser_assertions": "六态全通过（light/dark/auto_light/auto_dark/en，线上视图另验）；entry::before=0、metrics padding 四向全零、同步按钮=0、auto 跟随系统、英文视图正常、渲染 3321 条",
+    "republish": "无需——核心应用代码（server.py / static/）未变更；线上为本地后端实时代理，线上与本地数据均 3321/3321 且 last_update 一致，前端 60 秒轮询自动刷新",
+    "code_changed": true,
+    "git_push": "新增 12:00 巡检脚本与部署记录，推送至 https://github.com/CodeLine-95/ai-news.git"
   },
-  "last_inspection": "2026-12-05T08:00:00+08:00",
-  "last_patrol": "2026-12-05T08:00:00+08:00",
+  "last_inspection": "2026-12-05T12:00:00+08:00",
+  "last_patrol": "2026-12-05T12:00:00+08:00",
   "git_commit": "408e38b",
-  "patrol_note": "08点巡检：线上3条07:00-08:00新资讯（F5收购Zenity、Sierra Codex、Talk Python 3.15）同步到本地并定点定稿（编码船→交付代码、Python Talk语序等），32天窗口滚动后3325条；覆盖率100%；git push 408e38b并重新发布；sharecode完整保留；六态浏览器断言全通过。"
+  "patrol_note": "12点巡检：服务 12:00:21 重拉，NLLB 预热后首轮整点抓取完成，新增 0 条、32 天窗口滚动淘汰 1 条（3322→3321），覆盖率 100%；译文抽查无硬伤、空摘要 1 条为源站已知项；六态浏览器断言全通过（entry::before=0、metrics padding 全零、无同步按钮、auto 跟随系统、英文视图正常）；本地线上数据一致，核心代码未变故未重新发布；新增巡检脚本走 git push；sharecode 完整保留。"
 }
