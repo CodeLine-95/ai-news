@@ -36,9 +36,9 @@
   "report_file": "/workspace/ai-news/AI资讯摘要.md",
   "data_file": "/workspace/ai-news/data/news.json",
   "checks": {
-    "total_items": 3331,
-    "translated": 3331,
-    "translation_coverage": "3331/3331 (100%)",
+    "total_items": 3325,
+    "translated": 3325,
+    "translation_coverage": "3325/3325 (100%)",
     "day_groups": 32,
     "date_format": "YYYY-MM-DD",
     "timestamp_precision": "HH:MM",
@@ -60,22 +60,22 @@
     ],
     "auto_follows_system": true,
     "online_local_in_sync": true,
-    "last_update": "2026-12-05T06:00:07.053959+08:00",
-    "next_update": "2026-12-05T07:00:00+08:00",
+    "last_update": "2026-12-05T08:05:45.287044+08:00",
+    "next_update": "2026-12-05T09:00:00+08:00",
     "model": "NLLB-200 离线模型(bf16)",
     "screenshots": [
-      "deliverable_0600_1205_light.png",
-      "deliverable_0600_1205_dark.png",
-      "deliverable_0600_1205_auto_light.png",
-      "deliverable_0600_1205_auto_dark.png",
-      "deliverable_0600_1205_en.png",
-      "deliverable_0600_1205_online.png"
+      "deliverable_0800_1205_light.png",
+      "deliverable_0800_1205_dark.png",
+      "deliverable_0800_1205_auto_light.png",
+      "deliverable_0800_1205_auto_dark.png",
+      "deliverable_0800_1205_en.png",
+      "deliverable_0800_1205_online.png"
     ],
     "empty_summary_note": "1 条源站本身无摘要（2026-11-24 iFood），标题已译，非漏译（既有已知项）",
     "patrol_note": "02点巡检：01:59整点抓取后3352条/32天；01:00后新增6条NLLB机翻有专名硬伤（Chalk→alk、Ming Wu→明、Hugging Face→拥抱面孔等），已定点人工定稿并同步manual_overrides.py+两JSON覆盖表，重启加载（SKIP_FIRST_FETCH=1）；git push ce25299并重新发布；sharecode完整保留；六态浏览器断言全通过。",
-    "timestamp_count": 3331,
-    "origin_annotations": 3331,
-    "read_original_links": 3331,
+    "timestamp_count": 3328,
+    "origin_annotations": 3328,
+    "read_original_links": 3328,
     "auto_theme_follows_system": true,
     "last_patrol": "2026-12-05T01:00:00+08:00",
     "git_commit": "ce25299",
@@ -84,19 +84,19 @@
     "en_view_switch": true
   },
   "this_run": {
-    "time": "2026-12-05 06:00（每小时例行巡检）",
+    "time": "2026-12-05 08:00（每小时例行巡检）",
     "type": "例行巡检（每小时）",
-    "service": "在线；06:00整点抓取后本地与线上均3331条/32天，100%翻译；NLLB-200离线引擎就绪；SKIP_FIRST_FETCH=1重启加载定稿",
+    "service": "在线；服务08:05自动完成整点抓取并滚动32天窗口，本地3325条/32天，100%翻译；NLLB-200离线引擎就绪；重启加载定稿",
     "new_items_this_cycle": 3,
-    "translation_coverage": "3331/3331 (100%)",
+    "translation_coverage": "3325/3325 (100%)",
     "code_changed": true,
     "republished": true,
     "quality_upgraded": 3,
     "retranslate": "未触发全量重译（会覆盖历史人工定稿）；改为定点定稿3条并同步覆盖表",
     "fixed_titles": [
-      "第二巡回上诉法院准许对 OpenAI 的 DMCA 修订指控继续审理",
-      "智能体编程的发展速度已超出旨在约束它的治理流程",
-      "OpenAI 正在限制其独立评估方，Apollo Research 高管称"
+      "F5 将以 7 亿美元收购 AI 智能体安全专家 Zenity",
+      "Sierra 借助 Codex 两天完成三个月的工作",
+      "Talk Python 播客：你好 Python 3.15，现在我们能用 Python 3.11 了"
     ],
     "styles": {
       "entry_before_rules": 0,
@@ -111,11 +111,11 @@
       "en_view_switch": true
     },
     "browser_assertions": "六态全通过（light/dark/auto_light/auto_dark/en/online）",
-    "git_push": "4a56a21 已推送至 https://github.com/CodeLine-95/ai-news.git",
-    "republish": "已重新发布；线上API与本地均3331/3331，sharecode YM64NRHD37 完整保留"
+    "git_push": "408e38b 已推送至 https://github.com/CodeLine-95/ai-news.git",
+    "republish": "已重新发布；sharecode YM64NRHD37 完整保留"
   },
-  "last_inspection": "2026-12-05T06:00:00+08:00",
-  "last_patrol": "2026-12-05T06:00:00+08:00",
-  "git_commit": "4a56a21",
-  "patrol_note": "06点巡检：06:00整点抓取后3331条/32天；3条NLLB机翻有语义硬伤（DMCA撤销驳回误译为驳回诉讼、Apollo Research音译、智能体治理摘要不通），已定点人工定稿并同步manual_overrides.py+两JSON覆盖表，SKIP_FIRST_FETCH=1重启加载；git push 4a56a21并重新发布；sharecode完整保留；六态浏览器断言全通过。"
+  "last_inspection": "2026-12-05T08:00:00+08:00",
+  "last_patrol": "2026-12-05T08:00:00+08:00",
+  "git_commit": "408e38b",
+  "patrol_note": "08点巡检：线上3条07:00-08:00新资讯（F5收购Zenity、Sierra Codex、Talk Python 3.15）同步到本地并定点定稿（编码船→交付代码、Python Talk语序等），32天窗口滚动后3325条；覆盖率100%；git push 408e38b并重新发布；sharecode完整保留；六态浏览器断言全通过。"
 }
