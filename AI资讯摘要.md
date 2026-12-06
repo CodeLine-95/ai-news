@@ -1,14 +1,14 @@
 # AI 领域重点资讯摘要
 
-> 共 **3197** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-06 15:59**
+> 共 **3194** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-06 17:00**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3197/3197 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3194/3194 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 507 · **融资** 298 · **大模型** 276 · **NVIDIA** 246 · **Anthropic** 199 · **Google** 198 · **OpenAI** 196 · **AI 编程** 124
+**AI Agent** 505 · **融资** 298 · **大模型** 276 · **NVIDIA** 246 · **Anthropic** 199 · **Google** 198 · **OpenAI** 194 · **AI 编程** 124
 
 
 ## 2026-12-06（周日）· 15 条
@@ -6624,7 +6624,7 @@
 - `00:00` **从每个字节中获得更多性能：如何完整堆代码设计解决 AI 的记忆挑战**（原文：More Performance From Every Byte: How Full-Stack Codesign Solves AI’s Memory Challenge） — *NVIDIA Blog* · [阅读原文](https://blogs.nvidia.com/blog/memory-full-stack-codesign/)
   - 较大的模型，更长的背景和智能体应用正在增加 GPU 内存压力，而供应紧缩和价格上，预计这一趋势将持续近期。NVIDIA 与内存合作伙伴密切合作，以快速采用最新的内存技术。NVIDIA 是第一个将 HBM3e 和 HBM4 技术采用到加速计算堆中。但是，这种方法不仅仅是将更多的内存放到 GPU 上。它是完整的代码设计。
 
-## 2026-11-05（周四）· 61 条
+## 2026-11-05（周四）· 58 条
 
 **当日要点**
 
@@ -6750,12 +6750,6 @@
   - Baidu 的 ERNIE 团队于 2026 年 11 月 5 日宣布了 ERNIE-5.5-Flash-Base，发布了一种仅用于文字的专家组合模型的可下载权重，共 2800 亿个参数，每 token 激活 140 亿个。检查点结束了预训练，在训练中半或后训练之前，为开发人员提供了一个共同的起点，用于域名适应，指令调整和加强学习研究。
 - `17:32` **汽车商店进入 Pallet 机器人与协议购买 Logiqs**（原文：AutoStore Moves Into Pallet Robotics With Agreement to Buy Logiqs） — *Unite.AI* · [阅读原文](https://www.unite.ai/autostore-moves-into-pallet-robotics-with-agreement-to-buy-logiqs/)
   - 2026 年 11 月 5 日，AutoStore 宣布，已同意以最高价值 3000 万欧元收购 Logiqs BV，位于荷兰的漫游托盘自动存储和检索系统（AS/RS）开发商。该交易预计将于 2026 年第四季度完成，但根据常规的关闭条件。该协议将把托盘处理自动化添加到 AutoStore 的实现平台上。
-- `17:00` **GPT-6 网络：提升对齐的网络安全智能体人的边界**（原文：GPT‑6 Cyber: Advancing the frontier of aligned cybersecurity agents） — *OpenAI* · [阅读原文](https://openai.com/index/introducing-gpt-6-cyber)
-  - 引入 GPT‐6 网络，OpenAI 的网络安全模型用于发现可利用的漏洞和开发解决方案，训练有素保持在授权范围内。
-- `16:02` **合作编译器：智能体将推理变化提高 2.6 倍，更快**（原文：Together AI Releases Together Compiler: Agents Make Inference Up to 2.6x Faster） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/11/05/together-ai-together-compiler-continual-compilation-ai-inference/)
-  - 人工智能已经推出了 Together Compiler (TKCC)，这是一个由智能体驱动的系统，随着生产流量的变化，它不断重新优化推理。Together Compiler 已经在 Together 的几个无服务器终端上运行。开发人员的核心要求是：一旦调整的引擎变得陈旧，所以调整永远不应该停止。
-- `16:00` **合并建立了产品和商业工具，使用 OpenAI 技术**（原文：Merge builds product and business tools with OpenAI technology） — *OpenAI* · [阅读原文](https://openai.com/index/merge-builds-with-openai)
-  - 合并使用 GPT-6Astra，ChatGPT 和 Codex 来审查产品代码和支持营销。其团队还使用 AI 来规划高管晚餐和准备销售更新。
 
 ## 信源分布
 
@@ -6765,8 +6759,8 @@
 - *The Decoder* 239 条 `███`
 - *The Verge* 184 条 `██`
 - *Wired* 100 条 `█`
-- *Marktechpost* 96 条 `█`
-- *OpenAI* 86 条 `█`
+- *Marktechpost* 95 条 `█`
+- *OpenAI* 84 条 `█`
 - *InfoQ AI* 82 条 `█`
 - *Simon Willison* 58 条 `█`
 - *Ars Technica* 55 条 `█`

@@ -33,7 +33,7 @@ const OUT = '/workspace/ai-news/screenshots';
       metrics_rule_padding: metricsPad,
       entries: document.querySelectorAll('.entry').length,
       theme_btns: Array.from(document.querySelectorAll('#themeToggle .seg-btn')).map(b => b.dataset.theme),
-      view_btns: Array.from(document.querySelectorAll('#viewToggle .seg-btn')).map(b => b.dataset.view),
+      view_btns: Array.from(document.querySelectorAll('#viewToggle .seg-btn')).map(b => b.dataset.mode),
       sync_btns: document.querySelectorAll('[class*="sync"]').length,
     };
   });
@@ -55,8 +55,13 @@ const OUT = '/workspace/ai-news/screenshots';
   await page.screenshot({ path: `${OUT}/巡检截图-1700-默认浅色.png`, fullPage: false });
 
   // english original view (switch view to en while light)
-  await page.evaluate(() => { const b = document.querySelector('#viewToggle .seg-btn[data-view="en"]'); if (b) b.click(); });
+  await page.evaluate(() => { const b = document.querySelector('#viewToggle .seg-btn[data-mode="en"]'); if (b) b.click(); });
   await page.waitForTimeout(500);
+  const enTitle = await page.evaluate(() => {
+    const el = document.querySelector('.entry-title') || document.querySelector('.entry h3') || document.querySelector('.entry h2');
+    return el ? el.textContent.trim().slice(0, 120) : null;
+  });
+  console.log('EN_VIEW_TITLE', JSON.stringify(enTitle));
   await page.screenshot({ path: `${OUT}/巡检截图-1700-英文原文视图.png`, fullPage: false });
 
   await browser.close();
