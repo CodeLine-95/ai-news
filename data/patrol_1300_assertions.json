@@ -1,0 +1,128 @@
+{
+  "light": {
+    "entry_before_rules": 0,
+    "entry_before_content": "none",
+    "metrics_padding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "metrics_padding_all_zero": true,
+    "sync_buttons": [],
+    "entries": 3199,
+    "data_theme": "light",
+    "data_view": null,
+    "theme_btns": [
+      "dark",
+      "light",
+      "auto"
+    ]
+  },
+  "dark": {
+    "entry_before_rules": 0,
+    "entry_before_content": "none",
+    "metrics_padding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "metrics_padding_all_zero": true,
+    "sync_buttons": [],
+    "entries": 3199,
+    "data_theme": "dark",
+    "data_view": null,
+    "theme_btns": [
+      "dark",
+      "light",
+      "auto"
+    ]
+  },
+  "autoDark": {
+    "entry_before_rules": 0,
+    "entry_before_content": "none",
+    "metrics_padding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "metrics_padding_all_zero": true,
+    "sync_buttons": [],
+    "entries": 3199,
+    "data_theme": "dark",
+    "data_view": null,
+    "theme_btns": [
+      "dark",
+      "light",
+      "auto"
+    ]
+  },
+  "autoLight": {
+    "entry_before_rules": 0,
+    "entry_before_content": "none",
+    "metrics_padding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "metrics_padding_all_zero": true,
+    "sync_buttons": [],
+    "entries": 3199,
+    "data_theme": "light",
+    "data_view": null,
+    "theme_btns": [
+      "dark",
+      "light",
+      "auto"
+    ]
+  },
+  "en": {
+    "entry_before_rules": 0,
+    "entry_before_content": "none",
+    "metrics_padding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "metrics_padding_all_zero": true,
+    "sync_buttons": [],
+    "entries": 3199,
+    "data_theme": "light",
+    "data_view": null,
+    "theme_btns": [
+      "dark",
+      "light",
+      "auto"
+    ],
+    "view_switch": {
+      "clicked": true,
+      "before": "Amazon 发布 Chronos-3：由文本引导的 15 亿参数时序模型",
+      "after": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered ",
+      "changed": true
+    }
+  },
+  "online": {
+    "entry_before_rules": 0,
+    "entry_before_content": "none",
+    "metrics_padding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "metrics_padding_all_zero": true,
+    "sync_buttons": [],
+    "entries": 3199,
+    "data_theme": "dark",
+    "data_view": null,
+    "theme_btns": [
+      "dark",
+      "light",
+      "auto"
+    ]
+  }
+}

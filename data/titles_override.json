@@ -3737,5 +3737,6 @@
   "Joint statement from OpenAI and Anthropic on recent advances in cryptography": "OpenAI 与 Anthropic 关于密码学近期进展的联合声明",
   "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents": "「苦涩的教训」如今同样适用于运行 AI 智能体的软件",
   "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)": "Datasette Agent：用于分析 SQLite 数据的 AI 助手（Datasette Advent Day 4）",
-  "datasette-llm 0.2a0": "datasette-llm 0.2a0 发布"
+  "datasette-llm 0.2a0": "datasette-llm 0.2a0 发布",
+  "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text": "Amazon 发布 Chronos-3：由文本引导的 15 亿参数时序模型"
 }

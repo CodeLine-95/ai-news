@@ -1,6 +1,6 @@
 # AI 领域重点资讯摘要
 
-> 共 **3199** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-06 12:00**
+> 共 **3199** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-06 13:02**
 
 > 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3199/3199 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
@@ -8,10 +8,10 @@
 
 ## 热点议题
 
-**AI Agent** 507 · **融资** 297 · **大模型** 275 · **NVIDIA** 246 · **Anthropic** 199 · **Google** 199 · **OpenAI** 197 · **AI 编程** 124
+**AI Agent** 507 · **融资** 298 · **大模型** 276 · **NVIDIA** 246 · **Anthropic** 199 · **Google** 199 · **OpenAI** 197 · **AI 编程** 124
 
 
-## 2026-12-06（周日）· 14 条
+## 2026-12-06（周日）· 15 条
 
 **当日要点**
 
@@ -21,6 +21,8 @@
 
 **全部资讯**
 
+- `12:15` **Amazon 发布 Chronos-3：由文本引导的 15 亿参数时序模型**（原文：Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/)
+  - Amazon 发布了 Chronos-3——其开放式时序基础模型家族的第三代。Chronos-3 是 Amazon 推出的零样本预测模型，能够读取关于未来事件的纯文本备注。例如，一条关于复活节假期的文字说明，现在就能改变电力需求预测结果。开发者不再需要为历史数据中从未出现过的每个事件手动构造协变量。模型权重以 Apache 2.0 许可发布，共 5 种规模，参数量从 2500 万到 15 亿不等。
 - `07:57` **Datasette Agent：用于分析 SQLite 数据的 AI 助手（Datasette Advent Day 4）**（原文：Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)） — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Dec/5/datasette-agent/)
   - 本文通过一段视频介绍 Datasette Agent——这是 Datasette 的 AI 助手，可帮助分析和探索 SQLite 数据库中存储的数据。演示还展示了 Datasette Agent 与 Datasette Charts 的集成，包括让智能体为图表添加注释，以解释可视化数据中的一处缺口。
 - `07:12` **datasette-llm 0.2a0 发布**（原文：datasette-llm 0.2a0） — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Dec/5/datasette-llm/)
@@ -6622,7 +6624,7 @@
 - `00:00` **从每个字节中获得更多性能：如何完整堆代码设计解决 AI 的记忆挑战**（原文：More Performance From Every Byte: How Full-Stack Codesign Solves AI’s Memory Challenge） — *NVIDIA Blog* · [阅读原文](https://blogs.nvidia.com/blog/memory-full-stack-codesign/)
   - 较大的模型，更长的背景和智能体应用正在增加 GPU 内存压力，而供应紧缩和价格上，预计这一趋势将持续近期。NVIDIA 与内存合作伙伴密切合作，以快速采用最新的内存技术。NVIDIA 是第一个将 HBM3e 和 HBM4 技术采用到加速计算堆中。但是，这种方法不仅仅是将更多的内存放到 GPU 上。它是完整的代码设计。
 
-## 2026-11-05（周四）· 64 条
+## 2026-11-05（周四）· 63 条
 
 **当日要点**
 
@@ -6758,8 +6760,6 @@
   - OpenAI 刚刚发布了图像 2.6 在 ChatGPT，Codex 和 API 中。对于开发人员来说，核心版本是 GPT-Image-2.6，作为两个 API 模型：Flare 和 Sunburst。OpenAI 团队表示，图像 2.6 生成图像比以前更快 50%。更新还添加了 GIF 输出，SVG 出口，标记指导编辑和新的复杂性参数。TL;DR 尺寸：封闭权重，token 账号图像 API。
 - `13:42` **Google 人工智能研究发布了灰色区域图像分类器的敏捷审议框架**（原文：Google AI Research Releases Agile Deliberation Framework for Gray-Area Image Classifiers） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/11/04/google-agile-deliberation-subjective-image-classifiers/)
   - Google 研究发布了 Agile Deliberation，一个关于主观概念构建图像分类器的人类循环框架。在内容中考虑健康食品，激励艺术品或点击诱。大多数工具假设用户已经知道概念界限。Agile Deliberation 假设他们没有，并帮助他们找到它。TL;DR 框架：它通过 API 提示 Gemini 2.5 Pro 和 Gemini 2.5 Flash，没有调整。
-- `13:00` **清除机器人的模糊记忆**（原文：Clearing up a robot’s fuzzy memory） — *MIT News AI* · [阅读原文](https://news.mit.edu/2026/clearing-up-robot-fuzzy-memory-1105)
-  - 在紧急情况下，人类可能有一天会要求机器人助理拿到位于走廊下的墙壁驱动器。但如果机器人在存储的内存中错误地标记了驱动器为灭火器，它可能不知道在哪里找到拯救生命的设备。这个机器人助理可以从麻省理工学院研究人员创建的新内存系统中受益。该系统可以识别机器人内存中的可能错误的输入，并纠正错误标记物体的描述。
 
 ## 信源分布
 
@@ -6769,14 +6769,14 @@
 - *The Decoder* 239 条 `███`
 - *The Verge* 184 条 `██`
 - *Wired* 100 条 `█`
-- *Marktechpost* 97 条 `█`
+- *Marktechpost* 98 条 `█`
 - *OpenAI* 86 条 `█`
 - *InfoQ AI* 82 条 `█`
 - *Simon Willison* 58 条 `█`
 - *Ars Technica* 55 条 `█`
 - *NVIDIA Blog* 40 条 `█`
 - *ML Mastery* 34 条 `█`
-- *MIT News AI* 28 条 `█`
+- *MIT News AI* 27 条 `█`
 - *MIT Tech Review* 24 条 `█`
 - *IEEE Spectrum AI* 21 条 `█`
 - *Google Blog* 19 条 `█`
