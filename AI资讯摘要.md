@@ -1,17 +1,17 @@
 # AI 领域重点资讯摘要
 
-> 共 **3208** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-06 07:00**
+> 共 **3207** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-06 08:05**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3208/3208 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3207/3207 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 507 · **融资** 298 · **大模型** 275 · **NVIDIA** 246 · **OpenAI** 201 · **Anthropic** 199 · **Google** 199 · **AI 编程** 124
+**AI Agent** 508 · **融资** 298 · **大模型** 275 · **NVIDIA** 246 · **OpenAI** 200 · **Anthropic** 199 · **Google** 199 · **AI 编程** 124
 
 
-## 2026-12-06（周日）· 12 条
+## 2026-12-06（周日）· 13 条
 
 **当日要点**
 
@@ -21,6 +21,8 @@
 
 **全部资讯**
 
+- `07:57` **Datasette Agent：用于分析 SQLite 数据的 AI 助手（Datasette Advent Day 4）**（原文：Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)） — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Dec/5/datasette-agent/)
+  - 本文通过一段视频介绍 Datasette Agent——这是 Datasette 的 AI 助手，可帮助分析和探索 SQLite 数据库中存储的数据。演示还展示了 Datasette Agent 与 Datasette Charts 的集成，包括让智能体为图表添加注释，以解释可视化数据中的一处缺口。
 - `06:46` **布鲁克林艺术空间在举办 Palantir 假日派对后面面临了反响**（原文：Brooklyn art space faces backlash after hosting Palantir holiday party） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party)
   - 布鲁克林市红区的非营利性艺术场所 Pioneer Works 正面临激烈的反响，并被迫在举办 Plantir 的节日派对后道歉。包括像 DJHaram 这样的居民在内的数十名艺术家已经反对 Pioneer Works。据报道，大多数工作人员才知道谁正在租这个空间，因为帕兰蒂尔开始为其党支付费用，导致至少一名员工辞职。
 - `04:22` **OpenAI 与 Anthropic 称新发现的加密漏洞「并非迫在眉睫的威胁」**（原文：OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/)
@@ -6618,7 +6620,7 @@
 - `00:00` **从每个字节中获得更多性能：如何完整堆代码设计解决 AI 的记忆挑战**（原文：More Performance From Every Byte: How Full-Stack Codesign Solves AI’s Memory Challenge） — *NVIDIA Blog* · [阅读原文](https://blogs.nvidia.com/blog/memory-full-stack-codesign/)
   - 较大的模型，更长的背景和智能体应用正在增加 GPU 内存压力，而供应紧缩和价格上，预计这一趋势将持续近期。NVIDIA 与内存合作伙伴密切合作，以快速采用最新的内存技术。NVIDIA 是第一个将 HBM3e 和 HBM4 技术采用到加速计算堆中。但是，这种方法不仅仅是将更多的内存放到 GPU 上。它是完整的代码设计。
 
-## 2026-11-05（周四）· 75 条
+## 2026-11-05（周四）· 73 条
 
 **当日要点**
 
@@ -6774,10 +6776,6 @@
   - 飞普斯纳克专注于让人们尝试其产品，增加注册，同时降低每次注册成本的 ChatGPT 广告活动。
 - `08:15` **OpenAI 管道发现了 948 个 Linux 内核特权升级缺陷**（原文：OpenAI Pipeline Finds 948 Linux Kernel Privilege Escalation Flaws） — *Unite.AI* · [阅读原文](https://www.unite.ai/openai-pipeline-finds-948-linux-kernel-privilege-escalation-flaws/)
   - 2026 年 11 月 4 日，OpenAI 报告说，使用即将推出的网络模型的原型管道在 2026 年 10 月中旬的研究过程中发现并利用 Linux 中 948 个独特的本地特权升级漏洞，同时还生成了维护器审查的候选补丁。这些漏洞可能会给一个不受特权的本地用户提供根源访问。
-- `08:00` **富兰克林·坦普尔顿使用 OpenAI 来支持投资研究**（原文：Franklin Templeton uses OpenAI to support investment research） — *OpenAI* · [阅读原文](https://openai.com/index/franklin-templeton)
-  - 从股权研究开始，Franklin Templeton 正在开发人工智能工作流程，以帮助投资组合经理比较研究观点并检查投资风险。
-- `07:13` **蓝波有技术兄弟在太空中寻找数据中心**（原文：The Blue Wave Has Tech Bros Scrambling for Data Centers in Space） — *Wired* · [阅读原文](https://www.wired.com/story/the-blue-wave-has-tech-bros-scrambling-for-data-centers-in-space/)
-  - 在民主党周二在德克萨斯州和其他人工智能基础设施热点取得大胜利后，数据中心爱好者在低地球轨道上寻找舒适。
 
 ## 信源分布
 
@@ -6786,11 +6784,11 @@
 - *TechCrunch* 282 条 `████`
 - *The Decoder* 239 条 `███`
 - *The Verge* 184 条 `██`
-- *Wired* 101 条 `█`
+- *Wired* 100 条 `█`
 - *Marktechpost* 97 条 `█`
-- *OpenAI* 89 条 `█`
+- *OpenAI* 88 条 `█`
 - *InfoQ AI* 82 条 `█`
-- *Simon Willison* 56 条 `█`
+- *Simon Willison* 57 条 `█`
 - *Ars Technica* 55 条 `█`
 - *NVIDIA Blog* 40 条 `█`
 - *ML Mastery* 34 条 `█`

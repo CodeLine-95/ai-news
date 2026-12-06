@@ -11,13 +11,6 @@ data/summaries_override.json 不会随代码发布更新，导致人工修好的
 """
 
 TITLE_OVERRIDES = {
-    # 0500 巡检 2026-12-06：NLLB 把 Anthropic 误译为「人类」且把否定语义译反
-    'OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’': 'OpenAI 与 Anthropic 称新发现的加密漏洞「并非迫在眉睫的威胁」',
-    'OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade': 'OpenAI 与 Anthropic 证实：未发布的 AI 模型发现互联网加密弱点，推动 2027 年年中升级',
-    'OpenAI and Anthropic found ‘weaknesses’ in internet cryptography': 'OpenAI 与 Anthropic 发现互联网加密「弱点」',
-    'Joint statement from OpenAI and Anthropic on recent advances in cryptography': 'OpenAI 与 Anthropic 关于密码学近期进展的联合声明',
-    'The "Bitter Lesson" lesson now applies to the software that runs AI agents': '「苦涩的教训」如今同样适用于运行 AI 智能体的软件',
-    'The inventor of the bitter lesson has a bitter lesson for LLM scaling enthusiasts': '「苦涩的教训」的提出者给 LLM 规模化拥趸上了一课',
     'Gemini 4 Argon for Robotics': 'Gemini 4 Argon 面向机器人技术',
     'Gemini 4 Argon: Built to solve your hardest problems': 'Gemini 4 Argon：为解决最困难的问题而生',
     'Developing Gemini 4 Argon responsibly and safely': '负责任且安全地开发 Gemini 4 Argon',
@@ -2448,6 +2441,7 @@ TITLE_OVERRIDES = {
     'Amazon Builds Home Robotics Team for New-to-World Robot': 'Amazon 为新世界机器人建立了家庭机器人团队',
     'What Is AI Red Teaming? How Experts Stress-Test Models and Agents': '专家如何测试压力模型和智能体？',
     'I Used NYT Cooking’s New AI-Powered Recipe Modifier, and It’s Actually Pretty Good': '我使用了 NYT Cooking 的新人工智能驱动的食谱修改器，它实际上很好',
+    'The inventor of the bitter lesson has a bitter lesson for LLM scaling enthusiasts': '「苦涩的教训」的提出者给 LLM 规模化拥趸上了一课',
     'Google AI Releases Elephant-Goldfish Model Plugin for Spec-First Coding': 'Google 人工智能发布了 Elephant-Goldfish Model Plugin 对于 Spec-First Coding 进行了测量',
     'Which Routing Does Each MoE Model Use? DeepSeek, Qwen, Mixtral, Llama 4, gpt-oss Compared': '每个 MoE 模型使用哪种路由？DeepSeek，Qwen，Mixtral，Llama 4,gpt-oss Compared',
     'World Models Will Soon Be Inescapable. Here’s What You Need to Know': '世界模型很快就会成为不可避免的。这里是你需要知道的东西',
@@ -3749,15 +3743,15 @@ TITLE_OVERRIDES = {
     'Quoting Joint statement from OpenAI and Anthropic': '引述 OpenAI 与 Anthropic 的联合声明',
     'YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts': 'YouTube 称将停止向「完全由 AI 生成」的曲目支付订阅分成',
     'Odyssey CEO Details Few-Shot Adaptation Across Robot Bodies': '奥迪赛 CEO 详解跨机器人本体的少样本适应',
+    'OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’': 'OpenAI 与 Anthropic 称新发现的加密漏洞「并非迫在眉睫的威胁」',
+    'OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade': 'OpenAI 与 Anthropic 证实：未发布的 AI 模型发现互联网加密弱点，推动 2027 年年中升级',
+    'OpenAI and Anthropic found ‘weaknesses’ in internet cryptography': 'OpenAI 与 Anthropic 发现互联网加密「弱点」',
+    'Joint statement from OpenAI and Anthropic on recent advances in cryptography': 'OpenAI 与 Anthropic 关于密码学近期进展的联合声明',
+    'The "Bitter Lesson" lesson now applies to the software that runs AI agents': '「苦涩的教训」如今同样适用于运行 AI 智能体的软件',
+    'Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)': 'Datasette Agent：用于分析 SQLite 数据的 AI 助手（Datasette Advent Day 4）',
 }
 
 SUMMARY_OVERRIDES = {
-    # 0500 巡检 2026-12-06：同上，摘要中的 Anthropic 误译与后量子术语定稿
-    'OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’': 'OpenAI 与 Anthropic 发布联合声明，讨论近期研究——相关研究显然已在联邦安全机构敲响警钟。',
-    'OpenAI and Anthropic found ‘weaknesses’ in internet cryptography': 'OpenAI 与 Anthropic 发布联合声明，称双方分别发现了支撑互联网安全的加密技术中的弱点。这些缺陷根植于现行加密系统的数学基础之中。两家公司表示，他们已立即向美国政府披露这些弱点，并承认自己正是 12 月 2 日美国国家安全局（NSA）公告中所提到的「前沿 SI 企业」；该公告建议加快向后量子加密标准过渡。',
-    'Joint statement from OpenAI and Anthropic on recent advances in cryptography': 'OpenAI 与 Anthropic 报告了部分在线使用的加密技术存在的弱点，并支持加快采用不受影响的 NIST 后量子标准。',
-    'The "Bitter Lesson" lesson now applies to the software that runs AI agents': 'Freehand 为语言模型提供 Bash 外壳，并让它们自行管理记忆。在针对 OpenAI、Anthropic 和 Google 顶级模型的测试中，它以约一半的单任务平均成本，在全部 11 项对比中击败了开发者自研的测试框架。较小的模型在使用固定指令时得分更高。',
-    'The inventor of the bitter lesson has a bitter lesson for LLM scaling enthusiasts': '图灵奖得主理查德·萨顿重申，仅靠原始算力不足以实现智能，需要根本性的新学习方法。前 OpenAI 研究员 Tworek 表示赞同，称盲目扩展 Transformer「已经让整整一代科学家的思维被奖励机制劫持」。已有越来越多初创公司正押注于这一空白。',
     'Intel gets waiver after worries fuzzy US ban on foreign-made robots may hit fabs': '美国芯片巨头 Intel 被美国政府对外国制造机器人的禁令搞得很困惑，于是「出于过度谨慎」申请并获得了豁免。这家科技公司希望确保自己能在美国芯片工厂继续使用某些机器人车辆。联邦通信委员会（FCC）对特定外国制造机器人的禁令存在的不确定性，在其批准 Intel 豁免申请的决定中被披露。10 月 22 日，FCC 发布命令，允许 Intel 在美国半导体制造设施中继续使用外国制造的机器人，为期一年。据 Intel 网站介绍，相关机器人是沿「轨道或预设路径」运行、但通常需要操作员监督的自动导引车（AGV），用于在仓库和车间内搬运物料和物品。',
     'Introducing GPT-6.1 Terra': '让每个人都能用上快速且强大的计算机操作能力',
     'How Ultrafast cut incident investigation from hours to minutes at OpenAI': '看看 OpenAI 工程师如何使用 Codex Ultrafast 在几分钟内完成事件调查。探索更快的安全分析、代码重构和日常工作流。',
@@ -6202,6 +6196,7 @@ SUMMARY_OVERRIDES = {
     'Amazon Builds Home Robotics Team for New-to-World Robot': '2026 年 11 月 8 日，CNBC 报道称，Amazon 在过去几个月里已经组建了一个家庭机器人团队，并正在聘请一个新世界机器人产品，基于其对工作位的分析。自此删除的工程列表描述了在家庭环境中不断变化的导航和家庭成员周围的自主操作。另一个列表强调了有用性和吸引力。',
     'What Is AI Red Teaming? How Experts Stress-Test Models and Agents': '人工智能（AI）红团队组合是对抗性的测试，积极寻找模型或人工智能系统可能失败，被滥用或违反其预期的边界的方法。本指南解释了实际上重要的机制，权衡，评估和控制。',
     'I Used NYT Cooking’s New AI-Powered Recipe Modifier, and It’s Actually Pretty Good': '「纽约时报」在其「」应用程序中添加了一个 beta 功能，帮助读者交换食材或调整食谱以适应他们的需求。它主要达到标志。',
+    'The inventor of the bitter lesson has a bitter lesson for LLM scaling enthusiasts': '图灵奖得主理查德·萨顿重申，仅靠原始算力不足以实现智能，需要根本性的新学习方法。前 OpenAI 研究员 Tworek 表示赞同，称盲目扩展 Transformer「已经让整整一代科学家的思维被奖励机制劫持」。已有越来越多初创公司正押注于这一空白。',
     'Google AI Releases Elephant-Goldfish Model Plugin for Spec-First Coding': 'Google 已经开源了 Elephant-Goldfish Model（EGM）插件，这是人工智能编码智能体的设计和审查层。The Elephant-Goldfish Model 插件让智能体在编写代码之前编写规格。没有对话历史的新型副客则攻击该规格。Google 说有成千上万的工程师使用它。它很简单：在 Markdown 文件中捕获错误的假设，而不是在拉取请求中。TL;DR 大小：7 个技能，9 个评审人员，6 个脑风镜头，5 个审查阶段。没有模型重量；你的智能体提供 LLM.Runs on：任何可以产生新型副基因的带：Antigravity，Claude 码 2.1.271+，Claude 库克，Codex，ChatGPT。使用您现有的模型配额。绩效：没有公布的准确度基准。证据是采用和端到端利用测试运行。最佳：Codex 0.163.0 完成了 15 名原生新文本审查员的顺序。2 个实时测试通过了 573.13s。',
     'Which Routing Does Each MoE Model Use? DeepSeek, Qwen, Mixtral, Llama 4, gpt-oss Compared': '开放混合专家（MoE）模型共享一个想法，但在几乎每个路由细节上不同意。专家计数范围从 8 到 384。Top-k 范围从 1 到 8。有些模型保持总能共享专家；其他则放弃它。TL;DR 尺寸：10 个模型，从 Qwen 3.6-35B-A3B（35B 总数，3B 活跃）到 DeepSeek-V4-Pro（1.6T 总数，49B 活跃）。运行方式：gpt-oss-120b 配合一个 80 GB 的 GPU 与 MXFP4;DeepSeek-V4-Pro 和 Kimi K2 需要多 GPU 专家平行性。性能：路由稀疏度跨度 4x 在 Mixtral（8 专家，前-2）到 128x 在 Llama 4 Maverick（128，前-1）。最佳：Kimi K2 发现稀疏度 48 需要 1.69x 少的 FLOPs 比稀疏度 8 在相同的验证损失。最坏：Llama 4 Maverick 和 gpt-oss 没有在 config.json 中发布他们的关门或平衡方法。底线：最好的是：配置使路由完全可审计。最坏的是：像 17Bactive 这样的名称隐藏了非常不同的路由器。',
     'World Models Will Soon Be Inescapable. Here’s What You Need to Know': '通过将人工智能从文本转移到 3D 空间，世界模型模拟了现实世界的物理学，教导机器人和自动驾驶汽车如何导航现实。',
@@ -7492,4 +7487,9 @@ SUMMARY_OVERRIDES = {
     'Quoting Joint statement from OpenAI and Anthropic': '近几个月，OpenAI 与 Anthropic 的研究人员在测试未发布模型时，分别发现保护互联网的部分加密技术存在弱点。这些弱点源于底层数学，且一直存在。相关发现不影响 NIST 的后量子标准，也不会对公众构成直接威胁。［……］我们强烈支持政府加快转向后量子密码学的呼吁——新标准基于不同的数学原理，不存在相同弱点。这些弱点也与 Anthropic 近期关于格密码的论文无关。',
     'YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts': 'YouTube 表示并未删除 AI 生成的音乐，也没有对其完全取消变现。',
     'Odyssey CEO Details Few-Shot Adaptation Across Robot Bodies': 'The Verge 于 2026 年 12 月 5 日刊发 Nilay Patel 对奥迪赛（Odyssey）CEO 奥利弗·卡梅伦（Oliver Cameron）的访谈，内容涵盖机械臂、人形机器人、汽车与无人机之间的少样本适应，以及一场 140 亿参数的台灯演示——卡梅伦估计其推理成本约为 20 美分。卡梅伦称，Odyssey-3 目前采用的是少样本方式：模型在操控某个具身载体之前，先接收该载体摄像头视角的示例及其可执行的任务示例。',
+    'OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’': 'OpenAI 与 Anthropic 发布联合声明，讨论近期研究——相关研究显然已在联邦安全机构敲响警钟。',
+    'OpenAI and Anthropic found ‘weaknesses’ in internet cryptography': 'OpenAI 与 Anthropic 发布联合声明，称双方分别发现了支撑互联网安全的加密技术中的弱点。这些缺陷根植于现行加密系统的数学基础之中。两家公司表示，他们已立即向美国政府披露这些弱点，并承认自己正是 12 月 2 日美国国家安全局（NSA）公告中所提到的「前沿 SI 企业」；该公告建议加快向后量子加密标准过渡。',
+    'Joint statement from OpenAI and Anthropic on recent advances in cryptography': 'OpenAI 与 Anthropic 报告了部分在线使用的加密技术存在的弱点，并支持加快采用不受影响的 NIST 后量子标准。',
+    'The "Bitter Lesson" lesson now applies to the software that runs AI agents': 'Freehand 为语言模型提供 Bash 外壳，并让它们自行管理记忆。在针对 OpenAI、Anthropic 和 Google 顶级模型的测试中，它以约一半的单任务平均成本，在全部 11 项对比中击败了开发者自研的测试框架。较小的模型在使用固定指令时得分更高。',
+    'Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)': '本文通过一段视频介绍 Datasette Agent——这是 Datasette 的 AI 助手，可帮助分析和探索 SQLite 数据库中存储的数据。演示还展示了 Datasette Agent 与 Datasette Charts 的集成，包括让智能体为图表添加注释，以解释可视化数据中的一处缺口。视频使用 agent.datasette.io 预览实例录制，你可以用 GitHub 登录体验 Datasette Agent（登录只是为了防止滥用）。',
 }

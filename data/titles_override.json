@@ -3735,5 +3735,6 @@
   "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade": "OpenAI 与 Anthropic 证实：未发布的 AI 模型发现互联网加密弱点，推动 2027 年年中升级",
   "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography": "OpenAI 与 Anthropic 发现互联网加密「弱点」",
   "Joint statement from OpenAI and Anthropic on recent advances in cryptography": "OpenAI 与 Anthropic 关于密码学近期进展的联合声明",
-  "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents": "「苦涩的教训」如今同样适用于运行 AI 智能体的软件"
+  "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents": "「苦涩的教训」如今同样适用于运行 AI 智能体的软件",
+  "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)": "Datasette Agent：用于分析 SQLite 数据的 AI 助手（Datasette Advent Day 4）"
 }
