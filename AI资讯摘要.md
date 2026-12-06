@@ -1,14 +1,14 @@
 # AI 领域重点资讯摘要
 
-> 共 **3198** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-06 14:59**
+> 共 **3197** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-06 15:59**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3198/3198 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3197/3197 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 507 · **融资** 298 · **大模型** 276 · **NVIDIA** 246 · **Anthropic** 199 · **Google** 198 · **OpenAI** 197 · **AI 编程** 124
+**AI Agent** 507 · **融资** 298 · **大模型** 276 · **NVIDIA** 246 · **Anthropic** 199 · **Google** 198 · **OpenAI** 196 · **AI 编程** 124
 
 
 ## 2026-12-06（周日）· 15 条
@@ -6624,7 +6624,7 @@
 - `00:00` **从每个字节中获得更多性能：如何完整堆代码设计解决 AI 的记忆挑战**（原文：More Performance From Every Byte: How Full-Stack Codesign Solves AI’s Memory Challenge） — *NVIDIA Blog* · [阅读原文](https://blogs.nvidia.com/blog/memory-full-stack-codesign/)
   - 较大的模型，更长的背景和智能体应用正在增加 GPU 内存压力，而供应紧缩和价格上，预计这一趋势将持续近期。NVIDIA 与内存合作伙伴密切合作，以快速采用最新的内存技术。NVIDIA 是第一个将 HBM3e 和 HBM4 技术采用到加速计算堆中。但是，这种方法不仅仅是将更多的内存放到 GPU 上。它是完整的代码设计。
 
-## 2026-11-05（周四）· 62 条
+## 2026-11-05（周四）· 61 条
 
 **当日要点**
 
@@ -6756,8 +6756,6 @@
   - 人工智能已经推出了 Together Compiler (TKCC)，这是一个由智能体驱动的系统，随着生产流量的变化，它不断重新优化推理。Together Compiler 已经在 Together 的几个无服务器终端上运行。开发人员的核心要求是：一旦调整的引擎变得陈旧，所以调整永远不应该停止。
 - `16:00` **合并建立了产品和商业工具，使用 OpenAI 技术**（原文：Merge builds product and business tools with OpenAI technology） — *OpenAI* · [阅读原文](https://openai.com/index/merge-builds-with-openai)
   - 合并使用 GPT-6Astra，ChatGPT 和 Codex 来审查产品代码和支持营销。其团队还使用 AI 来规划高管晚餐和准备销售更新。
-- `15:03` **OpenAI 推出了 GPT-Image-2.6 闪电和太阳爆发：添加了 GIF，SVG 出口和 6 秒 API 生成**（原文：OpenAI Launches GPT-Image-2.6 Flare and Sunburst: Adds GIFs, SVG Export and 6-Second API Generation） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/11/04/openai-gpt-image-2-6-flare-sunburst/)
-  - OpenAI 刚刚发布了图像 2.6 在 ChatGPT，Codex 和 API 中。对于开发人员来说，核心版本是 GPT-Image-2.6，作为两个 API 模型：Flare 和 Sunburst。OpenAI 团队表示，图像 2.6 生成图像比以前更快 50%。更新还添加了 GIF 输出，SVG 出口，标记指导编辑和新的复杂性参数。TL;DR 尺寸：封闭权重，token 账号图像 API。
 
 ## 信源分布
 
@@ -6767,7 +6765,7 @@
 - *The Decoder* 239 条 `███`
 - *The Verge* 184 条 `██`
 - *Wired* 100 条 `█`
-- *Marktechpost* 97 条 `█`
+- *Marktechpost* 96 条 `█`
 - *OpenAI* 86 条 `█`
 - *InfoQ AI* 82 条 `█`
 - *Simon Willison* 58 条 `█`
