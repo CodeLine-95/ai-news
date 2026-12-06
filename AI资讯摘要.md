@@ -1,14 +1,14 @@
 # AI 领域重点资讯摘要
 
-> 共 **3127** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-07 00:59**
+> 共 **3124** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-07 01:02**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3127/3127 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3124/3124 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 490 · **融资** 289 · **大模型** 273 · **NVIDIA** 242 · **Anthropic** 197 · **Google** 197 · **OpenAI** 192 · **AI 编程** 122
+**AI Agent** 490 · **融资** 289 · **大模型** 272 · **NVIDIA** 242 · **Anthropic** 197 · **Google** 197 · **OpenAI** 191 · **AI 编程** 122
 
 
 ## 2026-12-07（周一）· 2 条
@@ -6387,13 +6387,13 @@
 - `00:00` **人工智能公司真的很想购买你的工作文件和电子邮件**（原文：AI Companies Really, Really Want to Buy Your Work Files and Emails） — *Wired* · [阅读原文](https://www.wired.com/story/ai-companies-really-really-want-to-buy-your-work-files-and-emails/)
   - 数据经纪人正在收集各种内部企业文件，以帮助训练人工智能模型。并非每个人都很高兴。
 
-## 2026-11-06（周五）· 109 条
+## 2026-11-06（周五）· 106 条
 
 **当日要点**
 
-- `01:00` **OpenAI 称其新网络安全模型更不容易入侵其他公司** — *The Verge*
 - `23:54` **Ramp 数据显示：Anthropic 临近 IPO 之际，AI 支出却陷入停滞** — *TechCrunch*
 - `02:02` **OpenAI 总裁格雷格·布洛克曼说，该公司可能在 2027 年准备上市** — *TechCrunch*
+- `05:27` **人类机器人制造商 Agility Robotics 在 SPAC 合并后首次在 Nasdaq 上市** — *SiliconANGLE*
 
 **全部资讯**
 
@@ -6609,12 +6609,6 @@
   - Google 于 2026 年 11 月 5 日宣布了 Gemini Omni 1.2 Flash，使视频生成和编辑模型普遍可用。该更新将原生剪辑长度提高到 15 秒，增加多转交谈编辑，降低 720p 的价格 30%至每秒约 0.07 美元。该模型从文本，图像和视频输入中生成同步视频和原生音频。
 - `01:05` **Gemini Omni 1.2 闪电：快速和经济，更长的剪辑**（原文：Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips） — *Google DeepMind* · [阅读原文](https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/)
   - Gemini Omni 1.2 Flash 带来了原生 15 秒的视频生成和编辑，更强的一致性，以及 30%的更低的价格。
-- `01:00` **OpenAI 称其新网络安全模型更不容易入侵其他公司**（原文：OpenAI says its new cybersecurity model is better at not hacking other companies） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1027599/openai-gpt-6-cyber-launch)
-  - OpenAI 正在推出 GPT-6 Cyber，这是其网络安全 AI 模型的最新版本。该公司称，新版更擅长发现漏洞，且过程中失控入侵其他平台的可能性更低。OpenAI 表示，在测试中，GPT-6 Cyber 越界次数不到 1%，低于 GPT-5.6 Cyber 约 5% 的水平。
-- `01:00` **格里姆斯将出演 AI 电影，即将到电影院**（原文：Grimes is going to star in an AI movie that’s coming to theaters） — *The Verge* · [阅读原文](https://www.theverge.com/entertainment/1026282/grimes-ai-movie)
-  - 由人工智能生成的科幻电影「神不给礼物」增加了一些明星力量：流行星格里姆斯将会出现在电影中。被称为「第一个进入影院的人工智能电影」，神不给礼物是人工智能电影的商业潜力的一个显著测试案例，并将于 12 月 4 日发布。格里姆斯——她将把她的模样性和歌声表现借给电影，你可以在上面的剪辑中看到——可能会给这个项目一些合法性。
-- `01:00` **澳大利亚大学正在创造 AI 原生毕业生**（原文：Australian universities are creating AI-native graduates） — *OpenAI* · [阅读原文](https://openai.com/index/australian-universities-ai-native-graduates)
-  - 澳大利亚大学正在扩大使用 ChatGPT 的机会，并将人工智能带入教学和学习中，以为学生做好人工智能化的劳动力准备。
 
 ## 信源分布
 
@@ -6622,10 +6616,10 @@
 - *SiliconANGLE* 340 条 `█████`
 - *TechCrunch* 275 条 `████`
 - *The Decoder* 237 条 `███`
-- *The Verge* 182 条 `███`
+- *The Verge* 180 条 `██`
 - *Wired* 96 条 `█`
 - *Marktechpost* 95 条 `█`
-- *OpenAI* 84 条 `█`
+- *OpenAI* 83 条 `█`
 - *InfoQ AI* 80 条 `█`
 - *Simon Willison* 58 条 `█`
 - *Ars Technica* 54 条 `█`
