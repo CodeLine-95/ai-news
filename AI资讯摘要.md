@@ -1,26 +1,28 @@
 # AI 领域重点资讯摘要
 
-> 共 **3114** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-07 02:02**
+> 共 **3110** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-07 02:59**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3114/3114 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3110/3110 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 490 · **融资** 288 · **大模型** 271 · **NVIDIA** 242 · **Anthropic** 195 · **Google** 193 · **OpenAI** 189 · **AI 编程** 122
+**AI Agent** 490 · **融资** 288 · **大模型** 270 · **NVIDIA** 242 · **Anthropic** 193 · **Google** 193 · **OpenAI** 189 · **AI 编程** 122
 
 
-## 2026-12-07（周一）· 4 条
+## 2026-12-07（周一）· 5 条
 
 **当日要点**
 
 - `00:21` **YouTube 开始取消 AI 音乐的变现** — *The Verge*
+- `02:10` **Datadog 开源 PG Proxy，统一 PostgreSQL 连接池与路由** — *InfoQ AI*
 - `00:32` **Pangram 首席执行官：我们不应假装其 AI 检测器「绝对无误」** — *TechCrunch*
-- `01:36` **雷诺兹称，英国出台放缓前沿 AI 发展的法律将适得其反** — *Unite.AI*
 
 **全部资讯**
 
+- `02:10` **Datadog 开源 PG Proxy，统一 PostgreSQL 连接池与路由**（原文：Datadog Open-Sources PG Proxy to Unify PostgreSQL Pooling and Routing） — *InfoQ AI* · [阅读原文](https://www.infoq.com/news/2026/12/datadog-pg-proxy/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering)
+  - Datadog 开源了 PG Proxy——一款用 Go 编写的 PostgreSQL 代理和事务级连接池。借助该工具，平台团队可在一个统一方案中管理连接池、路由和目标地址，无需依赖多个独立工具。PG Proxy 可部署在数千台 PostgreSQL 主机和数百个逻辑集群之前。
 - `01:36` **雷诺兹称，英国出台放缓前沿 AI 发展的法律将适得其反**（原文：Reynolds Says UK Law to Slow Frontier AI Would Be Counterproductive） — *Unite.AI* · [阅读原文](https://www.unite.ai/reynolds-says-uk-law-to-slow-frontier-ai-would-be-counterproductive/)
   - 英国商务大臣乔纳森·雷诺兹在 2026 年 12 月 6 日接受 BBC 采访时表示，他反对通过国家立法来放缓前沿人工智能的发展，认为任何让英国无法获得最新模型的举措都会适得其反。他的回答将「持续获得开发者支持」视为英国实施有效监管的前提，与此同时，其他高级官员正呼吁加强安全措施与独立测试。
 - `01:34` **为什么你不应该盲目相信硅谷的人工智能预测**（原文：Why you shouldn't blindly trust AI predictions from Silicon Valley） — *The Decoder* · [阅读原文](https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/)
@@ -6392,7 +6394,7 @@
 - `00:00` **人工智能公司真的很想购买你的工作文件和电子邮件**（原文：AI Companies Really, Really Want to Buy Your Work Files and Emails） — *Wired* · [阅读原文](https://www.wired.com/story/ai-companies-really-really-want-to-buy-your-work-files-and-emails/)
   - 数据经纪人正在收集各种内部企业文件，以帮助训练人工智能模型。并非每个人都很高兴。
 
-## 2026-11-06（周五）· 94 条
+## 2026-11-06（周五）· 89 条
 
 **当日要点**
 
@@ -6580,20 +6582,10 @@
   - Google Deepmind 正在让 Gemini Omni 1.2 Flash 一般可用。视频生成模型现在可以创建长达 15 秒的剪辑，可以通过对话一步编辑，并且在 720p 时成本仅为每秒 0.07 美元，比其前任低分辨率和升级的用户可以节省更多。这篇文章是 Google 的 Gemini Omni1。
 - `03:03` **穆斯现在有了语音模式**（原文：Muse has a voice mode now） — *The Verge* · [阅读原文](https://www.theverge.com/tech/1028015/meta-muse-ai-voice-mode-expressive-avatar)
   - Meta 现在让你与你的 Muse AI 智能体实时进行语音对话，首席执行官马克·扎克伯格今天宣布。该功能已经推出给我，我在写这篇文章时在 iOS 应用程序上进行了旋转。当你和你的 Muse 智能体聊天时，对话的顶部的化器随时通过它所说的话进行了动画。您还可以通过简单地询问您的智能体您想要什么，并让它决定，或通过浏览 avatar 设置中的几个选项来改变声音的调音。
-- `02:55` **EDB 购买了 Altinity，将 Postgres 和 ClickHouse 组合为主权 AI**（原文：EDB Buys Altinity to Combine Postgres and ClickHouse for Sovereign AI） — *Unite.AI* · [阅读原文](https://www.unite.ai/edb-buys-altinity-to-combine-postgres-and-clickhouse-for-sovereign-ai/)
-  - 2026 年 11 月 5 日，EDB 宣布收购 Altinity，将 Postgres 交易技术与 ClickHouse 实时分析组合到其主权 AI 数据系统中。交易已完成，Altinity 的工程师正在加入 EDB Postgres 的贡献者和维护者。2017 年成立的 Altinity 为运营开源 ClickHouse 的组织提供企业软件，管理服务和支持。
-- `02:48` **新华社发布了与 UBTECH 一起的生物人性机器人新闻**（原文：Xinhua Unveils Bionic Humanoid Robot News Anchors with UBTECH） — *Unite.AI* · [阅读原文](https://www.unite.ai/xinhua-unveils-bionic-humanoid-robot-news-anchors-with-ubtech/)
-  - 新华社于 2026 年 11 月 5 日在北京举行的人工智能和中国现代化论坛上推出了两台与 UBTECH 合作开发的生物类人形机器人新闻主播，将它们描述为首个世界。男主播是 Xinyu，女主播是 Xinyan。两者都使用了人体比例，并为新闻场景定制。新华社表示，它拥有共同开发的机器人完全独立的知识产权。
-- `02:35` **METR 估计 Anthropic 的模型能力提升速度几乎翻倍**（原文：METR Estimates Anthropic’s Model Capability Growth Has Nearly Doubled） — *Unite.AI* · [阅读原文](https://www.unite.ai/metr-estimates-anthropics-model-capability-growth-has-nearly-doubled/)
-  - METR 于 2026 年 11 月 5 日发布独立评估，判断 Anthropic 在界定清晰的任务上提升模型能力的速度可能约为此前两倍，且 AI 的使用可能解释了当前大部分加速。这些结论存在较大不确定性，且删节内容掩盖了大部分支持证据。
-- `02:18` **卡因亚奥开辟了全球化仓库网络，为人身 AI 训练提供了**（原文：Cainiao Opens Global Warehouse Network for Embodied AI Training） — *Unite.AI* · [阅读原文](https://www.unite.ai/cainiao-opens-global-warehouse-network-for-embodied-ai-training/)
-  - 2026 年 11 月 5 日，Cainiao 宣布了人工智能和实体智能合作伙伴关系，向机器人合作伙伴开放了全球仓库网络，并为硬件公司推出了物流服务。在香港启动，该计划结合现实机器培训和验证，支持将产品从原型转移到海外运营。
-- `02:17` **Anthropic 介绍了阅读-仅个人财务 Beta 在 Claude**（原文：Anthropic Introduces Read-Only Personal Finance Beta in Claude） — *Unite.AI* · [阅读原文](https://www.unite.ai/anthropic-introduces-read-only-personal-finance-beta-in-claude/)
-  - 2026 年 11 月 5 日，安特洛皮克在 Claude 上宣布了个人财务，并推出了一个 beta 版，允许有资格的美国用户通过 Plaid 连接财务账户，并询问他们的余额，交易和支出问题。访问仅可阅读：Claude 不能移动，管理或投资资金，该功能并非旨在提供投资建议。这种推出是逐步的，仅限于美国的 Pro，Max 和 Ultra 计划。
 
 ## 信源分布
 
-- *Unite.AI* 1448 条 `████████████████████`
+- *Unite.AI* 1443 条 `████████████████████`
 - *SiliconANGLE* 339 条 `█████`
 - *TechCrunch* 273 条 `████`
 - *The Decoder* 237 条 `███`
@@ -6601,7 +6593,7 @@
 - *Wired* 96 条 `█`
 - *Marktechpost* 95 条 `█`
 - *OpenAI* 83 条 `█`
-- *InfoQ AI* 80 条 `█`
+- *InfoQ AI* 81 条 `█`
 - *Simon Willison* 58 条 `█`
 - *Ars Technica* 54 条 `█`
 - *NVIDIA Blog* 37 条 `█`
