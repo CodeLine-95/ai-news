@@ -1,17 +1,17 @@
 # AI 领域重点资讯摘要
 
-> 共 **3101** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-07 03:59**
+> 共 **3100** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-07 05:04**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3101/3101 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3100/3100 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 491 · **融资** 288 · **大模型** 269 · **NVIDIA** 241 · **Anthropic** 193 · **Google** 192 · **OpenAI** 188 · **AI 编程** 122
+**AI Agent** 491 · **融资** 288 · **大模型** 269 · **NVIDIA** 242 · **Anthropic** 193 · **Google** 192 · **OpenAI** 188 · **AI 编程** 122
 
 
-## 2026-12-07（周一）· 6 条
+## 2026-12-07（周一）· 12 条
 
 **当日要点**
 
@@ -21,6 +21,18 @@
 
 **全部资讯**
 
+- `05:03` **《周六夜现场》调侃黄仁勋参议院听证会上「两党都挨批」**（原文：SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/)
+  - 这恐怕在所难免。
+- `04:57` **美国国家安全局考虑为敏感 AI 加密工作发放安全许可**（原文：NSA Considers Security Clearances for Sensitive AI Cryptography Work） — *Unite.AI* · [阅读原文](https://www.unite.ai/nsa-considers-security-clearances-for-sensitive-ai-cryptography-work/)
+  - 路透社于 2026 年 12 月 6 日报道称，美国国家安全局（NSA）正考虑为从事敏感加密研究的 AI 行业人员发放安全许可。相关建议还包括让 NSA 首次获取 AI 辅助取得的重大破译成果，并限制商业 AI 用户发现加密算法弱点的能力。
+- `04:50` **布兰奇称司法部目前尚无英伟达犯罪的证据**（原文：Blanche Says DOJ Currently Has No Evidence of Nvidia Crimes） — *Unite.AI* · [阅读原文](https://www.unite.ai/blanche-says-doj-currently-has-no-evidence-of-nvidia-crimes/)
+  - 美国司法部长托德·布兰奇在 2026 年 12 月 6 日接受 NBC《Meet the Press》采访时表示，司法部没有证据表明英伟达或首席执行官黄仁勋犯下罪行，同时证实针对下游企业如何将英伟达服务器转移至中国的多项调查正在进行。他的判断是在黄仁勋国会作证后作出的，且明确属于阶段性结论：出口管制调查仍在进行，新证据仍可能导致指控。
+- `04:29` **美国司法部长托德·布兰奇认为英伟达未犯下任何罪行**（原文：Attorney General Todd Blanche doesn’t think Nvidia committed any crimes） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/)
+  - 美国司法部长在多个周日新闻节目中为英伟达辩护。
+- `04:11` **超越 AI 试验：圣克鲁斯银行勾勒其智能体化未来**（原文：Beyond AI experimentation: Banco Santa Cruz maps its agentic future） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/06/ai-journey-banco-santa-cruz-thecube-aifactoriesdatacenters/)
+  - 多米尼加共和国规模最大、增长最快的私营银行之一正准备扩大人工智能的应用。圣克鲁斯银行采取渐进式推进策略，确保在数据安全与隐私方面建立必要的管控措施。
+- `04:07` **AWS re:Invent 2026：AI 智能体、基础设施与数据库成为亮点**（原文：AWS re:Invent 2026: AI Agents, Infrastructure and Databases Among the Highlights） — *InfoQ AI* · [阅读原文](https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering)
+  - 2026 年 AWS re:Invent 大会于 11 月 30 日至 12 月 4 日在拉斯维加斯举行。人工智能在各项发布中占据重要位置：AWS 推出了新的基础模型，预览了用于构建和管理 AI 智能体的服务，并发布了面向 AI 工作负载的新基础设施。
 - `03:11` **Apple 可以为 AI 智能体建立一个应用商店**（原文：Apple could build an App Store for AI agents） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store)
   - 我们知道，苹果正加紧把 Siri 打造为完全具备智能体能力的 AI 聊天机器人，并致力于将其与第三方服务集成。此前有猜测认为，这些第三方扩展可能会在 App Store 中拥有独立板块。但彭博社的马克·格尔曼最新报道表明，苹果可能会更进一步——基本上将一款应用与其自有的 AI 智能体捆绑在一起，让 Siri 可以接入。
 - `02:10` **Datadog 开源 PG Proxy，统一 PostgreSQL 连接池与路由**（原文：Datadog Open-Sources PG Proxy to Unify PostgreSQL Pooling and Routing） — *InfoQ AI* · [阅读原文](https://www.infoq.com/news/2026/12/datadog-pg-proxy/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering)
@@ -6396,13 +6408,13 @@
 - `00:00` **人工智能公司真的很想购买你的工作文件和电子邮件**（原文：AI Companies Really, Really Want to Buy Your Work Files and Emails） — *Wired* · [阅读原文](https://www.wired.com/story/ai-companies-really-really-want-to-buy-your-work-files-and-emails/)
   - 数据经纪人正在收集各种内部企业文件，以帮助训练人工智能模型。并非每个人都很高兴。
 
-## 2026-11-06（周五）· 79 条
+## 2026-11-06（周五）· 72 条
 
 **当日要点**
 
+- `23:54` **Ramp 数据显示：Anthropic 临近 IPO 之际，AI 支出却陷入停滞** — *TechCrunch*
 - `05:27` **人类机器人制造商 Agility Robotics 在 SPAC 合并后首次在 Nasdaq 上市** — *SiliconANGLE*
 - `16:00` **与哈克特龙合作，寻找 OpenAI 的系统中的漏洞** — *OpenAI*
-- `06:52` **OpenAI 推出了 GPT-6 网络，这是一个 Astra 模型，旨在保持漏洞研究的范围** — *SiliconANGLE*
 
 **全部资讯**
 
@@ -6550,35 +6562,21 @@
   - Microsoft 在 2026 年 11 月 5 日的一份 Windows 漏洞管理更新中表示，其 2026 年 10 月发布的安全版本解决了超过 1,100 个 Windows 漏洞，而 8 月的企业数据显示，许多设备在发布几周后仍然缺乏更新。
 - `05:15` **克莱姆莱恩确保了 560 万欧元的 A 轮，以扩大售后人工智能和美国运营**（原文：Claimlane Secures €5.6M Series A to Expand Aftersales AI and US Operations） — *Unite.AI* · [阅读原文](https://www.unite.ai/claimlane-secures-5-6m-series-a-to-expand-aftersales-ai-and-us-operations/)
   - 2026 年 11 月 5 日，Claimlane 宣布，已筹集了 560 万欧元的 A 轮资金，由 Verb Ventures，Skagerak Capital 和 Vendep Capital 支持。资金将支持 AI 智能体的开发，用于售后产品解决和扩大公司的美国业务。
-- `04:44` **博因斯盗窃开始了一个工作面试：访问决定了成本**（原文：The Binance Theft Started With a Job Interview: Access Decided the Cost） — *Unite.AI* · [阅读原文](https://www.unite.ai/binance-hack-developer-security-recruiter-lures/)
-  - 9 月，一位 Binance 软件工程师与一家不存在的公司进行了两次就业面试。第一次是与一名人力资源代表进行了视频直播，他分享了一个人社交媒体帐户，包括照片和视频，以证明它们是真实的。第二次是在聊天应用程序中进行的，有人担任首席执行官。接近结束时，工程师被要求将一个编码任务下载到他的工作计算机上。
-- `04:42` **卡吉马开始使用 FieldAI 自主机器人全面推广**（原文：Kajima Begins Full-Scale Rollout of Robots with FieldAI Autonomy） — *Unite.AI* · [阅读原文](https://www.unite.ai/kajima-begins-full-scale-rollout-of-robots-with-fieldai-autonomy/)
-  - 卡吉马于 2026 年 11 月 5 日宣布，它已经开始在建筑工地上使用 FieldAI 的物理 AI 自主化软件全面部署机器人，迄今为止已经完成了 2000 多个自主任务，并在约一年内在日本 10 多个地点部署了超过 2000 个自主任务。
-- `04:36` **OpenAIGPT-6 网络可以打破系统，并提出如何修复它们**（原文：OpenAIs GPT-6 Cyber can both break into systems and propose how to fix them） — *The Decoder* · [阅读原文](https://the-decoder.com/openais-gpt-6-cyber-can-both-break-into-systems-and-propose-how-to-fix-them/)
-  - 随着 GPT-6 网络，OpenAI 正在引入一种 AI 模型，旨在发现软件中的安全漏洞，开发漏洞和建议补丁。根据 OpenAI 的说法，它已经在 Firefox 中发现了 81 个以前未知的漏洞，并在 Linux 内核中开发了 948 个工作漏洞，远远超过其前任。
-- `04:24` **维迪亚对抗 X86 的 NVIDIAPits Vera CPU 在智能体速度和功率容量上**（原文：NVIDIA Pits Vera CPU Against X86 on Agent Speed and Power Capacity） — *Unite.AI* · [阅读原文](https://www.unite.ai/nvidia-pits-vera-cpu-against-x86-on-agent-speed-and-power-capacity/)
-  - 2026 年 11 月 5 日，NVIDIA 发布了新的 Vera CPU 结果，称 100 兆瓦的数据中心比较显示，智能体速度比最节能的 x86CPU 快 2 倍，每瓦的智能体数比最快的 x86CPU 高 1.6 倍。这些数字解决了不同的运营限制。智能体任务经常从 GPU 推理转移到 CPU 执行，用于搜索，数据库查询，编写代码和测试以及其他操作。
-- `04:14` **埃利普斯健康购买了 Kouper 健康连接 AI 护理工作流**（原文：Ellipsis Health Buys Kouper Health to Connect AI Care Workflows） — *Unite.AI* · [阅读原文](https://www.unite.ai/ellipsis-health-buys-kouper-health-to-connect-ai-care-workflows/)
-  - 埃利普斯健康在 2026 年 11 月 5 日宣布收购了 Kouper Health，并将原生电子健康记录（EHR）集成和沿线患者地图添加到其 Sage AI Care Manager 中。这些公司的目标是跟踪患者在整个护理转型中，而不是限制支持到孤立的接触。连接到约会的接触 Kouper 为卫生系统和供应商组工作流程开发 AI 智能体。
-- `04:00` **维拉提供了两世界最好的：最高吞吐量和最快的智能体**（原文：Vera Delivers the Best of Both Worlds: Highest Throughput and Fastest Agents） — *NVIDIA Blog* · [阅读原文](https://blogs.nvidia.com/blog/vera-cpu-highest-throughput-fastest-agents/)
-  - AI 智能体不仅仅能产生答案，它们搜索信息，查询数据库，编写和测试代码，并采取行动。这些步骤中的每一步都依赖于 CPU，在整个任务中，智能体在 GPU 推理和 CPU 执行之间移动。随着企业投入更多的智能体，人工智能工厂需要能够快速执行这些步骤并同时支持多个智能体的 CPU，所有这些都在可用的功率范围内。
-- `04:00` **Cult.fit 使用 Codex 建立了运营肌肉**（原文：Cult.fit builds operational muscle with Codex） — *OpenAI* · [阅读原文](https://openai.com/index/cultfit-builds-with-codex)
-  - Cult.fit 正在使用 Codex 来帮助跨职能团队构建工具，更快地移动和改变工作方式。
 
 ## 信源分布
 
-- *Unite.AI* 1438 条 `████████████████████`
-- *SiliconANGLE* 339 条 `█████`
-- *TechCrunch* 270 条 `████`
-- *The Decoder* 236 条 `███`
+- *Unite.AI* 1436 条 `████████████████████`
+- *SiliconANGLE* 340 条 `█████`
+- *TechCrunch* 272 条 `████`
+- *The Decoder* 235 条 `███`
 - *The Verge* 178 条 `██`
 - *Wired* 96 条 `█`
 - *Marktechpost* 95 条 `█`
-- *OpenAI* 83 条 `█`
-- *InfoQ AI* 81 条 `█`
+- *InfoQ AI* 82 条 `█`
+- *OpenAI* 82 条 `█`
 - *Simon Willison* 58 条 `█`
 - *Ars Technica* 54 条 `█`
-- *NVIDIA Blog* 37 条 `█`
+- *NVIDIA Blog* 36 条 `█`
 - *ML Mastery* 33 条 `█`
 - *MIT News AI* 27 条 `█`
 - *MIT Tech Review* 24 条 `█`

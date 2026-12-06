@@ -3765,6 +3765,12 @@ TITLE_OVERRIDES = {
     'YouTube is demonetizing AI music': 'YouTube 开始取消 AI 音乐的变现',
     'Reynolds Says UK Law to Slow Frontier AI Would Be Counterproductive': '雷诺兹称，英国出台放缓前沿 AI 发展的法律将适得其反',
     'Datadog Open-Sources PG Proxy to Unify PostgreSQL Pooling and Routing': 'Datadog 开源 PG Proxy，统一 PostgreSQL 连接池与路由',
+    'Blanche Says DOJ Currently Has No Evidence of Nvidia Crimes': '布兰奇称司法部目前尚无英伟达犯罪的证据',
+    'Attorney General Todd Blanche doesn’t think Nvidia committed any crimes': '美国司法部长托德·布兰奇认为英伟达未犯下任何罪行',
+    'Beyond AI experimentation: Banco Santa Cruz maps its agentic future': '超越 AI 试验：圣克鲁斯银行勾勒其智能体化未来',
+    'AWS re:Invent 2026: AI Agents, Infrastructure and Databases Among the Highlights': 'AWS re:Invent 2026：AI 智能体、基础设施与数据库成为亮点',
+    'NSA Considers Security Clearances for Sensitive AI Cryptography Work': '美国国家安全局考虑为敏感 AI 加密工作发放安全许可',
+    'SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing': '《周六夜现场》调侃黄仁勋参议院听证会上「两党都挨批」',
 }
 
 SUMMARY_OVERRIDES = {
@@ -7526,4 +7532,10 @@ SUMMARY_OVERRIDES = {
     "Why you shouldn't blindly trust AI predictions from Silicon Valley": '杰弗里·辛顿那句广为流传的 2016 年预言——人工智能将取代放射科医生——依据的是他一名前博士生的经历：这位学生大部分时间都在看影像，却几乎不与患者交流。他那句随口说出的判断传遍了全世界。这恰好说明，为什么不该把硅谷人工智能圈里的每一个预测都照单全收。',
     'Datadog Open-Sources PG Proxy to Unify PostgreSQL Pooling and Routing': 'Datadog 开源了 PG Proxy——一款用 Go 编写的 PostgreSQL 代理和事务级连接池。借助该工具，平台团队可在一个统一方案中管理连接池、路由和目标地址，无需依赖多个独立工具。PG Proxy 可部署在数千台 PostgreSQL 主机和数百个逻辑集群之前。',
     'Apple could build an App Store for AI agents': '我们知道，苹果正加紧把 Siri 打造为完全具备智能体能力的 AI 聊天机器人，并致力于将其与第三方服务集成。此前有猜测认为，这些第三方扩展可能会在 App Store 中拥有独立板块。但彭博社的马克·格尔曼最新报道表明，苹果可能会更进一步——基本上将一款应用与其自有的 AI 智能体捆绑在一起，让 Siri 可以接入。这将使苹果在 AI 时代更新其商业模式，而不必完全放弃此前极其成功的 App Store 模式。不过格尔曼认为，这可能仍不足以帮助公司迎头赶上，他称之为一种「落后的软件思路」。',
+    'Blanche Says DOJ Currently Has No Evidence of Nvidia Crimes': '美国司法部长托德·布兰奇在 2026 年 12 月 6 日接受 NBC《Meet the Press》采访时表示，司法部没有证据表明英伟达或首席执行官黄仁勋犯下罪行，同时证实针对下游企业如何将英伟达服务器转移至中国的多项调查正在进行。他的判断是在黄仁勋国会作证后作出的，且明确属于阶段性结论：出口管制调查仍在进行，新证据仍可能导致指控。',
+    'Attorney General Todd Blanche doesn’t think Nvidia committed any crimes': '美国司法部长在多个周日新闻节目中为英伟达辩护。',
+    'Beyond AI experimentation: Banco Santa Cruz maps its agentic future': '多米尼加共和国规模最大、增长最快的私营银行之一正准备扩大人工智能的应用。圣克鲁斯银行采取渐进式推进策略，确保在数据安全与隐私方面建立必要的管控措施。',
+    'AWS re:Invent 2026: AI Agents, Infrastructure and Databases Among the Highlights': '2026 年 AWS re:Invent 大会于 11 月 30 日至 12 月 4 日在拉斯维加斯举行。人工智能在各项发布中占据重要位置：AWS 推出了新的基础模型，预览了用于构建和管理 AI 智能体的服务，并发布了面向 AI 工作负载的新基础设施。',
+    'NSA Considers Security Clearances for Sensitive AI Cryptography Work': '路透社于 2026 年 12 月 6 日报道称，美国国家安全局（NSA）正考虑为从事敏感加密研究的 AI 行业人员发放安全许可。相关建议还包括让 NSA 首次获取 AI 辅助取得的重大破译成果，并限制商业 AI 用户发现加密算法弱点的能力。',
+    'SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing': '这恐怕在所难免。',
 }
