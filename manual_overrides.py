@@ -3761,6 +3761,8 @@ TITLE_OVERRIDES = {
     "AI models may be building Plato's vision of one shared factual world": 'AI 模型可能正在构建柏拉图设想的「共享事实世界」',
     "Pangram's own CEO says people trust the AI detector more than they should": 'Pangram 自家 CEO 说，人们对 AI 检测器的信任超出了它应有的水平',
     'Less news coverage pushed Claude users to seek more voting guidance': '新闻曝光减少，促使 Claude 用户更多寻求投票指导',
+    'Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’': 'Pangram 首席执行官：我们不应假装其 AI 检测器「绝对无误」',
+    'YouTube is demonetizing AI music': 'YouTube 开始取消 AI 音乐的变现',
 }
 
 SUMMARY_OVERRIDES = {
@@ -7516,4 +7518,6 @@ SUMMARY_OVERRIDES = {
     "AI models may be building Plato's vision of one shared factual world": '斯坦福研究人员在 8 个系列的 12 个语言模型之间传输了内部信号，且无需重新训练。一个简单的数学变换让一个模型可以使用另一个模型的查找键，甚至重新获取它已存储的事实。这些发现支持一种假设：所有受测模型共享一个紧凑而通用的知识空间。',
     "Pangram's own CEO says people trust the AI detector more than they should": '就连 Pangram 的首席执行官 Max Spero 也说，检测器并非完全准确。它最薄弱的环节是人机混合写作——在公司自己的测试中，对这类文本的判断正确率只有 65%。这是个问题，因为混合写作很可能正是大多数人使用 AI 的方式。',
     'Less news coverage pushed Claude users to seek more voting guidance': '在美国大选日，Claude.ai 上约 10% 的美国用户对话涉及政治，这是 Anthropic 在美国大选期间观察到的最高比例。关于某场竞选或投票措施的新闻报道越少，人们就越常向 Claude 求助，询问该如何投票。',
+    'Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’': '就连 Pangram 首席执行官 Max Spero 本人也认为，把这家初创公司的 AI 检测工具当成「绝对无误」是一种错误。',
+    'YouTube is demonetizing AI music': 'YouTube 正在其旗下各平台取消 AI 生成音乐的变现。此前，Tidal、Deezer 等流媒体平台已采取措施，将绝大多数完全由 AI 生成的音乐从版税池中移除。YouTube 还将推出新的声音相似度检测工具，用于标记窃取艺术家声音的 AI 模仿者。YouTube 此前已在视频领域提供肖像检测，现在也将覆盖歌声。在宣布这一举措的博客文章中，环球音乐集团首席数字官 Michael Nash 表示：「YouTube 将完全由 AI 生成的曲目排除在订阅分成之外，这一步意义重大。」',
 }
