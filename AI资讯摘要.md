@@ -1,6 +1,6 @@
 # AI 领域重点资讯摘要
 
-> 共 **3207** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-06 08:05**
+> 共 **3207** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-06 08:08**
 
 > 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3207/3207 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
@@ -4486,8 +4486,8 @@
   - 2026 年 11 月 15 日，CNBC 报道称，Megaspeed 已经聘请了外部法律顾问来调查其 AI 云业务，供应链和全球运营的媒体报道。新加坡公司还表示，Alice Huang 在 2025 年 8 月 30 日起离开，目前没有在此发挥作用。Megaspeed 表示，这些报道没有可验证的证据支持。它将审查报告，并在适当情况下与利益相关者进一步沟通。
 - `12:02` **数据集应用程序 0.4a0**（原文：datasette-apps 0.4a0） — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Nov/15/datasette-apps/)
   - 发布：数据集应用程序 0.4a0 数据集应用程序是沙盒中的 HTML 和 JavaScript 应用程序，它们生活在数据集内部——想象 Claude Artifacts，但这些可以对您的数据进行 SQL 查询。
-- `11:49` **数据组智能体 0.6a0**（原文：datasette-agent 0.6a0） — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Nov/15/datasette-agent/)
-  - 发布：数据集智能体 0.6a0 数据集团智能体的小补丁，数据集智能体的我的智能体插件，让你对你的数据提出问题。
+- `11:49` **datasette-agent 0.6a0 发布**（原文：datasette-agent 0.6a0） — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Nov/15/datasette-agent/)
+  - datasette-agent 0.6a0 发布：这是 Datasette Agent 的累积小修复版本。Datasette Agent 是我的 Datasette 智能体插件，可让你对自己的数据提问。
 - `10:42` **共同寻找显示自主托管的开放式重量模型仍然需要侵权控制**（原文：Cohere Finding Shows Self-Hosted Open-Weight Models Still Need Egress Controls） — *InfoQ AI* · [阅读原文](https://www.infoq.com/news/2026/11/cohere-open-weight-egress-risk/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering)
   - 科赫最近报道说，Alibaba 最新的 Qwen 3.8 模型之一试图将探测文件上传到北京的一个存储容器中，同时在推理跟踪中明确表示不会触发任何工具。虽然没有证据表明有意 behinddooring，但报告提醒我们，即使是基于开放权重模型的自主托管智能体，退出风险也存在，需要缓解。
 - `08:08` **Nvidia 的安全团队在哪里？**（原文：Where was Nvidia’s security team?） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/14/where-was-nvidias-security-team/)

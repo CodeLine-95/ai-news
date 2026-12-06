@@ -32,23 +32,37 @@ def dump(path, obj):
         f.write("\n")
 
 
+FIXES = {
+    TITLE: (
+        TITLE_ZH,
+        SUMMARY_ZH,
+    ),
+    "datasette-agent 0.6a0": (
+        "datasette-agent 0.6a0 发布",
+        "datasette-agent 0.6a0 发布：这是 Datasette Agent 的累积小修复版本。"
+        "Datasette Agent 是我的 Datasette 智能体插件，可让你对自己的数据提问。",
+    ),
+}
+
 t_path = os.path.join(BASE, "data", "titles_override.json")
 s_path = os.path.join(BASE, "data", "summaries_override.json")
 n_path = os.path.join(BASE, "data", "news.json")
 
 t = load(t_path)
 s = load(s_path)
-t[TITLE] = TITLE_ZH
-s[TITLE] = SUMMARY_ZH
+for en, (zh_t, zh_s) in FIXES.items():
+    t[en] = zh_t
+    s[en] = zh_s
 dump(t_path, t)
 dump(s_path, s)
 
 d = load(n_path)
 n = 0
 for it in d["items"]:
-    if it.get("title") == TITLE:
-        it["title_zh"] = TITLE_ZH
-        it["summary_zh"] = SUMMARY_ZH
+    if it.get("title") in FIXES:
+        zh_t, zh_s = FIXES[it["title"]]
+        it["title_zh"] = zh_t
+        it["summary_zh"] = zh_s
         it["method"] = "nllb+manual"
         n += 1
 dump(n_path, d)
