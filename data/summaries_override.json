@@ -1823,7 +1823,7 @@
   "DuPont Partners with Microsoft and NobleAI on Agentic AI for R&D": "2026 年 11 月 12 日，杜邦宣布与 Microsoft 和 NobleAI 进行研究合作，将为其科学家和工程师扩大人工智能和机器学习工具的访问量，以减少提供客户解决方案的时间。每个公司都贡献着不同的组件。",
   "Neal and Wyden Open Probe Into Nvidia’s China Chip Sales": "众议院路径和手段排名成员 Richard E. Neal 和参议院财务排名成员 Ron Wyden 于 2026 年 11 月 12 日对特朗普政府批准和纳税向中国公司销售 Nvidia H200AI 芯片的调查，包括 25%的关税，并要求保留相关记录。",
   "llm-gemini 0.37": "发布时间：llm-gemini 0.37 Google 今天推出了 Gemini 4 Hydrogen——这是 Gemini 4 家族中成本最低的成员。它实际上并不远离其更大的兄弟姐妹 Carbon 和 Argon 的价格。我发现 Gemini 4 的定价确实令人困惑。以下是定价方案：模型日期输入（$/M）缓存输入 Gemini 4 Carbon 通过 Nov 30, 2026 $2.00 $0.10 $10.00 从 Dec 1, 2026 $4.00 $0.20 $20.00 Gemini 4 通过 Nov 30, 2026 $2.00 $0.10 $10.00 从 Dec 1, 2026 $4.00 $0.20 $20.00 Gemini 4 $1.50 $0.075 $7.50 碳和是相同的价格，如果它们是相同的价格，为什么有两个不同的车型呢？",
-  "CNCF data shows cloud native is the on-ramp to AI, and maintainers are paying the price": "全球云原生开发人员数量已经超过 2100 万，但员工数量只能说明故事的一部分。人工智能正在改变这些开发人员构建的东西以及开源项目如何吸收他们的工作。新研究正在将数字放在这一转变上。",
+  "CNCF data shows cloud native is the on-ramp to AI, and maintainers are paying the price": "全球云原生开发者数量已突破 2100 万，但人数只能说明问题的一部分。人工智能正在改变这些开发者构建的内容，以及开源项目如何吸纳他们的贡献。最新研究正用数据量化这一转变。",
   "Unemployment Labs Reports Blackwell Patterns in Chinese AI Models": "2026 年 11 月 12 日发布的 Will DePue 的失业实验室分析发现，来自 DeepSeek，Moonshot AI，MiniMax 和 Ant Group 的六个开放权重模型中，NVIDIA 的出口控制黑 GPU 与初始化模式一致。该分析将 DeepSeek-V4-Flash 和 MiniMax-M3 与 B200 或 B300 芯片的初始化联系起来，而 DeepSeek-V4-Pro，Kimi K3,Kimi K3.1-Pro 和 Ling-3.1-flash 与 GB200 或 GB300 芯片。",
   "Google releases Gemini 4 Hydrogen, a lower-cost model said to outscore Argon": "Google 公司今天发布了 Gemini 4 Hydrogen，其 Gemini 4 人工智能家族中的低成本模型，据称在独立的智能排名上超过 Google 的 Gemini 4 Argon 模型。根据 Google 的默认高思维水平的人工分析智能指数，Hydrogen 获得了 51 到 Argons50 的分数。",
   "As AI agents take control, Nvidia rethinks the security playbook": "最近，Nvidia Corp. 通过推出 Scale-In 增加了其人工智能网络基础设施的新支柱。Scale-In 带来了安全，管理和运营智能体人工智能工厂的目的性加速。",
@@ -3745,5 +3745,6 @@
   "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up": "据报道，OpenAI 的一个 AI 模型推翻了广义庞加莱猜想——又一个千禧年大奖难题。其中一种证明思路已用形式化语言 Lean 完成验证。Anthropic 研究员 Levent Alpöge 似乎也取得了相似结论。",
   "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web": "艾伦人工智能研究院（Ai2）在一个搭建成本仅 17.52 美元的搜索环境中训练了 DR Tulu 2 研究智能体，而无需付费调用商业搜索 API。这个仅有 40 亿参数的智能体，在 10 项测试中有 9 项击败了规模更大的开源对手，最终紧随规模约为其 100 倍的 Qwen3.5-397B 之后。",
   "Clay Mathematics Institute calls the Riemann proof \"a moment of enormous historic significance\" but won't pay until humans understand it": "克莱数学研究所称，Anthropic 研究员 Levent Alpöge 对黎曼猜想的形式化验证证明具有历史意义，但暂不颁发 100 万美元奖金。研究所表示，数学家也必须理解并接受这一证明，并将评审过程描述为具有「从容不迫的性质」。",
-  "Tidal Is Building a Safe Haven From AI Music Slop": "Tidal 即将从平台清除 2900 万首 AI 生成歌曲，并禁止今后上传此类内容。此举旨在安抚艺术家和听众。"
+  "Tidal Is Building a Safe Haven From AI Music Slop": "Tidal 即将从平台清除 2900 万首 AI 生成歌曲，并禁止今后上传此类内容。此举旨在安抚艺术家和听众。",
+  "AI has helped crack the No. 1 problem in math. What now?": "上周在英国议会大厦举行的一场会议上，剑桥大学数学家 Timothy Gowers 回顾了这样一则消息：AI 公司 Anthropic 的数学家 Levent Alpöge 借助聊天机器人 Claude，帮助攻克了黎曼猜想——这或许是数学领域最著名的未解难题。Gowers 于 1998 年获得菲尔兹奖（数学界最负盛名的奖项）。「这是数学史上令人惊叹的时刻，」Gowers 说。然而，在经历了一个夏天的震惊与敬畏之后，他承认自己有些麻木：「这是个惊喜，但对我来说已经习以为常。」Gowers 说，现在的问题是下一步怎么办。Anthropic 和 OpenAI 一直在攻克越来越难的数学问题，显然是想为各自的模型赢得声誉。「因为黎曼猜想曾被视为头号……」"
 }

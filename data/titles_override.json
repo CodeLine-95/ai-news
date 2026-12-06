@@ -1813,7 +1813,7 @@
   "AI agent tooling provider LangChain secures $300M investment": "提供 AI 智能体工具的 LangChain 获得了 3 亿美元的投资",
   "DuPont Partners with Microsoft and NobleAI on Agentic AI for R&D": "杜邦与 Microsoft 和 NobleAI 合作，开发了 Agentic AI 用于研发",
   "Neal and Wyden Open Probe Into Nvidia’s China Chip Sales": "尼尔和怀登打开探测器进入 Nvidia 的中国芯片销售",
-  "CNCF data shows cloud native is the on-ramp to AI, and maintainers are paying the price": "据 CNCF 数据显示，云原生是人工智能的道，维护人员正在付出代价",
+  "CNCF data shows cloud native is the on-ramp to AI, and maintainers are paying the price": "CNCF 数据显示：云原生是通向 AI 的入口，而维护者正在为此付出代价",
   "Unemployment Labs Reports Blackwell Patterns in Chinese AI Models": "失业实验室报告了中国人工智能模型中的黑模式",
   "Google releases Gemini 4 Hydrogen, a lower-cost model said to outscore Argon": "Google 发布了 Gemini 4 Hydrogen，这是一个低成本的模型，据说超过了 Argon",
   "As AI agents take control, Nvidia rethinks the security playbook": "随着 AI 智能体掌握控制权，Nvidia 重新考虑了安全游戏手册",
@@ -3743,5 +3743,6 @@
   "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up": "若证明成立，OpenAI 模型或将终结一个跨越百余年的数学悬案",
   "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web": "造价不到 20 美元的仿制微型互联网，可训练出优于真实网络训练系统的 AI 研究工具",
   "Clay Mathematics Institute calls the Riemann proof \"a moment of enormous historic significance\" but won't pay until humans understand it": "克莱数学研究所称黎曼猜想证明是「具有重大历史意义的时刻」，但等人类理解后才会颁奖",
-  "Tidal Is Building a Safe Haven From AI Music Slop": "Tidal 打造净土，抵制 AI 音乐垃圾内容"
+  "Tidal Is Building a Safe Haven From AI Music Slop": "Tidal 打造净土，抵制 AI 音乐垃圾内容",
+  "AI has helped crack the No. 1 problem in math. What now?": "AI 助力攻克数学头号难题，然后呢？"
 }
