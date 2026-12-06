@@ -3763,6 +3763,7 @@ TITLE_OVERRIDES = {
     'Less news coverage pushed Claude users to seek more voting guidance': '新闻曝光减少，促使 Claude 用户更多寻求投票指导',
     'Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’': 'Pangram 首席执行官：我们不应假装其 AI 检测器「绝对无误」',
     'YouTube is demonetizing AI music': 'YouTube 开始取消 AI 音乐的变现',
+    'Reynolds Says UK Law to Slow Frontier AI Would Be Counterproductive': '雷诺兹称，英国出台放缓前沿 AI 发展的法律将适得其反',
 }
 
 SUMMARY_OVERRIDES = {
@@ -7520,4 +7521,6 @@ SUMMARY_OVERRIDES = {
     'Less news coverage pushed Claude users to seek more voting guidance': '在美国大选日，Claude.ai 上约 10% 的美国用户对话涉及政治，这是 Anthropic 在美国大选期间观察到的最高比例。关于某场竞选或投票措施的新闻报道越少，人们就越常向 Claude 求助，询问该如何投票。',
     'Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’': '就连 Pangram 首席执行官 Max Spero 本人也认为，把这家初创公司的 AI 检测工具当成「绝对无误」是一种错误。',
     'YouTube is demonetizing AI music': 'YouTube 正在其旗下各平台取消 AI 生成音乐的变现。此前，Tidal、Deezer 等流媒体平台已采取措施，将绝大多数完全由 AI 生成的音乐从版税池中移除。YouTube 还将推出新的声音相似度检测工具，用于标记窃取艺术家声音的 AI 模仿者。YouTube 此前已在视频领域提供肖像检测，现在也将覆盖歌声。在宣布这一举措的博客文章中，环球音乐集团首席数字官 Michael Nash 表示：「YouTube 将完全由 AI 生成的曲目排除在订阅分成之外，这一步意义重大。」',
+    'Reynolds Says UK Law to Slow Frontier AI Would Be Counterproductive': '英国商务大臣乔纳森·雷诺兹在 2026 年 12 月 6 日接受 BBC 采访时表示，他反对通过国家立法来放缓前沿人工智能的发展，认为任何让英国无法获得最新模型的举措都会适得其反。他的回答将「持续获得开发者支持」视为英国实施有效监管的前提，与此同时，其他高级官员正呼吁加强安全措施与独立测试。',
+    "Why you shouldn't blindly trust AI predictions from Silicon Valley": '杰弗里·辛顿那句广为流传的 2016 年预言——人工智能将取代放射科医生——依据的是他一名前博士生的经历：这位学生大部分时间都在看影像，却几乎不与患者交流。他那句随口说出的判断传遍了全世界。这恰好说明，为什么不该把硅谷人工智能圈里的每一个预测都照单全收。',
 }
