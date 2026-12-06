@@ -1,14 +1,14 @@
 # AI 领域重点资讯摘要
 
-> 共 **3205** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-06 09:17**
+> 共 **3200** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-06 10:04**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3205/3205 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3200/3200 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 508 · **融资** 298 · **大模型** 275 · **NVIDIA** 246 · **OpenAI** 199 · **Anthropic** 199 · **Google** 199 · **AI 编程** 124
+**AI Agent** 507 · **融资** 297 · **大模型** 275 · **NVIDIA** 246 · **Anthropic** 199 · **Google** 199 · **OpenAI** 198 · **AI 编程** 124
 
 
 ## 2026-12-06（周日）· 14 条
@@ -6622,7 +6622,7 @@
 - `00:00` **从每个字节中获得更多性能：如何完整堆代码设计解决 AI 的记忆挑战**（原文：More Performance From Every Byte: How Full-Stack Codesign Solves AI’s Memory Challenge） — *NVIDIA Blog* · [阅读原文](https://blogs.nvidia.com/blog/memory-full-stack-codesign/)
   - 较大的模型，更长的背景和智能体应用正在增加 GPU 内存压力，而供应紧缩和价格上，预计这一趋势将持续近期。NVIDIA 与内存合作伙伴密切合作，以快速采用最新的内存技术。NVIDIA 是第一个将 HBM3e 和 HBM4 技术采用到加速计算堆中。但是，这种方法不仅仅是将更多的内存放到 GPU 上。它是完整的代码设计。
 
-## 2026-11-05（周四）· 70 条
+## 2026-11-05（周四）· 65 条
 
 **当日要点**
 
@@ -6762,27 +6762,17 @@
   - 在紧急情况下，人类可能有一天会要求机器人助理拿到位于走廊下的墙壁驱动器。但如果机器人在存储的内存中错误地标记了驱动器为灭火器，它可能不知道在哪里找到拯救生命的设备。这个机器人助理可以从麻省理工学院研究人员创建的新内存系统中受益。该系统可以识别机器人内存中的可能错误的输入，并纠正错误标记物体的描述。
 - `10:33` **OpenAI 的企业销售占多数，因为布洛克曼认为 IPO 准备好了**（原文：OpenAI’s Enterprise Sales Take Majority as Brockman Sees IPO Readiness） — *Unite.AI* · [阅读原文](https://www.unite.ai/openais-enterprise-sales-take-majority-as-brockman-sees-ipo-readiness/)
   - 2026 年 11 月 5 日，路透社报道称，OpenAI 总裁格雷格·布洛克曼表示，企业销售现在产生了公司收入的大部分。2026 年 11 月 4 日，在加利福尼亚州纳帕市，布洛克曼在被问及 OpenAI 是否准备好于 2027 年首次上市时，回答了「我认为如此」。官方会议计划确定布洛克曼是 OpenAI 的联合创始人和总裁，监督其产品，计算工作和业务。
-- `10:00` **为负责人工智能基础设施设定新的标准**（原文：Setting a new standard for responsible AI infrastructure） — *OpenAI* · [阅读原文](https://openai.com/index/setting-new-standard-responsible-ai-infrastructure)
-  - OpenAI 推出了其国家社区契约和计算校园政策蓝图，以保护当地资源，创造就业机会，并指导负责的人工智能基础设施开发。
-- `09:46` **Phaze 筹集了 875 亿美元，以使 AI 智能体远程访问强大的工作站**（原文：Phaze raises $8.75M to give AI agents remote access to powerful workstations） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/04/phaze-raises-8-75m-to-give-ai-agents-remote-access-to-powerful-workstations/)
-  - 如果自主 AI 智能体真的将成为企业的未来，那么他们需要拥有自己的电脑，以便在不打扰其他人的情况下继续工作。
-- `09:43` **猫将领导 OpenAI 的核心产品的产品管理**（原文：Cat Wu to Lead Product Management for OpenAI’s Core Products） — *Unite.AI* · [阅读原文](https://www.unite.ai/cat-wu-to-lead-product-management-for-openais-core-products/)
-  - 猫武在 2026 年 11 月 5 日宣布，她将加入 OpenAI，领导核心产品的产品管理。武说，她尊重 OpenAI，因为它显示了扩展效果，使 AI 达到超过 10 亿人，并将伟大的产品视为其使命的核心。她称 Thibault Sottiaux，OpenAI 的产品管理团队和整个公司的员工为她很高兴合作的人。
-- `09:26` **据报道，苹果正削减其内部 AI 使用预算**（原文：Apple is reportedly cutting budgets for its internal AI usage） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/04/apple-is-reportedly-cutting-budgets-for-its-internal-ai-usage/)
-  - 据称，这家公司正大幅削减其工程团队在 AI 上的支出。
-- `09:24` **艾莫迪赢得了直接版权索赔的驳回，并允许修改**（原文：Amodei Wins Dismissal of Direct Copyright Claim with Leave to Amend） — *Unite.AI* · [阅读原文](https://www.unite.ai/amodei-wins-dismissal-of-direct-copyright-claim-with-leave-to-amend/)
-  - 2026 年 11 月 4 日，美国加利福尼亚北部地区法院法官尤米·凯·李驳回了对 Anthropic 联合创始人达里奥·阿莫迪的直接版权侵权诉讼，并允许修改，根据法院的 2026 年 11 月 4 日分钟录取。分钟录取留下了 Anthropic 的分别部分动议未得到解决。
 
 ## 信源分布
 
-- *Unite.AI* 1493 条 `████████████████████`
-- *SiliconANGLE* 349 条 `█████`
-- *TechCrunch* 281 条 `████`
+- *Unite.AI* 1491 条 `████████████████████`
+- *SiliconANGLE* 348 条 `█████`
+- *TechCrunch* 280 条 `████`
 - *The Decoder* 239 条 `███`
 - *The Verge* 184 条 `██`
 - *Wired* 100 条 `█`
 - *Marktechpost* 97 条 `█`
-- *OpenAI* 87 条 `█`
+- *OpenAI* 86 条 `█`
 - *InfoQ AI* 82 条 `█`
 - *Simon Willison* 58 条 `█`
 - *Ars Technica* 55 条 `█`
