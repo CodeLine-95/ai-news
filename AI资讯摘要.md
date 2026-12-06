@@ -1,14 +1,14 @@
 # AI 领域重点资讯摘要
 
-> 共 **3199** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-06 13:02**
+> 共 **3198** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-06 14:02**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3199/3199 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3198/3198 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 507 · **融资** 298 · **大模型** 276 · **NVIDIA** 246 · **Anthropic** 199 · **Google** 199 · **OpenAI** 197 · **AI 编程** 124
+**AI Agent** 507 · **融资** 298 · **大模型** 276 · **NVIDIA** 246 · **Anthropic** 199 · **Google** 198 · **OpenAI** 197 · **AI 编程** 124
 
 
 ## 2026-12-06（周日）· 15 条
@@ -27,8 +27,8 @@
   - 本文通过一段视频介绍 Datasette Agent——这是 Datasette 的 AI 助手，可帮助分析和探索 SQLite 数据库中存储的数据。演示还展示了 Datasette Agent 与 Datasette Charts 的集成，包括让智能体为图表添加注释，以解释可视化数据中的一处缺口。
 - `07:12` **datasette-llm 0.2a0 发布**（原文：datasette-llm 0.2a0） — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Dec/5/datasette-llm/)
   - 发布：datasette-llm 0.2a0。安装 Datasette Agent 时总会引入 datasette-llm 依赖，而它本身又依赖 LLM。datasette-llm 现在为 Datasette 增加一个 datasette llm 子命令，使所有标准 LLM 命令都可用。
-- `06:46` **布鲁克林艺术空间在举办 Palantir 假日派对后面面临了反响**（原文：Brooklyn art space faces backlash after hosting Palantir holiday party） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party)
-  - 布鲁克林市红区的非营利性艺术场所 Pioneer Works 正面临激烈的反响，并被迫在举办 Plantir 的节日派对后道歉。包括像 DJHaram 这样的居民在内的数十名艺术家已经反对 Pioneer Works。据报道，大多数工作人员才知道谁正在租这个空间，因为帕兰蒂尔开始为其党支付费用，导致至少一名员工辞职。
+- `06:46` **布鲁克林艺术空间因举办 Palantir 假日派对遭强烈反对**（原文：Brooklyn art space faces backlash after hosting Palantir holiday party） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party)
+  - 位于布鲁克林红钩区的非营利艺术场所 Pioneer Works 因举办 Palantir 的假日派对而遭到强烈反对，并被迫道歉。包括驻场艺术家 DJ Haram 在内的数十名艺术家公开谴责 Pioneer Works。该场所还被迫取消其「Press Play」文学艺术节；一名安保人员因殴打在活动现场外报道抗议的 Hell Gate 记者而被捕。
 - `04:22` **OpenAI 与 Anthropic 称新发现的加密漏洞「并非迫在眉睫的威胁」**（原文：OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/)
   - OpenAI 与 Anthropic 发布联合声明，讨论近期研究——相关研究显然已在联邦安全机构敲响警钟。
 - `04:04` **OpenAI 与 Anthropic 证实：未发布的 AI 模型发现互联网加密弱点，推动 2027 年年中升级**（原文：OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade） — *The Decoder* · [阅读原文](https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/)
@@ -6624,7 +6624,7 @@
 - `00:00` **从每个字节中获得更多性能：如何完整堆代码设计解决 AI 的记忆挑战**（原文：More Performance From Every Byte: How Full-Stack Codesign Solves AI’s Memory Challenge） — *NVIDIA Blog* · [阅读原文](https://blogs.nvidia.com/blog/memory-full-stack-codesign/)
   - 较大的模型，更长的背景和智能体应用正在增加 GPU 内存压力，而供应紧缩和价格上，预计这一趋势将持续近期。NVIDIA 与内存合作伙伴密切合作，以快速采用最新的内存技术。NVIDIA 是第一个将 HBM3e 和 HBM4 技术采用到加速计算堆中。但是，这种方法不仅仅是将更多的内存放到 GPU 上。它是完整的代码设计。
 
-## 2026-11-05（周四）· 63 条
+## 2026-11-05（周四）· 62 条
 
 **当日要点**
 
@@ -6758,8 +6758,6 @@
   - 合并使用 GPT-6Astra，ChatGPT 和 Codex 来审查产品代码和支持营销。其团队还使用 AI 来规划高管晚餐和准备销售更新。
 - `15:03` **OpenAI 推出了 GPT-Image-2.6 闪电和太阳爆发：添加了 GIF，SVG 出口和 6 秒 API 生成**（原文：OpenAI Launches GPT-Image-2.6 Flare and Sunburst: Adds GIFs, SVG Export and 6-Second API Generation） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/11/04/openai-gpt-image-2-6-flare-sunburst/)
   - OpenAI 刚刚发布了图像 2.6 在 ChatGPT，Codex 和 API 中。对于开发人员来说，核心版本是 GPT-Image-2.6，作为两个 API 模型：Flare 和 Sunburst。OpenAI 团队表示，图像 2.6 生成图像比以前更快 50%。更新还添加了 GIF 输出，SVG 出口，标记指导编辑和新的复杂性参数。TL;DR 尺寸：封闭权重，token 账号图像 API。
-- `13:42` **Google 人工智能研究发布了灰色区域图像分类器的敏捷审议框架**（原文：Google AI Research Releases Agile Deliberation Framework for Gray-Area Image Classifiers） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/11/04/google-agile-deliberation-subjective-image-classifiers/)
-  - Google 研究发布了 Agile Deliberation，一个关于主观概念构建图像分类器的人类循环框架。在内容中考虑健康食品，激励艺术品或点击诱。大多数工具假设用户已经知道概念界限。Agile Deliberation 假设他们没有，并帮助他们找到它。TL;DR 框架：它通过 API 提示 Gemini 2.5 Pro 和 Gemini 2.5 Flash，没有调整。
 
 ## 信源分布
 
@@ -6769,7 +6767,7 @@
 - *The Decoder* 239 条 `███`
 - *The Verge* 184 条 `██`
 - *Wired* 100 条 `█`
-- *Marktechpost* 98 条 `█`
+- *Marktechpost* 97 条 `█`
 - *OpenAI* 86 条 `█`
 - *InfoQ AI* 82 条 `█`
 - *Simon Willison* 58 条 `█`
