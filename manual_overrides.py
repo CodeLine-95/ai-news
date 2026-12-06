@@ -3754,6 +3754,13 @@ TITLE_OVERRIDES = {
     'Brooklyn art space faces backlash after hosting Palantir holiday party': '布鲁克林艺术空间因举办 Palantir 假日派对遭强烈反对',
     'An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up': '若证明成立，OpenAI 模型或将终结一个跨越百余年的数学悬案',
     'A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web': '造价不到 20 美元的仿制微型互联网，可训练出优于真实网络训练系统的 AI 研究工具',
+    'Clay Mathematics Institute calls the Riemann proof "a moment of enormous historic significance" but won\'t pay until humans understand it': '克莱数学研究所称黎曼猜想证明是「具有重大历史意义的时刻」，但等人类理解后才会颁奖',
+    'Tidal Is Building a Safe Haven From AI Music Slop': 'Tidal 打造净土，抵制 AI 音乐垃圾内容',
+    'AI has helped crack the No. 1 problem in math. What now?': 'AI 助力攻克数学头号难题，然后呢？',
+    'AI and Energy in 2027: Forecasting and Battery Control Will Converge': '2027 年人工智能与能源：预测和电池控制将走向融合',
+    "AI models may be building Plato's vision of one shared factual world": 'AI 模型可能正在构建柏拉图设想的「共享事实世界」',
+    "Pangram's own CEO says people trust the AI detector more than they should": 'Pangram 自家 CEO 说，人们对 AI 检测器的信任超出了它应有的水平',
+    'Less news coverage pushed Claude users to seek more voting guidance': '新闻曝光减少，促使 Claude 用户更多寻求投票指导',
 }
 
 SUMMARY_OVERRIDES = {
@@ -7502,4 +7509,11 @@ SUMMARY_OVERRIDES = {
     'Brooklyn art space faces backlash after hosting Palantir holiday party': '位于布鲁克林红钩区的非营利艺术场所 Pioneer Works 因举办 Palantir 的假日派对而遭到强烈反对，并被迫道歉。包括驻场艺术家 DJ Haram 在内的数十名艺术家公开谴责 Pioneer Works。该场所还被迫取消其「Press Play」文学艺术节；一名安保人员因殴打在活动现场外报道抗议的 Hell Gate 记者而被捕。据报道，当 Palantir 开始为派对搬运布置物资时，多数员工才得知是谁租用了场地，这促使至少一名员工辞职。',
     'An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up': '据报道，OpenAI 的一个 AI 模型推翻了广义庞加莱猜想——又一个千禧年大奖难题。其中一种证明思路已用形式化语言 Lean 完成验证。Anthropic 研究员 Levent Alpöge 似乎也取得了相似结论。',
     'A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web': '艾伦人工智能研究院（Ai2）在一个搭建成本仅 17.52 美元的搜索环境中训练了 DR Tulu 2 研究智能体，而无需付费调用商业搜索 API。这个仅有 40 亿参数的智能体，在 10 项测试中有 9 项击败了规模更大的开源对手，最终紧随规模约为其 100 倍的 Qwen3.5-397B 之后。',
+    'Clay Mathematics Institute calls the Riemann proof "a moment of enormous historic significance" but won\'t pay until humans understand it': '克莱数学研究所称，Anthropic 研究员 Levent Alpöge 对黎曼猜想的形式化验证证明具有历史意义，但暂不颁发 100 万美元奖金。研究所表示，数学家也必须理解并接受这一证明，并将评审过程描述为具有「从容不迫的性质」。',
+    'Tidal Is Building a Safe Haven From AI Music Slop': 'Tidal 即将从平台清除 2900 万首 AI 生成歌曲，并禁止今后上传此类内容。此举旨在安抚艺术家和听众。',
+    'AI has helped crack the No. 1 problem in math. What now?': '上周在英国议会大厦举行的一场会议上，剑桥大学数学家 Timothy Gowers 回顾了这样一则消息：AI 公司 Anthropic 的数学家 Levent Alpöge 借助聊天机器人 Claude，帮助攻克了黎曼猜想——这或许是数学领域最著名的未解难题。Gowers 于 1998 年获得菲尔兹奖（数学界最负盛名的奖项）。「这是数学史上令人惊叹的时刻，」Gowers 说。然而，在经历了一个夏天的震惊与敬畏之后，他承认自己有些麻木：「这是个惊喜，但对我来说已经习以为常。」Gowers 说，现在的问题是下一步怎么办。Anthropic 和 OpenAI 一直在攻克越来越难的数学问题，显然是想为各自的模型赢得声誉。「因为黎曼猜想曾被视为头号……」',
+    'AI and Energy in 2027: Forecasting and Battery Control Will Converge': '电池可以在今天下午赚取更多收益，却在整个生命周期中沦为更差的资产。可再生电力预测的平均水平可能提高，却错过对运营商最关键的那些小时。电力决策让这些矛盾变得具体：模型的评分与系统的实际价值可能朝不同方向变化。到 2027 年，真正有用的进步将是把预测与调度、电池衰减以及电网的物理限制联系起来。',
+    "AI models may be building Plato's vision of one shared factual world": '斯坦福研究人员在 8 个系列的 12 个语言模型之间传输了内部信号，且无需重新训练。一个简单的数学变换让一个模型可以使用另一个模型的查找键，甚至重新获取它已存储的事实。这些发现支持一种假设：所有受测模型共享一个紧凑而通用的知识空间。',
+    "Pangram's own CEO says people trust the AI detector more than they should": '就连 Pangram 的首席执行官 Max Spero 也说，检测器并非完全准确。它最薄弱的环节是人机混合写作——在公司自己的测试中，对这类文本的判断正确率只有 65%。这是个问题，因为混合写作很可能正是大多数人使用 AI 的方式。',
+    'Less news coverage pushed Claude users to seek more voting guidance': '在美国大选日，Claude.ai 上约 10% 的美国用户对话涉及政治，这是 Anthropic 在美国大选期间观察到的最高比例。关于某场竞选或投票措施的新闻报道越少，人们就越常向 Claude 求助，询问该如何投票。',
 }
