@@ -1,17 +1,17 @@
 # AI 领域重点资讯摘要
 
-> 共 **3194** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-06 17:00**
+> 共 **3195** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-06 18:00**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3194/3194 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3195/3195 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 505 · **融资** 298 · **大模型** 276 · **NVIDIA** 246 · **Anthropic** 199 · **Google** 198 · **OpenAI** 194 · **AI 编程** 124
+**AI Agent** 505 · **融资** 298 · **大模型** 277 · **NVIDIA** 246 · **Anthropic** 199 · **Google** 198 · **OpenAI** 195 · **AI 编程** 124
 
 
-## 2026-12-06（周日）· 15 条
+## 2026-12-06（周日）· 17 条
 
 **当日要点**
 
@@ -21,6 +21,10 @@
 
 **全部资讯**
 
+- `17:57` **若证明成立，OpenAI 模型或将终结一个跨越百余年的数学悬案**（原文：An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up） — *The Decoder* · [阅读原文](https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/)
+  - 据报道，OpenAI 的一个 AI 模型推翻了广义庞加莱猜想——又一个千禧年大奖难题。其中一种证明思路已用形式化语言 Lean 完成验证。Anthropic 研究员 Levent Alpöge 似乎也取得了相似结论。
+- `17:47` **造价不到 20 美元的仿制微型互联网，可训练出优于真实网络训练系统的 AI 研究工具**（原文：A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web） — *The Decoder* · [阅读原文](https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/)
+  - 艾伦人工智能研究院（Ai2）在一个搭建成本仅 17.52 美元的搜索环境中训练了 DR Tulu 2 研究智能体，而无需付费调用商业搜索 API。这个仅有 40 亿参数的智能体，在 10 项测试中有 9 项击败了规模更大的开源对手，最终紧随规模约为其 100 倍的 Qwen3.5-397B 之后。
 - `12:15` **Amazon 发布 Chronos-3：由文本引导的 15 亿参数时序模型**（原文：Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/)
   - Amazon 发布了 Chronos-3——其开放式时序基础模型家族的第三代。Chronos-3 是 Amazon 推出的零样本预测模型，能够读取关于未来事件的纯文本备注。例如，一条关于复活节假期的文字说明，现在就能改变电力需求预测结果。开发者不再需要为历史数据中从未出现过的每个事件手动构造协变量。模型权重以 Apache 2.0 许可发布，共 5 种规模，参数量从 2500 万到 15 亿不等。
 - `07:57` **Datasette Agent：用于分析 SQLite 数据的 AI 助手（Datasette Advent Day 4）**（原文：Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)） — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Dec/5/datasette-agent/)
@@ -6624,13 +6628,13 @@
 - `00:00` **从每个字节中获得更多性能：如何完整堆代码设计解决 AI 的记忆挑战**（原文：More Performance From Every Byte: How Full-Stack Codesign Solves AI’s Memory Challenge） — *NVIDIA Blog* · [阅读原文](https://blogs.nvidia.com/blog/memory-full-stack-codesign/)
   - 较大的模型，更长的背景和智能体应用正在增加 GPU 内存压力，而供应紧缩和价格上，预计这一趋势将持续近期。NVIDIA 与内存合作伙伴密切合作，以快速采用最新的内存技术。NVIDIA 是第一个将 HBM3e 和 HBM4 技术采用到加速计算堆中。但是，这种方法不仅仅是将更多的内存放到 GPU 上。它是完整的代码设计。
 
-## 2026-11-05（周四）· 58 条
+## 2026-11-05（周四）· 57 条
 
 **当日要点**
 
-- `20:00` **敏捷机器人公司的纳斯达克上市邀请了对人类机器人市场进行审查** — *Ars Technica*
 - `23:49` **人工智能正在自动化 Org 图，而不是现金循环融资** — *Unite.AI*
-- `20:00` **敏捷性是首家在股市上市的纯人形机器人公司。你正在购买吗？** — *TechCrunch*
+- `20:00` **敏捷机器人公司的纳斯达克上市邀请了对人类机器人市场进行审查** — *Ars Technica*
+- `22:00` **盒子采用了 Nvidia 的 Nemotron 为新的智能体首次搜索内容系统** — *TechCrunch*
 
 **全部资讯**
 
@@ -6748,15 +6752,13 @@
   - 2026 年 11 月 5 日，OpenAI 发布了国家社区合同和计算校园政策蓝图，承诺未来拥有和运营的校园支付其全部电力和基础设施成本，并为更广泛的行业提出规则。该合同建立了一个国家基准，同时要求在每一个未来的 OpenAI 校园拥有和运营的本地定制版本。
 - `18:25` **Baidu 发布了 ERNIE 5.5 Flash Base 进一步培训的**（原文：Baidu Releases ERNIE 5.5 Flash Base for Further Training） — *Unite.AI* · [阅读原文](https://www.unite.ai/baidu-releases-ernie-5-5-flash-base-for-further-training/)
   - Baidu 的 ERNIE 团队于 2026 年 11 月 5 日宣布了 ERNIE-5.5-Flash-Base，发布了一种仅用于文字的专家组合模型的可下载权重，共 2800 亿个参数，每 token 激活 140 亿个。检查点结束了预训练，在训练中半或后训练之前，为开发人员提供了一个共同的起点，用于域名适应，指令调整和加强学习研究。
-- `17:32` **汽车商店进入 Pallet 机器人与协议购买 Logiqs**（原文：AutoStore Moves Into Pallet Robotics With Agreement to Buy Logiqs） — *Unite.AI* · [阅读原文](https://www.unite.ai/autostore-moves-into-pallet-robotics-with-agreement-to-buy-logiqs/)
-  - 2026 年 11 月 5 日，AutoStore 宣布，已同意以最高价值 3000 万欧元收购 Logiqs BV，位于荷兰的漫游托盘自动存储和检索系统（AS/RS）开发商。该交易预计将于 2026 年第四季度完成，但根据常规的关闭条件。该协议将把托盘处理自动化添加到 AutoStore 的实现平台上。
 
 ## 信源分布
 
-- *Unite.AI* 1490 条 `████████████████████`
+- *Unite.AI* 1489 条 `████████████████████`
 - *SiliconANGLE* 348 条 `█████`
 - *TechCrunch* 280 条 `████`
-- *The Decoder* 239 条 `███`
+- *The Decoder* 241 条 `███`
 - *The Verge* 184 条 `██`
 - *Wired* 100 条 `█`
 - *Marktechpost* 95 条 `█`

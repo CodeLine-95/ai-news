@@ -3752,6 +3752,8 @@ TITLE_OVERRIDES = {
     'datasette-llm 0.2a0': 'datasette-llm 0.2a0 发布',
     'Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text': 'Amazon 发布 Chronos-3：由文本引导的 15 亿参数时序模型',
     'Brooklyn art space faces backlash after hosting Palantir holiday party': '布鲁克林艺术空间因举办 Palantir 假日派对遭强烈反对',
+    'An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up': '若证明成立，OpenAI 模型或将终结一个跨越百余年的数学悬案',
+    'A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web': '造价不到 20 美元的仿制微型互联网，可训练出优于真实网络训练系统的 AI 研究工具',
 }
 
 SUMMARY_OVERRIDES = {
@@ -7498,4 +7500,6 @@ SUMMARY_OVERRIDES = {
     'datasette-llm 0.2a0': '发布：datasette-llm 0.2a0。安装 Datasette Agent 时总会引入 datasette-llm 依赖，而它本身又依赖 LLM。datasette-llm 现在为 Datasette 增加一个 datasette llm 子命令，使所有标准 LLM 命令都可用。这意味着你可以用如下方式配置 API 密钥：datasette llm keys set openai，然后粘贴密钥。以前你必须直接使用 LLM，但如果你通过 Homebrew 安装 Datasette，或用 uv tool install datasette 加插件的方式安装，LLM 就不会出现在你的 $PATH 中。',
     'Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text': 'Amazon 发布了 Chronos-3——其开放式时序基础模型家族的第三代。Chronos-3 是 Amazon 推出的零样本预测模型，能够读取关于未来事件的纯文本备注。例如，一条关于复活节假期的文字说明，现在就能改变电力需求预测结果。开发者不再需要为历史数据中从未出现过的每个事件手动构造协变量。模型权重以 Apache 2.0 许可发布，共 5 种规模，参数量从 2500 万到 15 亿不等。TL;DR 规格：5 个模型——Tiny 2500 万、Mini 4600 万、Small 1.56 亿、Base 4.73 亿、Large 15 亿；上下文最长 32,768 步。运行要求：Tiny 与 Mini 面向 CPU 和边缘设备；Small 适合多核 CPU 或 GPU；Base 与 Large 需要 GPU。文本引导额外需要一个 6 亿参数嵌入模型，并搭配 Amazon Bedrock 上的 Claude。性能：在 Amazon 的评测中，Large 在 fev-bench、GIFT-Eval 和 TIME 上均排名第一；即便 Tiny 也胜过 Chronos-2。',
     'Brooklyn art space faces backlash after hosting Palantir holiday party': '位于布鲁克林红钩区的非营利艺术场所 Pioneer Works 因举办 Palantir 的假日派对而遭到强烈反对，并被迫道歉。包括驻场艺术家 DJ Haram 在内的数十名艺术家公开谴责 Pioneer Works。该场所还被迫取消其「Press Play」文学艺术节；一名安保人员因殴打在活动现场外报道抗议的 Hell Gate 记者而被捕。据报道，当 Palantir 开始为派对搬运布置物资时，多数员工才得知是谁租用了场地，这促使至少一名员工辞职。',
+    'An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up': '据报道，OpenAI 的一个 AI 模型推翻了广义庞加莱猜想——又一个千禧年大奖难题。其中一种证明思路已用形式化语言 Lean 完成验证。Anthropic 研究员 Levent Alpöge 似乎也取得了相似结论。',
+    'A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web': '艾伦人工智能研究院（Ai2）在一个搭建成本仅 17.52 美元的搜索环境中训练了 DR Tulu 2 研究智能体，而无需付费调用商业搜索 API。这个仅有 40 亿参数的智能体，在 10 项测试中有 9 项击败了规模更大的开源对手，最终紧随规模约为其 100 倍的 Qwen3.5-397B 之后。',
 }
