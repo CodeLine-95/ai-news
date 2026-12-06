@@ -1,14 +1,14 @@
 # AI 领域重点资讯摘要
 
-> 共 **3195** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-06 18:00**
+> 共 **3189** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-06 19:00**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3195/3195 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3189/3189 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 505 · **融资** 298 · **大模型** 277 · **NVIDIA** 246 · **Anthropic** 199 · **Google** 198 · **OpenAI** 195 · **AI 编程** 124
+**AI Agent** 504 · **融资** 297 · **大模型** 277 · **NVIDIA** 246 · **Anthropic** 199 · **Google** 198 · **OpenAI** 194 · **AI 编程** 124
 
 
 ## 2026-12-06（周日）· 17 条
@@ -6628,7 +6628,7 @@
 - `00:00` **从每个字节中获得更多性能：如何完整堆代码设计解决 AI 的记忆挑战**（原文：More Performance From Every Byte: How Full-Stack Codesign Solves AI’s Memory Challenge） — *NVIDIA Blog* · [阅读原文](https://blogs.nvidia.com/blog/memory-full-stack-codesign/)
   - 较大的模型，更长的背景和智能体应用正在增加 GPU 内存压力，而供应紧缩和价格上，预计这一趋势将持续近期。NVIDIA 与内存合作伙伴密切合作，以快速采用最新的内存技术。NVIDIA 是第一个将 HBM3e 和 HBM4 技术采用到加速计算堆中。但是，这种方法不仅仅是将更多的内存放到 GPU 上。它是完整的代码设计。
 
-## 2026-11-05（周四）· 57 条
+## 2026-11-05（周四）· 51 条
 
 **当日要点**
 
@@ -6740,30 +6740,18 @@
   - OpenAI，人类和 SpaceXAI 都联系了 Husk，一个经常流传的影响者，他透露了聊天机器人的缺点。
 - `19:30` **如何人工智能自动化可以解决支付发布瓶？**（原文：How AI-Powered Automation Can Solve the Payment-Posting Bottleneck） — *Unite.AI* · [阅读原文](https://www.unite.ai/ai-healthcare-payment-posting/)
   - 医疗保健行业已经花了几十年的时间把支付从纸上移动了。现在付款者通过标准文件，电子数据交换（EDI） 835 电子方式发送他们的支付和拒绝详细信息，该文件切断了纸张并给了每个人都一个共同的格式来工作。但虽然统一数据取消了一些手动的努力，但它并没有使工作自动化。通过电子方式传递的文件与支付邮件本身不同。
-- `19:00` **介绍：经过审计并继续运营的零信托智能体系统**（原文：Presentation: Zero Trust Agent Systems that Pass Audits and Still Ship） — *InfoQ AI* · [阅读原文](https://www.infoq.com/presentations/zero-trust-ai-agents-production-security/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering)
-  - 阿达维特·帕特尔分享了安全 AI 智能体系统在生产中的游戏手册，他讨论了从提示到工具层移动防御边界，执行范围的工作负载身份，并通过工具输出减轻提示注射。他解释了如何构建审计准备的可观察性，并实现杀死开关，以保护关键数据，同时保持部署速度快，兼容性。
-- `18:52` **在两周内，TTS 的 Gradiums On-Device Phonon 通过了 20 万次下载**（原文：Gradium’s On-Device Phonon TTS Passes 200,000 Downloads in Two Weeks） — *Unite.AI* · [阅读原文](https://www.unite.ai/gradiums-on-device-phonon-tts-passes-200-000-downloads-in-two-weeks/)
-  - 2026 年 11 月 5 日，Gradium 报告说，其 Phonon 在设备上的文字到语音模型在最初的两周内被下载了 20 万多次，在 Hugging Face 上发表的技术后续报告中。格拉迪奥表示，Phonon 在公开 TTS 排名榜上排名第一，在德语和西班牙语的理解性上排名第一，并在它评估的每个语言中排名前三，除了最大的 100 倍的模型之外。
-- `18:49` **极地保护 2026 年超过 10 亿欧元的人工智能数据中心资金**（原文：Polar Secures Over €1B in 2026 Funding for AI Data Centers） — *Unite.AI* · [阅读原文](https://www.unite.ai/polar-secures-over-1b-in-2026-funding-for-ai-data-centers/)
-  - 在 2026 年期间，Polar DC Group Limited 获得了超过 10 亿欧元的总资金承诺，它于 2026 年 11 月 5 日宣布，增加了更多的股东投资和新的 Palistar Capital 设施，以加速其欧洲人工智能准备的数据中心平台。这一里程碑结合了整个年来的承诺，而不是描述了一个新的融资轮。股东的额外投资来自现有支持者，包括 H.I.G。
-- `18:45` **大科技的大型人工智能构建将不会结束，除非有人阻止它**（原文：Big Tech’s big AI buildout will not end until someone stops it） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1027344/amazon-microsoft-alphabet-google-meta-data-centers-earnings-q3)
-  - 在上个月晚些时候，AI 竞争中的四大竞争对手举行了季度财报电话会议之后，两件事很明显：大科技还没有完成在 AI 数据中心构建方面花费创纪录的资金，而 AI 数据中心构建并没有接近实现承诺的收益。第三件事也开始显而易见——大科技不会放缓，至少不会单独放缓。Amazon，Microsoft，字母和 Meta 告诉投资者，他们计划仅今年花费至少 7200 亿美元在 CapEx 上。
-- `18:36` **OpenAI 发布了社区契约和 AI 校园政策蓝图**（原文：OpenAI Publishes Community Compact and AI Campus Policy Blueprint） — *Unite.AI* · [阅读原文](https://www.unite.ai/openai-publishes-community-compact-and-ai-campus-policy-blueprint/)
-  - 2026 年 11 月 5 日，OpenAI 发布了国家社区合同和计算校园政策蓝图，承诺未来拥有和运营的校园支付其全部电力和基础设施成本，并为更广泛的行业提出规则。该合同建立了一个国家基准，同时要求在每一个未来的 OpenAI 校园拥有和运营的本地定制版本。
-- `18:25` **Baidu 发布了 ERNIE 5.5 Flash Base 进一步培训的**（原文：Baidu Releases ERNIE 5.5 Flash Base for Further Training） — *Unite.AI* · [阅读原文](https://www.unite.ai/baidu-releases-ernie-5-5-flash-base-for-further-training/)
-  - Baidu 的 ERNIE 团队于 2026 年 11 月 5 日宣布了 ERNIE-5.5-Flash-Base，发布了一种仅用于文字的专家组合模型的可下载权重，共 2800 亿个参数，每 token 激活 140 亿个。检查点结束了预训练，在训练中半或后训练之前，为开发人员提供了一个共同的起点，用于域名适应，指令调整和加强学习研究。
 
 ## 信源分布
 
-- *Unite.AI* 1489 条 `████████████████████`
+- *Unite.AI* 1485 条 `████████████████████`
 - *SiliconANGLE* 348 条 `█████`
 - *TechCrunch* 280 条 `████`
 - *The Decoder* 241 条 `███`
-- *The Verge* 184 条 `██`
+- *The Verge* 183 条 `██`
 - *Wired* 100 条 `█`
 - *Marktechpost* 95 条 `█`
 - *OpenAI* 84 条 `█`
-- *InfoQ AI* 82 条 `█`
+- *InfoQ AI* 81 条 `█`
 - *Simon Willison* 58 条 `█`
 - *Ars Technica* 55 条 `█`
 - *NVIDIA Blog* 40 条 `█`
