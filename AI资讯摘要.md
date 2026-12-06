@@ -1,26 +1,28 @@
 # AI 领域重点资讯摘要
 
-> 共 **3110** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-07 02:59**
+> 共 **3101** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-07 03:59**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3110/3110 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3101/3101 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 490 · **融资** 288 · **大模型** 270 · **NVIDIA** 242 · **Anthropic** 193 · **Google** 193 · **OpenAI** 189 · **AI 编程** 122
+**AI Agent** 491 · **融资** 288 · **大模型** 269 · **NVIDIA** 241 · **Anthropic** 193 · **Google** 192 · **OpenAI** 188 · **AI 编程** 122
 
 
-## 2026-12-07（周一）· 5 条
+## 2026-12-07（周一）· 6 条
 
 **当日要点**
 
+- `03:11` **Apple 可以为 AI 智能体建立一个应用商店** — *The Verge*
 - `00:21` **YouTube 开始取消 AI 音乐的变现** — *The Verge*
 - `02:10` **Datadog 开源 PG Proxy，统一 PostgreSQL 连接池与路由** — *InfoQ AI*
-- `00:32` **Pangram 首席执行官：我们不应假装其 AI 检测器「绝对无误」** — *TechCrunch*
 
 **全部资讯**
 
+- `03:11` **Apple 可以为 AI 智能体建立一个应用商店**（原文：Apple could build an App Store for AI agents） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store)
+  - 我们知道，苹果正加紧把 Siri 打造为完全具备智能体能力的 AI 聊天机器人，并致力于将其与第三方服务集成。此前有猜测认为，这些第三方扩展可能会在 App Store 中拥有独立板块。但彭博社的马克·格尔曼最新报道表明，苹果可能会更进一步——基本上将一款应用与其自有的 AI 智能体捆绑在一起，让 Siri 可以接入。
 - `02:10` **Datadog 开源 PG Proxy，统一 PostgreSQL 连接池与路由**（原文：Datadog Open-Sources PG Proxy to Unify PostgreSQL Pooling and Routing） — *InfoQ AI* · [阅读原文](https://www.infoq.com/news/2026/12/datadog-pg-proxy/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering)
   - Datadog 开源了 PG Proxy——一款用 Go 编写的 PostgreSQL 代理和事务级连接池。借助该工具，平台团队可在一个统一方案中管理连接池、路由和目标地址，无需依赖多个独立工具。PG Proxy 可部署在数千台 PostgreSQL 主机和数百个逻辑集群之前。
 - `01:36` **雷诺兹称，英国出台放缓前沿 AI 发展的法律将适得其反**（原文：Reynolds Says UK Law to Slow Frontier AI Would Be Counterproductive） — *Unite.AI* · [阅读原文](https://www.unite.ai/reynolds-says-uk-law-to-slow-frontier-ai-would-be-counterproductive/)
@@ -6394,7 +6396,7 @@
 - `00:00` **人工智能公司真的很想购买你的工作文件和电子邮件**（原文：AI Companies Really, Really Want to Buy Your Work Files and Emails） — *Wired* · [阅读原文](https://www.wired.com/story/ai-companies-really-really-want-to-buy-your-work-files-and-emails/)
   - 数据经纪人正在收集各种内部企业文件，以帮助训练人工智能模型。并非每个人都很高兴。
 
-## 2026-11-06（周五）· 89 条
+## 2026-11-06（周五）· 79 条
 
 **当日要点**
 
@@ -6562,33 +6564,13 @@
   - AI 智能体不仅仅能产生答案，它们搜索信息，查询数据库，编写和测试代码，并采取行动。这些步骤中的每一步都依赖于 CPU，在整个任务中，智能体在 GPU 推理和 CPU 执行之间移动。随着企业投入更多的智能体，人工智能工厂需要能够快速执行这些步骤并同时支持多个智能体的 CPU，所有这些都在可用的功率范围内。
 - `04:00` **Cult.fit 使用 Codex 建立了运营肌肉**（原文：Cult.fit builds operational muscle with Codex） — *OpenAI* · [阅读原文](https://openai.com/index/cultfit-builds-with-codex)
   - Cult.fit 正在使用 Codex 来帮助跨职能团队构建工具，更快地移动和改变工作方式。
-- `03:52` **约有 600,000 款 NVIDIA H200s 在香港置业，而北京的进口持有人**（原文：Roughly 600,000 NVIDIA H200s Idle in Hong Kong Amid Beijing’s Import Hold） — *Unite.AI* · [阅读原文](https://www.unite.ai/roughly-600-000-nvidia-h200s-idle-in-hong-kong-amid-beijings-import-hold/)
-  - 2026 年 11 月 5 日，路透社援引两名熟悉此事的人，报道称，约有 600,000 个 NVIDIA H200 人工智能芯片在香港存储，等待运往中国大陆，因为北京拒绝批准大规模进口，尽管中国科技公司的需求。有三位熟悉此事的人说，近几个月来，中国已经允许一些 H200 进入该国。
-- `03:48` **根据 Meta 的说法，美国用户现在可以与他们的 Muse AI 器官进行视频聊天**（原文：Meta says US users can now video chat with their Muse AI avatar） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/05/meta-says-us-users-can-now-video-chat-with-their-muse-ai-avatar/)
-  - Meta 的 AI 智能体现在可以作为可定制的动画 avatar 接收电话，在推出一个类似 Tamaagotchi 的可穿戴设备之前，旨在让 Muse 活跃。
-- `03:38` **世界实验室发布了 Framboy 的实时亚特拉斯探索版本**（原文：World Labs Releases Frameboy for Real-Time Atlas Exploration） — *Unite.AI* · [阅读原文](https://www.unite.ai/world-labs-releases-frameboy-for-real-time-atlas-exploration/)
-  - 世界实验室于 2026 年 11 月 5 日发布了 Frameboy 的研究预览，该公司表示，随着用户控制摄像头，在云 GPU 中向浏览器播放 Atlas 生成的场景，每秒高达 15 个框架。该公司还将该模式集成到 Viewfinder 中，其闭式 beta 网络应用程序用于构建 3D 场景。
-- `03:34` **AmeriLife Rolls Out Palantir AI 通过健康和财富分配**（原文：AmeriLife Rolls Out Palantir AI Across Health and Wealth Distribution） — *Unite.AI* · [阅读原文](https://www.unite.ai/amerilife-rolls-out-palantir-ai-across-health-and-wealth-distribution/)
-  - 美国生命和帕兰蒂尔于 2026 年 11 月 5 日宣布，他们将在美国生命健康和财富分销组织中部署 Foundry 和人工智能平台（AIP）。他们的联合声明说，Palantir 驱动的功能已经在 Crump Life Insurance Services 生产中，在试点之后，在整个企业中正在进行部署。
-- `03:25` **「Meta」为 Muse 带来了实时语音和表达式阿瓦塔**（原文：Meta Brings Real-Time Voice and Expressive Avatars to Muse） — *Unite.AI* · [阅读原文](https://www.unite.ai/meta-brings-real-time-voice-and-expressive-avatars-to-muse/)
-  - 2026 年 11 月 5 日，Meta 宣布在美国的 Muse 应用程序中推出了实时语音对话和表达式 avatar，在移动，网页和 Mac 上，将其个人 AI 智能体添加了语音，视觉接口。该发布是在 2026 年 9 月 23 日的 Meta 的 Connect 2026 预览后，其中包括长时间实时对话和 Muse 实时 avatar。早些时候的事件展示了这些概念；新的公告标志着它们向用户推出。
-- `03:12` **Meta 警告说，对数据中心的选举反弹可能会使人工智能扩张变得更加困难**（原文：Meta warns that election backlash against data centers could make AI expansion harder） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/05/metas-warns-that-election-backlash-against-data-centers-could-make-ai-expansion-harder/)
-  - Meta 警告说，对数据中心的政治反对度可能会威胁到未来的人工智能投资，因为社区反对大型基础设施项目。
-- `03:06` **OpenAI 发布了新的网络安全模型。这足够了吗？**（原文：OpenAI released a new cybersecurity model. Is that enough?） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/05/openai-released-a-new-cybersecurity-model-is-that-enough/)
-  - OpenAI 最新的网络安全模型出现，因为人工智能实验室面临着保护数字基础设施工作的严审查。
-- `03:06` **在 SPAC 与 BHAV 收购公司合并后，Nemi 计划纳斯达克上市**（原文：Nemi Plans Nasdaq Listing After SPAC Merger with BHAV Acquisition Corp） — *Unite.AI* · [阅读原文](https://www.unite.ai/nemi-plans-nasdaq-listing-after-spac-merger-with-bhav-acquisition-corp/)
-  - 尼米公司和 BHAV 收购公司于 2026 年 11 月 5 日宣布，他们已经达成了最终的合并协议，估值尼米为 4 亿美元，并为制造业和物理人工智能公司建立计划的纳斯达克上市。报价完全是股票：每股价格为 10 美元，包括 Nemi 的现有股票，出炉的股票奖项和在收盘前融资中发行的证券。没有收益率。
-- `03:05` **Gemini Omni 1.2 Flash 将人工智能视频剪辑缩短到 15 秒，并将价格降低 30%**（原文：Google's Gemini Omni 1.2 Flash stretches AI video clips to 15 seconds and cuts pricing by 30 percent） — *The Decoder* · [阅读原文](https://the-decoder.com/googles-gemini-omni-1-2-flash-stretches-ai-video-clips-to-15-seconds-and-cuts-pricing-by-30-percent/)
-  - Google Deepmind 正在让 Gemini Omni 1.2 Flash 一般可用。视频生成模型现在可以创建长达 15 秒的剪辑，可以通过对话一步编辑，并且在 720p 时成本仅为每秒 0.07 美元，比其前任低分辨率和升级的用户可以节省更多。这篇文章是 Google 的 Gemini Omni1。
-- `03:03` **穆斯现在有了语音模式**（原文：Muse has a voice mode now） — *The Verge* · [阅读原文](https://www.theverge.com/tech/1028015/meta-muse-ai-voice-mode-expressive-avatar)
-  - Meta 现在让你与你的 Muse AI 智能体实时进行语音对话，首席执行官马克·扎克伯格今天宣布。该功能已经推出给我，我在写这篇文章时在 iOS 应用程序上进行了旋转。当你和你的 Muse 智能体聊天时，对话的顶部的化器随时通过它所说的话进行了动画。您还可以通过简单地询问您的智能体您想要什么，并让它决定，或通过浏览 avatar 设置中的几个选项来改变声音的调音。
 
 ## 信源分布
 
-- *Unite.AI* 1443 条 `████████████████████`
+- *Unite.AI* 1438 条 `████████████████████`
 - *SiliconANGLE* 339 条 `█████`
-- *TechCrunch* 273 条 `████`
-- *The Decoder* 237 条 `███`
+- *TechCrunch* 270 条 `████`
+- *The Decoder* 236 条 `███`
 - *The Verge* 178 条 `██`
 - *Wired* 96 条 `█`
 - *Marktechpost* 95 条 `█`

@@ -7525,4 +7525,5 @@ SUMMARY_OVERRIDES = {
     'Reynolds Says UK Law to Slow Frontier AI Would Be Counterproductive': '英国商务大臣乔纳森·雷诺兹在 2026 年 12 月 6 日接受 BBC 采访时表示，他反对通过国家立法来放缓前沿人工智能的发展，认为任何让英国无法获得最新模型的举措都会适得其反。他的回答将「持续获得开发者支持」视为英国实施有效监管的前提，与此同时，其他高级官员正呼吁加强安全措施与独立测试。',
     "Why you shouldn't blindly trust AI predictions from Silicon Valley": '杰弗里·辛顿那句广为流传的 2016 年预言——人工智能将取代放射科医生——依据的是他一名前博士生的经历：这位学生大部分时间都在看影像，却几乎不与患者交流。他那句随口说出的判断传遍了全世界。这恰好说明，为什么不该把硅谷人工智能圈里的每一个预测都照单全收。',
     'Datadog Open-Sources PG Proxy to Unify PostgreSQL Pooling and Routing': 'Datadog 开源了 PG Proxy——一款用 Go 编写的 PostgreSQL 代理和事务级连接池。借助该工具，平台团队可在一个统一方案中管理连接池、路由和目标地址，无需依赖多个独立工具。PG Proxy 可部署在数千台 PostgreSQL 主机和数百个逻辑集群之前。',
+    'Apple could build an App Store for AI agents': '我们知道，苹果正加紧把 Siri 打造为完全具备智能体能力的 AI 聊天机器人，并致力于将其与第三方服务集成。此前有猜测认为，这些第三方扩展可能会在 App Store 中拥有独立板块。但彭博社的马克·格尔曼最新报道表明，苹果可能会更进一步——基本上将一款应用与其自有的 AI 智能体捆绑在一起，让 Siri 可以接入。这将使苹果在 AI 时代更新其商业模式，而不必完全放弃此前极其成功的 App Store 模式。不过格尔曼认为，这可能仍不足以帮助公司迎头赶上，他称之为一种「落后的软件思路」。',
 }
