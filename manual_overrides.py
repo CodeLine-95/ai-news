@@ -3837,6 +3837,14 @@ TITLE_OVERRIDES = {
     'Legal tech startup Clio launches Bench, a platform exclusively for judges': '法律科技初创公司 Clio 推出专为法官打造的平台 Bench',
     'Anthropic CEO Amodei says an investor used "mafia-style threats" to fight state safety rules': 'Anthropic CEO 阿莫迪称一名投资者用「黑手党式威胁」施压反对州级安全法规',
     'Color Raises $12.5 Million for an AI Assistant That Acts Before You Ask': 'Color 融资 1250 万美元，打造「未问先动」的 AI 助理',
+    'Vadim Solovey, Co-Founder and CEO of DoiT – Interview Series': 'DoiT 联合创始人兼 CEO Vadim Solovey 访谈',
+    'Crusader Kings 3 director admits undisclosed AI use led to low-quality writing': '《十字军之王 3》总监承认未披露的 AI 使用导致文案质量低劣',
+    'Linux Foundation Plans Velox Foundation After Meta Contribution': 'Meta 捐出 Velox 后，Linux 基金会拟成立 Velox 基金会',
+    'GitHub’s Copilot Fusion Max Leads Coding Agent Index at Lower Cost': 'GitHub Copilot Fusion Max 以更低成本领跑编码智能体指数',
+    'BoodleBox Gives Teams Shared AI Context Across Models': 'BoodleBox 让团队跨模型共享 AI 上下文',
+    'On theCUBE Pod: AWS goes all-in on AI agents as Nvidia faces mounting scrutiny': 'theCUBE Pod：AWS 全面押注 AI 智能体，NVIDIA 面临越来越多审视',
+    'Ria Kapila, Chief AI & Product Officer at Evergent – Interview Series': 'Evergent 首席 AI 与产品官 Ria Kapila 访谈',
+    'Hoid Raises $7.8M Seed Funding to Build AI Inference Platform': 'Hoid 获 780 万美元种子融资，打造 AI 推理平台',
 }
 
 SUMMARY_OVERRIDES = {
@@ -7670,4 +7678,12 @@ SUMMARY_OVERRIDES = {
     'Legal tech startup Clio launches Bench, a platform exclusively for judges': '加拿大人工智能法律软件提供商 Clio 今日推出 Bench，这是一个专为法官和法院工作人员设计的新平台。该公司表示，该平台引入了一种「环境式」方法，用于准备与案件材料相关的文书工作。',
     'Anthropic CEO Amodei says an investor used "mafia-style threats" to fight state safety rules': 'Anthropic CEO 达里奥·阿莫迪（Dario Amodei）写道，2024 年一名投资者发出「黑手党式」威胁，施压公司直接反对加州 SB 1047 法案。据他所述，Anthropic 仍寻求折中方案，结果既招致监管反对者的抨击，也受到 AI 安全倡导者的指责。',
     'Color Raises $12.5 Million for an AI Assistant That Acts Before You Ask': 'Color 正向美国公众开放其语音优先的助理，并获得 NFX 与 a16z speedrun 的种子轮支持。该公司要验证的是：有用的提醒与主动操作，是否足以证明其获取日常应用权限的正当性。',
+    'Vadim Solovey, Co-Founder and CEO of DoiT – Interview Series': 'Vadim Solovey 是 DoiT 的联合创始人兼 CEO，自公司 2011 年成立以来一直任职于此。他的职业经历涵盖数据中心、虚拟化与云计算，在领导公司的同时仍坚持写代码。他的工作重点是把云与 AI 基础设施的技术现实同成本及由此产生的业务成果联系起来。DoiT 通过其云智能平台提供云与 AI 优化技术及工程专业知识。',
+    'Crusader Kings 3 director admits undisclosed AI use led to low-quality writing': '数周以来，Paradox Interactive《十字军之王 3》的玩家一直觉得游戏近期推出的「Silk and Silver」DLC 文案有些不对劲。周五，游戏总监 Alexander Oltner 在 Paradox 论坛上承认了问题所在——他在写作过程中「使用了 AI 来辅助构思和措辞」，导致内容「不符合我们的质量标准」。Oltner 说，《十字军之王 3》的大部分内容由游戏设计团队在他的指导下撰写，并在他「最终批准」之前经过「内部审核流程」。而「Silk & Silver」DLC 则是他自己执笔（借助 AI），并且在没有「像其他人作品那样的第二双眼睛审阅」的情况下就自行签字放行。',
+    'Linux Foundation Plans Velox Foundation After Meta Contribution': 'Linux 基金会于 2026 年 12 月 7 日宣布，Meta 已将其开源数据执行引擎 Velox 捐给基金会，基金会计划为此成立专门的 Velox 基金会。该拟议中的组织将为已被 IBM、Google Cloud 与微软数据产品采用的软件提供中立治理，为依赖分析型与 AI 工作负载基础设施的公司提供共同的协作基础。',
+    'GitHub’s Copilot Fusion Max Leads Coding Agent Index at Lower Cost': 'GitHub 于 2026 年 12 月 7 日报告称，Copilot Fusion Max 在包含 17 个智能体的 Artificial Analysis 编码智能体指数 v2.1 中拿到最高分 60 分，按 12 月 4 日的数据，平均每任务按量付费 API 成本为 4.13 美元。以最大投入运行 Claude Opus 5.5 的 Claude Code 得 58 分、每任务 12.61 美元，平均消耗 1590 万 token、耗时 66 分钟；Fusion Max 则为 770 万 token、30 分钟。该指数对 FrontierCode-AA 2.0、Terminal-Bench 4.1 与 SWE-Atlas-QnA-AA 同等加权，每项任务平均尝试三次后再对任务分数取平均。Artificial Analysis 建议将综合分与单项基准结果结合阅读，因为相近的总分可能掩盖不同优势。成本指标包含输入、输出、缓存写入及适用的折扣缓存输入费用；它不衡量订阅价格，也不计入生产部署的基础设施、工程与监管成本，并且不含 GitHub 的促销折扣。',
+    'BoodleBox Gives Teams Shared AI Context Across Models': 'BoodleBox 的「Boxes」让新的 AI 对话可以调用跨模型的更早对话内容。代价是：同一个 Box 里的每个人都能看到其中的对话与文件。',
+    'On theCUBE Pod: AWS goes all-in on AI agents as Nvidia faces mounting scrutiny': '在 AWS re:Invent 大会上，亚马逊云科技（AWS）公布了一项计划，将其整个云服务体系围绕 AI 智能体重新定位，并把安全性与可靠性作为核心优先事项。在本周对 AI 攻击的担忧推动比特币价格大幅下跌之后，最后这一点尤为关键。',
+    'Ria Kapila, Chief AI & Product Officer at Evergent – Interview Series': 'Ria Kapila 是 Evergent 首席 AI 与产品官。她的职业经历涵盖微软与亚马逊的工程、产品与战略岗位，包括参与 Alexa 开发者生态与微软 AI 平台的工作。她专注于打造将企业上下文与实际业务成果相连的 AI 产品。Evergent 为媒体、电信、体育及其他数字服务领域的企业提供订阅变现与客户管理技术。',
+    'Hoid Raises $7.8M Seed Funding to Build AI Inference Platform': 'Hoid 于 2026 年 12 月 7 日宣布，由 Inovo.vc 领投完成 780 万美元种子轮融资。这家 AI 基础设施初创公司计划在现有 NVIDIA 与 AMD 支持之外继续拓展，同时构建全栈推理平台。其智能体编译器旨在把原本需要数周的芯片专用模型调优缩短至数天。Triatomic Capital 与 a16z Speedrun 也参与投资，天使投资人来自 OpenAI、NVIDIA、DeepMind 与 Palantir。',
 }

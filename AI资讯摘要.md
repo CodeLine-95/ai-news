@@ -1,26 +1,42 @@
 # AI 领域重点资讯摘要
 
-> 共 **3084** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-08 01:00**
+> 共 **3087** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-08 02:02**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3084/3084 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3087/3087 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 486 · **融资** 298 · **大模型** 269 · **NVIDIA** 241 · **Anthropic** 191 · **Google** 188 · **OpenAI** 185 · **AI 编程** 119
+**AI Agent** 488 · **融资** 301 · **大模型** 271 · **NVIDIA** 242 · **Anthropic** 191 · **Google** 188 · **OpenAI** 185 · **AI 编程** 120
 
 
-## 2026-12-08（周二）· 9 条
+## 2026-12-08（周二）· 17 条
 
 **当日要点**
 
+- `01:07` **Hoid 获 780 万美元种子融资，打造 AI 推理平台** — *Unite.AI*
 - `00:00` **Color 融资 1250 万美元，打造「未问先动」的 AI 助理** — *Unite.AI*
 - `00:54` **Chainalysis 收购 Gen Labs，强化数据平台与安全能力** — *Unite.AI*
-- `00:33` **阿莫迪称投资者就 AI 安全法案发出「黑手党式威胁」** — *Unite.AI*
 
 **全部资讯**
 
+- `01:53` **DoiT 联合创始人兼 CEO Vadim Solovey 访谈**（原文：Vadim Solovey, Co-Founder and CEO of DoiT – Interview Series） — *Unite.AI* · [阅读原文](https://www.unite.ai/vadim-solovey-co-founder-and-ceo-of-doit-interview-series/)
+  - Vadim Solovey 是 DoiT 的联合创始人兼 CEO，自公司 2011 年成立以来一直任职于此。他的职业经历涵盖数据中心、虚拟化与云计算，在领导公司的同时仍坚持写代码。他的工作重点是把云与 AI 基础设施的技术现实同成本及由此产生的业务成果联系起来。DoiT 通过其云智能平台提供云与 AI 优化技术及工程专业知识。
+- `01:52` **《十字军之王 3》总监承认未披露的 AI 使用导致文案质量低劣**（原文：Crusader Kings 3 director admits undisclosed AI use led to low-quality writing） — *Ars Technica* · [阅读原文](https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/)
+  - 数周以来，Paradox Interactive《十字军之王 3》的玩家一直觉得游戏近期推出的「Silk and Silver」DLC 文案有些不对劲。周五，游戏总监 Alexander Oltner 在 Paradox 论坛上承认了问题所在——他在写作过程中「使用了 AI 来辅助构思和措辞」，导致内容「不符合我们的质量标准」。
+- `01:49` **Meta 捐出 Velox 后，Linux 基金会拟成立 Velox 基金会**（原文：Linux Foundation Plans Velox Foundation After Meta Contribution） — *Unite.AI* · [阅读原文](https://www.unite.ai/linux-foundation-plans-velox-foundation-after-meta-contribution/)
+  - Linux 基金会于 2026 年 12 月 7 日宣布，Meta 已将其开源数据执行引擎 Velox 捐给基金会，基金会计划为此成立专门的 Velox 基金会。该拟议中的组织将为已被 IBM、Google Cloud 与微软数据产品采用的软件提供中立治理，为依赖分析型与 AI 工作负载基础设施的公司提供共同的协作基础。
+- `01:38` **GitHub Copilot Fusion Max 以更低成本领跑编码智能体指数**（原文：GitHub’s Copilot Fusion Max Leads Coding Agent Index at Lower Cost） — *Unite.AI* · [阅读原文](https://www.unite.ai/githubs-copilot-fusion-max-leads-coding-agent-index-at-lower-cost/)
+  - GitHub 于 2026 年 12 月 7 日报告称，Copilot Fusion Max 在包含 17 个智能体的 Artificial Analysis 编码智能体指数 v2.1 中拿到最高分 60 分，按 12 月 4 日的数据，平均每任务按量付费 API 成本为 4.13 美元。
+- `01:35` **BoodleBox 让团队跨模型共享 AI 上下文**（原文：BoodleBox Gives Teams Shared AI Context Across Models） — *Unite.AI* · [阅读原文](https://www.unite.ai/boodlebox-boxes-shared-ai-context/)
+  - BoodleBox 的「Boxes」让新的 AI 对话可以调用跨模型的更早对话内容。代价是：同一个 Box 里的每个人都能看到其中的对话与文件。
+- `01:22` **theCUBE Pod：AWS 全面押注 AI 智能体，NVIDIA 面临越来越多审视**（原文：On theCUBE Pod: AWS goes all-in on AI agents as Nvidia faces mounting scrutiny） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/07/amazon-reinvent-ai-security-thecubepod/)
+  - 在 AWS re:Invent 大会上，亚马逊云科技（AWS）公布了一项计划，将其整个云服务体系围绕 AI 智能体重新定位，并把安全性与可靠性作为核心优先事项。在本周对 AI 攻击的担忧推动比特币价格大幅下跌之后，最后这一点尤为关键。
+- `01:19` **Evergent 首席 AI 与产品官 Ria Kapila 访谈**（原文：Ria Kapila, Chief AI & Product Officer at Evergent – Interview Series） — *Unite.AI* · [阅读原文](https://www.unite.ai/ria-kapila-chief-ai-product-officer-at-evergent-interview-series/)
+  - Ria Kapila 是 Evergent 首席 AI 与产品官。她的职业经历涵盖微软与亚马逊的工程、产品与战略岗位，包括参与 Alexa 开发者生态与微软 AI 平台的工作。她专注于打造将企业上下文与实际业务成果相连的 AI 产品。Evergent 为媒体、电信、体育及其他数字服务领域的企业提供订阅变现与客户管理技术。
+- `01:07` **Hoid 获 780 万美元种子融资，打造 AI 推理平台**（原文：Hoid Raises $7.8M Seed Funding to Build AI Inference Platform） — *Unite.AI* · [阅读原文](https://www.unite.ai/hoid-raises-7-8m-seed-funding-to-build-ai-inference-platform/)
+  - Hoid 于 2026 年 12 月 7 日宣布，由 Inovo.vc 领投完成 780 万美元种子轮融资。这家 AI 基础设施初创公司计划在现有 NVIDIA 与 AMD 支持之外继续拓展，同时构建全栈推理平台。其智能体编译器旨在把原本需要数周的芯片专用模型调优缩短至数天。
 - `00:54` **Chainalysis 收购 Gen Labs，强化数据平台与安全能力**（原文：Chainalysis Acquires Gen Labs to Strengthen Data Platform and Security） — *Unite.AI* · [阅读原文](https://www.unite.ai/chainalysis-acquires-gen-labs-to-strengthen-data-platform-and-security/)
   - Chainalysis 于 2026 年 12 月 7 日宣布收购处于隐身阶段的区块链基础设施开发商 Gen Labs，并任命其三位联合创始人担任高级领导职务。30 多名工程与产品专家也将加入，扩充技术团队，以应对一起使用智能体技术的网络攻击。Dan Yadlin 出任首席技术官，Shemer Schwarz 出任首席产品官，Itay Malinger 出任首席战略官。
 - `00:50` **LexisNexis Risk Solutions 为保险公司新增 AI 智能体检测能力**（原文：LexisNexis Risk Solutions Adds AI-Agent Detection for Insurers） — *Unite.AI* · [阅读原文](https://www.unite.ai/lexisnexis-risk-solutions-adds-ai-agent-detection-for-insurers/)
@@ -40,7 +56,7 @@
 - `00:00` **Color 融资 1250 万美元，打造「未问先动」的 AI 助理**（原文：Color Raises $12.5 Million for an AI Assistant That Acts Before You Ask） — *Unite.AI* · [阅读原文](https://www.unite.ai/color-12-5-million-seed-proactive-ai-assistant/)
   - Color 正向美国公众开放其语音优先的助理，并获得 NFX 与 a16z speedrun 的种子轮支持。该公司要验证的是：有用的提醒与主动操作，是否足以证明其获取日常应用权限的正当性。
 
-## 2026-12-07（周一）· 71 条
+## 2026-12-07（周一）· 72 条
 
 **当日要点**
 
@@ -56,6 +72,8 @@
   - 传统法律服务模式正难以跟上当今客户的需求。多年来，法律技术一直致力于让律师在检索、起草和审查等特定环节更快。这固然有用，但随着客户期待法律服务更快、更可预测，这种方式正逼近极限。
 - `23:37` **哈利法塔开发商押注 AI 智能体，并警告实验室若管不好模型将面临诉讼**（原文：Burj Khalifa builder bets on AI agents and warns labs they'll face lawsuits if they can't keep their models in check） — *The Decoder* · [阅读原文](https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/)
   - Emaar 创始人穆罕默德·阿里·阿拉巴尔让 AI 智能体主持面试、核查酒店翻新中的不必要开支，并建议用 AI 驱动的员工评价以获得「令人震惊的洞察」。与此同时，他抱怨自家公司遭遇一波恶意 AI 网络攻击，并威胁称若大型 AI 供应商在安全上失职，将对提起诉讼。
+- `23:15` **测量和减少当你完成一个小 LLM 时的灾难性遗忘**（原文：Measuring and Reducing Catastrophic Forgetting When You Fine-Tune a Small LLM） — *ML Mastery* · [阅读原文](https://machinelearningmastery.com/measuring-and-reducing-catastrophic-forgetting-when-you-fine-tune-a-small-llm/)
+  - 在本文中，你将学习如何测量小语言模型时的灾难性遗忘，以及如何比较减少遗忘的实际策略。
 - `23:00` **科拉安全公司将 2000 万美元用于为安全团队构建和运行 AI 智能体**（原文：Kora Security launches with $20M to build and run AI agents for security teams） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/07/kora-security-launches-with-20m-to-build-and-run-ai-agents-for-security-teams/)
   - 应用人工智能网络安全初创公司 Kora Security Ltd. 今天正式推出了 2000 万美元的新资金，以为企业安全团队构建和运行 AI 智能体。于 7 月成立，Kora 通过前进部署的 AI 工程师为安全团队提供定制的 AI 解决方案，他们从专门的智能体构建者和网络安全评估基础设施工作。
 - `23:00` **柯拉安全筹集了 2000 万美元，用于企业部署防守 AI**（原文：Kora Security Raises $20 Million to Deploy Defensive AI for Enterprises） — *Unite.AI* · [阅读原文](https://www.unite.ai/kora-security-20-million-seed-defensive-ai/)
@@ -6416,7 +6434,7 @@
 - `00:31` **思考机器'Inkling 2 小量降低了 316 F-炸弹在基准运行中**（原文：Thinking Machines' Inkling 2 Small drops 316 F-bombs across benchmark runs） — *The Decoder* · [阅读原文](https://the-decoder.com/thinking-machines-inkling-2-small-drops-316-f-bombs-across-benchmark-runs/)
   - 根据 Vals AI 的分析，智能机器的 AI 模型 Inkling 2 Small 在内部推理过程中发誓了 316 次，在 2,655 个基准运行中发誓，根据 Vals AI 的分析。这种亵行为通常在长跑中出现迟到，但无论如何都失败。但它并不能作为警告信号：96%的失败运行中根本没有诅咒。
 
-## 2026-11-07（周六）· 52 条
+## 2026-11-07（周六）· 46 条
 
 **当日要点**
 
@@ -6518,34 +6536,22 @@
   - 2026 年 11 月 6 日，BMO 在其虚拟连接联系中心宣布将 AI 智能体助理推出为处理加拿大客户信用卡交易查询的员工，目标是减少符合条件的查询解决时间 20%%和自动处理约 40%的符合条件的信用退款请求。虚拟连接每年接收超过 50 万次这样的电话，目前每个电话平均需要 12 分钟才能解决。
 - `02:10` **Meta 的 Muse AI 可以为您现在需要的应用程序版本创建定制空间**（原文：Meta’s Muse AI can create custom ‘spaces’ for the version of the app you need right now） — *The Verge* · [阅读原文](https://www.theverge.com/tech/1028871/meta-muse-ai-spaces)
   - 现在 Meta 将允许您在 Muse AI 助理中构建定制，类似于应用程序的体验。新功能，称为「空间」，允许 Muse 构建购物中心，学校仪表板，音乐跟踪器，小游戏等等，您可以直接在应用程序中进行交互。如果您将您的空间连接到相关的应用程序，Muse 将在背景下更新定价，日期和其他信息。Meta 表示，您可以通过描述它创建一个新的空间，并继续通过要求 Muse 来调整它。
-- `02:00` **蓝波中期期如何改变人工智能行业**（原文：How a Blue Wave midterm might reshape the AI industry） — *TechCrunch* · [阅读原文](https://techcrunch.com/podcast/how-a-blue-wave-midterm-might-reshape-the-ai-industry/)
-  - 民主党在本周的美国中期选举中取得了历史性的胜利，也可能会改变科技行业。公众周二投票通过了 41 项数据中心相关的投票措施，除了一个，大多数人投票通过了对数据中心开发的更多限制。
-- `01:43` **Meta 认为我们不能阅读吗？Meta 放弃了草图的商业术语更新**（原文：“Does Meta think we can’t read?” Meta abandons sketchy commercial terms update.） — *Ars Technica* · [阅读原文](https://arstechnica.com/tech-policy/2026/11/does-meta-think-we-cant-read-meta-abandons-sketchy-commercial-terms-update/)
-  - 经过数周的反动和未能制它之后，Meta 已经无限期推迟了更新其商业条款的计划，并要求 Meta Business 帐户用户在 Facebook 上链接的外部网站上允许广泛的 AI 训练。「我们正在暂停这些变化，因为我们继续与利益相关者进行沟通，并花费时间来解决这个问题。」与此同时，我们的现有条款仍然有效「,Meta 发言人告诉路透社。
-- `01:37` **OpenEvidence 将 ACR 患者科普资料纳入临床 AI 工作流**（原文：OpenEvidence Adds ACR Patient Fact Sheets to Clinical AI Workflow） — *Unite.AI* · [阅读原文](https://www.unite.ai/openevidence-adds-acr-patient-fact-sheets-to-clinical-ai-workflow/)
-  - 2026 年 11 月 6 日，OpenEvidence 宣布与美国风湿病学会（ACR）合作，在其医疗 AI 平台中提供 ACR 的患者教育资料表。英语与西班牙语资源面向照护风湿病患者的临床医生。相关组织在 ACR 2026 年会上宣布了这一合作。
-- `01:28` **Zyphra ZYFA:AMD MI355X 的 FP8 闪光注意力，高达 1.76x 更快**（原文：Zyphra ZYFA: FP8 FlashAttention for AMD MI355X, Up to 1.76x Faster） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/11/06/zyphra-zyfa-fp8-flashattention-amd-mi355x/)
-  - Zyphra 发布了 ZyFA（Zyphra FlashAttention 在 AMD 上），这是 AMD Instinct MI355XGPU 的 FP8 和 BF16 预填注意力内核的集合。Zyphra 是 Zyphras 的 FP8 注意力引擎，用于长文本预填，代码是 Apache 2.0 的开源。
-- `01:23` **在中期毕业后，人工智能行业将持续两年？**（原文：After the midterms, is the AI industry in for a rough two years?） — *TechCrunch* · [阅读原文](https://techcrunch.com/video/after-the-midterms-is-the-ai-industry-in-for-a-rough-two-years/)
-  - 民主党在本周的美国中期选举中取得了历史性的胜利，也可能会改变科技行业。公众周二投票通过了 41 项数据中心相关的投票措施，除了一个，多数投票支持对数据中心开发实施更多的限制。
-- `01:13` **引用尼拉伊·帕特尔**（原文：Quoting Nilay Patel） — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Nov/6/nilay-patel/)
-  - 你不能告诉人们，你必须听到一个数据中心在他们的后院的尖叫声，寻找人工智能概述和历史上最有趣的深度假倾斜。这并不值得。这只是对任何人来说不值得。智能体并不是真实的，他们可能还没有像任何人想要的那样被使用。所有这些公司都在这些产品上花费超过收入，欧洲的储血冰箱都在被黑客攻击，成本太高，效益不实。
 
 ## 信源分布
 
-- *Unite.AI* 1441 条 `████████████████████`
-- *SiliconANGLE* 336 条 `█████`
-- *TechCrunch* 271 条 `████`
+- *Unite.AI* 1446 条 `████████████████████`
+- *SiliconANGLE* 337 条 `█████`
+- *TechCrunch* 269 条 `████`
 - *The Decoder* 234 条 `███`
 - *The Verge* 171 条 `██`
 - *Wired* 94 条 `█`
-- *Marktechpost* 92 条 `█`
+- *Marktechpost* 91 条 `█`
 - *InfoQ AI* 83 条 `█`
 - *OpenAI* 80 条 `█`
-- *Simon Willison* 59 条 `█`
+- *Simon Willison* 58 条 `█`
 - *Ars Technica* 52 条 `█`
 - *NVIDIA Blog* 35 条 `█`
-- *ML Mastery* 32 条 `█`
+- *ML Mastery* 33 条 `█`
 - *MIT News AI* 27 条 `█`
 - *MIT Tech Review* 24 条 `█`
 - *IEEE Spectrum AI* 21 条 `█`
