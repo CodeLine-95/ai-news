@@ -1,23 +1,23 @@
 # AI 领域重点资讯摘要
 
-> 共 **3083** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-08 04:59**
+> 共 **3089** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-08 06:04**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3083/3083 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3089/3089 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 487 · **融资** 303 · **大模型** 267 · **NVIDIA** 242 · **Anthropic** 190 · **Google** 188 · **OpenAI** 185 · **AI 编程** 120
+**AI Agent** 487 · **融资** 303 · **大模型** 267 · **NVIDIA** 244 · **Anthropic** 190 · **Google** 188 · **OpenAI** 185 · **AI 编程** 120
 
 
-## 2026-12-08（周二）· 31 条
+## 2026-12-08（周二）· 37 条
 
 **当日要点**
 
 - `01:07` **Hoid 获 780 万美元种子融资，打造 AI 推理平台** — *Unite.AI*
 - `04:29` **Color 累计融资 1250 万美元，向所有用户开放 AI 助理** — *Unite.AI*
-- `00:00` **Color 融资 1250 万美元，打造「未问先动」的 AI 助理** — *Unite.AI*
+- `05:43` **NVIDIA 收购 Mellanox 的保密条款引发出口管制审视** — *Unite.AI*
 
 **全部资讯**
 
@@ -83,6 +83,18 @@
   - Anthropic CEO 达里奥·阿莫迪（Dario Amodei）写道，2024 年一名投资者发出「黑手党式」威胁，施压公司直接反对加州 SB 1047 法案。据他所述，Anthropic 仍寻求折中方案，结果既招致监管反对者的抨击，也受到 AI 安全倡导者的指责。
 - `00:00` **Color 融资 1250 万美元，打造「未问先动」的 AI 助理**（原文：Color Raises $12.5 Million for an AI Assistant That Acts Before You Ask） — *Unite.AI* · [阅读原文](https://www.unite.ai/color-12-5-million-seed-proactive-ai-assistant/)
   - Color 正向美国公众开放其语音优先的助理，并获得 NFX 与 a16z speedrun 的种子轮支持。该公司要验证的是：有用的提醒与主动操作，是否足以证明其获取日常应用权限的正当性。
+- `05:23` **NVIDIA 与北京监管部门的秘密协议助中国 AI 实验室迎头赶上**（原文：Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/)
+  - DeepSeek 称，其在 2024 年训练前沿大语言模型时使用了受 NVIDIA 与中国政府一项秘密协议约束的技术。
+- `05:46` **用 Cohere Transcribe 2 实现实时转录的网页应用**（原文：A web app for running live transcription through Cohere Transcribe 2） — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Dec/7/transcribe-2/)
+  - Cohere 今晨发布新一代 Transcribe 2 语音转文字模型：全量版与「nano」版两款，均采用 Apache 2.0 许可。作者借助 Claude Opus 5.5 搭建了一个网页应用，把模型升级为支持实时转录；新模型在 Hugging Face OpenASR 排行榜上表现优异，全量模型 4.32 GB，nano 版仅 933 MB。
+- `05:46` **AMD 收购 Robotec.ai，将机器人仿真与自身硬件打通**（原文：AMD Acquires Robotec.ai to Link Robotics Simulation with Its Hardware） — *Unite.AI* · [阅读原文](https://www.unite.ai/amd-acquires-robotec-ai-to-link-robotics-simulation-with-its-hardware/)
+  - AMD 于 2026 年 12 月 7 日宣布收购总部位于华沙的机器人仿真公司 Robotec.ai。此次收购通过引入仿真技术，扩展了 AMD 的具身智能（物理 AI）布局，旨在加速在 AMD 硬件上开发和部署机器人与自主系统，并让测试环节更贴近硬件设计。
+- `05:43` **NVIDIA 收购 Mellanox 的保密条款引发出口管制审视**（原文：Nvidia’s Confidential Mellanox Terms Draw Export-Control Scrutiny） — *Unite.AI* · [阅读原文](https://www.unite.ai/nvidias-confidential-mellanox-terms-draw-export-control-scrutiny/)
+  - CBS News 率先报道，中国批准 NVIDIA 收购 Mellanox 时所附加的保密条件，与 DeepSeek 使用 InfiniBand 网络训练 V3 模型之间存在关联；该报道由 TechCrunch 于 2026 年 12 月 7 日转载。报道提出一种可能性：持续获得高速网络可能削弱了美国对 AI 芯片的限制，但并未证实存在违反出口管制的行为。
+- `05:36` **AWS 将 HyperPod EKS 训练与部署能力整合进 SageMaker Studio**（原文：AWS Brings HyperPod EKS Training and Deployment Into SageMaker Studio） — *Unite.AI* · [阅读原文](https://www.unite.ai/aws-brings-hyperpod-eks-training-and-deployment-into-sagemaker-studio/)
+  - 亚马逊云科技（AWS）将基于 Amazon EKS 的 SageMaker HyperPod 集群的训练任务提交、模型部署与故障诊断整合进 SageMaker Studio。AWS 于 2026 年 12 月 7 日宣布这些工具，让数据科学家只需一个网页界面即可完成以往需要 Kubernetes 清单、kubectl 命令和独立监控控制台才能完成的工作。
+- `05:05` **Reflection AI 完成 8390 亿参数模型 Beam 2 的预训练**（原文：Reflection AI Completes Pretraining for 839B-Parameter Beam 2） — *Unite.AI* · [阅读原文](https://www.unite.ai/reflection-ai-completes-pretraining-for-839b-parameter-beam-2/)
+  - Reflection AI 于 2026 年 12 月 8 日宣布完成 Beam 2 预训练。Beam 2 Base 采用稀疏混合专家架构，总参数 8390 亿、激活参数 390 亿，中途训练与后训练仍在进行。该模型在 32K 上下文长度下使用 30.7 万亿 token 预训练。
 
 ## 2026-12-07（周一）· 73 条
 
@@ -6531,16 +6543,16 @@
 
 ## 信源分布
 
-- *Unite.AI* 1441 条 `████████████████████`
+- *Unite.AI* 1445 条 `████████████████████`
 - *SiliconANGLE* 336 条 `█████`
-- *TechCrunch* 268 条 `████`
+- *TechCrunch* 269 条 `████`
 - *The Decoder* 236 条 `███`
 - *The Verge* 170 条 `██`
 - *Wired* 93 条 `█`
 - *Marktechpost* 91 条 `█`
 - *InfoQ AI* 83 条 `█`
 - *OpenAI* 80 条 `█`
-- *Simon Willison* 58 条 `█`
+- *Simon Willison* 59 条 `█`
 - *Ars Technica* 53 条 `█`
 - *NVIDIA Blog* 35 条 `█`
 - *ML Mastery* 33 条 `█`
