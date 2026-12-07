@@ -1,17 +1,17 @@
 # AI 领域重点资讯摘要
 
-> 共 **3083** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-07 08:07**
+> 共 **3081** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-07 09:21**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3083/3083 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3081/3081 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 485 · **融资** 289 · **大模型** 267 · **NVIDIA** 242 · **Anthropic** 193 · **Google** 189 · **OpenAI** 185 · **AI 编程** 121
+**AI Agent** 485 · **融资** 289 · **大模型** 267 · **NVIDIA** 242 · **Anthropic** 193 · **Google** 189 · **OpenAI** 184 · **AI 编程** 121
 
 
-## 2026-12-07（周一）· 16 条
+## 2026-12-07（周一）· 18 条
 
 **当日要点**
 
@@ -21,6 +21,10 @@
 
 **全部资讯**
 
+- `09:13` **摩尔线程单批次交付 2 万块 GPU，为其最大规模单一集群订单**（原文：Moore Threads Delivers 20,000 GPUs in Its Largest Single-Cluster Batch） — *Unite.AI* · [阅读原文](https://www.unite.ai/moore-threads-delivers-20-000-gpus-in-its-largest-single-cluster-batch/)
+  - 根据摩尔线程 2026 年 12 月 7 日发布的自愿性公告，该公司已完成向单一客户主导的 AI 计算集群交付 20,000 块 MTT S5000 GPU，这是其迄今向此类设施单批次交付规模最大的一次。未具名客户表示，所有设备均已上架并通电，这标志着集群建设取得进展，而非对集群训练性能的基准测试。
+- `09:12` **韩国公共采购厅 2027 年预算增加 26%，将资助 AI 项目**（原文：South Korea’s Procurement Service Funds AI Projects in 26% Budget Rise） — *Unite.AI* · [阅读原文](https://www.unite.ai/south-koreas-procurement-service-funds-ai-projects-in-26-budget-rise/)
+  - 韩国公共采购厅于 2026 年 12 月 7 日宣布，2027 年总支出预算最终确定为 3749 亿韩元，较 2026 年增长 26.1%。该计划将用于采购管理的新 AI 系统与先进技术产品示范应用相结合，使政府采购成为 AI 应用推广与供应商培育的一部分。
 - `07:52` **General Inference 完成 760 万澳元种子轮融资，让 AI 在现有计算机上运行**（原文：General Inference Raises A$7.6M Seed to Run AI on Existing Computers） — *Unite.AI* · [阅读原文](https://www.unite.ai/general-inference-raises-a-7-6m-seed-to-run-ai-on-existing-computers/)
   - General Inference 于 2026 年 12 月 7 日宣布完成 760 万澳元超额认购种子轮，由 Blackbird 领投，Side Stage Ventures 与 Hivemind 参投。这家总部位于悉尼的公司正在开发技术，把人们和团队已经拥有的计算机连接起来，使其能够运行任何单台机器都无法独立承载的 AI 任务。
 - `05:42` **Vibe 编程初创公司 Anything 在估值达到 1 亿美元一年后关停其 AI 应用构建器**（原文：Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/)
@@ -6416,7 +6420,7 @@
 - `00:00` **人工智能公司真的很想购买你的工作文件和电子邮件**（原文：AI Companies Really, Really Want to Buy Your Work Files and Emails） — *Wired* · [阅读原文](https://www.wired.com/story/ai-companies-really-really-want-to-buy-your-work-files-and-emails/)
   - 数据经纪人正在收集各种内部企业文件，以帮助训练人工智能模型。并非每个人都很高兴。
 
-## 2026-11-06（周五）· 51 条
+## 2026-11-06（周五）· 47 条
 
 **当日要点**
 
@@ -6520,22 +6524,14 @@
   - 2026 年 11 月 6 日，Peg Square 宣布，它正在支持 Future Secure AI，其企业 AI 合作伙伴旨在与员工和客户一起完成复杂的业务流程现有系统。Future Secure AI 设计，构建和运行这些多智能体系统。每个合作伙伴都有一个名字，面孔和组织图表上的位置，而底层智能体则处理接入，判断，系统更新和交付。
 - `09:28` **德布洛布斯以 3.5 亿美元的价格收购了 Tigris Data，并发布了新的 AI 生产力功能**（原文：Dropbox acquires Tigris Data for $350M, releases new AI productivity features） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/05/dropbox-acquires-tigris-data-for-350m-releases-new-ai-productivity-features/)
   - 德布洛布克公司正在以 3.5 亿美元收购云存储初创公司 Tigris Data Inc. 公司今天宣布该交易，并与其产品组合进行重大更新。它推出了 DBX 智能体云，这是 AI 智能体可以使用的服务来存储他们的数据。
-- `09:13` **自主战斗无人机制造商 Shield AI 购买了雷达创业公司 Echodyne$5.3B**（原文：Autonomous combat drone maker Shield AI buys radar startup Echodyne for $5.3B） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/05/autonomous-combat-drone-maker-shield-ai-buys-radar-startup-echodyne-for-5-3b/)
-  - 防务技术创业公司 Shield AI Inc. 今天表示，它已经同意以 53 亿美元的巨额交易收购比尔盖茨支持的雷达创业公司 Echodyne Inc. 该收购旨在增强 Shield 的自动无人机战斗能力，它说。
-- `08:44` **Thinking Machines Lab 发布 Inkling 2 Small，权重即将开放**（原文：Thinking Machines Lab Launches Inkling 2 Small with Open Weights Pending） — *Unite.AI* · [阅读原文](https://www.unite.ai/thinking-machines-lab-launches-inkling-2-small-with-open-weights-pending/)
-  - Thinking Machines Lab 于 2026 年 11 月 5 日推出 Inkling 2 Small，使其第二代模型可通过 Tinker 使用。这个稀疏专家混合（MoE）系统拥有 5940 亿总参数和 170 亿激活参数，面向文本与图像任务，权重将在稍后开放。
-- `08:37` **OpenAI 正在退出对数据中心项目的 NDA**（原文：OpenAI is stepping back from NDAs for data center projects） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1028454/openai-data-center-nda)
-  - 在本周的中期选举之后，选民强烈反对数据中心扩张，OpenAI 今天宣布了对它正在开发数据中心项目的社区的新承诺，包括不会与公务员使用非披露协议（NDA）。许多数据中心项目因依赖 NDA 来掩盖开发人员和当地官员之间的讨论而受到审查。然而，OpenAI 表示，它现在只允许「严格的保护，包括合法安全信息，商业机密或专有或竞争敏感信息」。
-- `08:35` **在发布狭的收入比特后，Five9 收购了联系中心智能创业公司 Level AI**（原文：Five9 buys contact center intelligence startup Level AI after posting narrow earnings beat） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/05/five9-buys-contact-center-intelligence-startup-level-ai-after-posting-narrow-earnings-beat/)
-  - 联系中心公司 Five9 Inc. 今天宣布了一笔 3.25 亿美元的全现金交易，以购买一个名为 Level AI 的人工智能原生竞争对手，因为它发布了第三季度财务业绩。Five9 表示，该交易预计将在第四季度完成，但根据通常的关闭条件。
 
 ## 信源分布
 
-- *Unite.AI* 1430 条 `████████████████████`
-- *SiliconANGLE* 336 条 `█████`
+- *Unite.AI* 1431 条 `████████████████████`
+- *SiliconANGLE* 334 条 `█████`
 - *TechCrunch* 272 条 `████`
 - *The Decoder* 235 条 `███`
-- *The Verge* 176 条 `██`
+- *The Verge* 175 条 `██`
 - *Wired* 95 条 `█`
 - *Marktechpost* 93 条 `█`
 - *InfoQ AI* 82 条 `█`
