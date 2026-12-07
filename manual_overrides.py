@@ -3804,6 +3804,12 @@ TITLE_OVERRIDES = {
     'Welcome to the age of AI paranoia': '欢迎来到 AI 疑虑症时代',
     'G42 CEO Peng Xiao warns global AI rules will arrive too late to stop a major cybersecurity or biotech incident': 'G42 首席执行官肖鹏警告：全球 AI 规则出台太晚，难以阻止重大网络安全或生物技术事件',
     'UK Government Becomes Early Buyer of British AI Inference Chips': '英国政府成为英国 AI 推理芯片的首批买家',
+    'Brazil Bets on Building Its Own AI Capabilities': '巴西押注自建人工智能能力',
+    'We Wanted Technology to Know Us Better, We Didn’t Think About How Much.': '我们本想让技术更懂我们，却没想过它会懂到这种程度',
+    'QIZ Security Raises Series A to Scale AI Cryptographic Posture Management': 'QIZ Security 完成 A 轮融资，规模化推进 AI 密码态势管理',
+    'QIZ Security Reaches $36 Million in Funding to Help Enterprises Prepare for Post-Quantum Cryptography': 'QIZ Security 累计融资达 3600 万美元，助企业应对后量子密码学',
+    'Hoid Raises $7.8 Million to Automate AI Inference Tuning Across Chips': 'Hoid 融资 780 万美元，自动化跨芯片 AI 推理调优',
+    'QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety': 'QIZ Security 完成 1900 万美元 A 轮融资，承诺在网络安全焦虑时代提供更佳加密',
 }
 
 SUMMARY_OVERRIDES = {
@@ -7604,4 +7610,10 @@ SUMMARY_OVERRIDES = {
     'Welcome to the age of AI paranoia': '好莱坞越来越多地拥抱 AI，但许多人已明确表示不会支持任何使用机器生成素材的娱乐内容——这或许正是许多制片厂对何时使用这项技术讳莫如深的原因。而这种不透明正助长一种疑神疑鬼的文化，人们会在并没有 AI 的地方「看出」AI 的痕迹。上周，梦工厂为即将上映的动画电影《怪物史莱克 5》发布新预告。这段 10 秒片段展示了片中奇幻角色的新版设计，也让粉丝得以一窥麦克·迈尔斯与艾迪·墨菲的表演。',
     'G42 CEO Peng Xiao warns global AI rules will arrive too late to stop a major cybersecurity or biotech incident': 'G42 首席执行官肖鹏（Peng Xiao）表示，没有可靠办法约束新一代自主 AI 系统，并警告网络安全或生物技术领域发生重大事件只是时间问题。与此同时，G42 正在阿联酋扩建数据中心基础设施，以帮助该国成为全球 AI 枢纽。',
     'UK Government Becomes Early Buyer of British AI Inference Chips': '英国政府已承诺投入 1.468 亿英镑，从 Fractile、OLIX 和 Lumai 采购 AI 硬件，成为英国推理系统的早期客户。这些合同在 2026 年 12 月 7 日发布的政府新闻稿中披露，将为耗资 7.5 亿英镑的 AI 研究资源超级计算机提供技术支持。政府称，这些合同背后的「先行市场承诺」（Advanced Market Commitment）属首创。',
+    'Brazil Bets on Building Its Own AI Capabilities': '巴西宣布将投资 23 亿雷亚尔（约合 4.1 亿美元）用于两个项目以扩大计算能力，目标是训练和运行本国自己的 AI 系统。在 AI 算力方面，巴西是拉丁美洲的领导者。这些投资进一步巩固了巴西在该地区的地位，但拉美在这一领域仍落后于世界其他地区。根据联合国拉丁美洲和加勒比经济委员会与智利国家人工智能中心（CENIA）近期发布的研究，即便在这些新项目之前，巴西也已占据拉美和加勒比地区 92% 的算力。',
+    'We Wanted Technology to Know Us Better, We Didn’t Think About How Much.': '随着人工智能越来越深入地嵌入企业运营，围绕隐私的讨论正在发生变化。它不再仅限于系统能访问哪些信息。我们还必须追问：系统能从这些信息中推断出什么、能影响哪些决策、以及被授权采取哪些行动。试想一个接入组织内部知识库、客户记录、支持平台与运营工具的 AI 智能体。',
+    'QIZ Security Raises Series A to Scale AI Cryptographic Posture Management': 'QIZ Security 于 2026 年 12 月 7 日宣布，由 Team8 领投的 A 轮融资使公司累计融资额达到 3600 万美元。资金将用于扩充工程与研究团队、增加安全生态整合，并推动其密码态势管理平台的市场增长——该平台利用 AI 盘点并修复密码学风险。',
+    'QIZ Security Reaches $36 Million in Funding to Help Enterprises Prepare for Post-Quantum Cryptography': '由 Team8 领投的 A 轮融资支持一款软件，帮助企业在迁移到后量子标准之前梳理证书、密钥与算法。',
+    'Hoid Raises $7.8 Million to Automate AI Inference Tuning Across Chips': 'Hoid 的 780 万美元种子轮融资支持一款编译器，该编译器针对 NVIDIA 与 AMD 芯片上的 AI 推理进行硬件特定改动的基准测试。',
+    'QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety': 'QIZ Security 正聚焦在线安全中一个无处不在却常被忽视的环节：加密。',
 }
