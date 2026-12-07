@@ -3825,6 +3825,9 @@ TITLE_OVERRIDES = {
     'Tesla, SpaceX call off merger over disagreements on valuation': '特斯拉与 SpaceX 因估值分歧取消合并',
     'Cohere updates its open-source transcription model, launches a nano version': 'Cohere 更新开源转录模型，推出 nano 版本',
     'Tidal is getting rid of 29 million AI songs nobody asked for': 'Tidal 将清除 2900 万首无人问津的 AI 歌曲',
+    "Burj Khalifa builder bets on AI agents and warns labs they'll face lawsuits if they can't keep their models in check": '哈利法塔开发商押注 AI 智能体，并警告实验室若管不好模型将面临诉讼',
+    'How AI-Native Tools Are Changing the Legal Industry': 'AI 原生工具如何改变法律行业',
+    'OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations': '法官拒绝封存 ChatGPT 对话申请后，OpenAI 寻求驳回校园枪击诉讼',
 }
 
 SUMMARY_OVERRIDES = {
@@ -7646,4 +7649,7 @@ SUMMARY_OVERRIDES = {
     'Tesla, SpaceX call off merger over disagreements on valuation': '特斯拉表示，同时正在解散为处理该合并而成立的专门委员会。',
     'Cohere updates its open-source transcription model, launches a nano version': 'Cohere 的转录模型具备整洁语音模式，适合听写场景。',
     'Tidal is getting rid of 29 million AI songs nobody asked for': '我就遇到过这样的事——我无意中听了 AI 音乐。最近一次随机播放时，我让 YouTube Music 的算法挑选歌曲，直到一首舞曲以诡异的重复旋律传入耳中；听上去就是有点不对劲。当我看到那 ChatGPT 风格的封面图时，怀疑得到了证实：我竟不知不觉跟着 AI 垃圾音乐一起嗨。有这种经历的并非只有我，AI 音乐正日益渗透到每一个流媒体服务。无论是合成的舞厅节拍，还是像 BannedVinylCollection 的《Make Love to My Shitter》那样夸张的恶搞，你都可能在流媒体应用里不期而遇 AI 音乐。Tidal 已经受够了。自 12 月 9 日起，Tidal 将移除平台判定为可能 100% 由 AI 生成的所有歌曲，预计约 2900 万首曲目将从该流媒体服务中被清除。',
+    "Burj Khalifa builder bets on AI agents and warns labs they'll face lawsuits if they can't keep their models in check": 'Emaar 创始人穆罕默德·阿里·阿拉巴尔让 AI 智能体主持面试、核查酒店翻新中的不必要开支，并建议用 AI 驱动的员工评价以获得「令人震惊的洞察」。与此同时，他抱怨自家公司遭遇一波恶意 AI 网络攻击，并威胁称若大型 AI 供应商在安全上失职，将对提起诉讼。',
+    'How AI-Native Tools Are Changing the Legal Industry': '传统法律服务模式正难以跟上当今客户的需求。多年来，法律技术一直致力于让律师在检索、起草和审查等特定环节更快。这固然有用，但随着客户期待法律服务更快、更可预测，这种方式正逼近极限。',
+    'OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations': '在联邦法官驳回其封存 ChatGPT 对话摘录的申请数日后，OpenAI 否认法律责任，并寻求驳回 Tumbler Ridge 校园枪击诉讼。',
 }
