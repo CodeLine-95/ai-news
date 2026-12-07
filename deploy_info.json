@@ -100,7 +100,7 @@
     "retranslate": "未运行全量重译（无漏译；线上/本地100%覆盖且人工定稿已回写）",
     "report": "随抓取自动重生成3078条/32天/100%覆盖（11:02:10）",
     "republish": "未重新发布（线上数据与本地实时同步，域名实测3078条且报告一致，sharecode完整保留）",
-    "git_push": "待推送（报告数据随抓取更新）",
+    "git_push": "已推送至 https://github.com/CodeLine-95/ai-news.git（commit 7a1ceaa）",
     "styles": {
       "entry_before_rules": 0,
       "metrics_padding_all_zero": true,
@@ -112,7 +112,7 @@
   },
   "last_inspection": "2026-12-07T11:00:00+08:00",
   "last_patrol": "2026-12-07T11:00:00+08:00",
-  "git_commit": "408e38b",
+  "git_commit": "7a1ceaa",
   "patrol_note": "1100巡检：11:00整点自动抓取落库（无新增，窗口清理1条至3078）；报告自动重生成3078条/32天；线上实测同步（3078条/100%），sharecode完整保留；六态样式断言全通过。",
   "last_update": "2026-12-07T11:00:13.970066+08:00"
 }
