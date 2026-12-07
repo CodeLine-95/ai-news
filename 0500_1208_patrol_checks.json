@@ -1,0 +1,100 @@
+{
+  "default-light": {
+    "theme": "light",
+    "active": "",
+    "entry_before": 0,
+    "metrics_padding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "sync_buttons": 0,
+    "total": "3083",
+    "pass": true
+  },
+  "dark": {
+    "theme": "dark",
+    "active": "",
+    "entry_before": 0,
+    "metrics_padding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "sync_buttons": 0,
+    "total": "3083",
+    "pass": true
+  },
+  "auto-light": {
+    "theme": "light",
+    "active": "",
+    "entry_before": 0,
+    "metrics_padding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "sync_buttons": 0,
+    "total": "3083",
+    "pass": true
+  },
+  "auto-dark": {
+    "theme": "dark",
+    "active": "",
+    "entry_before": 0,
+    "metrics_padding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "sync_buttons": 0,
+    "total": "3083",
+    "pass": true
+  },
+  "en": {
+    "theme": "light",
+    "active": "",
+    "entry_before": 0,
+    "metrics_padding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "sync_buttons": 0,
+    "total": "3083",
+    "pass": true
+  },
+  "mobile": {
+    "theme": "dark",
+    "active": "",
+    "entry_before": 0,
+    "metrics_padding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "sync_buttons": 0,
+    "total": "3083",
+    "pass": true
+  },
+  "online": {
+    "theme": "light",
+    "active": "",
+    "entry_before": 0,
+    "metrics_padding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "sync_buttons": 0,
+    "total": "3083",
+    "pass": true
+  }
+}
