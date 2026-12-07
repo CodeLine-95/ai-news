@@ -1,17 +1,17 @@
 # AI 领域重点资讯摘要
 
-> 共 **3081** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-07 09:21**
+> 共 **3079** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-07 10:06**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3081/3081 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3079/3079 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 485 · **融资** 289 · **大模型** 267 · **NVIDIA** 242 · **Anthropic** 193 · **Google** 189 · **OpenAI** 184 · **AI 编程** 121
+**AI Agent** 485 · **融资** 289 · **大模型** 267 · **NVIDIA** 242 · **Anthropic** 193 · **Google** 189 · **OpenAI** 184 · **AI 编程** 120
 
 
-## 2026-12-07（周一）· 18 条
+## 2026-12-07（周一）· 19 条
 
 **当日要点**
 
@@ -21,6 +21,8 @@
 
 **全部资讯**
 
+- `09:47` **美国国家安全局要求 AI 实验室暂停 AI 加密研究，同时考虑出台更严格限制**（原文：NSA told AI labs to halt AI-enabled encryption research as it mulls tighter restrictions） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/06/nsa-told-ai-labs-to-halt-ai-enabled-encryption-research-as-it-mulls-tighter-restrictions/)
+  - 美国国家安全局（NSA）正考虑对 AI 前沿实验室的密码学标准研究施加严格管控。外界日益担忧，先进模型可能很快破解保护互联网大部分流量的加密协议。
 - `09:13` **摩尔线程单批次交付 2 万块 GPU，为其最大规模单一集群订单**（原文：Moore Threads Delivers 20,000 GPUs in Its Largest Single-Cluster Batch） — *Unite.AI* · [阅读原文](https://www.unite.ai/moore-threads-delivers-20-000-gpus-in-its-largest-single-cluster-batch/)
   - 根据摩尔线程 2026 年 12 月 7 日发布的自愿性公告，该公司已完成向单一客户主导的 AI 计算集群交付 20,000 块 MTT S5000 GPU，这是其迄今向此类设施单批次交付规模最大的一次。未具名客户表示，所有设备均已上架并通电，这标志着集群建设取得进展，而非对集群训练性能的基准测试。
 - `09:12` **韩国公共采购厅 2027 年预算增加 26%，将资助 AI 项目**（原文：South Korea’s Procurement Service Funds AI Projects in 26% Budget Rise） — *Unite.AI* · [阅读原文](https://www.unite.ai/south-koreas-procurement-service-funds-ai-projects-in-26-budget-rise/)
@@ -3770,8 +3772,8 @@
   - Microsoft 首席执行官萨蒂亚纳德拉在 Microsoft 点燃的舞台上。图片：Microsoft/YouTube Microsoft 首席执行官萨蒂亚纳德拉表示，至少当谈到人工智能如何对经济结构进行惊人的变化，以及政治如何改变时，他表示自己是 AGI-pilled。「在经济层面上，政治经济在 AGI 周围的组织是什么？
 - `07:37` **在 Jensen Huang 被驱逐后，Nvidia 正在抛弃中国**（原文：Nvidia is abandoning China after Jensen Huang’s ouster） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/17/nvidia-is-abandoning-china-after-jensen-huangs-ouster/)
   - 诺维迪亚临时首席执行官说，公司已经把芯片卖给中国了。这将花多少钱？
-- `07:27` **标签贴片冲击推动企业从边境实验室向开放权重人工智能工厂**（原文：Token sticker shock pushes enterprises from frontier labs toward open-weight AI factories） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/17/gpus-alone-won-t-carry-enterprise-ai-pilots-production-dellatsc26/)
-  - 企业已经花费了人工智能繁荣的时间来保护 GPU，但现在更困难的决策都超越了硬件。Token 账单，数据主权和模型选择越来越多地决定哪些人工智能试点进入生产，这是 SC26 超级计算机会议上展示的转变。戴尔科技公司
+- `07:27` **Token 费用冲击推动企业从前沿实验室转向开放权重 AI 工厂**（原文：Token sticker shock pushes enterprises from frontier labs toward open-weight AI factories） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/17/gpus-alone-won-t-carry-enterprise-ai-pilots-production-dellatsc26/)
+  - 在 AI 热潮中，企业一直争相锁定 GPU，但如今更艰难的决策发生在硬件之上。Token 账单、数据主权与模型选择，正日益决定哪些 AI 试点能真正投入生产——这一转变正在 SC26 超级计算会议上显现。戴尔科技公司。
 - `07:16` **NVIDIA 董事长拒绝了黄仁勋（Jensen Huang）作为首席执行官的回归**（原文：NVIDIA Chairman Rejects Jensen Huang’s Offer to Return as CEO） — *Unite.AI* · [阅读原文](https://www.unite.ai/nvidia-chairman-rejects-jensen-huangs-offer-to-return-as-ceo/)
   - 据 TechCrunch 在 2026 年 11 月 17 日报道，NVIDIA 董事长哈维 C。斯在公司第三季度财报电话会议上表示，董事会不打算将詹森重新担任首席执行官，仅仅仅是创始人公开提议回来几个小时后。斯说，董事会已经一致接受了黄的辞职。NVIDIA 正在对内部和外部候选人进行审查，以便获得永久首席执行官的职位，从而将现有的继任过程继续进行。
 - `07:12` **旅行社的 AI 旅行智能体增加了跨平台全程预订**（原文：Vayo’s AI Travel Agent Adds Full-Trip Booking Across Platforms） — *Unite.AI* · [阅读原文](https://www.unite.ai/vayos-ai-travel-agent-adds-full-trip-booking-across-platforms/)
@@ -5088,8 +5090,8 @@
   - 区块公司拥有的商业平台 Square 今天将其 Squaremates 人工智能商业智能体为美国的卖家提供，该智能体在 4 月份以 Managerbot 的名义进入开放 beta 后。
 - `22:00` **Qvyon 推出了 800 万美元，以提高物理人工智能部署的安全性**（原文：Qvyon launches with $8M to improve safety for physical AI deployments） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/12/qvyon-launches-with-8m-to-improve-safety-for-physical-ai-deployments/)
   - 物理人工智能验证基础设施和软件开发公司 Qvyon Technologies Inc. 今天推出了 800 万美元的总资金，以帮助公司在部署前验证自动驾驶汽车和机器人。Mac 风险投资率先资金，其中包括 BDC Capital，BKR Capital 和 Spotlight 副总裁。
-- `22:00` **视野 3 推出了基于 NodeZero 攻击数据建立的反向情报边境实验室**（原文：Horizon3 launches Adversarial Intelligence Frontier Lab built on NodeZero attack data） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/12/horizon3-launches-adversarial-intelligence-frontier-lab-built-on-nodezero-attack-data/)
-  - 自主透测试公司 Horizon3 AI Inc. 今天推出了其新的逆境智能边境实验室。该实验室将利用 NodeZero 的数据，Horizon3s 透测试服务，该服务由超过 7,000 个组织使用，包括银行，联邦机构和医院。普尔杜大学的 Z.Berkay Celik 被任命为实验室的首任主任。
+- `22:00` **Horizon3 基于 NodeZero 攻击数据成立对抗智能前沿实验室**（原文：Horizon3 launches Adversarial Intelligence Frontier Lab built on NodeZero attack data） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/12/horizon3-launches-adversarial-intelligence-frontier-lab-built-on-nodezero-attack-data/)
+  - 自主渗透测试公司 Horizon3 AI Inc. 今日宣布成立新的对抗智能前沿实验室。该实验室将利用其渗透测试服务 NodeZero 的数据，该服务已被包括银行、联邦机构和医院在内的 7,000 多家组织使用。普渡大学的 Z. Berkay Celik 被任命为该实验室首任主任。
 - `22:00` **Mount Thor 融资 4500 万美元，将苹果硬件引入智能体 AI 基础设施**（原文：Mount Thor Raises $45 Million to Bring Apple Hardware to Agentic AI Infrastructure） — *Unite.AI* · [阅读原文](https://www.unite.ai/mount-thor-45-million-apple-hardware-agentic-ai-infrastructure/)
   - Mount Thor 已完成 4500 万美元股权融资，用于把苹果硬件作为云基础设施提供给 AI 研究与部署。这家旧金山初创公司瞄准的是计算机操作智能体日益增长的需求：它们需要访问完整的 macOS 环境，以便在其中学习、运行应用并长时间执行任务。
 - `22:00` **基隆筹集了 3000 万美元，以扩大企业 AI 智能体控制和降低成本**（原文：Kindo Raises $30 Million to Expand Enterprise AI Agent Control and Reduce Costs） — *Unite.AI* · [阅读原文](https://www.unite.ai/kindo-30-million-enterprise-ai-agent-control/)
@@ -5647,8 +5649,8 @@
   - 奥布西迪安安全公司推出了一个运行时间政策决策引擎，旨在让企业在执行行动之前控制 AI 智能体在商业应用程序内做什么。该公告扩大了该公司的智能体安全平台，提供了 MCP 安全智能体，政策决策 API 以及用于嵌入第三方软件中的编码工具和智能体的额外覆盖。
 - `01:30` **Anthropic 推出了 Claude 会议，将工作场所讨论转化为计划和任务**（原文：Anthropic launches Claude Meetings to turn workplace discussions into plans and tasks） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/10/anthropic-launches-claude-meetings-to-turn-workplace-discussions-into-plans-and-tasks/)
   - 当参与者聊天时，Claude 可以起草正在讨论的计划，在白板上绘制时间表，在会议聊天中回答问题，并访问连接的工作应用程序来获取信息，例如去年的数据。
-- `01:30` **目前，Anthropic 已经拥有自己的人工智能办公室套房**（原文：Anthropic has its own AI-powered office suite now） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1030709/anthropic-has-its-own-ai-powered-office-suite-now)
-  - 多年来，Anthropic 一直以企业和编码工具为重点，吸引高飞行企业客户，激励竞争对手的边境实验室——如 OpenAI，SpaceXAI 和 Meta——复制其战略。今年早些时候，Claude Code 经历了自己的特殊的销周期。现在，Anthropic 正在尝试通过人工智能驱动的办公工具套件扩大其足迹到其他知识工作者。
+- `01:30` **Anthropic 现在也有了自家 AI 驱动的办公套件**（原文：Anthropic has its own AI-powered office suite now） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1030709/anthropic-has-its-own-ai-powered-office-suite-now)
+  - 多年来，Anthropic 一直以专注企业和编码工具著称，吸引高端企业客户，并促使 OpenAI、SpaceXAI 和 Meta 等竞争对手的前沿实验室效仿其策略。今年早些时候，Claude Code 经历了一轮独有的热度周期。如今，Anthropic 正试图通过一套 AI 驱动的办公工具，将业务拓展到更多知识工作者群体。
 - `01:24` **格里特和马斯泰克合作，将物理人工智能带到太阳能建筑**（原文：Gritt and MasTec Partner to Bring Physical AI to Solar Construction） — *Unite.AI* · [阅读原文](https://www.unite.ai/gritt-mastec-physical-ai-solar-construction-partnership/)
   - 格里特和马斯泰克正在扩大使用物理人工智能在可再生能源建设场所，从多个美国州的公用事业规模太阳能项目开始。该合作伙伴关系将格里特的机器人系统与马斯泰克的可再生能源建设团队结合起来，将人工智能从规划软件中引入材料的移动和安装中。根据公告，马斯泰克对活跃的项目进行了评价，其中系统帮助安装太阳能电池板的兆瓦。
 - `01:24` **你的 AI 智能体需要工作描述，而不是更好的提示**（原文：Your AI Agents Need Job Descriptions, Not Better Prompts） — *Unite.AI* · [阅读原文](https://www.unite.ai/ai-agent-governance-authority-limits/)
@@ -6420,7 +6422,7 @@
 - `00:00` **人工智能公司真的很想购买你的工作文件和电子邮件**（原文：AI Companies Really, Really Want to Buy Your Work Files and Emails） — *Wired* · [阅读原文](https://www.wired.com/story/ai-companies-really-really-want-to-buy-your-work-files-and-emails/)
   - 数据经纪人正在收集各种内部企业文件，以帮助训练人工智能模型。并非每个人都很高兴。
 
-## 2026-11-06（周五）· 47 条
+## 2026-11-06（周五）· 44 条
 
 **当日要点**
 
@@ -6518,16 +6520,10 @@
   - 2026 年 11 月 5 日，路透社报道称，Anthropic 首次公开投资的潜在投资者正在质疑 AI 公司是否可以在 2026 年 11 月 9 日星期开始计划的路由演出，并完成 11 月的上市，援引了四名熟悉投资者讨论的人。投资者在承诺投资之前正在推动更具吸引力的估值，有些人将最近讨论的 1.5 万亿美元估值视为可接受范围的上端。
 - `10:13` **Airbnb 披露了 AI 实验室交易与投资和许可权**（原文：Airbnb Discloses AI Lab Deal With Investment and Licensing Rights） — *Unite.AI* · [阅读原文](https://www.unite.ai/airbnb-discloses-ai-lab-deal-with-investment-and-licensing-rights/)
   - 在 2026 年 11 月 5 日的季度文件中，Airbnb 披露了与最近成立的，由首席执行官 Brian Chesky 创立和控制的私营 AI 实验室的 710 万美元的知识产权和支出交易，以及投资未来实验室融资和内部许可技术的权利。根据 2026 年 11 月签署的知识产权销售和交易协议，实验室收购了某些 Airbnb 知识产权，并偿还了公司的费用。
-- `10:00` **提供 365 个数据科学的免费人工智能和数据课程：100%无限访问，直到 11 月 20 日**（原文：Free AI and Data Courses with 365 Data Science: 100% Unlimited Access until Nov 20） — *ML Mastery* · [阅读原文](https://machinelearningmastery.com/free-ai-and-data-courses-with-365-data-science-100-unlimited-access-until-nov-20/)
-  - 赞助内容从 11 月 5 日至 20 月 20 日（2026 年 11 月 20 日）（从早上 8 点开始）
-- `09:40` **广场佩格背后企业 AI 合作者开发者未来安全 AI**（原文：Square Peg Backs Enterprise AI Co-Worker Developer Future Secure AI） — *Unite.AI* · [阅读原文](https://www.unite.ai/square-peg-backs-enterprise-ai-co-worker-developer-future-secure-ai/)
-  - 2026 年 11 月 6 日，Peg Square 宣布，它正在支持 Future Secure AI，其企业 AI 合作伙伴旨在与员工和客户一起完成复杂的业务流程现有系统。Future Secure AI 设计，构建和运行这些多智能体系统。每个合作伙伴都有一个名字，面孔和组织图表上的位置，而底层智能体则处理接入，判断，系统更新和交付。
-- `09:28` **德布洛布斯以 3.5 亿美元的价格收购了 Tigris Data，并发布了新的 AI 生产力功能**（原文：Dropbox acquires Tigris Data for $350M, releases new AI productivity features） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/05/dropbox-acquires-tigris-data-for-350m-releases-new-ai-productivity-features/)
-  - 德布洛布克公司正在以 3.5 亿美元收购云存储初创公司 Tigris Data Inc. 公司今天宣布该交易，并与其产品组合进行重大更新。它推出了 DBX 智能体云，这是 AI 智能体可以使用的服务来存储他们的数据。
 
 ## 信源分布
 
-- *Unite.AI* 1431 条 `████████████████████`
+- *Unite.AI* 1430 条 `████████████████████`
 - *SiliconANGLE* 334 条 `█████`
 - *TechCrunch* 272 条 `████`
 - *The Decoder* 235 条 `███`
@@ -6539,7 +6535,7 @@
 - *Simon Willison* 58 条 `█`
 - *Ars Technica* 52 条 `█`
 - *NVIDIA Blog* 36 条 `█`
-- *ML Mastery* 34 条 `█`
+- *ML Mastery* 33 条 `█`
 - *MIT News AI* 27 条 `█`
 - *MIT Tech Review* 24 条 `█`
 - *IEEE Spectrum AI* 20 条 `█`

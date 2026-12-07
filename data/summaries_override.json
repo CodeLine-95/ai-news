@@ -1376,7 +1376,7 @@
   "Alphabet’s Isomorphic Labs raises $5B to accelerate drug discovery with AI": "今天，Isomorphic Labs Ltd. 宣布，它已经完成了由 Greenoaks 和 Sequoia Capital 领导的 50 亿美元投资。这些风险投资公司加入了超过半打其他支持者。该集团包括 Isomorphic 母公司 Alphabet Inc.，该集团做出了重大投资。",
   "Satya Nadella says he’s AGI-pilled now": "Microsoft 首席执行官萨蒂亚纳德拉在 Microsoft 点燃的舞台上。图片：Microsoft/YouTube Microsoft 首席执行官萨蒂亚纳德拉表示，至少当谈到人工智能如何对经济结构进行惊人的变化，以及政治如何改变时，他表示自己是 AGI-pilled。「在经济层面上，政治经济在 AGI 周围的组织是什么？」他在旧金山 Chase Center 举行的 Microsoft Ignite 主题演讲后在圆桌讨论会上问道。但纳德拉不认为 Claude 这样的前沿模型是意识的。",
   "Nvidia is abandoning China after Jensen Huang’s ouster": "诺维迪亚临时首席执行官说，公司已经把芯片卖给中国了。这将花多少钱？",
-  "Token sticker shock pushes enterprises from frontier labs toward open-weight AI factories": "企业已经花费了人工智能繁荣的时间来保护 GPU，但现在更困难的决策都超越了硬件。Token 账单，数据主权和模型选择越来越多地决定哪些人工智能试点进入生产，这是 SC26 超级计算机会议上展示的转变。戴尔科技公司",
+  "Token sticker shock pushes enterprises from frontier labs toward open-weight AI factories": "在 AI 热潮中，企业一直争相锁定 GPU，但如今更艰难的决策发生在硬件之上。Token 账单、数据主权与模型选择，正日益决定哪些 AI 试点能真正投入生产——这一转变正在 SC26 超级计算会议上显现。戴尔科技公司。",
   "Vayo’s AI Travel Agent Adds Full-Trip Booking Across Platforms": "2026 年 11 月 17 日，Vayo 宣布，其私人 beta 人工智能旅行智能体现在可以通过在线旅行平台和直接与供应商预订完整的旅行。当 Booking.com 有最佳选择时，旅行者可以立即获得 Genius Level 3 下的定价，包括 Booking.com 最高忠诚度级别，在选择住宿上最高可获得 20%的折扣。预订功能立即可供私人 beta 成员使用，等待列表仍然开放。",
   "OpenAI Launches ChatGPT for Sales Across the Deal Cycle": "2026 年 11 月 17 日，OpenAI 推出了销售的 ChatGPT，并将新的 OpenAI 构建的销售插件与 30 多个新的和改进的合作伙伴插件结合起来。该产品将客户记录，通话笔记和销售材料带入 ChatGPT 用于账户研究，会议准备，跟踪和管道审查。该包将预先构建的卖家工作流程与公司现有系统的集成结合在一起，使 ChatGPT 成为多种工具中工作分布的共同界面。",
   "Baseten Brings Four Open Models to Microsoft Foundry Preview": "Baseten 于 2026 年 11 月 17 日宣布，其推断基础设施已经通过 Microsoft 创业公司向公众提供预览，最初为 Azure 客户提供了四个开放模型作为第一方 Microsoft 服务。发射阵容包括 DeepSeek V4.1 Flash，GLM-5.3，GLM-5.3 Flash 和 Kimi K3。这些模型与其他开放和封闭系统一起进入 Foundry 目录，在相同的企业控制和客户下现有 Microsoft 协议。",
@@ -1933,7 +1933,7 @@
   "ServiceNow launches AI-powered engine to accelerate migrations from CRM rivals": "ServiceNow Inc. 正在竞标通过人工智能驱动的引擎从其他客户关系管理供应商那里窃取业务，它表示可以从几个月到几个星期减少企业 CRM 实现。新的自主 CRM 引擎使用人工智能来分析现有的 CRM 环境，建议业务流程改进和自动部署重新设计的工作流程在 ServiceNows 平台上。",
   "Square takes Squaremates AI agent out of beta and opens up to sellers’ own AI software": "区块公司拥有的商业平台 Square 今天将其 Squaremates 人工智能商业智能体为美国的卖家提供，该智能体在 4 月份以 Managerbot 的名义进入开放 beta 后。",
   "Qvyon launches with $8M to improve safety for physical AI deployments": "物理人工智能验证基础设施和软件开发公司 Qvyon Technologies Inc. 今天推出了 800 万美元的总资金，以帮助公司在部署前验证自动驾驶汽车和机器人。Mac 风险投资率先资金，其中包括 BDC Capital，BKR Capital 和 Spotlight 副总裁。",
-  "Horizon3 launches Adversarial Intelligence Frontier Lab built on NodeZero attack data": "自主透测试公司 Horizon3 AI Inc. 今天推出了其新的逆境智能边境实验室。该实验室将利用 NodeZero 的数据，Horizon3s 透测试服务，该服务由超过 7,000 个组织使用，包括银行，联邦机构和医院。普尔杜大学的 Z.Berkay Celik 被任命为实验室的首任主任。",
+  "Horizon3 launches Adversarial Intelligence Frontier Lab built on NodeZero attack data": "自主渗透测试公司 Horizon3 AI Inc. 今日宣布成立新的对抗智能前沿实验室。该实验室将利用其渗透测试服务 NodeZero 的数据，该服务已被包括银行、联邦机构和医院在内的 7,000 多家组织使用。普渡大学的 Z. Berkay Celik 被任命为该实验室首任主任。",
   "Mount Thor Raises $45 Million to Bring Apple Hardware to Agentic AI Infrastructure": "Mount Thor 已完成 4500 万美元股权融资，用于把苹果硬件作为云基础设施提供给 AI 研究与部署。这家旧金山初创公司瞄准的是计算机操作智能体日益增长的需求：它们需要访问完整的 macOS 环境，以便在其中学习、运行应用并长时间执行任务。本轮融资涵盖种子轮与 A 轮，A 轮由 CRV 和 Conviction 联合领投，种子轮由 Chad Byers 与 Offline Ventures 联合领投。",
   "Kindo Raises $30 Million to Expand Enterprise AI Agent Control and Reduce Costs": "基隆已经筹集了 3000 万美元的资金扩张，以扩大其企业 AI 智能体管理平台，使其总资金增加到 5760 万美元。这笔资金由 Crosspoint Capital 和 Forgepoint Capital 共同筹集，支持一家公司重点关注一个不断增长的运营问题：控制 AI 智能体可以访问什么，他们做什么，他们花费多少。",
   "Vertiv Unveils Outdoor Medium-Voltage UPS for AI Data Centers": "维尔蒂夫于 2026 年 11 月 12 日推出了 PowerNexus MV UPS，描述了一个 3.0MVA 户外系统，旨在保护 AI 数据中心在它们的中电网连接时。该公司预计 2027 年中旬开始发货，用于配色，新云和超级运营商。该平台结合了不间断的电源（UPS），故障通行和 AI 电源平滑。",
@@ -2185,7 +2185,7 @@
   "The indie game community is in disarray over AI and Big Walk": "一些独立游戏节（IGF）的陪审员昨天发表声明说，他们不会投票支持使用生成人工智能「任何能力。」不久之后，独立热门游戏「Big Walk」的开发者发表声明说，它「节省性地」在游戏开发的「最后阶段」使用人工智能来「帮助解决困难的技术挑战和错误」。",
   "Obsidian Security Launches Runtime Policy Engine to Control AI Agent Actions": "奥布西迪安安全公司推出了一个运行时间政策决策引擎，旨在让企业在执行行动之前控制 AI 智能体在商业应用程序内做什么。该公告扩大了该公司的智能体安全平台，提供了 MCP 安全智能体，政策决策 API 以及用于嵌入第三方软件中的编码工具和智能体的额外覆盖。",
   "Anthropic launches Claude Meetings to turn workplace discussions into plans and tasks": "当参与者聊天时，Claude 可以起草正在讨论的计划，在白板上绘制时间表，在会议聊天中回答问题，并访问连接的工作应用程序来获取信息，例如去年的数据。",
-  "Anthropic has its own AI-powered office suite now": "多年来，Anthropic 一直以企业和编码工具为重点，吸引高飞行企业客户，激励竞争对手的边境实验室——如 OpenAI，SpaceXAI 和 Meta——复制其战略。今年早些时候，Claude Code 经历了自己的特殊的销周期。现在，Anthropic 正在尝试通过人工智能驱动的办公工具套件扩大其足迹到其他知识工作者。",
+  "Anthropic has its own AI-powered office suite now": "多年来，Anthropic 一直以专注企业和编码工具著称，吸引高端企业客户，并促使 OpenAI、SpaceXAI 和 Meta 等竞争对手的前沿实验室效仿其策略。今年早些时候，Claude Code 经历了一轮独有的热度周期。如今，Anthropic 正试图通过一套 AI 驱动的办公工具，将业务拓展到更多知识工作者群体。",
   "Gritt and MasTec Partner to Bring Physical AI to Solar Construction": "格里特和马斯泰克正在扩大使用物理人工智能在可再生能源建设场所，从多个美国州的公用事业规模太阳能项目开始。该合作伙伴关系将格里特的机器人系统与马斯泰克的可再生能源建设团队结合起来，将人工智能从规划软件中引入材料的移动和安装中。根据公告，马斯泰克对活跃的项目进行了评价，其中系统帮助安装太阳能电池板的兆瓦。",
   "Your AI Agents Need Job Descriptions, Not Better Prompts": "问一家公司一个新账户分析师可以做什么，你会得到一个精确的答案。她在这些系统中工作，和这些供应商，任何超过批准限额的，例如，10,000 美元，都会给她的经理签名。她在试刑的第一几个月。所有这些通常都位于内部审计每年检查的权威授权表中。问同一个公司其新发票智能体被允许做什么，你会经常得到提示的截图。",
   "OpenAI Study Finds AI Freelance Projects Carry Larger Budgets": "2026 年 11 月 10 日，OpenAI 与 Upwork 发表了联合研究，显示与人工智能相关的固定价格自由职业帖子的预算比比比较的非人工智能帖子高 52.4%，而广告的小时利率的调整差距只有 1.5%。完整报告「人工智能时代自由职业工作的重组」将这种对比视为证明项目范围和购买劳动力的数量不仅仅是小时费用。",
@@ -3768,5 +3768,6 @@
   "KV Cache Memory Management": "本文分为五部分：估算缓存容量、连续与分页分配、在 vLLM 中配置 KV 缓存、采用写时复制的块分配器、回收、卸载与测量。对于一个全注意力解码器，若层数为 $L$、KV 头数为 $H_{KV}$、头维度为 $D$、保留 token 数为 $N$、每个缓存元素占 $b$ 字节，则 KV 缓存大小约为 $$ M_{KV}(N) = 2 L H_{KV} D N b。",
   "General Inference Raises A$7.6M Seed to Run AI on Existing Computers": "General Inference 于 2026 年 12 月 7 日宣布完成 760 万澳元超额认购种子轮，由 Blackbird 领投，Side Stage Ventures 与 Hivemind 参投。这家总部位于悉尼的公司正在开发技术，把人们和团队已经拥有的计算机连接起来，使其能够运行任何单台机器都无法独立承载的 AI 任务。",
   "Moore Threads Delivers 20,000 GPUs in Its Largest Single-Cluster Batch": "根据摩尔线程 2026 年 12 月 7 日发布的自愿性公告，该公司已完成向单一客户主导的 AI 计算集群交付 20,000 块 MTT S5000 GPU，这是其迄今向此类设施单批次交付规模最大的一次。未具名客户表示，所有设备均已上架并通电，这标志着集群建设取得进展，而非对集群训练性能的基准测试。",
-  "South Korea’s Procurement Service Funds AI Projects in 26% Budget Rise": "韩国公共采购厅于 2026 年 12 月 7 日宣布，2027 年总支出预算最终确定为 3749 亿韩元，较 2026 年增长 26.1%。该计划将用于采购管理的新 AI 系统与先进技术产品示范应用相结合，使政府采购成为 AI 应用推广与供应商培育的一部分。"
+  "South Korea’s Procurement Service Funds AI Projects in 26% Budget Rise": "韩国公共采购厅于 2026 年 12 月 7 日宣布，2027 年总支出预算最终确定为 3749 亿韩元，较 2026 年增长 26.1%。该计划将用于采购管理的新 AI 系统与先进技术产品示范应用相结合，使政府采购成为 AI 应用推广与供应商培育的一部分。",
+  "NSA told AI labs to halt AI-enabled encryption research as it mulls tighter restrictions": "美国国家安全局（NSA）正考虑对 AI 前沿实验室的密码学标准研究施加严格管控。外界日益担忧，先进模型可能很快破解保护互联网大部分流量的加密协议。"
 }
