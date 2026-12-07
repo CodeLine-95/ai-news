@@ -1,6 +1,6 @@
 # AI 领域重点资讯摘要
 
-> 共 **3077** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-07 18:04**
+> 共 **3077** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-07 19:04**
 
 > 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3077/3077 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
@@ -8,19 +8,23 @@
 
 ## 热点议题
 
-**AI Agent** 483 · **融资** 292 · **大模型** 268 · **NVIDIA** 242 · **Anthropic** 192 · **Google** 189 · **OpenAI** 183 · **AI 编程** 119
+**AI Agent** 483 · **融资** 293 · **大模型** 267 · **NVIDIA** 242 · **Anthropic** 192 · **Google** 188 · **OpenAI** 183 · **AI 编程** 119
 
 
-## 2026-12-07（周一）· 29 条
+## 2026-12-07（周一）· 31 条
 
 **当日要点**
 
 - `17:36` **国防科技公司 Arondite 完成 3000 万美元 A 轮融资，将 Cobalt AI 拓展至全欧洲** — *Unite.AI*
+- `18:40` **DatologyAI 完成 1 亿美元 B 轮融资，估值达 10 亿美元，助力 AI 业务扩张** — *Unite.AI*
 - `07:52` **General Inference 完成 760 万澳元种子轮融资，让 AI 在现有计算机上运行** — *Unite.AI*
-- `16:53` **AI Hay 宣布由 Gentree 领投的新一轮融资，累计融资额突破 2600 万美元** — *Unite.AI*
 
 **全部资讯**
 
+- `18:56` **开发者如何维持面向消费者的 AI 服务免费**（原文：How Developers Can Keep Consumer AI Free） — *Unite.AI* · [阅读原文](https://www.unite.ai/ai-app-monetization-with-advertising/)
+  - AI 让构建应用变得前所未有地容易，为新一代开发者打开了大门。Menlo Ventures 2026 年研究显示，近三分之一的美国成年人如今在编写代码或构建应用，较上年增长 19%。然而，尽管开发 AI 应用越来越简单，围绕它建立可持续的商业模式却并非易事。多年来，开发者一直沿用同一套熟悉的策略：先扩大用户规模，日后再思考如何变现。
+- `18:40` **DatologyAI 完成 1 亿美元 B 轮融资，估值达 10 亿美元，助力 AI 业务扩张**（原文：DatologyAI Raises $100M Series B at $1B Valuation to Fund AI Expansion） — *Unite.AI* · [阅读原文](https://www.unite.ai/datologyai-raises-100m-series-b-at-1b-valuation-to-fund-ai-expansion/)
+  - 据路透社 2026 年 12 月 7 日报道，数据治理初创公司 DatologyAI 完成 1 亿美元 B 轮融资，估值达 10 亿美元，押注企业构建自主掌控的 AI 模型。公司将以新资金扩充算力、招聘人员，并将业务拓展至视频、音频与机器人领域。本轮融资由 Bain Capital Ventures 与 New Enterprise Associates 共同领投。
 - `17:37` **美国情报机构拟对可能破解互联网加密的 AI 研究施加新限制**（原文：US intelligence wants new limits on AI research that could one day help crack the internet's encryption） — *The Decoder* · [阅读原文](https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/)
   - 在 Anthropic、OpenAI 与 Google 报告称可能破解加密的数学方法取得出乎意料的快速进展后，美国国家安全局（NSA）正考虑限制 AI 辅助的密码学研究。根据 OpenAI 与 Anthropic 的联合声明，目前并无直接威胁，所发现的弱点也不影响抗量子加密标准。尽管如此，美国政府仍要求各实验室暂停相关工作。
 - `17:36` **国防科技公司 Arondite 完成 3000 万美元 A 轮融资，将 Cobalt AI 拓展至全欧洲**（原文：Arondite Raises $30M Series A to Expand Cobalt AI Across Europe） — *Unite.AI* · [阅读原文](https://www.unite.ai/arondite-raises-30m-series-a-to-expand-cobalt-ai-across-europe/)
@@ -6442,7 +6446,7 @@
 - `00:00` **人工智能公司真的很想购买你的工作文件和电子邮件**（原文：AI Companies Really, Really Want to Buy Your Work Files and Emails） — *Wired* · [阅读原文](https://www.wired.com/story/ai-companies-really-really-want-to-buy-your-work-files-and-emails/)
   - 数据经纪人正在收集各种内部企业文件，以帮助训练人工智能模型。并非每个人都很高兴。
 
-## 2026-11-06（周五）· 32 条
+## 2026-11-06（周五）· 30 条
 
 **当日要点**
 
@@ -6512,14 +6516,10 @@
   - Anthropic 正在推出一个名为「个人财务」的新功能，允许用户连接他们的银行和卡账户，并询问有关他们的财务问题。
 - `19:18` **服务公司如何处理首先咨询 ChatGPT 的客户？**（原文：How Can Service Firms Deal With Clients Who Consult ChatGPT First?） — *Unite.AI* · [阅读原文](https://www.unite.ai/ai-briefed-clients-accounting-firms/)
   - 旧的商业模式，一个客户因为你掌握相关信息而来到你这里，并且可以采取行动来解决他们的问题，正在被客户破坏，他们带来了人工智能的半熟的信息，然后希望企业实施它。毫不奇怪，人工智能生成的答案可能是错误的，因为它们无法访问现实环境或有关问题的足够的最新信息。告诉客户他们错了，你会冒险冒犯他们。
-- `19:00` **DiffusionGemma：使用 Google 的文字模型，同时写出所有内容**（原文：DiffusionGemma: Hands-On with Google’s Text Model That Writes All at Once） — *ML Mastery* · [阅读原文](https://machinelearningmastery.com/diffusiongemma-hands-on-with-googles-text-model-that-writes-all-at-once/)
-  - 在本文中，您将了解 DiffusionGemma 是什么，其基于扩散的文本生成与标准的自动降低语言模型如何不同，以及如何使用 Hugging Face Transformers 和 vLLM 来运行它。
-- `18:18` **iQIYI 重建了 1938 年丢失的电影使用 NadouPro AI 工作流**（原文：iQIYI Reconstructs Lost 1938 Film Using NadouPro AI Workflow） — *Unite.AI* · [阅读原文](https://www.unite.ai/iqiyi-reconstructs-lost-1938-film-using-nadoupro-ai-workflow/)
-  - 八人组成的团队利用 iQIYIs 的 NadouPro 平台重建了 1938 年的电影，其印花，卷轴和剧本已经丢失，该公司于 2026 年 11 月 6 日宣布。这部短片，在两个月内完成，在第 39 届金奖赛中被选为 2026 年未来图像人工智能单元。该团队在 iQIYI-XMU 联合电影恢复实验室工作。
 
 ## 信源分布
 
-- *Unite.AI* 1430 条 `████████████████████`
+- *Unite.AI* 1431 条 `████████████████████`
 - *SiliconANGLE* 334 条 `█████`
 - *TechCrunch* 271 条 `████`
 - *The Decoder* 236 条 `███`
@@ -6531,7 +6531,7 @@
 - *Simon Willison* 59 条 `█`
 - *Ars Technica* 52 条 `█`
 - *NVIDIA Blog* 36 条 `█`
-- *ML Mastery* 33 条 `█`
+- *ML Mastery* 32 条 `█`
 - *MIT News AI* 27 条 `█`
 - *MIT Tech Review* 23 条 `█`
 - *IEEE Spectrum AI* 20 条 `█`

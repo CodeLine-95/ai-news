@@ -3779,5 +3779,7 @@
   "AWS Relaunches Amplify as a Full-Stack Platform with Postgres and Agent-Driven Deploys": "AWS 重新推出 Amplify，将其整合为一项服务，以固定月度价格捆绑 Web 托管、托管 PostgreSQL、身份验证以及与 PostgREST 兼容的数据 API。该平台面向开发者与编程智能体，新增按分支数据库、本地后端，以及回滚至最近 50 次部署中任一版本的能力；不过业界对其「用量触顶即暂停」的模式与锁定风险提出质疑。",
   "US intelligence wants new limits on AI research that could one day help crack the internet's encryption": "在 Anthropic、OpenAI 与 Google 报告称可能破解加密的数学方法取得出乎意料的快速进展后，美国国家安全局（NSA）正考虑限制 AI 辅助的密码学研究。根据 OpenAI 与 Anthropic 的联合声明，目前并无直接威胁，所发现的弱点也不影响抗量子加密标准。尽管如此，美国政府仍要求各实验室暂停相关工作。",
   "Arondite Raises $30M Series A to Expand Cobalt AI Across Europe": "英国国防科技公司 Arondite 于 2026 年 12 月 7 日宣布完成由 HV 领投的 3000 万美元 A 轮融资，用于加速其 Cobalt AI 任务编排平台的研发，并将业务拓展至欧洲各地的新任务、新行业与盟国。此轮融资紧随 2026 年 12 月 2 日披露的 310 万英镑英国政府合同之后，该技术旨在让国防用户无需更换底层系统即可切换 AI 模型。",
-  "Why AI Is Illogically Drawn to Human Hands": "随着计算机视觉在消费与商业领域的 AI 进展中愈发重要，模型理解人们在图像与视频中视线落点的能力也将愈发关键——相关应用包括人机交互、自动驾驶、监控、零售分析、社交行为分析以及 AI 驱动的辅助技术等。"
+  "Why AI Is Illogically Drawn to Human Hands": "随着计算机视觉在消费与商业领域的 AI 进展中愈发重要，模型理解人们在图像与视频中视线落点的能力也将愈发关键——相关应用包括人机交互、自动驾驶、监控、零售分析、社交行为分析以及 AI 驱动的辅助技术等。",
+  "DatologyAI Raises $100M Series B at $1B Valuation to Fund AI Expansion": "据路透社 2026 年 12 月 7 日报道，数据治理初创公司 DatologyAI 完成 1 亿美元 B 轮融资，估值达 10 亿美元，押注企业构建自主掌控的 AI 模型。公司将以新资金扩充算力、招聘人员，并将业务拓展至视频、音频与机器人领域。本轮融资由 Bain Capital Ventures 与 New Enterprise Associates 共同领投。",
+  "How Developers Can Keep Consumer AI Free": "AI 让构建应用变得前所未有地容易，为新一代开发者打开了大门。Menlo Ventures 2026 年研究显示，近三分之一的美国成年人如今在编写代码或构建应用，较上年增长 19%。然而，尽管开发 AI 应用越来越简单，围绕它建立可持续的商业模式却并非易事。多年来，开发者一直沿用同一套熟悉的策略：先扩大用户规模，日后再思考如何变现。"
 }

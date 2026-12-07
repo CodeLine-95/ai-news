@@ -2,8 +2,8 @@ const { chromium } = require('/root/.nvm/versions/node/v22.13.1/lib/node_modules
 
 const LOCAL = 'http://127.0.0.1:8080/?sharecode=YM64NRHD37';
 const ONLINE = 'https://a7888a7e046ffc95b.app.workbuddy.host/?sharecode=YM64NRHD37';
-const OUT = '/workspace/ai-news/screenshots';
-const STAMP = 'patrol_1900_1203';
+const OUT = '/workspace/ai-news';
+const STAMP = '1900_1207_patrol';
 
 async function checkStyles(page) {
   return await page.evaluate(() => {
@@ -68,6 +68,7 @@ async function shoot(pw, url, name, opts) {
   const r = {};
   r.light = await shoot(chromium, LOCAL, '默认浅色', { theme: 'light', colorScheme: 'light' });
   r.dark = await shoot(chromium, LOCAL, '暗黑', { theme: 'dark', colorScheme: 'dark' });
+  r.auto_light = await shoot(chromium, LOCAL, '系统自动-跟随浅色', { theme: 'auto', colorScheme: 'light' });
   r.auto_dark = await shoot(chromium, LOCAL, '系统自动-跟随暗黑', { theme: 'auto', colorScheme: 'dark' });
   r.en = await shoot(chromium, LOCAL, '英文原文', { theme: 'light', mode: 'en', colorScheme: 'light' });
   r.mobile = await shoot(chromium, LOCAL, '移动端', { theme: 'light', colorScheme: 'light', mobile: true });
