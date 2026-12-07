@@ -3798,6 +3798,12 @@ TITLE_OVERRIDES = {
     'Bloomsbury Receives First Payment in Anthropic Copyright Settlement': '布卢姆斯伯里收到 Anthropic 版权和解首笔付款',
     'JD.com Launches JoyAI Beta to Handle Shopping, Travel and Daily Tasks': '京东推出 JoyAI 测试版，处理购物、旅行与日常事务',
     'China Telecom Opens Hong Kong AI Data Center With Over 100 MW Planned': '中国电信启用香港 AI 数据中心，规划容量逾 100 兆瓦',
+    'Netwrix shows security teams which sensitive data their AI agents can reach': 'Netwrix 向安全团队展示其 AI 智能体可访问哪些敏感数据',
+    'No more manual tuning: Hoid raises $7.8M to automate AI model optimization for non-Nvidia chips': '告别手动调优：Hoid 融资 780 万美元，为非 NVIDIA 芯片自动化 AI 模型优化',
+    'GPTBots.ai Launches GWork to Govern Company-Wide Employee AI': 'GPTBots.ai 推出 GWork，统一管理全公司员工的 AI 使用',
+    'Welcome to the age of AI paranoia': '欢迎来到 AI 疑虑症时代',
+    'G42 CEO Peng Xiao warns global AI rules will arrive too late to stop a major cybersecurity or biotech incident': 'G42 首席执行官肖鹏警告：全球 AI 规则出台太晚，难以阻止重大网络安全或生物技术事件',
+    'UK Government Becomes Early Buyer of British AI Inference Chips': '英国政府成为英国 AI 推理芯片的首批买家',
 }
 
 SUMMARY_OVERRIDES = {
@@ -7592,4 +7598,10 @@ SUMMARY_OVERRIDES = {
     'Bloomsbury Receives First Payment in Anthropic Copyright Settlement': '布卢姆斯伯里出版社于 2026 年 12 月 7 日宣布，已收到 Bartz 等人诉 Anthropic PBC 版权集体诉讼和解的首笔付款，金额 720 万英镑（930 万美元）。公司仍参与和解管理程序，等待后续付款。布卢姆斯伯里称，美国加州北区联邦地区法院已裁定 Anthropic 因下载盗版书籍以建立和维护中央图书馆而承担责任。',
     'JD.com Launches JoyAI Beta to Handle Shopping, Travel and Daily Tasks': '京东于 2026 年 12 月 7 日宣布 JoyAI 开启测试，推出一款可处理购物、旅行、家政与健康检查等请求的个人 AI 智能体。该产品通过打通各项服务来落实这些请求——从寻找选项到完成预订与购买并跟进后续，购买环节会要求用户确认。JoyAI 由京东提供支持。',
     'China Telecom Opens Hong Kong AI Data Center With Over 100 MW Planned': '中国电信于 2026 年 12 月 7 日正式启用香港 AI 数据中心，称其为公司在中国大陆以外首个大型自建 AI 数据中心。规划总容量超过 100 兆瓦——这是建设规模而非已投运容量，该设施面向大型 AI 模型训练、高性能计算托管以及出海扩张的企业。',
+    'Netwrix shows security teams which sensitive data their AI agents can reach': '身份与数据安全公司 Netwrix Corp. 今日宣布为其 Netwrix 1Secure 平台推出新的 AI 智能体安全能力。该功能旨在让中型组织的信息技术与安全团队统一查看运行在 30 多个平台上的 AI 智能体，以及每个智能体可访问的敏感数据。',
+    'No more manual tuning: Hoid raises $7.8M to automate AI model optimization for non-Nvidia chips': 'AI 模型优化初创公司 Hoid Inc. 表示，在今日完成 780 万美元种子轮融资后，开发者在选择用哪些芯片运行 AI 应用上将拥有更大余地。本轮由 Inovo 领投。',
+    'GPTBots.ai Launches GWork to Govern Company-Wide Employee AI': 'Aurora Mobile 于 2026 年 12 月 7 日宣布，其 GPTBots.ai 平台近期推出 GWork——一款面向全组织员工、而非少数早期采用者的企业 AI 工作空间。GWork 提供 SaaS 与私有部署两种形态，把研究、分析、文档生成、浏览器自动化及轻量开发整合在一起，同时让雇主掌控模型、权限、数据边界与支出。',
+    'Welcome to the age of AI paranoia': '好莱坞越来越多地拥抱 AI，但许多人已明确表示不会支持任何使用机器生成素材的娱乐内容——这或许正是许多制片厂对何时使用这项技术讳莫如深的原因。而这种不透明正助长一种疑神疑鬼的文化，人们会在并没有 AI 的地方「看出」AI 的痕迹。上周，梦工厂为即将上映的动画电影《怪物史莱克 5》发布新预告。这段 10 秒片段展示了片中奇幻角色的新版设计，也让粉丝得以一窥麦克·迈尔斯与艾迪·墨菲的表演。',
+    'G42 CEO Peng Xiao warns global AI rules will arrive too late to stop a major cybersecurity or biotech incident': 'G42 首席执行官肖鹏（Peng Xiao）表示，没有可靠办法约束新一代自主 AI 系统，并警告网络安全或生物技术领域发生重大事件只是时间问题。与此同时，G42 正在阿联酋扩建数据中心基础设施，以帮助该国成为全球 AI 枢纽。',
+    'UK Government Becomes Early Buyer of British AI Inference Chips': '英国政府已承诺投入 1.468 亿英镑，从 Fractile、OLIX 和 Lumai 采购 AI 硬件，成为英国推理系统的早期客户。这些合同在 2026 年 12 月 7 日发布的政府新闻稿中披露，将为耗资 7.5 亿英镑的 AI 研究资源超级计算机提供技术支持。政府称，这些合同背后的「先行市场承诺」（Advanced Market Commitment）属首创。',
 }
