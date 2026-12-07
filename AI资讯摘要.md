@@ -1,6 +1,6 @@
 # AI 领域重点资讯摘要
 
-> 共 **3078** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-07 11:00**
+> 共 **3078** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-07 12:00**
 
 > 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3078/3078 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
@@ -1165,7 +1165,7 @@
 - `00:22` **独家：AWS CEO Matt Garman 揭秘下一次云平台转变——AI 智能体成为新客户**（原文：Exclusive: AWS CEO Matt Garman reveals the next cloud platform shift: AI agents become the new customers） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/01/exclusive-aws-ceo-matt-garman-reveals-the-next-cloud-platform-shift-ai-agents-become-the-new-customers/)
   - 亚马逊云科技（AWS）正在推出新一代人工智能基础设施，围绕自主智能体设计，其中包含数学验证技术，可能改变企业大规模信任与运行智能软件的方式。
 - `00:10` **引述 Josh Dunsterville**（原文：Quoting Josh Dunsterville） — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Dec/1/josh-dunsterville/)
-  - Josh Dunsterville 在回应「Cursor 现更名为 Grok Build」时写道：Grok Build（前身为 Cursor，勿与早前的 Grok Build 混淆，现为 Grok Build 终端）由 SpaceXSI（前身为 SpaceXAI、再前身为 xAI，即 XAI Corp，X（前身为 Twitter）的所有者）推出，隶属于 SpaceX。
+  - Josh Dunsterville 在回应「Cursor 现更名为 Grok Build」时写道：Grok Build（前身为 Cursor，勿与早前的 Grok Build 混淆，现为 Grok Build 终端）由 SpaceXAI（前身为 xAI，即 XAI Corp，X（前身为 Twitter）的所有者）推出，隶属于 SpaceX。标签：grok、ai、cursor。
 - `00:09` **Mistral AI 发布 Mistral Multimodal Embed：12 亿参数的开源嵌入模型**（原文：Mistral AI Releases Mistral Multimodal Embed, a 1.2B Open Embedder） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/12/01/mistral-ai-releases-mistral-multimodal-embed-clipstral/)
   - Mistral AI 发布了代号为 Clipstral 的 Mistral Multimodal Embed。这是一个 12.4 亿参数的开放权重模型，支持图像、视频和多语言文本，三类输入统一映射到同一个共享嵌入空间。权重以 Apache 2.0 许可发布，同时提供推理代码与技术报告。对开发者而言，一个编码器即可覆盖图文搜索、文搜视频、零样本分类与去重。
 - `00:08` **「醒醒吧！」大卫·芬奇、艾拉妮丝·莫莉塞特与玛格丽特·阿特伍德因使用 AI 激怒粉丝**（原文：‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI） — *Wired* · [阅读原文](https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/)
@@ -1419,16 +1419,16 @@
   - 本周，亚马逊云科技（AWS）2026 年度 re:Invent 大会在拉斯维加斯举行。用亚马逊自己的话说，AI 智能体「处于一切的中心」。与去年相比，围绕 AI 的讨论已经改变——问题不再是智能体能否完成真正的工作。
 - `04:32` **美国大学理事会称 SAT 考生数据在 AI 协助下遭泄露**（原文：The College Board says SAT test taker data was breached with help from AI） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach)
   - 美国大学理事会（College Board）称发生数据泄露，暴露了与 SAT 和 AP（大学预修课程）考试相关的学生及专业人员的姓名与电子邮箱地址，此前由 NPR 报道。理事会在博客文章中表示，攻击者可能使用「复杂的 AI 工具」访问用于创建账户和申请助学的系统。理事会称「没有证据表明有人不当访问我们的考试成绩和内容库」，并补充说攻击者在某些情况下可能提交了密码重置请求。
-- `04:14` **SpaceXSI 以全新 Agents Window 整合 Cursor 与 Grok Build**（原文：SpaceXSI Unifies Cursor and Grok Build Around a New Agents Window） — *Unite.AI* · [阅读原文](https://www.unite.ai/spacexsi-unifies-cursor-and-grok-build-around-a-new-agents-window/)
-  - SpaceXSI 于 2026 年 11 月 30 日表示，Cursor 正在成为 Grok Build 桌面应用，其重写的 Agents Window 响应速度提升三倍。现有的 Grok Build TUI 将成为桌面应用的配套终端产品，运行改进版的 Cursor 智能体框架。核心体验保持不变：IDE、现有智能体会话和第三方模型继续照常工作。
+- `04:14` **SpaceXAI 以全新 Agents Window 整合 Cursor 与 Grok Build**（原文：SpaceXSI Unifies Cursor and Grok Build Around a New Agents Window） — *Unite.AI* · [阅读原文](https://www.unite.ai/spacexsi-unifies-cursor-and-grok-build-around-a-new-agents-window/)
+  - SpaceXAI 于 2026 年 11 月 30 日表示，Cursor 正在成为 Grok Build 桌面应用，其重写的 Agents Window 响应速度提升三倍。现有的 Grok Build TUI 将成为桌面应用的配套终端产品，运行改进版的 Cursor 智能体框架。核心体验保持不变：IDE、现有智能体会话和第三方模型继续照常工作。
 - `04:13` **亚马逊再度进军效率软件，这次主打 AI 智能体**（原文：Amazon takes another shot at productivity software, this time with AI agents） — *Ars Technica* · [阅读原文](https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/)
   - 亚马逊宣布面向企业推出自有文字处理、电子表格和幻灯片演示应用。Quick Docs、Quick Sheets 和 Quick Slides 属于 AWS Quick——一款 2025 年 10 月推出的企业 AI 助手，包含 AI 智能体、工作流自动化和生成式 AI 聊天机器人。与其他面向企业的效率套件一样，新的云端应用包含辅助用户的 AI 智能体。
 - `04:09` **OpenAI 最新模型破解了一桩历史悬案，这对未来是一种警示**（原文：OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/)
   - OpenAI 最新模型找出了 1808 年一本匿名速写簿背后那位鲜为人知的法国贵族。
 - `04:07` **尼尔森完成收购 DoubleVerify，以支持智能体 AI 广告**（原文：Nielsen Closes DoubleVerify Deal to Support Agentic AI Advertising） — *Unite.AI* · [阅读原文](https://www.unite.ai/nielsen-closes-doubleverify-deal-to-support-agentic-ai-advertising/)
   - 尼尔森于 2026 年 11 月 30 日表示，已完成对 DoubleVerify 的收购，为合并生效前持有的每股 DV 普通股支付 13.60 美元现金。DoubleVerify 成为尼尔森旗下的私营企业，其股票不再公开交易，并将继续以 DV 名称和品牌运营。2026 年 8 月 6 日宣布的最终协议对 DoubleVerify 的企业价值估值约为 21.5 亿美元。
-- `04:00` **SpaceXSI 将 Cursor 并入 Grok Build，弃用其 8 月以 600 亿美元收购的品牌**（原文：SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August） — *The Decoder* · [阅读原文](https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/)
-  - SpaceXSI 将 Cursor 及其现有 AI 编程工具整合到新品牌 Grok Build 之下。桌面应用获得彻底重写的 Agents Window、多人协作项目与计算机使用能力。公司同时宣布计划把算力扩展至 10 GW 以上，并于 2027 年发射首颗 Starmind 卫星。
+- `04:00` **SpaceXAI 将 Cursor 并入 Grok Build，弃用其 8 月以 600 亿美元收购的品牌**（原文：SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August） — *The Decoder* · [阅读原文](https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/)
+  - SpaceXAI 将 Cursor 及其现有 AI 编程工具整合到新品牌 Grok Build 之下。桌面应用获得彻底重写的 Agents Window、多人协作项目与计算机使用能力。公司同时宣布计划把算力扩展至 10 GW 以上，并于 2027 年发射首颗 Starmind 卫星。
 - `03:57` **「一周进度」可视化工具**（原文：Week Progress） — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Nov/30/week-progress/)
   - 工具：一周进度。又一个非常具体的工具：我的 Anthropic 订阅额度每周三上午 11 点重置，但 Claude Code 以百分比形式报告配额。目前我已用掉 72% 的额度，而现在是周一下午 2:30——因此我做了这个小工具，把一周的进度可视化为百分比，方便与我的 Anthropic 额度做对比。
 - `03:48` **Google Research 详解 GenFocal：面向本地气候风险评估的降尺度框架**（原文：Google Research Details GenFocal for Local Climate Risk Assessment） — *Unite.AI* · [阅读原文](https://www.unite.ai/google-research-details-genfocal-for-local-climate-risk-assessment/)
