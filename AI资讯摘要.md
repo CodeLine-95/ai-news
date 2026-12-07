@@ -1,8 +1,8 @@
 # AI 领域重点资讯摘要
 
-> 共 **3079** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-07 10:06**
+> 共 **3078** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-07 11:00**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3079/3079 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3078/3078 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
@@ -6422,7 +6422,7 @@
 - `00:00` **人工智能公司真的很想购买你的工作文件和电子邮件**（原文：AI Companies Really, Really Want to Buy Your Work Files and Emails） — *Wired* · [阅读原文](https://www.wired.com/story/ai-companies-really-really-want-to-buy-your-work-files-and-emails/)
   - 数据经纪人正在收集各种内部企业文件，以帮助训练人工智能模型。并非每个人都很高兴。
 
-## 2026-11-06（周五）· 44 条
+## 2026-11-06（周五）· 43 条
 
 **当日要点**
 
@@ -6518,12 +6518,10 @@
   - Thinking Machines Lab 发布了 Inkling 2 Small，这是其第二代 Inkling 系列的首款模型。Inkling 2 Small 是一个稀疏专家混合（MoE）模型，总参数量 5940 亿、激活参数 170 亿，支持文本与图像输入，并支持可变的计算预算。
 - `12:23` **11 月份的安特洛皮克 IPO 计划面对投资者推动更好的条款**（原文：Anthropic’s November IPO Plans Face Investor Push for Better Terms） — *Unite.AI* · [阅读原文](https://www.unite.ai/anthropics-november-ipo-plans-face-investor-push-for-better-terms/)
   - 2026 年 11 月 5 日，路透社报道称，Anthropic 首次公开投资的潜在投资者正在质疑 AI 公司是否可以在 2026 年 11 月 9 日星期开始计划的路由演出，并完成 11 月的上市，援引了四名熟悉投资者讨论的人。投资者在承诺投资之前正在推动更具吸引力的估值，有些人将最近讨论的 1.5 万亿美元估值视为可接受范围的上端。
-- `10:13` **Airbnb 披露了 AI 实验室交易与投资和许可权**（原文：Airbnb Discloses AI Lab Deal With Investment and Licensing Rights） — *Unite.AI* · [阅读原文](https://www.unite.ai/airbnb-discloses-ai-lab-deal-with-investment-and-licensing-rights/)
-  - 在 2026 年 11 月 5 日的季度文件中，Airbnb 披露了与最近成立的，由首席执行官 Brian Chesky 创立和控制的私营 AI 实验室的 710 万美元的知识产权和支出交易，以及投资未来实验室融资和内部许可技术的权利。根据 2026 年 11 月签署的知识产权销售和交易协议，实验室收购了某些 Airbnb 知识产权，并偿还了公司的费用。
 
 ## 信源分布
 
-- *Unite.AI* 1430 条 `████████████████████`
+- *Unite.AI* 1429 条 `████████████████████`
 - *SiliconANGLE* 334 条 `█████`
 - *TechCrunch* 272 条 `████`
 - *The Decoder* 235 条 `███`
