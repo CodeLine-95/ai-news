@@ -3774,6 +3774,7 @@ TITLE_OVERRIDES = {
     'Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation': 'Vibe 编程初创公司 Anything 在估值达到 1 亿美元一年后关停其 AI 应用构建器',
     'Tyro Taps Cognizant for Three-Year Merchant Data and AI Program': 'Tyro 选择 Cognizant 开展为期三年的商户数据与 AI 计划',
     'KV Cache Memory Management': 'KV 缓存内存管理',
+    'General Inference Raises A$7.6M Seed to Run AI on Existing Computers': 'General Inference 完成 760 万澳元种子轮融资，让 AI 在现有计算机上运行',
 }
 
 SUMMARY_OVERRIDES = {
@@ -7544,4 +7545,5 @@ SUMMARY_OVERRIDES = {
     'Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation': 'Anything 正建议其应用构建客户转向竞争对手 Replit。',
     'Tyro Taps Cognizant for Three-Year Merchant Data and AI Program': '澳大利亚支付服务商 Tyro 已选择 Cognizant，开展为期三年的合作，整合其商户数据并开发面向商户服务的智能体 AI 工具。Cognizant 于 2026 年 12 月 6 日宣布该计划，目标是让超过 77,800 家 Tyro 商户更快完成入驻、获得更相关的报价并更快解决问题；系统集中化与具名 AI 能力仍属规划，而非已宣布完成。',
     'KV Cache Memory Management': '本文分为五部分：估算缓存容量、连续与分页分配、在 vLLM 中配置 KV 缓存、采用写时复制的块分配器、回收、卸载与测量。对于一个全注意力解码器，若层数为 $L$、KV 头数为 $H_{KV}$、头维度为 $D$、保留 token 数为 $N$、每个缓存元素占 $b$ 字节，则 KV 缓存大小约为 $$ M_{KV}(N) = 2 L H_{KV} D N b。',
+    'General Inference Raises A$7.6M Seed to Run AI on Existing Computers': 'General Inference 于 2026 年 12 月 7 日宣布完成 760 万澳元超额认购种子轮，由 Blackbird 领投，Side Stage Ventures 与 Hivemind 参投。这家总部位于悉尼的公司正在开发技术，把人们和团队已经拥有的计算机连接起来，使其能够运行任何单台机器都无法独立承载的 AI 任务。',
 }

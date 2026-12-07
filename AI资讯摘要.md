@@ -1,26 +1,28 @@
 # AI 领域重点资讯摘要
 
-> 共 **3086** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-07 07:00**
+> 共 **3083** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-07 08:07**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3086/3086 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3083/3083 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 488 · **融资** 288 · **大模型** 267 · **NVIDIA** 242 · **Anthropic** 193 · **Google** 189 · **OpenAI** 186 · **AI 编程** 121
+**AI Agent** 485 · **融资** 289 · **大模型** 267 · **NVIDIA** 242 · **Anthropic** 193 · **Google** 189 · **OpenAI** 185 · **AI 编程** 121
 
 
-## 2026-12-07（周一）· 15 条
+## 2026-12-07（周一）· 16 条
 
 **当日要点**
 
+- `07:52` **General Inference 完成 760 万澳元种子轮融资，让 AI 在现有计算机上运行** — *Unite.AI*
 - `05:42` **Vibe 编程初创公司 Anything 在估值达到 1 亿美元一年后关停其 AI 应用构建器** — *TechCrunch*
 - `03:11` **Apple 可以为 AI 智能体建立一个应用商店** — *The Verge*
-- `00:21` **YouTube 开始取消 AI 音乐的变现** — *The Verge*
 
 **全部资讯**
 
+- `07:52` **General Inference 完成 760 万澳元种子轮融资，让 AI 在现有计算机上运行**（原文：General Inference Raises A$7.6M Seed to Run AI on Existing Computers） — *Unite.AI* · [阅读原文](https://www.unite.ai/general-inference-raises-a-7-6m-seed-to-run-ai-on-existing-computers/)
+  - General Inference 于 2026 年 12 月 7 日宣布完成 760 万澳元超额认购种子轮，由 Blackbird 领投，Side Stage Ventures 与 Hivemind 参投。这家总部位于悉尼的公司正在开发技术，把人们和团队已经拥有的计算机连接起来，使其能够运行任何单台机器都无法独立承载的 AI 任务。
 - `05:42` **Vibe 编程初创公司 Anything 在估值达到 1 亿美元一年后关停其 AI 应用构建器**（原文：Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/)
   - Anything 正建议其应用构建客户转向竞争对手 Replit。
 - `05:20` **Tyro 选择 Cognizant 开展为期三年的商户数据与 AI 计划**（原文：Tyro Taps Cognizant for Three-Year Merchant Data and AI Program） — *Unite.AI* · [阅读原文](https://www.unite.ai/tyro-taps-cognizant-for-three-year-merchant-data-and-ai-program/)
@@ -6414,13 +6416,13 @@
 - `00:00` **人工智能公司真的很想购买你的工作文件和电子邮件**（原文：AI Companies Really, Really Want to Buy Your Work Files and Emails） — *Wired* · [阅读原文](https://www.wired.com/story/ai-companies-really-really-want-to-buy-your-work-files-and-emails/)
   - 数据经纪人正在收集各种内部企业文件，以帮助训练人工智能模型。并非每个人都很高兴。
 
-## 2026-11-06（周五）· 55 条
+## 2026-11-06（周五）· 51 条
 
 **当日要点**
 
 - `23:54` **Ramp 数据显示：Anthropic 临近 IPO 之际，AI 支出却陷入停滞** — *TechCrunch*
-- `16:00` **与哈克特龙合作，寻找 OpenAI 的系统中的漏洞** — *OpenAI*
 - `19:38` **Anthropic 的 1.5 万亿美元的 IPO 打击了投资者对估值的阻力** — *The Decoder*
+- `18:00` **我看着一个人形机器人清理我的公寓，感觉就像是未来的味道** — *MIT Tech Review*
 
 **全部资讯**
 
@@ -6526,26 +6528,18 @@
   - 在本周的中期选举之后，选民强烈反对数据中心扩张，OpenAI 今天宣布了对它正在开发数据中心项目的社区的新承诺，包括不会与公务员使用非披露协议（NDA）。许多数据中心项目因依赖 NDA 来掩盖开发人员和当地官员之间的讨论而受到审查。然而，OpenAI 表示，它现在只允许「严格的保护，包括合法安全信息，商业机密或专有或竞争敏感信息」。
 - `08:35` **在发布狭的收入比特后，Five9 收购了联系中心智能创业公司 Level AI**（原文：Five9 buys contact center intelligence startup Level AI after posting narrow earnings beat） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/05/five9-buys-contact-center-intelligence-startup-level-ai-after-posting-narrow-earnings-beat/)
   - 联系中心公司 Five9 Inc. 今天宣布了一笔 3.25 亿美元的全现金交易，以购买一个名为 Level AI 的人工智能原生竞争对手，因为它发布了第三季度财务业绩。Five9 表示，该交易预计将在第四季度完成，但根据通常的关闭条件。
-- `08:06` **Airbnb 正在研发一个人工智能旅行智能体**（原文：Airbnb is working on an AI travel agent） — *The Verge* · [阅读原文](https://www.theverge.com/tech/1028412/airbnb-ai-travel-agent-q3-2026-earnings)
-  - 在 2027 年上半年，Airbnb 计划推出一个 AI 智能体，帮助用户计划和预订旅行，该公司在今天发布的 3 月 3 日 2026 年收入股东信中表示。Airbnb 说：「今天的 AI 智能体擅长简单，常规的任务，比如预订餐厅或安排约会。」「但在 Airbnb 上规划旅行是不同的」。
-- `08:00` **测量 AI 智能体如何处理日常湿实验室科学**（原文：Measuring how AI agents handle everyday wet-lab science） — *OpenAI* · [阅读原文](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science)
-  - OpenAI 推出了 BioBasicsBench，这是一项 100 任务的基准测量 AI 智能体如何解释原始实验数据和处理日常湿实验室科学。
-- `07:59` **Perplexity 降低智能体 API 研究成本并增加超级努力**（原文：Perplexity Cuts Agent API Research Costs and Adds Ultra Effort） — *Unite.AI* · [阅读原文](https://www.unite.ai/perplexity-cuts-agent-api-research-costs-and-adds-ultra-effort/)
-  - Perplexity 于 2026 年 11 月 5 日宣布，每个 Agent API 努力级别现在每次查询成本更低，并且在预设中报告了更高或不变的研究质量。介质在 BrowseComp 和 DSQA 上从 55%提高到 77%，而成本下降了近 90%，为广泛的研究提供了新的超级级级别。努力水平包装模型选择，研究步骤和工具调用限制，搜索行为和可用工具进入命名的预设。
-- `07:50` **OpenAI 做出了新的数据中心承诺，AI 政策建议**（原文：OpenAI makes new data center commitments, AI policy recommendations） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/05/openai-makes-new-data-center-commitments-ai-policy-recommendations/)
-  - OpenAI 集团 PBC 今天做出了一系列承诺，旨在确保其数据中心有利于它们建造的社区。它还建议立法者为人工智能公司制定一些承诺。
 
 ## 信源分布
 
 - *Unite.AI* 1430 条 `████████████████████`
-- *SiliconANGLE* 337 条 `█████`
+- *SiliconANGLE* 336 条 `█████`
 - *TechCrunch* 272 条 `████`
 - *The Decoder* 235 条 `███`
-- *The Verge* 177 条 `██`
+- *The Verge* 176 条 `██`
 - *Wired* 95 条 `█`
 - *Marktechpost* 93 条 `█`
 - *InfoQ AI* 82 条 `█`
-- *OpenAI* 82 条 `█`
+- *OpenAI* 81 条 `█`
 - *Simon Willison* 58 条 `█`
 - *Ars Technica* 52 条 `█`
 - *NVIDIA Blog* 36 条 `█`
