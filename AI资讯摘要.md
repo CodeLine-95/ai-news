@@ -1,6 +1,6 @@
 # AI 领域重点资讯摘要
 
-> 共 **3089** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-08 06:04**
+> 共 **3089** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-08 07:00**
 
 > 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3089/3089 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
@@ -8,10 +8,10 @@
 
 ## 热点议题
 
-**AI Agent** 487 · **融资** 303 · **大模型** 267 · **NVIDIA** 244 · **Anthropic** 190 · **Google** 188 · **OpenAI** 185 · **AI 编程** 120
+**AI Agent** 486 · **融资** 302 · **大模型** 270 · **NVIDIA** 247 · **Anthropic** 189 · **Google** 188 · **OpenAI** 183 · **AI 编程** 120
 
 
-## 2026-12-08（周二）· 37 条
+## 2026-12-08（周二）· 41 条
 
 **当日要点**
 
@@ -21,6 +21,26 @@
 
 **全部资讯**
 
+- `06:41` **众议院访谈记录显示：Teter 愿在黄仁勋回归后留任 NVIDIA**（原文：House Transcript Shows Teter Was Willing to Stay Under Huang at NVIDIA） — *Unite.AI* · [阅读原文](https://www.unite.ai/house-transcript-shows-teter-was-willing-to-stay-under-huang-at-nvidia/)
+  - 美国众议院外交事务委员会主席 Brian Mast 与「众议院中共问题特别委员会」主席 John Moolenaar 于 2026 年 12 月 7 日公布了 NVIDIA 总法律顾问 Tim Teter 在 2026 年 12 月 2 日宣誓访谈的完整记录。记录显示，NVIDIA 董事会曾询问 Teter：若 Jensen Huang（黄仁勋）恢复 CEO 职务，他是否会辞职？
+- `06:30` **NVIDIA 在 NeurIPS 展示可生成区块的 Sigma 模型**（原文：NVIDIA Demonstrates Block-Generating Sigma Models at NeurIPS） — *Unite.AI* · [阅读原文](https://www.unite.ai/nvidia-demonstrates-block-generating-sigma-models-at-neurips/)
+  - NVIDIA 于 2026 年 12 月 7 日发布其 NeurIPS 研究计划，包括 Nemotron-Labs-Sigma 的首次现场演示，以及涵盖物理 AI 与大气模拟的开放研究。共同目标是消除计算摩擦：智能体需等待每一步生成结果，机器人需要可靠的合成训练数据，而风暴尺度的大气模型反复运行成本高昂。
+- `06:25` **DatologyAI 以 10 亿美元估值融资 1 亿美元，助力企业训练自有 AI 模型**（原文：DatologyAI raises $100M at $1B valuation to help enterprises train their own AI models） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/07/datologyai-raises-100m-at-1b-valuation-to-help-enterprises-train-their-own-ai-models/)
+  - 人工智能训练数据筛选初创公司 DatologyAI Inc. 于 2026 年 12 月 7 日宣布，以 10 亿美元估值完成 1 亿美元新融资。除在全球范围扩大客户部署外，这笔资金还将用于加速公司在前沿数据筛选领域的研究。
+- `06:09` **NVIDIA 开放模型邀请研究者在各领域开疆拓土**（原文：NVIDIA Open Models Invite Researchers to Break Ground Across Fields） — *NVIDIA Blog* · [阅读原文](https://blogs.nvidia.com/blog/neurips-open-models-research/)
+  - 研究者最有能力解决长期困扰各自领域的问题。在顶级机器学习会议之一 NeurIPS 上，NVIDIA 为研究者提供可自主掌控与改造的开放模型，帮助他们应对这些挑战。会议将持续至 12 月 12 日（周六），在悉尼举行，并在亚特兰大与巴黎设有卫星活动。
+- `05:46` **用 Cohere Transcribe 2 实现实时转录的网页应用**（原文：A web app for running live transcription through Cohere Transcribe 2） — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Dec/7/transcribe-2/)
+  - Cohere 今晨发布新一代 Transcribe 2 语音转文字模型：全量版与「nano」版两款，均采用 Apache 2.0 许可。作者借助 Claude Opus 5.5 搭建了一个网页应用，把模型升级为支持实时转录；新模型在 Hugging Face OpenASR 排行榜上表现优异，全量模型 4.32 GB，nano 版仅 933 MB。
+- `05:46` **AMD 收购 Robotec.ai，将机器人仿真与自身硬件打通**（原文：AMD Acquires Robotec.ai to Link Robotics Simulation with Its Hardware） — *Unite.AI* · [阅读原文](https://www.unite.ai/amd-acquires-robotec-ai-to-link-robotics-simulation-with-its-hardware/)
+  - AMD 于 2026 年 12 月 7 日宣布收购总部位于华沙的机器人仿真公司 Robotec.ai。此次收购通过引入仿真技术，扩展了 AMD 的具身智能（物理 AI）布局，旨在加速在 AMD 硬件上开发和部署机器人与自主系统，并让测试环节更贴近硬件设计。
+- `05:43` **NVIDIA 收购 Mellanox 的保密条款引发出口管制审视**（原文：Nvidia’s Confidential Mellanox Terms Draw Export-Control Scrutiny） — *Unite.AI* · [阅读原文](https://www.unite.ai/nvidias-confidential-mellanox-terms-draw-export-control-scrutiny/)
+  - CBS News 率先报道，中国批准 NVIDIA 收购 Mellanox 时所附加的保密条件，与 DeepSeek 使用 InfiniBand 网络训练 V3 模型之间存在关联；该报道由 TechCrunch 于 2026 年 12 月 7 日转载。报道提出一种可能性：持续获得高速网络可能削弱了美国对 AI 芯片的限制，但并未证实存在违反出口管制的行为。
+- `05:36` **AWS 将 HyperPod EKS 训练与部署能力整合进 SageMaker Studio**（原文：AWS Brings HyperPod EKS Training and Deployment Into SageMaker Studio） — *Unite.AI* · [阅读原文](https://www.unite.ai/aws-brings-hyperpod-eks-training-and-deployment-into-sagemaker-studio/)
+  - 亚马逊云科技（AWS）将基于 Amazon EKS 的 SageMaker HyperPod 集群的训练任务提交、模型部署与故障诊断整合进 SageMaker Studio。AWS 于 2026 年 12 月 7 日宣布这些工具，让数据科学家只需一个网页界面即可完成以往需要 Kubernetes 清单、kubectl 命令和独立监控控制台才能完成的工作。
+- `05:23` **NVIDIA 与北京监管部门的秘密协议助中国 AI 实验室迎头赶上**（原文：Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/)
+  - DeepSeek 称，其在 2024 年训练前沿大语言模型时使用了受 NVIDIA 与中国政府一项秘密协议约束的技术。
+- `05:05` **Reflection AI 完成 8390 亿参数模型 Beam 2 的预训练**（原文：Reflection AI Completes Pretraining for 839B-Parameter Beam 2） — *Unite.AI* · [阅读原文](https://www.unite.ai/reflection-ai-completes-pretraining-for-839b-parameter-beam-2/)
+  - Reflection AI 于 2026 年 12 月 8 日宣布完成 Beam 2 预训练。Beam 2 Base 采用稀疏混合专家架构，总参数 8390 亿、激活参数 390 亿，中途训练与后训练仍在进行。该模型在 32K 上下文长度下使用 30.7 万亿 token 预训练。
 - `04:42` **Suno 计划推出「人类创作」徽章与私密歌曲内页说明**（原文：Suno Plans Human-Authored Badges and Private Song Liner Notes） — *Unite.AI* · [阅读原文](https://www.unite.ai/suno-plans-human-authored-badges-and-private-song-liner-notes/)
   - Suno 于 2026 年 12 月 7 日宣布，未来数周将推出「内页说明」（Liner Notes）和人类创作徽章，为创作者提供可选方式，记录并标示其借助 Suno 技术制作歌曲中的人工投入。只有人类创作贡献达到可验证最低标准的歌曲才有资格获得徽章；「内页说明」则为私密、仅供查看的链接，描述一首歌背后的创作巧思与付出。
 - `04:39` **「Sans AI」字体让网页文字对 AI 爬虫变成乱码**（原文：Sans AI font turns scraped web text into gibberish for AI bots） — *The Decoder* · [阅读原文](https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/)
@@ -83,18 +103,6 @@
   - Anthropic CEO 达里奥·阿莫迪（Dario Amodei）写道，2024 年一名投资者发出「黑手党式」威胁，施压公司直接反对加州 SB 1047 法案。据他所述，Anthropic 仍寻求折中方案，结果既招致监管反对者的抨击，也受到 AI 安全倡导者的指责。
 - `00:00` **Color 融资 1250 万美元，打造「未问先动」的 AI 助理**（原文：Color Raises $12.5 Million for an AI Assistant That Acts Before You Ask） — *Unite.AI* · [阅读原文](https://www.unite.ai/color-12-5-million-seed-proactive-ai-assistant/)
   - Color 正向美国公众开放其语音优先的助理，并获得 NFX 与 a16z speedrun 的种子轮支持。该公司要验证的是：有用的提醒与主动操作，是否足以证明其获取日常应用权限的正当性。
-- `05:23` **NVIDIA 与北京监管部门的秘密协议助中国 AI 实验室迎头赶上**（原文：Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/)
-  - DeepSeek 称，其在 2024 年训练前沿大语言模型时使用了受 NVIDIA 与中国政府一项秘密协议约束的技术。
-- `05:46` **用 Cohere Transcribe 2 实现实时转录的网页应用**（原文：A web app for running live transcription through Cohere Transcribe 2） — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Dec/7/transcribe-2/)
-  - Cohere 今晨发布新一代 Transcribe 2 语音转文字模型：全量版与「nano」版两款，均采用 Apache 2.0 许可。作者借助 Claude Opus 5.5 搭建了一个网页应用，把模型升级为支持实时转录；新模型在 Hugging Face OpenASR 排行榜上表现优异，全量模型 4.32 GB，nano 版仅 933 MB。
-- `05:46` **AMD 收购 Robotec.ai，将机器人仿真与自身硬件打通**（原文：AMD Acquires Robotec.ai to Link Robotics Simulation with Its Hardware） — *Unite.AI* · [阅读原文](https://www.unite.ai/amd-acquires-robotec-ai-to-link-robotics-simulation-with-its-hardware/)
-  - AMD 于 2026 年 12 月 7 日宣布收购总部位于华沙的机器人仿真公司 Robotec.ai。此次收购通过引入仿真技术，扩展了 AMD 的具身智能（物理 AI）布局，旨在加速在 AMD 硬件上开发和部署机器人与自主系统，并让测试环节更贴近硬件设计。
-- `05:43` **NVIDIA 收购 Mellanox 的保密条款引发出口管制审视**（原文：Nvidia’s Confidential Mellanox Terms Draw Export-Control Scrutiny） — *Unite.AI* · [阅读原文](https://www.unite.ai/nvidias-confidential-mellanox-terms-draw-export-control-scrutiny/)
-  - CBS News 率先报道，中国批准 NVIDIA 收购 Mellanox 时所附加的保密条件，与 DeepSeek 使用 InfiniBand 网络训练 V3 模型之间存在关联；该报道由 TechCrunch 于 2026 年 12 月 7 日转载。报道提出一种可能性：持续获得高速网络可能削弱了美国对 AI 芯片的限制，但并未证实存在违反出口管制的行为。
-- `05:36` **AWS 将 HyperPod EKS 训练与部署能力整合进 SageMaker Studio**（原文：AWS Brings HyperPod EKS Training and Deployment Into SageMaker Studio） — *Unite.AI* · [阅读原文](https://www.unite.ai/aws-brings-hyperpod-eks-training-and-deployment-into-sagemaker-studio/)
-  - 亚马逊云科技（AWS）将基于 Amazon EKS 的 SageMaker HyperPod 集群的训练任务提交、模型部署与故障诊断整合进 SageMaker Studio。AWS 于 2026 年 12 月 7 日宣布这些工具，让数据科学家只需一个网页界面即可完成以往需要 Kubernetes 清单、kubectl 命令和独立监控控制台才能完成的工作。
-- `05:05` **Reflection AI 完成 8390 亿参数模型 Beam 2 的预训练**（原文：Reflection AI Completes Pretraining for 839B-Parameter Beam 2） — *Unite.AI* · [阅读原文](https://www.unite.ai/reflection-ai-completes-pretraining-for-839b-parameter-beam-2/)
-  - Reflection AI 于 2026 年 12 月 8 日宣布完成 Beam 2 预训练。Beam 2 Base 采用稀疏混合专家架构，总参数 8390 亿、激活参数 390 亿，中途训练与后训练仍在进行。该模型在 32K 上下文长度下使用 30.7 万亿 token 预训练。
 
 ## 2026-12-07（周一）· 73 条
 
@@ -6476,13 +6484,13 @@
 - `00:31` **思考机器'Inkling 2 小量降低了 316 F-炸弹在基准运行中**（原文：Thinking Machines' Inkling 2 Small drops 316 F-bombs across benchmark runs） — *The Decoder* · [阅读原文](https://the-decoder.com/thinking-machines-inkling-2-small-drops-316-f-bombs-across-benchmark-runs/)
   - 根据 Vals AI 的分析，智能机器的 AI 模型 Inkling 2 Small 在内部推理过程中发誓了 316 次，在 2,655 个基准运行中发誓，根据 Vals AI 的分析。这种亵行为通常在长跑中出现迟到，但无论如何都失败。但它并不能作为警告信号：96%的失败运行中根本没有诅咒。
 
-## 2026-11-07（周六）· 27 条
+## 2026-11-07（周六）· 23 条
 
 **当日要点**
 
 - `07:46` **随着竞争对手 Anthropic 接近 IPO，OpenAI 估值为 1.25 万亿美元** — *The Verge*
-- `06:53` **据报道，OpenAI 在 1.25 万亿美元的估值下筹集了额外的 11 亿美元** — *TechCrunch*
 - `21:39` **Anthropic 计划的 IPO 将公共信任和数据中心放在焦点上** — *Unite.AI*
+- `08:08` **OpenAI 确保了 110 亿美元的初始融资，估值为 1.25 万美元** — *Unite.AI*
 
 **全部资讯**
 
@@ -6532,20 +6540,12 @@
   - 2026 年 11 月 6 日，Cognizant 宣布收购了 Wizeline，这是一家专注于人工智能原生工程和企业数字产品开发的全球服务公司。财务术语没有披露。收购扩大了 Cognizant 在数字产品开发，软件工程，云现代化，数据和人工智能方面的工作。
 - `07:00` **据报道，中国招募了人工智能高管来间黄仁勋**（原文：China reportedly recruited AI exec to spy on Jensen Huang） — *The Verge* · [阅读原文](https://www.theverge.com/tech/1029338/nvidia-ceo-jensen-huang-china-spy)
   - 据「纽约时报」报道，中国情报机构聘请了 Megaspeed 高管 Alice Huang 来间 Nvidia 首席执行官 Jensen Huang。国家安全部（MSS）聘请她收集关于美国人工智能芯片的信息，并「潜在地影响该公司推动其最先进的芯片向中国提供。」Megaspeed 是 Nvidia 的客户，Alice Huang 还「与人工智能最高层的高管建立关系。
-- `06:53` **据报道，OpenAI 在 1.25 万亿美元的估值下筹集了额外的 11 亿美元**（原文：OpenAI reportedly raises an additional $11 billion at a $1.25 trillion valuation） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/06/openai-reportedly-raises-an-additional-11-billion-at-a-1-25-trillion-valuation/)
-  - 据报道，OpenAI 已经筹集了额外的 110 亿美元，作为一个尚未结束的融资轮的一部分，但预计将在未来几周内筹集。
-- `06:18` **OpenAI 介绍了 BioBasicsBench 在湿实验室数据上测试 AI 智能体**（原文：OpenAI Introduces BioBasicsBench to Test AI Agents on Wet-Lab Data） — *Unite.AI* · [阅读原文](https://www.unite.ai/openai-introduces-biobasicsbench-to-test-ai-agents-on-wet-lab-data/)
-  - 2026 年 11 月 6 日，OpenAI 推出了 BioBasicsBench，这是与酶设计公司 Ligo 合作开发的 100 任务基准，以测试 AI 智能体是否能够从例行湿实验室实验中解释原始证据。OpenAI 报告结果为平均奖励，平均任务分数表达为可用信用的百分比。
-- `05:42` **科技股抛售后，Anthropic IPO 估值预期下调**（原文：Anthropic IPO Valuation Expectations Fall After Technology Selloff） — *Unite.AI* · [阅读原文](https://www.unite.ai/anthropic-ipo-valuation-expectations-fall-after-technology-selloff/)
-  - CNBC 2026 年 11 月 6 日报道称，在科技股抛售后，部分 Anthropic 投资者正在下调估值预期，其中一家认为更可能的区间为 1 万亿至 1.25 万亿美元。Anthropic 仍预计在 2026 年 11 月 9 日当周启动 IPO 路演。该区间低于某投资者称为「偏高」的 1.5 万亿美元估值，也低于 Anthropic 近期 2 万亿美元的目标。这一估计可能随市场状况变化。
-- `05:27` **思考机首次亮相 Inkling 2 小型公司在报告的 50 亿美元筹款推动中**（原文：Thinking Machines debuts Inkling 2 Small amid reported $5B fundraising push） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/06/thinking-machines-debuts-inkling-2-small-amid-reported-5b-fundraising-push/)
-  - 智能机器实验室公司发布了一种新的大型语言模型，可以自动化 AI 训练任务。该算法，Inkling 2 Small，周四晚上首次亮相。大约在同一时间，商业内部人士报道，智能机正在筹集由 Accel 领导的 50 亿美元融资轮。
 
 ## 信源分布
 
 - *Unite.AI* 1445 条 `████████████████████`
 - *SiliconANGLE* 336 条 `█████`
-- *TechCrunch* 269 条 `████`
+- *TechCrunch* 268 条 `████`
 - *The Decoder* 236 条 `███`
 - *The Verge* 170 条 `██`
 - *Wired* 93 条 `█`
@@ -6554,7 +6554,7 @@
 - *OpenAI* 80 条 `█`
 - *Simon Willison* 59 条 `█`
 - *Ars Technica* 53 条 `█`
-- *NVIDIA Blog* 35 条 `█`
+- *NVIDIA Blog* 36 条 `█`
 - *ML Mastery* 33 条 `█`
 - *MIT News AI* 27 条 `█`
 - *MIT Tech Review* 25 条 `█`
