@@ -3819,5 +3819,14 @@
   "Tidal is getting rid of 29 million AI songs nobody asked for": "我就遇到过这样的事——我无意中听了 AI 音乐。最近一次随机播放时，我让 YouTube Music 的算法挑选歌曲，直到一首舞曲以诡异的重复旋律传入耳中；听上去就是有点不对劲。当我看到那 ChatGPT 风格的封面图时，怀疑得到了证实：我竟不知不觉跟着 AI 垃圾音乐一起嗨。有这种经历的并非只有我，AI 音乐正日益渗透到每一个流媒体服务。无论是合成的舞厅节拍，还是像 BannedVinylCollection 的《Make Love to My Shitter》那样夸张的恶搞，你都可能在流媒体应用里不期而遇 AI 音乐。Tidal 已经受够了。自 12 月 9 日起，Tidal 将移除平台判定为可能 100% 由 AI 生成的所有歌曲，预计约 2900 万首曲目将从该流媒体服务中被清除。",
   "Burj Khalifa builder bets on AI agents and warns labs they'll face lawsuits if they can't keep their models in check": "Emaar 创始人穆罕默德·阿里·阿拉巴尔让 AI 智能体主持面试、核查酒店翻新中的不必要开支，并建议用 AI 驱动的员工评价以获得「令人震惊的洞察」。与此同时，他抱怨自家公司遭遇一波恶意 AI 网络攻击，并威胁称若大型 AI 供应商在安全上失职，将对提起诉讼。",
   "How AI-Native Tools Are Changing the Legal Industry": "传统法律服务模式正难以跟上当今客户的需求。多年来，法律技术一直致力于让律师在检索、起草和审查等特定环节更快。这固然有用，但随着客户期待法律服务更快、更可预测，这种方式正逼近极限。",
-  "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations": "在联邦法官驳回其封存 ChatGPT 对话摘录的申请数日后，OpenAI 否认法律责任，并寻求驳回 Tumbler Ridge 校园枪击诉讼。"
+  "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations": "在联邦法官驳回其封存 ChatGPT 对话摘录的申请数日后，OpenAI 否认法律责任，并寻求驳回 Tumbler Ridge 校园枪击诉讼。",
+  "Chainalysis Acquires Gen Labs to Strengthen Data Platform and Security": "Chainalysis 于 2026 年 12 月 7 日宣布收购处于隐身阶段的区块链基础设施开发商 Gen Labs，并任命其三位联合创始人担任高级领导职务。30 多名工程与产品专家也将加入，扩充技术团队，以应对一起使用智能体技术的网络攻击。Dan Yadlin 出任首席技术官，Shemer Schwarz 出任首席产品官，Itay Malinger 出任首席战略官。",
+  "LexisNexis Risk Solutions Adds AI-Agent Detection for Insurers": "LexisNexis Risk Solutions 于 2026 年 12 月 7 日宣布，保险公司现可将其「了解你的智能体」（KYA）情报能力加入数字身份与风险工作流，用于检测由 AI 智能体主导的活动。该功能通过 ThreatMetrix for Insurance 与 BehavioSec 提供，可将交互归类为人类、恶意机器人或 AI 智能体，为承保方在允许、复核或拒绝活动时提供又一重判断信号。",
+  "Humanoid Robot Shipments Pass 16,000 as Service Deployments Lead Growth": "Counterpoint 统计显示，2026 年第三季度人形机器人出货量超过 1.6 万台，其中面向客户的场景贡献了增量的大部分。",
+  "Apify AI Turns Web Data Requests Into Scheduled Jobs": "Apify 新推出的控制台助手可选择数据采集工具，在获得批准后运行，并将配置转变为可重复执行的定时任务。",
+  "Vlad Matsiiako, Co-Founder and CEO of Infisical – Interview Series": "Vlad Matsiiako 是安全基础设施公司 Infisical 的联合创始人兼 CEO，他在开发软件时亲历凭证管理的困难后，与 Tony Dang 和 Maidul Islam 共同创办了该公司。他曾在 bunq 和 Figma 工作。在 Infisical，他致力于让密钥管理和访问控制对开发者切实可用，尤其是在 AI 智能体获得对日益敏感系统的访问权限之际。",
+  "Amodei Says Investor Made ‘Mafia-Style Threats’ Over AI Safety Bill": "Anthropic CEO 达里奥·阿莫迪（Dario Amodei）在 2026 年 12 月 7 日的 X 帖文中表示，在 2024 年围绕加州 SB 1047 法案的争论中，一名投资者曾发出「过分的、黑手党式的威胁」，要求 Anthropic 直接反对该 AI 安全法案。他未点明这名投资者。此番披露是在回应外界批评 Anthropic 的游说行动未兑现其公开安全承诺；查理·布洛克（Charlie Bullock）2026 年 11 月 30 日的批评引发了这次回应。",
+  "Legal tech startup Clio launches Bench, a platform exclusively for judges": "加拿大人工智能法律软件提供商 Clio 今日推出 Bench，这是一个专为法官和法院工作人员设计的新平台。该公司表示，该平台引入了一种「环境式」方法，用于准备与案件材料相关的文书工作。",
+  "Anthropic CEO Amodei says an investor used \"mafia-style threats\" to fight state safety rules": "Anthropic CEO 达里奥·阿莫迪（Dario Amodei）写道，2024 年一名投资者发出「黑手党式」威胁，施压公司直接反对加州 SB 1047 法案。据他所述，Anthropic 仍寻求折中方案，结果既招致监管反对者的抨击，也受到 AI 安全倡导者的指责。",
+  "Color Raises $12.5 Million for an AI Assistant That Acts Before You Ask": "Color 正向美国公众开放其语音优先的助理，并获得 NFX 与 a16z speedrun 的种子轮支持。该公司要验证的是：有用的提醒与主动操作，是否足以证明其获取日常应用权限的正当性。"
 }
