@@ -1,28 +1,58 @@
 # AI 领域重点资讯摘要
 
-> 共 **3080** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-07 22:00**
+> 共 **3088** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-07 23:00**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3080/3080 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3088/3088 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 484 · **融资** 295 · **大模型** 266 · **NVIDIA** 242 · **Anthropic** 191 · **Google** 188 · **OpenAI** 183 · **AI 编程** 119
+**AI Agent** 485 · **融资** 297 · **大模型** 268 · **NVIDIA** 242 · **Anthropic** 191 · **Google** 188 · **OpenAI** 184 · **AI 编程** 119
 
 
-## 2026-12-07（周一）· 51 条
+## 2026-12-07（周一）· 66 条
 
 **当日要点**
 
+- `22:18` **Kora Security 融资 2000 万美元，将应用 AI 引入安全团队** — *Unite.AI*
 - `17:36` **国防科技公司 Arondite 完成 3000 万美元 A 轮融资，将 Cobalt AI 拓展至全欧洲** — *Unite.AI*
 - `21:00` **QIZ Security 完成 1900 万美元 A 轮融资，承诺在网络安全焦虑时代提供更佳加密** — *TechCrunch*
-- `18:40` **DatologyAI 完成 1 亿美元 B 轮融资，估值达 10 亿美元，助力 AI 业务扩张** — *Unite.AI*
 
 **全部资讯**
 
+- `22:51` **Meta 在欧盟全面推出 Muse AI 智能体**（原文：Meta Makes Muse AI Agent Available Across the European Union） — *Unite.AI* · [阅读原文](https://www.unite.ai/meta-makes-muse-ai-agent-available-across-the-european-union/)
+  - Meta 于 2026 年 12 月 7 日宣布，其 Muse 个人 AI 智能体已面向欧盟 18 岁及以上用户开放。此次上线提供的软件可在 iOS、Android 和 muse.ai 上规划并执行多步骤任务，也可通过 WhatsApp 进行对话。Muse 在大多数用途下免费，额外用量可选订阅方案。Meta 表示，未来数月将支持其 AI 眼镜。
+- `22:36` **Dashlane 推出 AI 顾问，支持基于浏览器的影子 AI 监管**（原文：Dashlane Launches AI Advisor With Browser-Based Shadow AI Oversight） — *Unite.AI* · [阅读原文](https://www.unite.ai/dashlane-launches-ai-advisor-with-browser-based-shadow-ai-oversight/)
+  - Dashlane 于 2026 年 12 月 7 日将 AI Advisor 推向全面可用，为 Omnix 管理员提供对话式手段，调查凭证风险与影子 AI——即员工使用雇主并不知情的人工智能工具。该助手包含在 Omnix Enterprise 和 Omnix Credential Protection 中，不额外收费；它可将发现结果与员工消息关联，并检查已识别风险是否下降。
+- `22:33` **IBM 研究估算动态短卷积带来的算力收益**（原文：IBM Research Estimates Compute Gains From Dynamic Short Convolutions） — *Unite.AI* · [阅读原文](https://www.unite.ai/ibm-research-estimates-compute-gains-from-dynamic-short-convolutions/)
+  - IBM 研究于 2026 年 12 月 7 日提出动态短卷积，这是对 Transformer 的一种轻量级补充，可让每个词元改变其混合邻近位置信息的方式。作者拟合的缩放定律表明，在相同损失下，其训练算力低于标准 Transformer；不过估算优势最大的配置也伴随最重的吞吐量代价。
+- `22:31` **OpenAI 为 ChatGPT 构建基于大模型的广告技术栈，年化收入运行率达 10 亿美元**（原文：OpenAI Builds LLM-Based Ad Stack for ChatGPT, Reaching $1B Revenue Run Rate） — *InfoQ AI* · [阅读原文](https://www.infoq.com/news/2026/12/openai-chatgpt-llm-ad-stack/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering)
+  - OpenAI 详细介绍了 ChatGPT 广告体系，其由定制的大模型编排器、语义检索和独立的拍卖服务组成，可依据对话情境挑选广告。该架构将广告投放与回答生成相分离，使 ChatGPT 在广告服务不可用或响应缓慢时仍能独立给出答案。该平台在不到 200 天的时间里实现了 10 亿美元的年化收入运行率。
+- `22:27` **Tidal 将清除 2900 万首无人问津的 AI 歌曲**（原文：Tidal is getting rid of 29 million AI songs nobody asked for） — *Ars Technica* · [阅读原文](https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/)
+  - 我就遇到过这样的事——我无意中听了 AI 音乐。最近一次随机播放时，我让 YouTube Music 的算法挑选歌曲，直到一首舞曲以诡异的重复旋律传入耳中；听上去就是有点不对劲。当我看到那 ChatGPT 风格的封面图时，怀疑得到了证实：我竟不知不觉跟着 AI 垃圾音乐一起嗨。有这种经历的并非只有我，AI 音乐正日益渗透到每一个流媒体服务。
+- `22:18` **Kora Security 融资 2000 万美元，将应用 AI 引入安全团队**（原文：Kora Security Raises $20M to Bring Applied AI to Security Teams） — *Unite.AI* · [阅读原文](https://www.unite.ai/kora-security-raises-20m-to-bring-applied-ai-to-security-teams/)
+  - Kora Security 于 2026 年 12 月 7 日宣布获得 2000 万美元融资，用于将应用 AI 引入企业安全团队。该公司将前置部署的 AI 工程师（与客户团队并肩工作）同智能体编排器及评估基础设施相结合，以构建、运行并维护定制的安全工作流。
+- `22:15` **Concierge 让语音与聊天理赔受理全天候运转**（原文：Voice And Chat Claims Intake Runs Around The Clock With Concierge） — *Unite.AI* · [阅读原文](https://www.unite.ai/voice-and-chat-claims-intake-runs-around-the-clock-with-concierge/)
+  - Guidewire 于 2026 年 12 月 7 日推出 Concierge，这是一系列 AI 智能体，可让投保人通过语音或聊天以 35 种语言提交车险和房主险理赔。这些智能体全天候处理首次损失通知（FNOL，即理赔的初始报告），并为理赔团队提供文字记录和格式一致的细节，用于分流和准备金设定。
+- `22:09` **特斯拉与 SpaceX 因估值分歧取消合并**（原文：Tesla, SpaceX call off merger over disagreements on valuation） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/)
+  - 特斯拉表示，同时正在解散为处理该合并而成立的专门委员会。
+- `22:04` **CoreWeave 定价 30 亿美元股权发行，为直至 2027 年的 AI 订单储备提供资金**（原文：CoreWeave Prices $3B Equity Offering to Fund AI Backlog Through 2027） — *Unite.AI* · [阅读原文](https://www.unite.ai/coreweave-prices-3b-equity-offering-to-fund-ai-backlog-through-2027/)
+  - CoreWeave 于 2026 年 12 月 7 日宣布一项融资方案，核心为定价 30 亿美元的股权发行、预期的客户预付款，以及另行定价的 43 亿美元定期贷款额度，以覆盖其截至 2027 年现有 AI 云订单储备所需的剩余母公司层面资本。
+- `22:00` **独家：Dashlane 新增影子 AI 检测，Omnix AI Advisor 正式全面可用**（原文：Exclusive: Dashlane adds shadow AI detection as Omnix AI Advisor reaches general availability） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/07/exclusive-dashlane-adds-shadow-ai-detection-as-omnix-ai-advisor-reaches-general-availability/)
+  - 凭证安全公司 Dashlane Inc. 今日宣布 Omnix AI Advisor 正式全面可用，这是其 Omnix 平台中的人工智能助手，管理员可用通俗语言询问凭证风险情况。
 - `22:00` **巴西押注自建人工智能能力**（原文：Brazil Bets on Building Its Own AI Capabilities） — *IEEE Spectrum AI* · [阅读原文](https://spectrum.ieee.org/brazil-ai-supercomputers-llms)
   - 巴西宣布将投资 23 亿雷亚尔（约合 4.1 亿美元）用于两个项目以扩大计算能力，目标是训练和运行本国自己的 AI 系统。在 AI 算力方面，巴西是拉丁美洲的领导者。这些投资进一步巩固了巴西在该地区的地位，但拉美在这一领域仍落后于世界其他地区。根据联合国拉丁美洲和加勒比经济委员会与智利国家人工智能中心（CENIA）近期发布的研究，即便在这些新项目之前，巴西也已占据拉美和加勒比地区 92% 的算力。
+- `22:00` **Pluto Security 发现：工具滥用是其 AI 智能体风险标记的主要来源**（原文：Pluto Security Finds Tool Misuse Leads Its AI Agent Risk Flags） — *Unite.AI* · [阅读原文](https://www.unite.ai/pluto-security-ai-agent-tool-misuse-report/)
+  - Pluto Security 的报告发现，滥用合法工具占其所监控 AI 对话中标记出的风险结果的 55%。
+- `22:00` **Silverfort 实验室研究聚焦如何阻止 AI 驱动的入侵**（原文：Silverfort Lab Study Puts the Focus on Stopping AI-Driven Intrusions） — *Unite.AI* · [阅读原文](https://www.unite.ai/silverfort-ai-lab-study-identity-defenses/)
+  - Silverfort 的受控 AI 安全演练表明，检测可疑活动与限制访问是两项截然不同的工作。
+- `22:00` **2027 年 AI 初创公司：精干团队将打造更大业务，也会触及新极限**（原文：AI Startups in 2027: Tiny Teams Will Build Bigger Businesses and Hit New Limits） — *Unite.AI* · [阅读原文](https://www.unite.ai/ai-startups-in-2027-tiny-teams-will-build-bigger-businesses-and-hit-new-limits/)
+  - 第一个客户在创始人熟睡时注册。产品跑通、款项到账，公司突然显得比打造它的人更为庞大。随后客户提出集成需求、安全审查，以及跨时区支持。规模化以不止一种形式到来。AI 赋予精干团队非凡的能力。
+- `22:00` **Cohere 更新开源转录模型，推出 nano 版本**（原文：Cohere updates its open-source transcription model, launches a nano version） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/)
+  - Cohere 的转录模型具备整洁语音模式，适合听写场景。
+- `21:59` **Cohere 发布开放权重 Transcribe 2 模型，支持词级时间戳**（原文：Cohere Releases Open-Weight Transcribe 2 Models With Word Timestamps） — *Unite.AI* · [阅读原文](https://www.unite.ai/cohere-releases-open-weight-transcribe-2-models-with-word-timestamps/)
+  - Cohere 于 2026 年 12 月 7 日发布 Transcribe 2 和 Transcribe 2 Nano 两款开放权重自动语音识别模型，覆盖 14 种语言。两者均新增词级时间戳、自动口语检测，以及逐字或整洁输出模式，使单一模型既能生成转录文本，又能在音频中定位每个词。Transcribe 2 拥有 20 亿参数，Nano 为 4.5 亿并具备相同功能集。
 - `21:32` **我们本想让技术更懂我们，却没想过它会懂到这种程度**（原文：We Wanted Technology to Know Us Better, We Didn’t Think About How Much.） — *Unite.AI* · [阅读原文](https://www.unite.ai/enterprise-ai-agent-privacy-controls/)
   - 随着人工智能越来越深入地嵌入企业运营，围绕隐私的讨论正在发生变化。它不再仅限于系统能访问哪些信息。我们还必须追问：系统能从这些信息中推断出什么、能影响哪些决策、以及被授权采取哪些行动。试想一个接入组织内部知识库、客户记录、支持平台与运营工具的 AI 智能体。
 - `21:28` **QIZ Security 完成 A 轮融资，规模化推进 AI 密码态势管理**（原文：QIZ Security Raises Series A to Scale AI Cryptographic Posture Management） — *Unite.AI* · [阅读原文](https://www.unite.ai/qiz-security-raises-series-a-to-scale-ai-cryptographic-posture-management/)
@@ -6486,13 +6516,13 @@
 - `00:00` **人工智能公司真的很想购买你的工作文件和电子邮件**（原文：AI Companies Really, Really Want to Buy Your Work Files and Emails） — *Wired* · [阅读原文](https://www.wired.com/story/ai-companies-really-really-want-to-buy-your-work-files-and-emails/)
   - 数据经纪人正在收集各种内部企业文件，以帮助训练人工智能模型。并非每个人都很高兴。
 
-## 2026-11-06（周五）· 13 条
+## 2026-11-06（周五）· 6 条
 
 **当日要点**
 
 - `23:54` **Ramp 数据显示：Anthropic 临近 IPO 之际，AI 支出却陷入停滞** — *TechCrunch*
-- `22:41` **艾 2 发布了 ToyBlocks，以测试机器人如何学习和失败** — *Unite.AI*
 - `23:02` **布鲁克菲尔德报告人工智能工厂管道和 250 亿美元季度筹款** — *Unite.AI*
+- `23:55` **前沿雷达 #5：AGI 近在眼前，为何众人纷纷离开？新兴实验室及其押注** — *The Decoder*
 
 **全部资讯**
 
@@ -6508,34 +6538,20 @@
   - 现在判断中期选举后企业供应商中最终的赢家与输家或许为时过早，但初步判断是：大型科技公司胜出，而芯片制造商、新云服务商等数据中心供应方失利。又或者，所有人都是输家？
 - `23:02` **布鲁克菲尔德报告人工智能工厂管道和 250 亿美元季度筹款**（原文：Brookfield Reports AI Factory Pipeline and $25B Quarterly Fundraising） — *Unite.AI* · [阅读原文](https://www.unite.ai/brookfield-reports-ai-factory-pipeline-and-25b-quarterly-fundraising/)
   - 布鲁克菲尔德资产管理公司于 2026 年 11 月 6 日公布了第三季度业绩，报告了 2026 年 9 月 30 日结束的季度的 250 亿美元筹款，以及更高的费用和可分配收益。该公告还详细介绍了全球人工智能工厂项目管道，将人工智能构建放在更广泛的资本筹集季度内。
-- `23:00` **人工智能发展失踪的资产负债表问题是：实际上是什么被验证的？**（原文：The AI boom’s missing balance-sheet question: What has actually been verified?） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/06/the-ai-booms-missing-balance-sheet-question-what-has-actually-been-verified/)
-  - 人工智能基础设施的承诺比合同能力与经济价值的证据更快地增长。我在纽约证券交易所工作了 13 年。
-- `22:41` **艾 2 发布了 ToyBlocks，以测试机器人如何学习和失败**（原文：Ai2 Releases ToyBlocks to Test How Robots Learn and Fail） — *Unite.AI* · [阅读原文](https://www.unite.ai/ai2-releases-toyblocks-to-test-how-robots-learn-and-fail/)
-  - 艾 2 于 2026 年 11 月 6 日发布了 ToyBlocks，作为其 FoundationWorlds 框架中的第一个环境，将开放的机器人模拟与生成示范，两个训练有素的模型和评估工具结合起来。该框架旨在使机器人学习实验可重复，失败更容易追踪。设置将模拟的臂和标签的块放在桌面上。
-- `22:40` **Amazon 将基于文字的购物添加到 Alexa 购物**（原文：Amazon Adds Text-Based Purchasing to Alexa for Shopping） — *Unite.AI* · [阅读原文](https://www.unite.ai/amazon-adds-text-based-purchasing-to-alexa-for-shopping/)
-  - Amazon 于 2026 年 11 月 6 日宣布，Alexa 为了购物现在可以通过短信找到产品，构建购物车和完成购买。该功能将从一个小型的仅供邀请的美国客户群体开始，数以百万计的客户将在宣布后的几周内获得该选项。通过文字线购买客户可以将多个请求结合到一个信息中，例如在寻找生日礼物时更换狗粮和纸巾。
-- `22:32` **执行人工智能简报的起：CEO 如何在智能体时代开始他们的日子**（原文：The Rise of the Executive AI Briefing: How CEOs Start Their Day in the Agentic Era） — *Unite.AI* · [阅读原文](https://www.unite.ai/executive-ai-briefings-context-graphs/)
-  - 多年来，「数据驱动的领导」意味着某种版本的早晨仪式，其中首席执行官将一个静态仪表板，漫长的电子邮件线程滚动，并在前一天晚上准备的精心组装的简报板中翻转。当市场，客户行为和运营每周发生变化时，这种工作流程几乎不够。而在人工智能时代，信号的转变是每小时的，它不再足够快速，足够丰富或足够互动。
-- `22:25` **印西利科医学宣布开源长寿 grokAI 系统**（原文：Insilico Medicine Announces Open-Source Longevity Grok AI System） — *Unite.AI* · [阅读原文](https://www.unite.ai/insilico-medicine-announces-open-source-longevity-grok-ai-system/)
-  - 2026 年 11 月 6 日，Insilico Medicine 宣布了 Longevity Grok，这是一个开源系统，该系统使用 Grok Bot 上最多的 30 个 AI 智能体来组织碎片化的健康记录，提出干预措施，并获得后期生物标记结果。
-- `22:21` **原子工业公司将六名认证的 AI 同事加入其 IT 市场**（原文：Atomicwork Adds Six Certified AI Coworkers to Its IT Marketplace） — *Unite.AI* · [阅读原文](https://www.unite.ai/atomicwork-adds-six-certified-ai-coworkers-to-its-it-marketplace/)
-  - 2026 年 11 月 6 日，Atomicwork 在其 AI 同事市场上推出了六名预建，认证的 AI 同事，目标是重复性，大量的 IT 服务工作，包括角色特定评估，验证的集成和访问，批准，支出和审计控制。该组合将 Atom，在 Slack，Teams 和门户端中处理员工 IT 请求，与 Access Ops Manager 对从接入到配置的请求进行配对。
-- `22:10` **在阻止 Muse 之后，Amazon 现在让用户发短信 Alexa 帮助他们购物**（原文：After blocking Muse, Amazon now lets users text Alexa to help them shop） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/06/after-blocking-muse-amazon-now-lets-users-text-alexa-to-help-them-shop/)
-  - Amazon 表示，该功能将在未来几周内推出到数百万用户。
 
 ## 信源分布
 
-- *Unite.AI* 1435 条 `████████████████████`
+- *Unite.AI* 1440 条 `████████████████████`
 - *SiliconANGLE* 335 条 `█████`
-- *TechCrunch* 270 条 `████`
+- *TechCrunch* 271 条 `████`
 - *The Decoder* 234 条 `███`
 - *The Verge* 174 条 `██`
 - *Wired* 95 条 `█`
 - *Marktechpost* 92 条 `█`
-- *InfoQ AI* 82 条 `█`
+- *InfoQ AI* 83 条 `█`
 - *OpenAI* 80 条 `█`
 - *Simon Willison* 59 条 `█`
-- *Ars Technica* 52 条 `█`
+- *Ars Technica* 53 条 `█`
 - *NVIDIA Blog* 36 条 `█`
 - *ML Mastery* 32 条 `█`
 - *MIT News AI* 27 条 `█`

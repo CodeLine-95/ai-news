@@ -1,0 +1,102 @@
+{
+  "results": {
+    "light_zh": {
+      "dataTheme": "light",
+      "bodyBg": "rgb(244, 247, 251)",
+      "entryBefore": 0,
+      "pad": "0px",
+      "syncBtns": 0,
+      "entries": 3088,
+      "total": "3088"
+    },
+    "dark_zh": {
+      "dataTheme": "dark",
+      "bodyBg": "rgb(7, 12, 22)",
+      "entryBefore": 0,
+      "pad": "0px",
+      "syncBtns": 0,
+      "entries": 3088,
+      "total": "3088"
+    },
+    "light_en": {
+      "dataTheme": "light",
+      "bodyBg": "rgb(244, 247, 251)",
+      "entryBefore": 0,
+      "pad": "0px",
+      "syncBtns": 0,
+      "entries": 3088,
+      "total": "3088"
+    },
+    "auto_light": {
+      "dataTheme": "light",
+      "bodyBg": "rgb(244, 247, 251)",
+      "entryBefore": 0,
+      "pad": "0px",
+      "syncBtns": 0,
+      "entries": 3088,
+      "total": "3088"
+    },
+    "auto_dark": {
+      "dataTheme": "dark",
+      "bodyBg": "rgb(7, 12, 22)",
+      "entryBefore": 0,
+      "pad": "0px",
+      "syncBtns": 0,
+      "entries": 3088,
+      "total": "3088"
+    },
+    "mobile": {
+      "dataTheme": "light",
+      "bodyBg": "rgb(244, 247, 251)",
+      "entryBefore": 0,
+      "pad": "0px",
+      "syncBtns": 0,
+      "entries": 3088,
+      "total": "3088"
+    },
+    "online": {
+      "dataTheme": "light",
+      "bodyBg": "rgb(244, 247, 251)",
+      "entryBefore": 0,
+      "pad": "0px",
+      "syncBtns": 0,
+      "entries": 3088,
+      "total": "3088"
+    }
+  },
+  "checks": {
+    "light_zh:entry::before=0": true,
+    "light_zh:metrics_padding=0": true,
+    "light_zh:no_sync_btn": true,
+    "light_zh:entries>0": true,
+    "dark_zh:entry::before=0": true,
+    "dark_zh:metrics_padding=0": true,
+    "dark_zh:no_sync_btn": true,
+    "dark_zh:entries>0": true,
+    "light_en:entry::before=0": true,
+    "light_en:metrics_padding=0": true,
+    "light_en:no_sync_btn": true,
+    "light_en:entries>0": true,
+    "auto_light:entry::before=0": true,
+    "auto_light:metrics_padding=0": true,
+    "auto_light:no_sync_btn": true,
+    "auto_light:entries>0": true,
+    "auto_dark:entry::before=0": true,
+    "auto_dark:metrics_padding=0": true,
+    "auto_dark:no_sync_btn": true,
+    "auto_dark:entries>0": true,
+    "mobile:entry::before=0": true,
+    "mobile:metrics_padding=0": true,
+    "mobile:no_sync_btn": true,
+    "mobile:entries>0": true,
+    "online:entry::before=0": true,
+    "online:metrics_padding=0": true,
+    "online:no_sync_btn": true,
+    "online:entries>0": true,
+    "light=data-theme light": true,
+    "dark=data-theme dark": true,
+    "auto_light follows system": true,
+    "auto_dark follows system": true
+  },
+  "all_pass": true
+}
