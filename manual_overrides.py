@@ -3850,6 +3850,9 @@ TITLE_OVERRIDES = {
     "Cohere's Transcribe 2 tops open-weight speech recognition benchmarks": 'Cohere 的 Transcribe 2 登顶开放权重语音识别基准',
     'AI’s cryptography scare exposed a communication problem that isn’t going away': 'AI 引发的密码学恐慌暴露了挥之不去的沟通问题',
     'Nvidia, Microsoft, and OpenAI team up to connect AI agents': 'NVIDIA、微软与 OpenAI 联手打通 AI 智能体',
+    'Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz': '伊朗称缴获了在霍尔木兹海峡附近救起 F-16 飞行员的美军无人艇',
+    'Join Google and Kaggle’s new AI Evaluation Intensive': 'Google 与 Kaggle 推出全新「AI 评估强化营」',
+    'What does it mean to be a scientist in a world with AI?': '在 AI 时代，成为科学家意味着什么？',
 }
 
 SUMMARY_OVERRIDES = {
@@ -7696,4 +7699,7 @@ SUMMARY_OVERRIDES = {
     "Cohere's Transcribe 2 tops open-weight speech recognition benchmarks": '随着 Transcribe 2 与 Transcribe 2 Nano 的发布，Cohere 推出了两款用于自动语音识别（ASR）的开放权重新模型。',
     'AI’s cryptography scare exposed a communication problem that isn’t going away': '密码学通过将银行信息、国家机密等敏感数据隐藏在极其复杂的数学运算之后来保护它们——运行正常时，人们几乎不会注意到它的存在。但上周，它似乎成了 AI 圈内人人都谈的话题。一系列由 AI 驱动的突破，为 AI 领导者长期警告的那类危机提供了一次预演。当 AI 威胁到我们都依赖的东西时，业界与美国政府能否与公众良好沟通？从这场彩排来看，结果是一场灾难。MIT 计算机科学教授 Vinod Vaikuntanathan 坐在前排见证了这一切。这场风波的起点是他在 11 月于 MIT 主办的一场闭门会议，会上密码学领域的顶尖研究人员讨论了 Anthropic 发来的新研究。',
     'Nvidia, Microsoft, and OpenAI team up to connect AI agents': '据彭博社此前报道，OpenAI、NVIDIA、微软与 Notion 正支持一项新倡议，旨在跨平台连接 AI 智能体。在周一发布的公告中，这些公司承诺采用新的及现有的「互操作上下文」（Interoperable Context）标准，使不同 AI 智能体之间能够共享技能、插件与指令。声明称：「展望未来，我们这些构建智能体与上下文系统的公司，承诺扩大对互操作上下文标准的支持。在标准已经存在的地方，我们将采用并扩展它们；在尚不存在的地方，我们将随 AI 的发展共同制定。」',
+    'Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz': '在 F-16 战机被美军另一架战机误击落后，一艘美军无人艇成功从霍尔木兹海峡附近海域救起了飞行员。不过，伊朗如今声称缴获了参与救援的无人艇。据美军中央司令部（CENTCOM）在社交媒体上的帖文，这起事件发生于 12 月 4 日，当时美军正在应对伊朗“针对商业航运及霍尔木兹海峡内外美军出动的多架无人机与导弹威胁”。美方将飞行员被迫弹射逃生归因于“另一架美国飞机的错误瞄准”，飞行员获救后“状况良好”。据美联社报道，一名未具名美国官员证实，F-16 是在被其他美军部队射击后坠毁的。',
+    'Join Google and Kaggle’s new AI Evaluation Intensive': 'Google 宣布与 Kaggle 合作推出为期 5 天的「AI 评估强化营」课程，现已开放报名。',
+    'What does it mean to be a scientist in a world with AI?': '当越来越先进的人工智能系统能够快速解决最棘手的科学难题时，人类研究者与研究型大学将扮演什么角色？这是 MIT 校长 Sally Kornbluth 与诺贝尔奖得主、Google DeepMind 联合创始人兼董事长、Isomorphic Labs 创始人兼 CEO、Alphabet 首席科学家 Demis Hassabis 对话中的核心议题。12 月 3 日，这场活动在 MIT Kresge 礼堂举行，现场座无虚席，由 McGovern 脑科学研究所主办。对话中，Kornbluth 向 Hassabis 提出了观众提交的一系列问题；Hassabis 曾是 McGovern 研究所博士后，因在蛋白质结构预测 AI 系统 AlphaFold 上的开创性工作而共同获得 2024 年诺贝尔化学奖。',
 }
