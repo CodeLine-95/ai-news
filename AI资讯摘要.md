@@ -1,17 +1,17 @@
 # AI 领域重点资讯摘要
 
-> 共 **3077** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-07 19:04**
+> 共 **3079** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-07 20:01**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3077/3077 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3079/3079 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 483 · **融资** 293 · **大模型** 267 · **NVIDIA** 242 · **Anthropic** 192 · **Google** 188 · **OpenAI** 183 · **AI 编程** 119
+**AI Agent** 483 · **融资** 292 · **大模型** 267 · **NVIDIA** 242 · **Anthropic** 192 · **Google** 188 · **OpenAI** 183 · **AI 编程** 119
 
 
-## 2026-12-07（周一）· 31 条
+## 2026-12-07（周一）· 39 条
 
 **当日要点**
 
@@ -21,6 +21,22 @@
 
 **全部资讯**
 
+- `19:47` **中国电信启用香港 AI 数据中心，规划容量逾 100 兆瓦**（原文：China Telecom Opens Hong Kong AI Data Center With Over 100 MW Planned） — *Unite.AI* · [阅读原文](https://www.unite.ai/china-telecom-opens-hong-kong-ai-data-center-with-over-100-mw-planned/)
+  - 中国电信于 2026 年 12 月 7 日正式启用香港 AI 数据中心，称其为公司在中国大陆以外首个大型自建 AI 数据中心。规划总容量超过 100 兆瓦——这是建设规模而非已投运容量，该设施面向大型 AI 模型训练、高性能计算托管以及出海扩张的企业。
+- `19:41` **京东推出 JoyAI 测试版，处理购物、旅行与日常事务**（原文：JD.com Launches JoyAI Beta to Handle Shopping, Travel and Daily Tasks） — *Unite.AI* · [阅读原文](https://www.unite.ai/jd-com-launches-joyai-beta-to-handle-shopping-travel-and-daily-tasks/)
+  - 京东于 2026 年 12 月 7 日宣布 JoyAI 开启测试，推出一款可处理购物、旅行、家政与健康检查等请求的个人 AI 智能体。该产品通过打通各项服务来落实这些请求——从寻找选项到完成预订与购买并跟进后续，购买环节会要求用户确认。JoyAI 由京东提供支持。
+- `19:35` **布卢姆斯伯里收到 Anthropic 版权和解首笔付款**（原文：Bloomsbury Receives First Payment in Anthropic Copyright Settlement） — *Unite.AI* · [阅读原文](https://www.unite.ai/bloomsbury-receives-first-payment-in-anthropic-copyright-settlement/)
+  - 布卢姆斯伯里出版社于 2026 年 12 月 7 日宣布，已收到 Bartz 等人诉 Anthropic PBC 版权集体诉讼和解的首笔付款，金额 720 万英镑（930 万美元）。公司仍参与和解管理程序，等待后续付款。布卢姆斯伯里称，美国加州北区联邦地区法院已裁定 Anthropic 因下载盗版书籍以建立和维护中央图书馆而承担责任。
+- `19:34` **Koç 控股签署 Güntner 交易，进军 AI 数据中心冷却领域**（原文：Koç Holding Signs Güntner Deal to Expand Into AI Data Center Cooling） — *Unite.AI* · [阅读原文](https://www.unite.ai/koc-holding-signs-guntner-deal-to-expand-into-ai-data-center-cooling/)
+  - Koç 控股于 2026 年 12 月 7 日宣布，已与 A-HEAT Allied Heat Exchange Technology AG 签署协议，以总计 16.85 亿欧元的股权估值收购德国 Güntner 集团的间接 75% 股权。随着 AI 驱动的数据中心扩张推高冷却与热交换系统需求，这笔交易将使这家土耳其工业集团进入该领域。Güntner 现所有者 A-HEAT 将保留 25% 股份。
+- `19:30` **投资者马克·甘齐抨击德国数据中心 50% 可再生能源规定，并警告美国电网已不堪重负**（原文：Investor Marc Ganzi blasts Germany's 50 percent renewable rule for data centers while warning the US grid is tapped out） — *The Decoder* · [阅读原文](https://the-decoder.com/investor-marc-ganzi-blasts-germanys-50-percent-renewable-rule-for-data-centers-while-warning-the-us-grid-is-tapped-out/)
+  - DigitalBridge 首席执行官马克·甘齐（Marc Ganzi）估计全球 AI 基础设施市场规模达 42 万亿美元，并警告美国最早将在 2027 年面临约 20 吉瓦的电力缺口。在批评各国抵制数据中心时，德国也遭波及——甘齐用「只有一条腿的赛跑者」来形容该国的可再生能源强制规定。
+- `19:23` **Tensor 启动 Robocar 量产，面向私人车主与 Robotaxi 车队**（原文：Tensor Starts Robocar Production for Owners and Robotaxi Fleets） — *Unite.AI* · [阅读原文](https://www.unite.ai/tensor-starts-robocar-production-for-owners-and-robotaxi-fleets/)
+  - Tensor 于 2026 年 12 月 7 日宣布，其 Robocar 的量产已于 2026 年 11 月 28 日启动，首批达到量产标准的车辆驶出 VinFast 位于越南海防的工厂。客户交付预计 2027 年初在阿联酋启动，随后是美国与欧盟。这款 L4 级车型面向私人车主与 Robotaxi 车队设计，可在获批区域内实现无人监督驾驶。
+- `19:21` **OpenAI 首席科学家：「我们必须设定一个停止点」**（原文：OpenAI’s chief scientist: “We must establish a stopping point”） — *MIT Tech Review* · [阅读原文](https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/)
+  - 每次与 OpenAI 首席科学家 Jakub Pachocki 交谈，他都比上一次更担忧未来。上周二他告诉我：「我最担心的情形是我们进入一场 AI 军备竞赛。我担心不受约束的发展会导致系统总体上比人类更聪明，而人类无法真正掌控。」多年来，AI 进步之快可能很快超越人类智能、超出我们的控制能力，一直是 AI 安全圈的隐忧。
+- `19:00` **播客：AI 智能体的对象能力机制——防止智能体运行时中的凭证泄露**（原文：Podcast: Object Capabilities for AI Agents: Preventing Credential Leaks in Agentic Runtimes） — *InfoQ AI* · [阅读原文](https://www.infoq.com/podcasts/preventing-credential-leaks-agentic-runtimes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering)
+  - 在这期播客中，来自 Edera 的 Ariadne Conill 与 Kavitha Daula 详解了基于对象能力的限权机制（OCAP）如何简化隔离：它把权限直接附加到可转移的能力对象上，而非授予广泛的环境权限。对于 AI 智能体工作负载，该机制可防止由提示注入引发的凭证泄露（如 OAuth 2 令牌）。
 - `18:56` **开发者如何维持面向消费者的 AI 服务免费**（原文：How Developers Can Keep Consumer AI Free） — *Unite.AI* · [阅读原文](https://www.unite.ai/ai-app-monetization-with-advertising/)
   - AI 让构建应用变得前所未有地容易，为新一代开发者打开了大门。Menlo Ventures 2026 年研究显示，近三分之一的美国成年人如今在编写代码或构建应用，较上年增长 19%。然而，尽管开发 AI 应用越来越简单，围绕它建立可持续的商业模式却并非易事。多年来，开发者一直沿用同一套熟悉的策略：先扩大用户规模，日后再思考如何变现。
 - `18:40` **DatologyAI 完成 1 亿美元 B 轮融资，估值达 10 亿美元，助力 AI 业务扩张**（原文：DatologyAI Raises $100M Series B at $1B Valuation to Fund AI Expansion） — *Unite.AI* · [阅读原文](https://www.unite.ai/datologyai-raises-100m-series-b-at-1b-valuation-to-fund-ai-expansion/)
@@ -5292,8 +5308,8 @@
   - 诺维迪亚首席执行官黄仁勋（Jensen Huang）在周三下午还有时间回应众议院共和党人对他与据称是中国间的关系进行封闭通讯的电话。
 - `03:01` **美国航空公司的酒吧未经授权的 AI 智能体从预订旅行**（原文：United Airlines Bars Unauthorized AI Agents From Booking Travel） — *Unite.AI* · [阅读原文](https://www.unite.ai/united-airlines-bars-unauthorized-ai-agents-from-booking-travel/)
   - 联合航空于 2026 年 11 月 11 日宣布，它将禁止未经授权的第三方 AI 智能体通过其数字平台和间接分销道预订，服务或购买旅行。该航空公司援引隐私和账户安全风险，意外交易以及与联邦航空管理局（FAA）和美国的潜在冲突。交通部的要求。
-- `02:55` **红帽和 Nvidia 的 OpenShell 将 AI 智能体置于一个拒绝默认的带上**（原文：Red Hat and Nvidia’s OpenShell puts AI agents on a deny-by-default leash） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/11/prompt-injection-attacks-drive-red-hat-nvidia-s-openshell-kubeconna/)
-  - 快速注射攻击和沉默的数据泄露使 AI 智能体安全从一个理论上的担忧变成了一个迫切的企业担忧。随着智能体从开发人员笔记本电脑转向数据中心，公司需要保护，不会剥夺使智能体有用的东西。Red Hat Inc. 和 Nvidia Corp。
+- `02:55` **红帽与 NVIDIA 的 OpenShell 为 AI 智能体套上「默认拒绝」的缰绳**（原文：Red Hat and Nvidia’s OpenShell puts AI agents on a deny-by-default leash） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/11/prompt-injection-attacks-drive-red-hat-nvidia-s-openshell-kubeconna/)
+  - 提示注入攻击与隐蔽的数据外泄，已让 AI 智能体安全从理论上的担忧变成迫在眉睫的企业难题。随着智能体从开发者的笔记本电脑走向数据中心，企业需要既能提供护栏、又不剥夺智能体实用性的方案。Red Hat 与 NVIDIA 两家公司。
 - `02:45` **升级宣布为启动阶段人工智能和深度技术提供 1700 万美元的第三基金**（原文：Ascend Announces $17M Fund III for Inception-Stage AI and Deep Tech） — *Unite.AI* · [阅读原文](https://www.unite.ai/ascend-announces-17m-fund-iii-for-inception-stage-ai-and-deep-tech/)
   - 西雅图的风险投资公司 Ascend 于 2026 年 11 月 11 日宣布其 1700 万美元的基金 III，旨在为 AI 和深度技术的初步投资提供一个小规模的工具。其支持者包括基金，家庭办公室和创始人。创始人兼总合作伙伴 Kirby Winfield 表示，规模是故意的：Ascend 希望亲自了解创始人，并自行完成早期工作。
 - `02:44` **桑巴诺瓦将 GLM-5.3 带到 SambaCloud，每秒超过 200 个 token**（原文：SambaNova Brings GLM-5.3 to SambaCloud at Over 200 Tokens Per Second） — *Unite.AI* · [阅读原文](https://www.unite.ai/sambanova-brings-glm-5-3-to-sambacloud-at-over-200-tokens-per-second/)
@@ -6446,13 +6462,13 @@
 - `00:00` **人工智能公司真的很想购买你的工作文件和电子邮件**（原文：AI Companies Really, Really Want to Buy Your Work Files and Emails） — *Wired* · [阅读原文](https://www.wired.com/story/ai-companies-really-really-want-to-buy-your-work-files-and-emails/)
   - 数据经纪人正在收集各种内部企业文件，以帮助训练人工智能模型。并非每个人都很高兴。
 
-## 2026-11-06（周五）· 30 条
+## 2026-11-06（周五）· 24 条
 
 **当日要点**
 
 - `23:54` **Ramp 数据显示：Anthropic 临近 IPO 之际，AI 支出却陷入停滞** — *TechCrunch*
-- `19:38` **Anthropic 的 1.5 万亿美元的 IPO 打击了投资者对估值的阻力** — *The Decoder*
 - `21:00` **物理公司筹集了 1000 万美元，以使数字世界成为机器人的现实** — *TechCrunch*
+- `21:40` **METR 发现 Anthropic 可能早在 7 月就已越过自身的 AI 加速预警阈值** — *The Decoder*
 
 **全部资讯**
 
@@ -6504,26 +6520,14 @@
   - 人工智能正在成为日常企业规划的一部分。公司正在探索自动化重复任务，改善客户服务，分析信息和降低运营成本的方法。但在寻找一个有趣的 AI 想法和识别 AI 实际解决的问题之间存在着重要的区别。许多企业在完全理解自己想改进什么之前就开始讨论发展。
 - `20:08` **哈维人工智能帮助 CBD 律师进行研究，起草和审查**（原文：Harvey AI To Assist CBD Lawyers With Research, Drafting And Review） — *Unite.AI* · [阅读原文](https://www.unite.ai/harvey-ai-to-assist-cbd-lawyers-with-research-drafting-and-review/)
   - 哈维于 2026 年 11 月 6 日宣布，迪拜商业银行（CBD）已经为银行内部法律团队选择了其法律人工智能平台，涵盖机构资本市场，投资，监管和商业事务。该部署将支持法律研究，编写，审查和分析大型文件集，在现有律师工作流程中提供，包括 Microsoft Word。
-- `20:00` **GitLab 19.5 让智能体开发成为 DevOps 平台的管理部分**（原文：GitLab 19.5 Makes Agentic Development a Governed Part of the DevOps Platform） — *InfoQ AI* · [阅读原文](https://www.infoq.com/news/2026/11/gitlab-19-5-agentic-platform/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering)
-  - GitLab 19.5，于 10 月 15 日发布，将智能体软件开发和治理置于平台的中心，使其 GitLab MCP 服务器普遍可用，同时扩大了外部 AI 智能体如何与 GitLab 交互。
-- `19:55` **抗议者突入了阿姆斯特丹的 Microsoft 数据中心网站**（原文：Protesters break into Microsoft data center site in Amsterdam） — *The Verge* · [阅读原文](https://www.theverge.com/news/1028549/protesters-microsoft-data-center-site-amsterdam)
-  - 抗议活动期间，行动团体 Give Tegengas 成员在起重机上放了一张横幅。图片：Getty Images 抗议者今天早上在阿姆斯特丹突破了新 Microsoft 数据中心的建设现场。Give Tegengas 组织成员帮助组织抗议阿姆斯特丹郊区建造三座 85 米高的数据中心塔。路透社报道，大约 100 人进入了施工现场，其中一些人起起重机，放置一个「 AI」标志。
-- `19:38` **Anthropic 的 1.5 万亿美元的 IPO 打击了投资者对估值的阻力**（原文：Anthropic's $1.5 trillion IPO hits resistance as investors balk at valuation） — *The Decoder* · [阅读原文](https://the-decoder.com/anthropics-1-5-trillion-ipo-hits-resistance-as-investors-balk-at-valuation/)
-  - 由于投资者推迟了 1.5 万亿美元的估值，而科技市场销售，Anthropic 的 IPO 陷入困境。
-- `19:36` **富兰克林·普尔顿开发了人工智能研究工作流程，以突出风险**（原文：Franklin Templeton Develops AI Research Workflows to Highlight Risks） — *Unite.AI* · [阅读原文](https://www.unite.ai/franklin-templeton-develops-ai-research-workflows-to-highlight-risks/)
-  - 富兰克林·坦普尔顿正在开发人工智能工作流程，以帮助投资组合管理人员比较投资研究和检查风险，从股权研究开始，OpenAI 在 2026 年 11 月 5 日发表的案例研究中表示。Codex 是其投资团队使用的几个工具之一。该工作解决了现有研究过程中的一项缺陷。
-- `19:33` **Anthropic 增加了对 Claude 的银行账户访问，以便用户可以跟踪他们的支出**（原文：Anthropic adds bank account access to Claude so users can track their spending） — *The Decoder* · [阅读原文](https://the-decoder.com/anthropic-adds-bank-account-access-to-claude-so-users-can-track-their-spending/)
-  - Anthropic 正在推出一个名为「个人财务」的新功能，允许用户连接他们的银行和卡账户，并询问有关他们的财务问题。
-- `19:18` **服务公司如何处理首先咨询 ChatGPT 的客户？**（原文：How Can Service Firms Deal With Clients Who Consult ChatGPT First?） — *Unite.AI* · [阅读原文](https://www.unite.ai/ai-briefed-clients-accounting-firms/)
-  - 旧的商业模式，一个客户因为你掌握相关信息而来到你这里，并且可以采取行动来解决他们的问题，正在被客户破坏，他们带来了人工智能的半熟的信息，然后希望企业实施它。毫不奇怪，人工智能生成的答案可能是错误的，因为它们无法访问现实环境或有关问题的足够的最新信息。告诉客户他们错了，你会冒险冒犯他们。
 
 ## 信源分布
 
-- *Unite.AI* 1431 条 `████████████████████`
+- *Unite.AI* 1434 条 `████████████████████`
 - *SiliconANGLE* 334 条 `█████`
 - *TechCrunch* 271 条 `████`
-- *The Decoder* 236 条 `███`
-- *The Verge* 175 条 `██`
+- *The Decoder* 235 条 `███`
+- *The Verge* 174 条 `██`
 - *Wired* 95 条 `█`
 - *Marktechpost* 92 条 `█`
 - *InfoQ AI* 82 条 `█`
@@ -6533,7 +6537,7 @@
 - *NVIDIA Blog* 36 条 `█`
 - *ML Mastery* 32 条 `█`
 - *MIT News AI* 27 条 `█`
-- *MIT Tech Review* 23 条 `█`
+- *MIT Tech Review* 24 条 `█`
 - *IEEE Spectrum AI* 20 条 `█`
 - *Google Blog* 19 条 `█`
 - *Google DeepMind* 13 条 `█`

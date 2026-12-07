@@ -2003,7 +2003,7 @@
   "US corporate AI spending hits a new high in October, but growth slows to 1.65 percent": "美国企业人工智能支出在 10 月达到新的高点，但增长放缓到 1.65%",
   "With $720M round, Britain’s Fractile gets a leg up in the race for AI chips": "凭借 7.2 亿美元的资金，英国斯碎的公司在人工智能芯片竞赛中获得了领先地位",
   "United Airlines Bars Unauthorized AI Agents From Booking Travel": "美国航空公司的酒吧未经授权的 AI 智能体从预订旅行",
-  "Red Hat and Nvidia’s OpenShell puts AI agents on a deny-by-default leash": "红帽和 Nvidia 的 OpenShell 将 AI 智能体置于一个拒绝默认的带上",
+  "Red Hat and Nvidia’s OpenShell puts AI agents on a deny-by-default leash": "红帽与 NVIDIA 的 OpenShell 为 AI 智能体套上「默认拒绝」的缰绳",
   "Ascend Announces $17M Fund III for Inception-Stage AI and Deep Tech": "升级宣布为启动阶段人工智能和深度技术提供 1700 万美元的第三基金",
   "SambaNova Brings GLM-5.3 to SambaCloud at Over 200 Tokens Per Second": "桑巴诺瓦将 GLM-5.3 带到 SambaCloud，每秒超过 200 个 token",
   "Browse tools.simonwillison.net by tag": "通过标签浏览工具。simonwillison.net",
@@ -3777,5 +3777,13 @@
   "Arondite Raises $30M Series A to Expand Cobalt AI Across Europe": "国防科技公司 Arondite 完成 3000 万美元 A 轮融资，将 Cobalt AI 拓展至全欧洲",
   "Why AI Is Illogically Drawn to Human Hands": "为何 AI 会不合逻辑地被人类手部吸引",
   "DatologyAI Raises $100M Series B at $1B Valuation to Fund AI Expansion": "DatologyAI 完成 1 亿美元 B 轮融资，估值达 10 亿美元，助力 AI 业务扩张",
-  "How Developers Can Keep Consumer AI Free": "开发者如何维持面向消费者的 AI 服务免费"
+  "How Developers Can Keep Consumer AI Free": "开发者如何维持面向消费者的 AI 服务免费",
+  "Podcast: Object Capabilities for AI Agents: Preventing Credential Leaks in Agentic Runtimes": "播客：AI 智能体的对象能力机制——防止智能体运行时中的凭证泄露",
+  "OpenAI’s chief scientist: “We must establish a stopping point”": "OpenAI 首席科学家：「我们必须设定一个停止点」",
+  "Tensor Starts Robocar Production for Owners and Robotaxi Fleets": "Tensor 启动 Robocar 量产，面向私人车主与 Robotaxi 车队",
+  "Investor Marc Ganzi blasts Germany's 50 percent renewable rule for data centers while warning the US grid is tapped out": "投资者马克·甘齐抨击德国数据中心 50% 可再生能源规定，并警告美国电网已不堪重负",
+  "Koç Holding Signs Güntner Deal to Expand Into AI Data Center Cooling": "Koç 控股签署 Güntner 交易，进军 AI 数据中心冷却领域",
+  "Bloomsbury Receives First Payment in Anthropic Copyright Settlement": "布卢姆斯伯里收到 Anthropic 版权和解首笔付款",
+  "JD.com Launches JoyAI Beta to Handle Shopping, Travel and Daily Tasks": "京东推出 JoyAI 测试版，处理购物、旅行与日常事务",
+  "China Telecom Opens Hong Kong AI Data Center With Over 100 MW Planned": "中国电信启用香港 AI 数据中心，规划容量逾 100 兆瓦"
 }
