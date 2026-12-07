@@ -1,26 +1,32 @@
 # AI 领域重点资讯摘要
 
-> 共 **3078** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-07 17:02**
+> 共 **3077** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-07 18:04**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3078/3078 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3077/3077 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 484 · **融资** 291 · **大模型** 268 · **NVIDIA** 242 · **Anthropic** 192 · **Google** 189 · **OpenAI** 183 · **AI 编程** 120
+**AI Agent** 483 · **融资** 292 · **大模型** 268 · **NVIDIA** 242 · **Anthropic** 192 · **Google** 189 · **OpenAI** 183 · **AI 编程** 119
 
 
-## 2026-12-07（周一）· 26 条
+## 2026-12-07（周一）· 29 条
 
 **当日要点**
 
+- `17:36` **国防科技公司 Arondite 完成 3000 万美元 A 轮融资，将 Cobalt AI 拓展至全欧洲** — *Unite.AI*
 - `07:52` **General Inference 完成 760 万澳元种子轮融资，让 AI 在现有计算机上运行** — *Unite.AI*
 - `16:53` **AI Hay 宣布由 Gentree 领投的新一轮融资，累计融资额突破 2600 万美元** — *Unite.AI*
-- `15:09` **凯罗斯材料公司完成近 1 亿美元 Pre-Series A 轮融资，用于 AI 材料研发** — *Unite.AI*
 
 **全部资讯**
 
+- `17:37` **美国情报机构拟对可能破解互联网加密的 AI 研究施加新限制**（原文：US intelligence wants new limits on AI research that could one day help crack the internet's encryption） — *The Decoder* · [阅读原文](https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/)
+  - 在 Anthropic、OpenAI 与 Google 报告称可能破解加密的数学方法取得出乎意料的快速进展后，美国国家安全局（NSA）正考虑限制 AI 辅助的密码学研究。根据 OpenAI 与 Anthropic 的联合声明，目前并无直接威胁，所发现的弱点也不影响抗量子加密标准。尽管如此，美国政府仍要求各实验室暂停相关工作。
+- `17:36` **国防科技公司 Arondite 完成 3000 万美元 A 轮融资，将 Cobalt AI 拓展至全欧洲**（原文：Arondite Raises $30M Series A to Expand Cobalt AI Across Europe） — *Unite.AI* · [阅读原文](https://www.unite.ai/arondite-raises-30m-series-a-to-expand-cobalt-ai-across-europe/)
+  - 英国国防科技公司 Arondite 于 2026 年 12 月 7 日宣布完成由 HV 领投的 3000 万美元 A 轮融资，用于加速其 Cobalt AI 任务编排平台的研发，并将业务拓展至欧洲各地的新任务、新行业与盟国。此轮融资紧随 2026 年 12 月 2 日披露的 310 万英镑英国政府合同之后，该技术旨在让国防用户无需更换底层系统即可切换 AI 模型。
+- `17:15` **为何 AI 会不合逻辑地被人类手部吸引**（原文：Why AI Is Illogically Drawn to Human Hands） — *Unite.AI* · [阅读原文](https://www.unite.ai/why-ai-is-illogically-drawn-to-human-hands/)
+  - 随着计算机视觉在消费与商业领域的 AI 进展中愈发重要，模型理解人们在图像与视频中视线落点的能力也将愈发关键——相关应用包括人机交互、自动驾驶、监控、零售分析、社交行为分析以及 AI 驱动的辅助技术等。
 - `16:53` **AI Hay 宣布由 Gentree 领投的新一轮融资，累计融资额突破 2600 万美元**（原文：AI Hay Announces Gentree-Led Round as Total Funding Tops $26M） — *Unite.AI* · [阅读原文](https://www.unite.ai/ai-hay-announces-gentree-led-round-as-total-funding-tops-26m/)
   - 越南人工智能公司 AI Hay 于 2026 年 12 月 7 日宣布完成由 Gentree Fund 领投的新一轮融资，累计融资额突破 2600 万美元。该公告同时推出 AI Hay Platform——面向开发者、企业与公共机构提供的 API 服务，而该公司也在越南之外拓展消费级产品。
 - `16:22` **科睿唯安将专利、商标与知识产权诉讼数据接入 Harvey**（原文：Clarivate Brings Patent, Trademark and IP Litigation Data to Harvey） — *Unite.AI* · [阅读原文](https://www.unite.ai/clarivate-brings-patent-trademark-and-ip-litigation-data-to-harvey/)
@@ -6436,13 +6442,13 @@
 - `00:00` **人工智能公司真的很想购买你的工作文件和电子邮件**（原文：AI Companies Really, Really Want to Buy Your Work Files and Emails） — *Wired* · [阅读原文](https://www.wired.com/story/ai-companies-really-really-want-to-buy-your-work-files-and-emails/)
   - 数据经纪人正在收集各种内部企业文件，以帮助训练人工智能模型。并非每个人都很高兴。
 
-## 2026-11-06（周五）· 36 条
+## 2026-11-06（周五）· 32 条
 
 **当日要点**
 
 - `23:54` **Ramp 数据显示：Anthropic 临近 IPO 之际，AI 支出却陷入停滞** — *TechCrunch*
 - `19:38` **Anthropic 的 1.5 万亿美元的 IPO 打击了投资者对估值的阻力** — *The Decoder*
-- `18:00` **我看着一个人形机器人清理我的公寓，感觉就像是未来的味道** — *MIT Tech Review*
+- `21:00` **物理公司筹集了 1000 万美元，以使数字世界成为机器人的现实** — *TechCrunch*
 
 **全部资讯**
 
@@ -6510,32 +6516,24 @@
   - 在本文中，您将了解 DiffusionGemma 是什么，其基于扩散的文本生成与标准的自动降低语言模型如何不同，以及如何使用 Hugging Face Transformers 和 vLLM 来运行它。
 - `18:18` **iQIYI 重建了 1938 年丢失的电影使用 NadouPro AI 工作流**（原文：iQIYI Reconstructs Lost 1938 Film Using NadouPro AI Workflow） — *Unite.AI* · [阅读原文](https://www.unite.ai/iqiyi-reconstructs-lost-1938-film-using-nadoupro-ai-workflow/)
   - 八人组成的团队利用 iQIYIs 的 NadouPro 平台重建了 1938 年的电影，其印花，卷轴和剧本已经丢失，该公司于 2026 年 11 月 6 日宣布。这部短片，在两个月内完成，在第 39 届金奖赛中被选为 2026 年未来图像人工智能单元。该团队在 iQIYI-XMU 联合电影恢复实验室工作。
-- `18:00` **对于代码漏洞的 AWS 船舶连续程序**（原文：AWS Ships Continuum for Code Vulnerabilities） — *InfoQ AI* · [阅读原文](https://www.infoq.com/news/2026/11/aws-continuum-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering)
-  - AWS 已经使 Continum 对代码漏洞的通用在两个地区提供。该服务通过在沙盒中运行真实 exploits 来证明可利用性，然后作为拉取请求打开修复。发布的定价费用每一个处理的发现以及每一行代码，从业者正在询问什么会证明允许它单独将修复合并。
-- `18:00` **我看着一个人形机器人清理我的公寓，感觉就像是未来的味道**（原文：I watched a humanoid robot clean my apartment. It felt like a taste of the future.） — *MIT Tech Review* · [阅读原文](https://www.technologyreview.com/2026/11/06/1148090/i-watched-a-humanoid-robot-clean-my-apartment-it-felt-like-a-taste-of-the-future/)
-  - 我不是通常为家用清洁工付钱的人。我太节省，我喜欢播客，用 Magic Eraser 去浴。但当我看到一个关于旧金山新型人形机器人清洁服务的 X 帖子时，我立即注册到等待名单。我想我的公寓感觉像 Jetsons 一样，即使只是一个小时。为了确保一个真实的体验，我没有告诉 Tau Robotics，X 帖子背后的初创公司，我是一个记者，尽管我确实使用了我的真名，所以有可能有人找我。
-- `17:54` **EPG 顶部生产了多元化数据中心生产的约翰霍尔工厂**（原文：EPG Tops Out Johor Factory for Modular Data Center Production） — *Unite.AI* · [阅读原文](https://www.unite.ai/epg-tops-out-johor-factory-for-modular-data-center-production/)
-  - 公司在 2026 年 11 月 6 日宣布，EPG 模块化数据中心已经完成了其约 1 亿美元的工厂，该工厂位于约翰内省塞奈机场城，预计将于 2027 年第一季度完成。完成仪式包括提升最终结构梁，标志着建设的里程碑，而不是开始运营。自由工业区的工厂面积为 107,450 平方米，其中生产面积为 70,000 平方米。
-- `17:49` **现金免费增加 WebMCP 工具，为 AI 智能体提供托管的支票**（原文：Cashfree Adds WebMCP Tools to Hosted Checkout for AI Agents） — *Unite.AI* · [阅读原文](https://www.unite.ai/cashfree-adds-webmcp-tools-to-hosted-checkout-for-ai-agents/)
-  - 现金免费支付公司于 2026 年 11 月 6 日宣布，其托管支付现已支持 WebMCP，允许基于浏览器的 AI 智能体阅读订单，导航支付方式，显示 UPIQR 码和检查支付状态。该公司表示，这些工具可以减少完成支付的 token 需要 40%以上。该功能是内置在现有 Cashfree 的托管支票中，并且在不需要商家代码更改的情况下直接转移支票。
 
 ## 信源分布
 
 - *Unite.AI* 1430 条 `████████████████████`
 - *SiliconANGLE* 334 条 `█████`
 - *TechCrunch* 271 条 `████`
-- *The Decoder* 235 条 `███`
+- *The Decoder* 236 条 `███`
 - *The Verge* 175 条 `██`
 - *Wired* 95 条 `█`
 - *Marktechpost* 92 条 `█`
-- *InfoQ AI* 83 条 `█`
+- *InfoQ AI* 82 条 `█`
 - *OpenAI* 80 条 `█`
 - *Simon Willison* 59 条 `█`
 - *Ars Technica* 52 条 `█`
 - *NVIDIA Blog* 36 条 `█`
 - *ML Mastery* 33 条 `█`
 - *MIT News AI* 27 条 `█`
-- *MIT Tech Review* 24 条 `█`
+- *MIT Tech Review* 23 条 `█`
 - *IEEE Spectrum AI* 20 条 `█`
 - *Google Blog* 19 条 `█`
 - *Google DeepMind* 13 条 `█`
