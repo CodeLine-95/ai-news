@@ -1,17 +1,17 @@
 # AI 领域重点资讯摘要
 
-> 共 **3076** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-07 13:00**
+> 共 **3077** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-07 14:00**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3076/3076 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3077/3077 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 485 · **融资** 289 · **大模型** 267 · **NVIDIA** 242 · **Anthropic** 192 · **Google** 189 · **OpenAI** 184 · **AI 编程** 120
+**AI Agent** 485 · **融资** 289 · **大模型** 268 · **NVIDIA** 242 · **Anthropic** 192 · **Google** 189 · **OpenAI** 184 · **AI 编程** 120
 
 
-## 2026-12-07（周一）· 19 条
+## 2026-12-07（周一）· 20 条
 
 **当日要点**
 
@@ -21,6 +21,8 @@
 
 **全部资讯**
 
+- `13:33` **LLM UI 设计的坏味道及如何避免**（原文：LLM UI Smells & How to Avoid Them） — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Dec/7/llm-ui-smells/)
+  - 大家都熟悉大模型生成文本的那些「痕迹」——「worth naming」（值得命名）、「No X, no Y」、「that's why X mattered」（这就是 X 重要的原因）等等。你越是借助 Claude 这类工具来做 UI 设计，就越会注意到这些痕迹同样出现在界面设计里。Taylor Finley 在一份实用 Gist 里收集了不少这类例子。
 - `09:47` **美国国家安全局要求 AI 实验室暂停 AI 加密研究，同时考虑出台更严格限制**（原文：NSA told AI labs to halt AI-enabled encryption research as it mulls tighter restrictions） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/06/nsa-told-ai-labs-to-halt-ai-enabled-encryption-research-as-it-mulls-tighter-restrictions/)
   - 美国国家安全局（NSA）正考虑对 AI 前沿实验室的密码学标准研究施加严格管控。外界日益担忧，先进模型可能很快破解保护互联网大部分流量的加密协议。
 - `09:13` **摩尔线程单批次交付 2 万块 GPU，为其最大规模单一集群订单**（原文：Moore Threads Delivers 20,000 GPUs in Its Largest Single-Cluster Batch） — *Unite.AI* · [阅读原文](https://www.unite.ai/moore-threads-delivers-20-000-gpus-in-its-largest-single-cluster-batch/)
@@ -6526,7 +6528,7 @@
 - *Marktechpost* 92 条 `█`
 - *InfoQ AI* 82 条 `█`
 - *OpenAI* 81 条 `█`
-- *Simon Willison* 58 条 `█`
+- *Simon Willison* 59 条 `█`
 - *Ars Technica* 52 条 `█`
 - *NVIDIA Blog* 36 条 `█`
 - *ML Mastery* 33 条 `█`

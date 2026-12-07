@@ -1,92 +1,93 @@
 # -*- coding: utf-8 -*-
-"""14:00 例行巡检交付截图 + 五态实测。"""
-import asyncio
-import os
-from playwright.async_api import async_playwright
+"""14:00 巡检截图 + 样式断言：本地六态 + 线上实测。"""
+import json
+from playwright.sync_api import sync_playwright
 
-LOCAL = "http://127.0.0.1:8080/?sharecode=YM64NRHD37"
-ONLINE = "https://a7888a7e046ffc95b.app.workbuddy.host/?sharecode=YM64NRHD37"
+BASE_LOCAL = "http://127.0.0.1:8080/?sharecode=YM64NRHD37"
+BASE_ONLINE = "https://a7888a7e046ffc95b.app.workbuddy.host/?sharecode=YM64NRHD37"
 OUT = "/workspace/ai-news"
-PREFIX = "deliverable_1119_1400"
-os.makedirs(OUT, exist_ok=True)
+PREFIX = "1400_1207_patrol"
 
+ASSERT_JS = """() => {
+  const m = document.querySelector('.metrics');
+  const cs = m ? getComputedStyle(m) : null;
+  const hasEntryBefore = [...document.styleSheets].some(s => {
+    try { return [...s.cssRules].some(r => r.selectorText && r.selectorText.includes('entry::before')); }
+    catch(e) { return false; }
+  });
+  const beforeContent = getComputedStyle(document.querySelector('.entry'), '::before').content;
+  const syncBtns = [...document.querySelectorAll('button,[class*=sync],[id*=sync]')]
+      .filter(x => /同步|sync/i.test((x.textContent||'') + ' ' + (x.className||'') + ' ' + (x.id||''))).length;
+  return {
+    entry_before_rules: hasEntryBefore ? 1 : 0,
+    entry_before_content: beforeContent,
+    metrics_padding: cs ? [cs.paddingTop, cs.paddingRight, cs.paddingBottom, cs.paddingLeft] : null,
+    metrics_padding_all_zero: cs ? [cs.paddingTop, cs.paddingRight, cs.paddingBottom, cs.paddingLeft].every(v => v === '0px') : false,
+    sync_buttons: syncBtns,
+    entries: document.querySelectorAll('.entry').length,
+    data_theme: document.documentElement.getAttribute('data-theme')
+  };
+}"""
 
-async def apply_theme(page, theme):
-    await page.evaluate("t => document.documentElement.setAttribute('data-theme', t)", theme)
-    await page.wait_for_timeout(700)
+results = {}
+with sync_playwright() as p:
+    b = p.chromium.launch(args=["--no-sandbox"])
 
+    # ---- 本地六态 ----
+    pg = b.new_page(viewport={"width": 1280, "height": 1400})
+    pg.goto(BASE_LOCAL, wait_until="networkidle")
+    pg.wait_for_timeout(2500)
 
-async def main():
-    async with async_playwright() as p:
-        browser = await p.chromium.launch(args=["--no-sandbox"])
-        page = await browser.new_page(viewport={"width": 1440, "height": 1100})
-        await page.goto(LOCAL, wait_until="networkidle", timeout=40000)
-        await page.wait_for_timeout(2000)
+    pg.evaluate("document.documentElement.setAttribute('data-theme','light')")
+    pg.wait_for_timeout(600)
+    pg.screenshot(path=f"{OUT}/{PREFIX}_light.png", full_page=False)
+    results["light"] = pg.evaluate(ASSERT_JS)
 
-        probes = await page.evaluate("""() => {
-            const entry = document.querySelector('.entry');
-            const before = entry ? getComputedStyle(entry, '::before').content : 'no-entry';
-            const beforeDisplay = entry ? getComputedStyle(entry, '::before').display : 'n/a';
-            const m = document.querySelector('.metrics');
-            const cs = m ? getComputedStyle(m) : null;
-            const pads = cs ? [cs.paddingTop, cs.paddingRight, cs.paddingBottom, cs.paddingLeft] : [];
-            const syncBtns = [...document.querySelectorAll('button,a,[role=button]')]
-              .filter(b => /同步|sync|refresh|刷新/i.test((b.textContent||'')+(b.getAttribute('aria-label')||''))).length;
-            const themeBtns = [...document.querySelectorAll('#themeToggle .seg-btn, [data-theme].seg-btn')]
-              .map(b => b.getAttribute('data-theme'));
-            return {
-              entryBeforeContent: before, entryBeforeDisplay: beforeDisplay,
-              metricsPadding: pads, syncBtns: syncBtns,
-              themeModes: [...new Set(themeBtns)],
-              entryCount: document.querySelectorAll('.entry').length
-            };
-        }""")
-        print("[实测]", probes)
+    pg.evaluate("document.documentElement.setAttribute('data-theme','dark')")
+    pg.wait_for_timeout(600)
+    pg.screenshot(path=f"{OUT}/{PREFIX}_dark.png", full_page=False)
+    results["dark"] = pg.evaluate(ASSERT_JS)
 
-        theme_check = {}
-        for t in ("light", "dark", "auto"):
-            await apply_theme(page, t)
-            theme_check[t] = await page.evaluate(
-                "() => document.documentElement.getAttribute('data-theme')")
-        print("[实测] 主题切换:", theme_check)
+    pg.emulate_media(color_scheme="dark")
+    pg.evaluate("document.documentElement.setAttribute('data-theme','auto')")
+    pg.wait_for_timeout(600)
+    pg.screenshot(path=f"{OUT}/{PREFIX}_auto_dark.png", full_page=False)
+    results["auto_dark"] = pg.evaluate(ASSERT_JS)
 
-        await apply_theme(page, "light")
-        await page.screenshot(path=f"{OUT}/{PREFIX}_light.png")
-        await apply_theme(page, "dark")
-        await page.screenshot(path=f"{OUT}/{PREFIX}_dark.png")
-        await apply_theme(page, "auto")
-        await page.screenshot(path=f"{OUT}/{PREFIX}_auto.png")
-        await apply_theme(page, "light")
-        await page.evaluate("""() => {
-            const b = document.querySelector('#viewToggle .seg-btn[data-mode="en"]');
-            if (b) b.click();
-        }""")
-        await page.wait_for_timeout(900)
-        await page.screenshot(path=f"{OUT}/{PREFIX}_en.png")
-        await page.close()
+    pg.emulate_media(color_scheme="light")
+    pg.evaluate("document.documentElement.setAttribute('data-theme','auto')")
+    pg.wait_for_timeout(600)
+    pg.screenshot(path=f"{OUT}/{PREFIX}_auto_light.png", full_page=False)
+    results["auto_light"] = pg.evaluate(ASSERT_JS)
 
-        ctx = await browser.new_context(viewport={"width": 1440, "height": 1100}, color_scheme="light")
-        p2 = await ctx.new_page()
-        await p2.goto(ONLINE, wait_until="networkidle", timeout=45000)
-        await p2.wait_for_timeout(2000)
-        await p2.evaluate("document.documentElement.setAttribute('data-theme','light')")
-        await p2.wait_for_timeout(900)
-        await p2.screenshot(path=f"{OUT}/{PREFIX}_online.png")
-        online_entries = await p2.evaluate("document.querySelectorAll('.entry').length")
-        online_stat = await p2.evaluate("""() => {
-            const el = document.querySelector('.metric-num');
-            return el ? el.textContent.trim() : 'n/a';
-        }""")
-        await ctx.close()
-        await browser.close()
-        print("交付截图完成，线上 entries =", online_entries, "线上指标 =", online_stat)
-        print("[结论] entry::before content=%s / display=%s" % (
-            probes["entryBeforeContent"], probes["entryBeforeDisplay"]))
-        print("[结论] metrics padding=%s" % probes["metricsPadding"])
-        print("[结论] 手动同步按钮数=%s" % probes["syncBtns"])
-        print("[结论] 主题模式=%s 切换结果=%s" % (probes["themeModes"], theme_check))
-        print("[结论] 本地entries=%s 线上entries=%s" % (
-            probes["entryCount"], online_entries))
+    pg.evaluate("document.documentElement.setAttribute('data-theme','light')")
+    pg.emulate_media(color_scheme="no-preference")
+    try:
+        pg.click('#viewToggle .seg-btn[data-mode="en"]', timeout=3000)
+    except Exception as e:
+        print("en click skipped:", e)
+    pg.wait_for_timeout(800)
+    pg.screenshot(path=f"{OUT}/{PREFIX}_en.png", full_page=False)
+    results["en"] = pg.evaluate(ASSERT_JS)
+    pg.close()
 
+    # ---- 线上实测 ----
+    pg2 = b.new_page(viewport={"width": 1280, "height": 1400})
+    pg2.goto(BASE_ONLINE, wait_until="networkidle")
+    pg2.wait_for_timeout(3000)
+    pg2.screenshot(path=f"{OUT}/{PREFIX}_online.png", full_page=False)
+    results["online"] = pg2.evaluate(ASSERT_JS)
+    pg2.close()
+    b.close()
 
-asyncio.run(main())
+for k, v in results.items():
+    print(k, "=>", json.dumps(v, ensure_ascii=False))
+
+all_pass = all(
+    v["entry_before_rules"] == 0
+    and v["metrics_padding_all_zero"]
+    and v["sync_buttons"] == 0
+    and v["entries"] > 0
+    for v in results.values()
+)
+print("ALL_ASSERTIONS_PASS =", all_pass)

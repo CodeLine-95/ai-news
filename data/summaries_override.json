@@ -3769,5 +3769,6 @@
   "General Inference Raises A$7.6M Seed to Run AI on Existing Computers": "General Inference 于 2026 年 12 月 7 日宣布完成 760 万澳元超额认购种子轮，由 Blackbird 领投，Side Stage Ventures 与 Hivemind 参投。这家总部位于悉尼的公司正在开发技术，把人们和团队已经拥有的计算机连接起来，使其能够运行任何单台机器都无法独立承载的 AI 任务。",
   "Moore Threads Delivers 20,000 GPUs in Its Largest Single-Cluster Batch": "根据摩尔线程 2026 年 12 月 7 日发布的自愿性公告，该公司已完成向单一客户主导的 AI 计算集群交付 20,000 块 MTT S5000 GPU，这是其迄今向此类设施单批次交付规模最大的一次。未具名客户表示，所有设备均已上架并通电，这标志着集群建设取得进展，而非对集群训练性能的基准测试。",
   "South Korea’s Procurement Service Funds AI Projects in 26% Budget Rise": "韩国公共采购厅于 2026 年 12 月 7 日宣布，2027 年总支出预算最终确定为 3749 亿韩元，较 2026 年增长 26.1%。该计划将用于采购管理的新 AI 系统与先进技术产品示范应用相结合，使政府采购成为 AI 应用推广与供应商培育的一部分。",
-  "NSA told AI labs to halt AI-enabled encryption research as it mulls tighter restrictions": "美国国家安全局（NSA）正考虑对 AI 前沿实验室的密码学标准研究施加严格管控。外界日益担忧，先进模型可能很快破解保护互联网大部分流量的加密协议。"
+  "NSA told AI labs to halt AI-enabled encryption research as it mulls tighter restrictions": "美国国家安全局（NSA）正考虑对 AI 前沿实验室的密码学标准研究施加严格管控。外界日益担忧，先进模型可能很快破解保护互联网大部分流量的加密协议。",
+  "LLM UI Smells & How to Avoid Them": "大家都熟悉大模型生成文本的那些「痕迹」——「worth naming」（值得命名）、「No X, no Y」、「that's why X mattered」（这就是 X 重要的原因）等等。你越是借助 Claude 这类工具来做 UI 设计，就越会注意到这些痕迹同样出现在界面设计里。Taylor Finley 在一份实用 Gist 里收集了不少这类例子。我在自己的实验里也遇到过很多：等宽字体的「眉题」与「战术感陈设」——Claude 喜欢在页面或区块顶部放上那种奇怪的全大写小标题；文案与标题里的「上下文泄漏」——模型总忍不住给任何工具加上「所有文件都在你的浏览器本地处理，无需上传到服务器」；还有「指甲盖」卡片与卡片套卡片——Claude 偏爱顶部带彩色弧线边框的卡片。"
 }
