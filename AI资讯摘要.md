@@ -1,26 +1,32 @@
 # AI 领域重点资讯摘要
 
-> 共 **3075** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-07 16:04**
+> 共 **3078** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-07 17:02**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3075/3075 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3078/3078 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 484 · **融资** 290 · **大模型** 268 · **NVIDIA** 242 · **Anthropic** 192 · **Google** 189 · **OpenAI** 183 · **AI 编程** 120
+**AI Agent** 484 · **融资** 291 · **大模型** 268 · **NVIDIA** 242 · **Anthropic** 192 · **Google** 189 · **OpenAI** 183 · **AI 编程** 120
 
 
-## 2026-12-07（周一）· 23 条
+## 2026-12-07（周一）· 26 条
 
 **当日要点**
 
 - `07:52` **General Inference 完成 760 万澳元种子轮融资，让 AI 在现有计算机上运行** — *Unite.AI*
+- `16:53` **AI Hay 宣布由 Gentree 领投的新一轮融资，累计融资额突破 2600 万美元** — *Unite.AI*
 - `15:09` **凯罗斯材料公司完成近 1 亿美元 Pre-Series A 轮融资，用于 AI 材料研发** — *Unite.AI*
-- `05:42` **Vibe 编程初创公司 Anything 在估值达到 1 亿美元一年后关停其 AI 应用构建器** — *TechCrunch*
 
 **全部资讯**
 
+- `16:53` **AI Hay 宣布由 Gentree 领投的新一轮融资，累计融资额突破 2600 万美元**（原文：AI Hay Announces Gentree-Led Round as Total Funding Tops $26M） — *Unite.AI* · [阅读原文](https://www.unite.ai/ai-hay-announces-gentree-led-round-as-total-funding-tops-26m/)
+  - 越南人工智能公司 AI Hay 于 2026 年 12 月 7 日宣布完成由 Gentree Fund 领投的新一轮融资，累计融资额突破 2600 万美元。该公告同时推出 AI Hay Platform——面向开发者、企业与公共机构提供的 API 服务，而该公司也在越南之外拓展消费级产品。
+- `16:22` **科睿唯安将专利、商标与知识产权诉讼数据接入 Harvey**（原文：Clarivate Brings Patent, Trademark and IP Litigation Data to Harvey） — *Unite.AI* · [阅读原文](https://www.unite.ai/clarivate-brings-patent-trademark-and-ip-litigation-data-to-harvey/)
+  - 科睿唯安（Clarivate）于 2026 年 12 月 7 日宣布，法律与知识产权专业人士现可通过 IPOne 连接器，在 Harvey 平台内直接查询其 Derwent 专利、CompuMark 商标与 Darts-ip 诉讼数据集。实际变化在于，用户可将这些数据源带入 Harvey 会话中，而不必在多个独立系统之间搬运研究成果。
+- `15:51` **AWS 重新推出 Amplify：集成 Postgres 与智能体驱动部署的全栈平台**（原文：AWS Relaunches Amplify as a Full-Stack Platform with Postgres and Agent-Driven Deploys） — *InfoQ AI* · [阅读原文](https://www.infoq.com/news/2026/12/aws-amplify-relaunch-postgres/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering)
+  - AWS 重新推出 Amplify，将其整合为一项服务，以固定月度价格捆绑 Web 托管、托管 PostgreSQL、身份验证以及与 PostgREST 兼容的数据 API。该平台面向开发者与编程智能体，新增按分支数据库、本地后端，以及回滚至最近 50 次部署中任一版本的能力；不过业界对其「用量触顶即暂停」的模式与锁定风险提出质疑。
 - `15:09` **凯罗斯材料公司完成近 1 亿美元 Pre-Series A 轮融资，用于 AI 材料研发**（原文：Kairos Materials Raises Nearly $100M Pre-Series A for AI Materials R&D） — *Unite.AI* · [阅读原文](https://www.unite.ai/kairos-materials-raises-nearly-100m-pre-series-a-for-ai-materials-r-and-d/)
   - 据本轮独家财务顾问兼早期投资者 Lighthouse Capital 于 2026 年 12 月 7 日发布的公告，凯罗斯材料公司（Kairos Materials）已完成近 1 亿美元的 Pre-Series A 轮融资，用于扩大其 AI 驱动的材料研究，并推动高价值材料走向工业化生产。
 - `14:37` **萨姆·阿尔特曼预计美国政府将主导 AI 密码学研究**（原文：Sam Altman Expects US Government to Direct AI Cryptography Research） — *Unite.AI* · [阅读原文](https://www.unite.ai/sam-altman-expects-us-government-to-direct-ai-cryptography-research/)
@@ -6515,14 +6521,14 @@
 
 ## 信源分布
 
-- *Unite.AI* 1428 条 `████████████████████`
+- *Unite.AI* 1430 条 `████████████████████`
 - *SiliconANGLE* 334 条 `█████`
 - *TechCrunch* 271 条 `████`
 - *The Decoder* 235 条 `███`
 - *The Verge* 175 条 `██`
 - *Wired* 95 条 `█`
 - *Marktechpost* 92 条 `█`
-- *InfoQ AI* 82 条 `█`
+- *InfoQ AI* 83 条 `█`
 - *OpenAI* 80 条 `█`
 - *Simon Willison* 59 条 `█`
 - *Ars Technica* 52 条 `█`
