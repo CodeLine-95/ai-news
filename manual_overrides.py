@@ -3879,6 +3879,7 @@ TITLE_OVERRIDES = {
     'AMD buys robot testing startup Robotec.ai to push further into physical AI': 'AMD 收购机器人测试初创公司 Robotec.ai，进一步加码物理 AI',
     'Nvidia, Microsoft, OpenAI and Notion form AI data interoperability consortium': 'NVIDIA、Microsoft、OpenAI 与 Notion 成立 AI 数据互操作性联盟',
     'Tuya Smart Links Home Energy Assets to French Flexibility Platform': '涂鸦智能将家庭能源设备接入法国灵活性平台',
+    'NVIDIA Closes Sharply Lower in Broad AI-Linked Stock Retreat': 'AI 相关股票普跌，NVIDIA 收盘大幅下挫',
 }
 
 SUMMARY_OVERRIDES = {
@@ -7754,4 +7755,5 @@ SUMMARY_OVERRIDES = {
     'AMD buys robot testing startup Robotec.ai to push further into physical AI': '超威半导体（AMD）正加码机器人领域，于今日宣布收购总部位于波兰华沙的初创公司 Robotec.ai sp. z o.o.，交易金额未披露。该公司专注机器人仿真与测试技术，此次收购将扩展 AMD 在物理 AI（具身智能）方向的布局。',
     'Nvidia, Microsoft, OpenAI and Notion form AI data interoperability consortium': '微软、NVIDIA、OpenAI Group PBC 与 Notion Labs 于今日共同成立一个新的 AI 联盟。这些公司将该组织命名为「互操作上下文」（Interoperable Context）工作组，将致力于降低在 AI 智能体之间迁移上下文（即数据）的难度。',
     'Tuya Smart Links Home Energy Assets to French Flexibility Platform': '涂鸦智能（Tuya Smart）、Conow 与 Survoltage 于 2026 年 12 月 8 日宣布，Conow 的住宅储能系统以及接入涂鸦平台的高功率设备（包括电动汽车充电桩和暖通空调 HVAC 系统），已完成与 Survoltage 在法国的能源灵活性服务平台的技术对接。',
+    'NVIDIA Closes Sharply Lower in Broad AI-Linked Stock Retreat': '2026 年 12 月 7 日，NVIDIA、Anthropic 与 CoreWeave 股价大幅收低，延续 AI 相关企业与半导体基准股的跌势。纳斯达克收盘数据显示，NVIDIA 在美东时间 16:00 常规交易时段收于 130.82 美元，下跌 7.99 美元，跌幅 5.76%。Anthropic 跌幅在三者中最大，下跌 10.17 美元（8.07%），收于 115.83 美元。CoreWeave 收于 45.23 美元，下跌 2.71 美元（5.65%）。卖压蔓延至各类基准指数。',
 }

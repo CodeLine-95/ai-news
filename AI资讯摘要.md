@@ -1,17 +1,17 @@
 # AI 领域重点资讯摘要
 
-> 共 **3094** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-08 11:00**
+> 共 **3095** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-08 12:00**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3094/3094 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3095/3095 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 488 · **融资** 302 · **大模型** 271 · **NVIDIA** 249 · **Anthropic** 188 · **Google** 187 · **OpenAI** 183 · **AI 编程** 120
+**AI Agent** 488 · **融资** 302 · **大模型** 271 · **NVIDIA** 250 · **Anthropic** 188 · **Google** 187 · **OpenAI** 183 · **AI 编程** 120
 
 
-## 2026-12-08（周二）· 51 条
+## 2026-12-08（周二）· 52 条
 
 **当日要点**
 
@@ -21,6 +21,8 @@
 
 **全部资讯**
 
+- `10:57` **AI 相关股票普跌，NVIDIA 收盘大幅下挫**（原文：NVIDIA Closes Sharply Lower in Broad AI-Linked Stock Retreat） — *Unite.AI* · [阅读原文](https://www.unite.ai/nvidia-closes-sharply-lower-in-broad-ai-linked-stock-retreat/)
+  - 2026 年 12 月 7 日，NVIDIA、Anthropic 与 CoreWeave 股价大幅收低，延续 AI 相关企业与半导体基准股的跌势。纳斯达克收盘数据显示，NVIDIA 在美东时间 16:00 常规交易时段收于 130.82 美元，下跌 7.99 美元，跌幅 5.76%。Anthropic 跌幅在三者中最大，下跌 10.17 美元（8.07%），收于 115.83 美元。
 - `09:58` **涂鸦智能将家庭能源设备接入法国灵活性平台**（原文：Tuya Smart Links Home Energy Assets to French Flexibility Platform） — *Unite.AI* · [阅读原文](https://www.unite.ai/tuya-smart-links-home-energy-assets-to-french-flexibility-platform/)
   - 涂鸦智能（Tuya Smart）、Conow 与 Survoltage 于 2026 年 12 月 8 日宣布，Conow 的住宅储能系统以及接入涂鸦平台的高功率设备（包括电动汽车充电桩和暖通空调 HVAC 系统），已完成与 Survoltage 在法国的能源灵活性服务平台的技术对接。
 - `09:49` **NVIDIA、Microsoft、OpenAI 与 Notion 成立 AI 数据互操作性联盟**（原文：Nvidia, Microsoft, OpenAI and Notion form AI data interoperability consortium） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/)
@@ -6553,7 +6555,7 @@
 
 ## 信源分布
 
-- *Unite.AI* 1446 条 `████████████████████`
+- *Unite.AI* 1447 条 `████████████████████`
 - *SiliconANGLE* 339 条 `█████`
 - *TechCrunch* 268 条 `████`
 - *The Decoder* 236 条 `███`
