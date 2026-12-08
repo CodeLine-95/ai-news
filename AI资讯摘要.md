@@ -1,8 +1,8 @@
 # AI 领域重点资讯摘要
 
-> 共 **3101** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-08 16:00**
+> 共 **3103** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-08 17:00**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3101/3101 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3103/3103 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
@@ -11,7 +11,7 @@
 **AI Agent** 488 · **融资** 302 · **大模型** 272 · **NVIDIA** 250 · **Anthropic** 188 · **Google** 187 · **OpenAI** 183 · **AI 编程** 120
 
 
-## 2026-12-08（周二）· 59 条
+## 2026-12-08（周二）· 62 条
 
 **当日要点**
 
@@ -21,6 +21,12 @@
 
 **全部资讯**
 
+- `16:53` **一位前 Anthropic 研究员想要修复 AI 失效的安全测试**（原文：An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing） — *Wired* · [阅读原文](https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/)
+  - Denis Shilov 认为前沿实验室只是在做「安全表演」（safety theater），而非真正的安全测试。他认为自己的公司 White Circle 提供了另一种方案。
+- `16:52` **Suno 拟按人工投入程度标注 AI 音乐，却不说明如何衡量「创造力」**（原文：Suno wants to label AI music by human effort but won't explain how it measures creativity） — *The Decoder* · [阅读原文](https://the-decoder.com/suno-wants-to-label-ai-music-by-human-effort-but-wont-explain-how-it-measures-creativity/)
+  - Suno 将在未来几周陆续推出新的透明度功能。
+- `16:25` **SeeTrue 获荷兰批准，其 AI 违禁品检测系统可搭载 Smiths Detection 扫描仪**（原文：SeeTrue Wins Dutch Approval for AI Screening on Smiths Detection Scanner） — *Unite.AI* · [阅读原文](https://www.unite.ai/seetrue-wins-dutch-approval-for-ai-screening-on-smiths-detection-scanner/)
+  - SeeTrue 于 2026 年 12 月 8 日宣布，其自动化违禁物品检测系统（APIDS）已获得荷兰国家批准，可搭配 Smiths Detection 的 HI-SCAN 6040 CTiX 使用。该批准为使用这款安检计算机断层扫描（CT）设备的机场与安检运营商提供了另一种经 APIDS 认证的选型，新装与现有设施均可集成。
 - `15:54` **Innok Robotics 确认上市交易完成，计划转至 Xetra**（原文：Innok Robotics Confirms Listing Completion and Plans Xetra Move） — *Unite.AI* · [阅读原文](https://www.unite.ai/innok-robotics-confirms-listing-completion-and-plans-xetra-move/)
   - 德国自主移动机器人公司 Innok Robotics Group AG 于 2026 年 12 月 8 日宣布，已完成上市交易，为国际扩张获得公开市场渠道。相关法律步骤于 2026 年 11 月 24 日完成：运营公司 Innok Robotics GmbH 的全部股份被注入上市集团，并已在商业登记簿登记。
 - `15:51` **Hugging Face 计划用后量子密钥轮换 SSH 主机密钥**（原文：Hugging Face Schedules SSH Host-Key Rotation with Post-Quantum Keys） — *Unite.AI* · [阅读原文](https://www.unite.ai/hugging-face-schedules-ssh-host-key-rotation-with-post-quantum-keys/)
@@ -6522,7 +6528,7 @@
 - `00:31` **思考机器'Inkling 2 小量降低了 316 F-炸弹在基准运行中**（原文：Thinking Machines' Inkling 2 Small drops 316 F-bombs across benchmark runs） — *The Decoder* · [阅读原文](https://the-decoder.com/thinking-machines-inkling-2-small-drops-316-f-bombs-across-benchmark-runs/)
   - 根据 Vals AI 的分析，智能机器的 AI 模型 Inkling 2 Small 在内部推理过程中发誓了 316 次，在 2,655 个基准运行中发誓，根据 Vals AI 的分析。这种亵行为通常在长跑中出现迟到，但无论如何都失败。但它并不能作为警告信号：96%的失败运行中根本没有诅咒。
 
-## 2026-11-07（周六）· 16 条
+## 2026-11-07（周六）· 15 条
 
 **当日要点**
 
@@ -6562,18 +6568,16 @@
   - 泰格数据发布了 pg_vectorsearch，这是一个开源的 PostgreSQL 扩展，用于向量相似性搜索，目前处于 alpha 状态。它的 PRISM 指数使用数据分区和压缩，而不是 pgvectors HNSW 指数使用的图形方法，从而减少了存储需求和指数构建时间。
 - `17:45` **OpenAI 获得了 110 亿美元的资金，但必须向牙医诉求更多资金**（原文：OpenAI lands an $11 billion funding round, but has to court dentists for more capital） — *The Decoder* · [阅读原文](https://the-decoder.com/openai-lands-an-11-billion-funding-round-but-has-to-court-dentists-for-more-capital/)
   - OpenAI 已经获得了 110 亿美元的新资本，这是一轮估值该公司为 1.25 万亿美元的第一部分。整轮可能会升到 200 亿美元。OpenAI 已经转向富有的私人投资者，这暗示着人工智能资本市场和投资者警的增长。
-- `16:16` **浮动释放的 Kinference: Kubernetes 和 vLLM 的开源推理控制平面**（原文：Buoyant Releases Kinference: An Open Source Inference Control Plane for Kubernetes and vLLM） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/11/07/buoyant-kinference-open-source-inference-control-plane-kubernetes-vllm/)
-  - 链接背后的公司 Buoyant 发布了 Kinference，这是一个开源项目，用于在 Kubernetes 上构建推理平台。Kinference 是 Kubernetes 和 vLLM 的推理控制平面。它坐在 vLLM 工作人员的舰队前面，决定每个请求要去哪里。它在一个层内应用路由政策，token 率限制，KV-cache-aware 负载平衡和每个租户的指标。
 
 ## 信源分布
 
-- *Unite.AI* 1454 条 `████████████████████`
+- *Unite.AI* 1455 条 `████████████████████`
 - *SiliconANGLE* 339 条 `█████`
 - *TechCrunch* 267 条 `████`
-- *The Decoder* 236 条 `███`
+- *The Decoder* 237 条 `███`
 - *The Verge* 168 条 `██`
-- *Wired* 93 条 `█`
-- *Marktechpost* 91 条 `█`
+- *Wired* 94 条 `█`
+- *Marktechpost* 90 条 `█`
 - *InfoQ AI* 83 条 `█`
 - *OpenAI* 80 条 `█`
 - *Simon Willison* 61 条 `█`

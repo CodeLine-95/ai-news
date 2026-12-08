@@ -3887,6 +3887,9 @@ TITLE_OVERRIDES = {
     'Amazon Tests RIVR Delivery Robots Alongside Drivers in Austin': '亚马逊在奥斯汀与配送员协同测试 RIVR 配送机器人',
     'Hugging Face Schedules SSH Host-Key Rotation with Post-Quantum Keys': 'Hugging Face 计划用后量子密钥轮换 SSH 主机密钥',
     'Innok Robotics Confirms Listing Completion and Plans Xetra Move': 'Innok Robotics 确认上市交易完成，计划转至 Xetra',
+    'SeeTrue Wins Dutch Approval for AI Screening on Smiths Detection Scanner': 'SeeTrue 获荷兰批准，其 AI 违禁品检测系统可搭载 Smiths Detection 扫描仪',
+    "Suno wants to label AI music by human effort but won't explain how it measures creativity": 'Suno 拟按人工投入程度标注 AI 音乐，却不说明如何衡量「创造力」',
+    'An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing': '一位前 Anthropic 研究员想要修复 AI 失效的安全测试',
 }
 
 SUMMARY_OVERRIDES = {
@@ -7770,4 +7773,7 @@ SUMMARY_OVERRIDES = {
     'Amazon Tests RIVR Delivery Robots Alongside Drivers in Austin': '亚马逊于 2026 年 12 月 7 日宣布，正在美国得克萨斯州奥斯汀实地测试协同配送机器人。此前亚马逊在 2026 年收购了专注门到门配送的物理 AI 与机器人公司 RIVR。小规模试验将检验机器人能否在配送员协同作业下，把包裹从配送车辆送到客户门口。',
     'Hugging Face Schedules SSH Host-Key Rotation with Post-Quantum Keys': 'Hugging Face 于 2026 年 12 月 8 日宣布，将于 2026 年 12 月 9 日 09:00 UTC 轮换 hf.co、ssh.hf.space 与 ssh.hf.jobs 的 SSH 主机密钥，每组新密钥都包含一把后量子密钥。使用 SSH 的开发者和自动化流程需信任新的服务器身份；HTTPS 远程地址、令牌与 HTTPS 访问保持不变。这三个端点分别处理 Git over SSH、Spaces 与 Jobs，轮换适用于以 git@hf 开头的 Git 远程地址。',
     'Innok Robotics Confirms Listing Completion and Plans Xetra Move': '德国自主移动机器人公司 Innok Robotics Group AG 于 2026 年 12 月 8 日宣布，已完成上市交易，为国际扩张获得公开市场渠道。相关法律步骤于 2026 年 11 月 24 日完成：运营公司 Innok Robotics GmbH 的全部股份被注入上市集团，并已在商业登记簿登记。',
+    'SeeTrue Wins Dutch Approval for AI Screening on Smiths Detection Scanner': 'SeeTrue 于 2026 年 12 月 8 日宣布，其自动化违禁物品检测系统（APIDS）已获得荷兰国家批准，可搭配 Smiths Detection 的 HI-SCAN 6040 CTiX 使用。该批准为使用这款安检计算机断层扫描（CT）设备的机场与安检运营商提供了另一种经 APIDS 认证的选型，新装与现有设施均可集成。',
+    "Suno wants to label AI music by human effort but won't explain how it measures creativity": 'Suno 将在未来几周陆续推出新的透明度功能。',
+    'An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing': 'Denis Shilov 认为前沿实验室只是在做「安全表演」（safety theater），而非真正的安全测试。他认为自己的公司 White Circle 提供了另一种方案。',
 }
