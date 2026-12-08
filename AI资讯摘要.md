@@ -1,17 +1,17 @@
 # AI 领域重点资讯摘要
 
-> 共 **3091** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-08 09:19**
+> 共 **3095** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-08 10:04**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3091/3091 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3095/3095 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 488 · **融资** 302 · **大模型** 271 · **NVIDIA** 248 · **Anthropic** 188 · **Google** 188 · **OpenAI** 182 · **AI 编程** 120
+**AI Agent** 488 · **融资** 302 · **大模型** 271 · **NVIDIA** 249 · **Anthropic** 188 · **Google** 187 · **OpenAI** 183 · **AI 编程** 120
 
 
-## 2026-12-08（周二）· 47 条
+## 2026-12-08（周二）· 51 条
 
 **当日要点**
 
@@ -21,6 +21,14 @@
 
 **全部资讯**
 
+- `09:58` **涂鸦智能将家庭能源设备接入法国灵活性平台**（原文：Tuya Smart Links Home Energy Assets to French Flexibility Platform） — *Unite.AI* · [阅读原文](https://www.unite.ai/tuya-smart-links-home-energy-assets-to-french-flexibility-platform/)
+  - 涂鸦智能（Tuya Smart）、Conow 与 Survoltage 于 2026 年 12 月 8 日宣布，Conow 的住宅储能系统以及接入涂鸦平台的高功率设备（包括电动汽车充电桩和暖通空调 HVAC 系统），已完成与 Survoltage 在法国的能源灵活性服务平台的技术对接。
+- `09:49` **NVIDIA、Microsoft、OpenAI 与 Notion 成立 AI 数据互操作性联盟**（原文：Nvidia, Microsoft, OpenAI and Notion form AI data interoperability consortium） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/)
+  - 微软、NVIDIA、OpenAI Group PBC 与 Notion Labs 于今日共同成立一个新的 AI 联盟。这些公司将该组织命名为「互操作上下文」（Interoperable Context）工作组，将致力于降低在 AI 智能体之间迁移上下文（即数据）的难度。
+- `09:42` **AMD 收购机器人测试初创公司 Robotec.ai，进一步加码物理 AI**（原文：AMD buys robot testing startup Robotec.ai to push further into physical AI） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/07/amd-buys-robot-testing-startup-robotec-ai-to-push-further-into-physical-ai/)
+  - 超威半导体（AMD）正加码机器人领域，于今日宣布收购总部位于波兰华沙的初创公司 Robotec.ai sp. z o.o.，交易金额未披露。该公司专注机器人仿真与测试技术，此次收购将扩展 AMD 在物理 AI（具身智能）方向的布局。
+- `09:23` **XCITY 计划利用太阳能与天然气在阿根廷建设 20GW 算力集群**（原文：XCITY Plans 20GW Argentine AI Buildout Using Solar and Gas） — *Unite.AI* · [阅读原文](https://www.unite.ai/xcity-plans-20gw-argentine-ai-buildout-using-solar-and-gas/)
+  - XCITY 集团于 2026 年 12 月 8 日宣布，计划在阿根廷建设两个旗舰算力节点，首期总容量 20GW：在圣胡安（San Juan）配套太阳能发电，在内乌肯（Neuquén）配套伴生天然气发电。这些设施旨在运行对延迟不敏感的 AI 模型训练与推理，但圣胡安项目的公开记录显示该站点仍处于早期开发阶段，截至 2026 年 11 月 30 日尚无任何设施建成或投入运营。
 - `08:03` **Saviynt 推出带委派控制的 AI 智能体身份提供商**（原文：Saviynt Launches AI Agent Identity Provider with Delegation Controls） — *Unite.AI* · [阅读原文](https://www.unite.ai/saviynt-launches-ai-agent-identity-provider-with-delegation-controls/)
   - Saviynt 于 2026 年 12 月 7 日宣布，其 Zuma 平台内的 AI 智能体与非人类身份身份提供商 Agent Identity Authority 正式全面可用。该服务旨在记录当工作在智能体之间流转时，究竟是哪个人或系统授权了某个智能体，并在动作发生时，依据该委派权限、任务意图以及上下文策略对每一项操作进行校验。
 - `07:57` **LLM CLI 工具新增推理、OpenAI 端点与 Datasette 集成（Datasette 圣诞日历第 7 天）**（原文：The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)） — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Dec/7/llm/)
@@ -116,7 +124,7 @@
 - `00:00` **Color 融资 1250 万美元，打造「未问先动」的 AI 助理**（原文：Color Raises $12.5 Million for an AI Assistant That Acts Before You Ask） — *Unite.AI* · [阅读原文](https://www.unite.ai/color-12-5-million-seed-proactive-ai-assistant/)
   - Color 正向美国公众开放其语音优先的助理，并获得 NFX 与 a16z speedrun 的种子轮支持。该公司要验证的是：有用的提醒与主动操作，是否足以证明其获取日常应用权限的正当性。
 
-## 2026-12-07（周一）· 73 条
+## 2026-12-07（周一）· 74 条
 
 **当日要点**
 
@@ -228,6 +236,8 @@
   - AWS 重新推出 Amplify，将其整合为一项服务，以固定月度价格捆绑 Web 托管、托管 PostgreSQL、身份验证以及与 PostgREST 兼容的数据 API。该平台面向开发者与编程智能体，新增按分支数据库、本地后端，以及回滚至最近 50 次部署中任一版本的能力；不过业界对其「用量触顶即暂停」的模式与锁定风险提出质疑。
 - `15:09` **凯罗斯材料公司完成近 1 亿美元 Pre-Series A 轮融资，用于 AI 材料研发**（原文：Kairos Materials Raises Nearly $100M Pre-Series A for AI Materials R&D） — *Unite.AI* · [阅读原文](https://www.unite.ai/kairos-materials-raises-nearly-100m-pre-series-a-for-ai-materials-r-and-d/)
   - 据本轮独家财务顾问兼早期投资者 Lighthouse Capital 于 2026 年 12 月 7 日发布的公告，凯罗斯材料公司（Kairos Materials）已完成近 1 亿美元的 Pre-Series A 轮融资，用于扩大其 AI 驱动的材料研究，并推动高价值材料走向工业化生产。
+- `15:03` **数据组-llm 0.3a0**（原文：datasette-llm 0.3a0） — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Dec/7/datasette-llm-2/)
+  - 发布：datasette-llm 0.3a0 拥有新的管理-llm-models 权限的用户可以选择每个目默认模型，以及哪些模型被允许或被阻止，在 /-/llm . datasette.yaml 中的设置优先。变更存储在 Datasette 的内部数据库，页面显示了谁改变了什么的历史。今天的冒险日历视频包括 4m26s 的这个功能演示。
 - `14:37` **萨姆·阿尔特曼预计美国政府将主导 AI 密码学研究**（原文：Sam Altman Expects US Government to Direct AI Cryptography Research） — *Unite.AI* · [阅读原文](https://www.unite.ai/sam-altman-expects-us-government-to-direct-ai-cryptography-research/)
   - OpenAI 首席执行官萨姆·阿尔特曼（Sam Altman）在 2026 年 12 月 6 日 a16z 发布的采访中表示，他预计美国政府将主导 AI 驱动的密码学研究，并「制定计划与行动规则」。在与 Ben Horowitz 和 Erik Torenberg 的对话中，他一方面呼吁紧急启动这场艰难的加密体系过渡，另一方面也明确表示自己并不知道有迫在眉睫的危机。
 - `13:59` **阿莫迪支持可验证的全球 AI 暂停，反对单方面行动**（原文：Amodei Backs Verifiable Global AI Pause, Rejects Going Alone） — *Unite.AI* · [阅读原文](https://www.unite.ai/amodei-backs-verifiable-global-ai-pause-rejects-going-alone/)
@@ -6496,7 +6506,7 @@
 - `00:31` **思考机器'Inkling 2 小量降低了 316 F-炸弹在基准运行中**（原文：Thinking Machines' Inkling 2 Small drops 316 F-bombs across benchmark runs） — *The Decoder* · [阅读原文](https://the-decoder.com/thinking-machines-inkling-2-small-drops-316-f-bombs-across-benchmark-runs/)
   - 根据 Vals AI 的分析，智能机器的 AI 模型 Inkling 2 Small 在内部推理过程中发誓了 316 次，在 2,655 个基准运行中发誓，根据 Vals AI 的分析。这种亵行为通常在长跑中出现迟到，但无论如何都失败。但它并不能作为警告信号：96%的失败运行中根本没有诅咒。
 
-## 2026-11-07（周六）· 19 条
+## 2026-11-07（周六）· 18 条
 
 **当日要点**
 
@@ -6542,21 +6552,19 @@
   - 经过两年与白宫保持友，大科技突然试图与民主党人结交友，问题是，这种形象改造是否能够抵御州，当地社区和市场即将采取的措施。
 - `10:16` **目前的 Muse 在 Meta 的个人超级智能指数上获得了 47%的分数**（原文：Current Muse Scores 47% on Meta’s Personal Superintelligence Index） — *Unite.AI* · [阅读原文](https://www.unite.ai/current-muse-scores-47-on-metas-personal-superintelligence-index/)
   - 2026 年 11 月 6 日，Meta AI Research 宣布，它正在推出 Muse 和 Meta AI 背后的模型的专业版本，使用 Muse Wonder 训练，目前的 Muse 模型在个人超级智能指数上获得了 47%的分数，而之前的模型的 38%的分数。该更新将 Active Memory 和 Active Focus 带来两个产品。
-- `09:40` **克鲁索向 Google 出售了麻烦的怀俄明州数据中心项目**（原文：Crusoe sells troubled Wyoming data center project to Google） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/06/crusoe-sells-troubled-wyoming-data-center-project-to-google/)
-  - 该交易突出了开发巨大的人工智能数据中心的挑战。
 
 ## 信源分布
 
-- *Unite.AI* 1445 条 `████████████████████`
-- *SiliconANGLE* 337 条 `█████`
-- *TechCrunch* 269 条 `████`
+- *Unite.AI* 1447 条 `████████████████████`
+- *SiliconANGLE* 339 条 `█████`
+- *TechCrunch* 268 条 `████`
 - *The Decoder* 236 条 `███`
 - *The Verge* 168 条 `██`
 - *Wired* 93 条 `█`
 - *Marktechpost* 91 条 `█`
 - *InfoQ AI* 83 条 `█`
 - *OpenAI* 80 条 `█`
-- *Simon Willison* 60 条 `█`
+- *Simon Willison* 61 条 `█`
 - *Ars Technica* 53 条 `█`
 - *NVIDIA Blog* 37 条 `█`
 - *ML Mastery* 33 条 `█`
