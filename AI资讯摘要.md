@@ -1,17 +1,17 @@
 # AI 领域重点资讯摘要
 
-> 共 **3115** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-08 21:00**
+> 共 **3152** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-08 21:00**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3115/3115 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3152/3152 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 490 · **融资** 304 · **大模型** 270 · **NVIDIA** 250 · **Anthropic** 188 · **Google** 187 · **OpenAI** 183 · **AI 编程** 120
+**AI Agent** 496 · **融资** 315 · **大模型** 272 · **NVIDIA** 250 · **Anthropic** 190 · **Google** 187 · **OpenAI** 185 · **AI 编程** 121
 
 
-## 2026-12-08（周二）· 83 条
+## 2026-12-08（周二）· 120 条
 
 **当日要点**
 
@@ -187,6 +187,80 @@
   - Anthropic CEO 达里奥·阿莫迪（Dario Amodei）写道，2024 年一名投资者发出「黑手党式」威胁，施压公司直接反对加州 SB 1047 法案。据他所述，Anthropic 仍寻求折中方案，结果既招致监管反对者的抨击，也受到 AI 安全倡导者的指责。
 - `00:00` **Color 融资 1250 万美元，打造「未问先动」的 AI 助理**（原文：Color Raises $12.5 Million for an AI Assistant That Acts Before You Ask） — *Unite.AI* · [阅读原文](https://www.unite.ai/color-12-5-million-seed-proactive-ai-assistant/)
   - Color 正向美国公众开放其语音优先的助理，并获得 NFX 与 a16z speedrun 的种子轮支持。该公司要验证的是：有用的提醒与主动操作，是否足以证明其获取日常应用权限的正当性。
+- `21:11` **Anthropic 告诉公司，在构建 AI 智能体之前，他们应该检查简单的代码是否适合。**（原文：Anthropic tells companies to check whether simple code will do before building an AI agent） — *The Decoder* · [阅读原文](https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/)
+  - 根据其与客户的合作，Anthropic 已经发布了将 AI 智能体投入生产的实用指南。构建原型需要几天，但大部分努力都用于系统访问，安全审查和批准。该公司建议进行五阶段的过程，并表示团队应该首先检查简单的代码是否能够完成工作。
+- `13:00` **千年扩大了对 OpenAI 模型和专业知识的访问。**（原文：Millennium expands access to OpenAI models and expertise） — *OpenAI* · [阅读原文](https://openai.com/index/millennium-expands-openai-access)
+  - 千年正在根据多年协议扩大对 ChatGPT 和 Codex 的访问。OpenAI 的工程师将继续与投资公司团队合作。
+- `21:40` **贝康光子学筹集了 2000 万美元的种子，以商业化芯片尺度激光器。**（原文：Beacon Photonics Raises $20M Seed to Commercialize Chip-Scale Lasers） — *Unite.AI* · [阅读原文](https://www.unite.ai/beacon-photonics-raises-20m-seed-to-commercialize-chip-scale-lasers/)
+  - 2026 年 12 月 8 日，Beacon Photonics 宣布，它已经走出隐身模式出发，由 Playground Global 领导的 2000 万美元的种子融资，由 DCVC 参与。该公司正在从研究和开发转向最初的商业生产，用于人工智能基础设施，量子计算，国防和传感的芯片尺度激光系统。
+- `21:33` **军团安全使智能体安全工作人员普遍可用**（原文：Legion Security Makes Agentic Security Workforce Generally Available） — *Unite.AI* · [阅读原文](https://www.unite.ai/legion-security-makes-agentic-security-workforce-generally-available/)
+  - 2026 年 12 月 8 日，Legion Security 宣布，其 Agentic Security Workforce 通常为新客户和现有客户提供，将协调的 AI 智能体扩展到警报调查，威胁响应和安全姿势管理等方面。该公司于 2026 年 12 月 1 日披露了员工队伍；这项公告将此前披露的系统推向通用可用性。军团报告说，该系统已经在几个财富 100 强企业的生产中运行。
+- `21:33` **雇主希望候选人披露人工智能使用情况。许多人不愿意自愿提供自己的工作。**（原文：Employers Want Candidates to Disclose AI Use. Many Don’t Volunteer Their Own） — *Unite.AI* · [阅读原文](https://www.unite.ai/cielo-ai-hiring-disclosure-candidate-trust/)
+  - 针对 396 家企业人力资源领导人进行的 Cielo 调查发现，人工智能援助何时会变成虚假的陈述和雇主自己的披露中存在的差距？
+- `21:30` **卡托将模型路由和支出控制添加到其企业人工智能平台**（原文：Cato Adds Model Routing and Spend Controls to Its Enterprise AI Platform） — *Unite.AI* · [阅读原文](https://www.unite.ai/cato-ai-gateway-model-routing-spend-controls/)
+  - Catos AI Gateway 结合了模式路由和支出 cap 和单独授权的运行时间安全，为现有客户提供了管理人工智能使用的另一种方式。
+- `21:28` **Anthropic 推出了 QuickBooks 簿记插件 forClaude**（原文：Anthropic Launches QuickBooks Bookkeeping Plugin for Claude） — *Unite.AI* · [阅读原文](https://www.unite.ai/anthropic-launches-quickbooks-bookkeeping-plugin-for-claude/)
+  - 2026 年 12 月 8 日，Anthropic 推出了 Claude 中的 QuickBooks 和 Beta Intuit Accountant Suite 插件，为小企业主及其会计师提供了一种通过 Claude 进行会计工作的途径。与 Intuit 合作建立的 QuickBooks 插件可以分类交易，调整账户，管理账单和提前发票提醒草案，用户在保存之前审查和批准更改。
+- `21:18` **MDA Space Redirects Canadarm3 Work 转到月球表面 机器人武器**（原文：MDA Space Redirects Canadarm3 Work to Lunar Surface Robotic Arms） — *Unite.AI* · [阅读原文](https://www.unite.ai/mda-space-redirects-canadarm3-work-to-lunar-surface-robotic-arms/)
+  - 2026 年 12 月 8 日，MDA Space 宣布，加拿大太空局（CSA）授权它将 Canadarm3 工作转向机器人手臂，用于月球表面的操作。最初的 10 亿美元合同价值仍然存在，但这项工作现在包括月球表面武器的逐步交付和运行，而大门口臂继续作为平行设计工作。
+- `21:18` **CCC 推出了人工智能欺诈工具，以在支付前提起索赔风险。**（原文：CCC Launches AI Fraud Tools to Flag Claim Risks Before Payment） — *Unite.AI* · [阅读原文](https://www.unite.ai/ccc-launches-ai-fraud-tools-to-flag-claim-risks-before-payment/)
+  - 2026 年 12 月 8 日，CCC 智能解决方案推出了两种欺诈检测工具，使它们能够帮助汽车保险公司在做出关键决策和支付之前识别索赔风险。该推出将人工智能照片选与参与保险公司的搜索结合起来，针对可疑索赔，其警告标志可能位于单个运营商文件之外。CCC 报告说，其车型评估了超过 15 万辆汽车的 300 万张真实照片。
+- `21:06` **人工智能基础设施的真正测试是，当产能耗尽时会发生什么？**（原文：The Real Test of AI Infrastructure Is What Happens When Capacity Runs Out） — *Unite.AI* · [阅读原文](https://www.unite.ai/testing-backup-compute-capacity-ai-inference/)
+  - 没有关键的人工智能产品应该推出，直到其备份计算能力在现实条件下得到测试。这是因为当团队在危机中发现在容量短缺期间无法移动工作负载时，他们几乎没有可行的选择。11 月 18 日，Amazon 网页服务（AWS）推出了跨地区推断路由 SageMaker AI。
+- `21:03` **军团安全扩大了人工智能调查，超越了 SOC**（原文：Legion Security Expands AI Investigations Beyond the SOC） — *Unite.AI* · [阅读原文](https://www.unite.ai/legion-security-ai-investigations-across-teams/)
+  - 新的 Legion Security 平台为企业安全团队提供了人工智能领导的调查案例记录，并获得了人类批准和限量权限。
+- `20:59` **雪梨报告了 100 万名患者支付电话，Kora Voice 回答了**（原文：Cedar Reports 1 Million Patient Billing Calls Answered by Kora Voice） — *Unite.AI* · [阅读原文](https://www.unite.ai/cedar-reports-1-million-patient-billing-calls-answered-by-kora-voice/)
+  - 2026 年 12 月 8 日，Cedar 宣布，其 Kora Voice 智能体根据公司内部数据，从 2025 年 4 月 24 日到 2026 年 11 月 19 日，回答了 10 个客户医疗系统的 1,009,003 次患者收费电话。披露显示，人工智能在大量的现场收费工作中处理，而表现证据则较窄：其最新客户的结果只涵盖了几天，Cedar 的患者感谢数量并不是满意度分数。
+- `21:00` **贝康光子科技（Beacon Photonics）获得了 2000 万美元的资金，用于构建 AI 和量子计算机的芯片尺度激光器。**（原文：Beacon Photonics shines with $20M in seed funding to build chip-scale lasers for AI and quantum computers） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/08/beacon-photonics-shines-with-20m-in-seed-funding-to-build-chip-scale-lasers-for-ai-and-quantum-computers/)
+  - 如果人工智能和量子计算能够实现其巨大潜力，世界将需要更多的激光，这意味着行业无法继续手动建造它们。这就是为什么一个名为 Beacon Photonics Inc 的初创公司。
+- `21:00` **HERE 推出应用商店，把资产管理机构的 AI 带入日常应用**（原文：HERE launches app store to bring asset managers’ AI into their everyday applications） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/08/here-launches-app-store-to-bring-asset-managers-ai-into-their-everyday-applications/)
+  - 企业浏览器公司 HERE Enterprise Inc. 于 2026 年 12 月 8 日宣布推出 HERE for Capital Markets——一个面向资产管理机构和对冲基金的应用商店，把他们现有的 AI 能力嵌入每天使用的应用程序中。HERE for Capital Markets 旨在解决买方机构普遍存在的一处脱节问题。
+- `21:35` **2026 年，The Verges 在审查中**（原文：The Verge’s 2026 in review） — *The Verge* · [阅读原文](https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables)
+  - 2026 年是值得记住的一年，无论好还是坏。在接下来的一个月里，The Verge 将再次发布我们的记者对过去 12 个月的技术，政治和文化趋势的反思。如果您一直在努力从人工智能安全灾难，来自 RAM 价格上的 CEO 丑闻，或来自蓝波的大科技反弹中保持人工智能突破，我们在这里来帮助您。而且，如果这一切变得过于困难，我们将会收集游戏和电影中年度最佳游戏。
+- `22:48` **罗布洛克斯开始了美国建立，其 AI 游戏创建工具的推广。**（原文：Roblox Begins US Rollout of Build, Its AI Game-Creation Tool） — *Unite.AI* · [阅读原文](https://www.unite.ai/roblox-begins-us-rollout-of-build-its-ai-game-creation-tool/)
+  - 2026 年 12 月 8 日，Roblox 宣布，它将开始推出 Build，其首个移动人工智能游戏创建工具，在美国的合格玩家中推出，全球推出计划于 2027 年。该扩展允许年龄检查的用户从 9 岁开始通过自然语言提示创建游戏，而发行游戏的默认是 16 岁及以上的玩家。美国的扩张是在 2026 年 7 月开始的公开阿尔法之后进行的。
+- `22:37` **根据 DFIN 的规定，它将监督人工智能编写和编写添加到报告和交易中。**（原文：DFIN Adds Supervised AI Drafting and Redaction to Reporting and Deals） — *Unite.AI* · [阅读原文](https://www.unite.ai/dfin-adds-supervised-ai-drafting-and-redaction-to-reporting-and-deals/)
+  - 唐奈利金融解决方案于 2026 年 12 月 8 日宣布发布了 AI 草稿和分析在 ActiveDisclosure 和 AI Redaction 在场所中，将其 Active Intelligence 套件扩展到财务报告和交易工作流。这些工具不仅通过编制可审查的文件语言和编辑的交易文档，而用户则保持对提交或共享的内容的控制。
+- `22:37` **伯罗筹集了 3000 万美元的 C 系列，以扩大户外自治和制造业。**（原文：Burro Raises $30M Series C to Scale Outdoor Autonomy and Manufacturing） — *Unite.AI* · [阅读原文](https://www.unite.ai/burro-raises-30m-series-c-to-scale-outdoor-autonomy-and-manufacturing/)
+  - 布罗于 2026 年 12 月 8 日宣布了一轮 3000 万美元的 C 系列，以增加制造能力，扩大商业运营和培训其户外自治基础模型的未来版本。这笔融资将费城公司业务的两个部分联系在一起：部署更多的自动机器和使用收集的数据来提高户外自治。
+- `22:25` **应用 AI 筹集了 700 万美元，包括种子轮到增长美国商业团队。**（原文：Apptor AI Raises $7M Including Seed Round to Grow U.S. Commercial Team） — *Unite.AI* · [阅读原文](https://www.unite.ai/apptor-ai-raises-7m-including-seed-round-to-grow-u-s-commercial-team/)
+  - 应用 AI 于 2026 年 12 月 8 日宣布，已经筹集了 700 万美元，其中包括由 PICO Venture Partners 带领的种子轮，伦敦总部的 Mosaic Ventures 参与。该公司将利用资本加速产品开发，并建立其美国商业团队，为设计的引擎来选择和执行客户按客户的营销行动。
+- `22:23` **红帽 AI 3.6 预览智能体沙盒和多集团路由**（原文：Red Hat AI 3.6 Previews Agent Sandboxes and Multicluster Routing） — *Unite.AI* · [阅读原文](https://www.unite.ai/red-hat-ai-3-6-previews-agent-sandboxes-and-multicluster-routing/)
+  - 红帽于 2026 年 12 月 8 日宣布了 Red Hat AI 3.6，将自主智能体的新控制器与分布式 OpenShift 集群中共同的模型终点结合起来。OpenShell 智能体沙盒和多集群推理是技术预览，而几个治理，推理和可观察能力达到一般可用性；预计将于 2026 年 12 月晚些时候发布完整版本。
+- `22:07` **奥克萨发布了 NexSys 带有 TÜV SÜD 认证的自主终端拖拉机**（原文：Oxa Unveils NexSys with TÜV SÜD-Certified Autonomous Terminal Tractor） — *Unite.AI* · [阅读原文](https://www.unite.ai/oxa-unveils-nexsys-with-tuv-sud-certified-autonomous-terminal-tractor/)
+  - 2026 年 12 月 8 日，Oxa 推出了 NexSys，并为工业车辆推出了物理人工智能平台，并通过 TÜV SÜD 认证将首个 NexSys 终端拖拉机模型作为欧盟机械法规下的自主移动机械。港口，码头和物流的模型将从 2027 年 1 月 20 日开始使用，当时该法规将在整个欧盟适用，并取代现有的机械指令。
+- `22:00` **销售业务公司在 ChatGPT 的分析旁边设置了 Live Deal 记录。**（原文：Salesloft Puts Live Deal Records Alongside ChatGPT’s Analysis） — *Unite.AI* · [阅读原文](https://www.unite.ai/salesloft-chatgpt-deal-panel-mcp-write-back/)
+  - 增强的 Salesloft 的 ChatGPT 插件添加了一个面板来检查现场交易数据。单独的早期访问计划将允许支持的 AI 智能体返回 Salesloft。
+- `22:00` **齐特获得了信息 DNAs 基因测试评论业务**（原文：Zyter Acquires InformedDNA’s Genetic Testing Review Business） — *Unite.AI* · [阅读原文](https://www.unite.ai/zyter-informed-dna-genetic-testing-acquisition/)
+  - 齐特尔购买将遗传学专家和医疗政策专业知识添加到其现有的健康计划人工智能平台。
+- `22:00` **舰队 5 带来了 AI 草案到设备配置**（原文：Fleet 5 Brings AI Drafting to Device Configuration） — *Unite.AI* · [阅读原文](https://www.unite.ai/fleet-5-ai-device-configuration/)
+  - 舰队将简单的英语配置稿件和 AI 活动可见性添加到其设备管理平台。
+- `22:00` **比特筹集了 600 万美元，以扩大人工智能辅助食品订单。**（原文：Bites Raises $6 Million to Expand AI-Assisted Food Ordering） — *Unite.AI* · [阅读原文](https://www.unite.ai/bites-raises-6-million-ai-food-ordering/)
+  - 由于 Bites 扩大了其平价餐厅订购网络，并探索了更多的人工智能助理集成，GV 领导了种子轮。
+- `22:00` **2027 年人工智能：合同审查成为持续的法律**（原文：Legal AI in 2027: Contract Review Becomes Continuous） — *Unite.AI* · [阅读原文](https://www.unite.ai/legal-ai-in-2027-contract-review-becomes-continuous/)
+  - 合同被签署，提交和记住，直到修正案改变了没有人更新的截止日期。原始条款仍然很容易找到。它也不再是完整的答案。这是人工智能合同提取令人印象深刻的速度背后的问题。在 2027 年，法律人工智能将在随着时间的推移而达成协议的情况下变得更加有用：相关文件，变化的义务以及决定企业现在要做什么的运营事件。
+- `21:58` **维尔蒂夫开设了第二个拉斯阿尔卡伊马工厂，用于人工智能发电系统。**（原文：Vertiv Opens Second Ras Al Khaimah Plant for AI Power Systems） — *Unite.AI* · [阅读原文](https://www.unite.ai/vertiv-opens-second-ras-al-khaimah-plant-for-ai-power-systems/)
+  - 维尔蒂夫于 2026 年 12 月 8 日宣布，它已在阿联阿拉伯联合长国的拉斯阿尔卡伊 imah 开设了第二个制造厂，扩大了人工智能数据中心和其他数字基础设施的电力分配设备的区域生产。维尔蒂夫预计，扩张将使这些电力分配解决方案的区域能力提高 120%，并提高对客户需求的响应能力。
+- `21:54` **印科 AI 筹集了 4500 万美元的种子，以扩大计算和工程雇佣。**（原文：Inco AI Raises $45M Seed to Expand Compute and Engineering Hiring） — *Unite.AI* · [阅读原文](https://www.unite.ai/inco-ai-raises-45m-seed-to-expand-compute-and-engineering-hiring/)
+  - 据 TechCrunch 在 2026 年 12 月 8 日报道，位于帕洛阿尔托的 Inco AI 在由 B Capital，E14 和 Tectonic 领导的种子轮流中筹集了 4500 万美元。大多资本将为额外的计算能力和工程雇佣提供资金，因为这家大约六个月的初创公司将扩大其 AI 推理业务，同时保持相对轻量的资产。印科为客户运营 AI 工作负载，并作为该服务的一部分销售优化。
+- `22:00` **Grubhub 的联合创始人，AI 原生食品订购创业公司 Bites，筹集了 600 万美元。**（原文：Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/)
+  - 比特斯专注于通过应用程序和像 ChatGPT 这样的人工智能助理直接连接消费者与餐厅，而不是依靠 DoorDash 和 Uber Eats 等第三方市场来破坏在线食品订购和交付市场。
+- `22:00` **印科人工智能公司筹集了 4500 万美元的种子轮回，以自动化规模化人工智能推断优化**（原文：Inco AI raises $45M seed round to automate AI inference optimization at scale） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/08/inco-ai-raises-30m-to-automate-ai-inference-optimization-at-scale/)
+  - 人工智能推断供应商 Inco AI Inc. 创业公司今天推出了 4500 万美元的种子轮融资，以利用 AI 智能体自己优化和加速高速度的智能体 AI 执行。B Capital，E14 和 Tectonic，以及额外的天使投资者，率领了这一轮。
+- `22:00` **LeapXpert 通信平台 4.0 将 AI 智能体带入现场客户对话**（原文：LeapXpert Communications Platform 4.0 brings AI agents into live client conversations） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/08/leapxpert-communications-platform-4-0-brings-ai-agents-into-live-client-conversations/)
+  - 管理通信初创公司 LeapXpert Inc. 今天推出了其 LeapXpert 通信平台的 4.0 版本，这是一项更新，将 AI 智能体带入了消费者消息应用程序（如 WhatsApp）的实时客户端对话。被称为通信智能体，这些新智能体每个人都代表一个名为员工在公司的防护和批准政策内工作。
+- `22:00` **克里斯蒂尔筹集了 600 万美元，以将企业人工智能支出与其背后的团队和客户联系起来。**（原文：Crystil raises $6M to tie enterprise AI spend to the teams and customers behind it） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/08/crystil-raises-6m-to-tie-enterprise-ai-spend-to-the-teams-and-customers-behind-it/)
+  - 企业人工智能支出和治理初创公司 Crystil Holdings Inc. 今天宣布，它已经筹集了 600 万美元的新资金来扩大其进入市场的团队。成立于 2025 年，Crystil 为高管团队提供了一个独立的人工智能可见性平台，他们需要清楚了解整个组织中的人工智能的价值和风险。
+- `22:00` **Cloudflare 与 Nebius 合作，在 Nebius 云上保护 AI 应用程序**（原文：Cloudflare partners with Nebius to secure AI applications on the Nebius cloud） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/08/cloudflare-partners-with-nebius-to-secure-ai-applications-on-the-nebius-cloud/)
+  - 云连接提供商 Cloudflare Inc. 今天宣布与人工智能云公司 Nebius Group N.V。的合作伙伴关系，将扩展 Cloudflare 的应用安全和交付服务到基于 Nebius 的企业。这些服务将通过与 Nebius 平台的本地集成提供。
+- `22:00` **在 Amazon Bedrock AgentCore Runtime 上，Diagrid 为 AI 智能体提供了持久的执行。**（原文：Diagrid brings durable execution to AI agents on Amazon Bedrock AgentCore Runtime） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/08/diagrid-brings-durable-execution-to-ai-agents-on-amazon-bedrock-agentcore-runtime/)
+  - 智能体基础设施创业公司 Diagrid Inc. 今天宣布了与 Amazon Web Services Inc. 的 Amazon 床包智能体 Core Runtime 的新集成，该集成将与 Strands Agents 和其他框架构建的 AI 智能体带来持久的执行。
+- `22:00` **光学初创公司 Ceres 筹集了 6500 万美元，以光速加速人工智能推断。**（原文：Silicon photonics startup Ceres raises $65M to accelerate AI inference at light speed） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/08/silicon-photonics-startup-ceres-wants-to-accelerate-ai-inference-to-light-speed-after-raising-65m-in-funding/)
+  - 用光而不是电来计算人工智能工作负载可能听起来很遥远的概念，但根据一个名为 Ceres Compute Inc. 的初创公司的说法，这家公司刚刚筹集了 6500 万美元的资金来实现这一目标。
+- `22:00` **农业和工业机器人公司 Buro bags30M 美元的资金**（原文：Agricultural and industrial robotics firm Burro bags $30M in funding） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/08/agricultural-and-industrial-robotics-firm-burro-bags-30m-in-funding/)
+  - 新兴的物理人工智能行业已经展示了多次人类型机器人的代，希望有一天能够与人类一起工作。但总部位于费城的初创 Burro Inc. 相信一个非常不同的，更实用的形式因素更适合应对户外劳动的不可预测现实。
+- `22:00` **红帽扩大了人工智能平台，以管理自主智能体人和分布式推断。**（原文：Red Hat expands AI platform to govern autonomous agents and distributed inference） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/08/red-hat-expands-ai-platform-to-govern-autonomous-agents-and-distributed-inference/)
+  - IBM Corp. 子公司红帽今天宣布了其企业人工智能平台的更新，使组织能够更好地控制自主 AI 智能体，标准化访问内部和外部托管的模型，并提高分布式推断基础设施的效率。
 
 ## 2026-12-07（周一）· 74 条
 
@@ -6595,15 +6669,15 @@
 
 ## 信源分布
 
-- *Unite.AI* 1465 条 `████████████████████`
-- *SiliconANGLE* 340 条 `█████`
-- *TechCrunch* 268 条 `████`
-- *The Decoder* 236 条 `███`
-- *The Verge* 168 条 `██`
+- *Unite.AI* 1488 条 `████████████████████`
+- *SiliconANGLE* 350 条 `█████`
+- *TechCrunch* 269 条 `████`
+- *The Decoder* 237 条 `███`
+- *The Verge* 169 条 `██`
 - *Wired* 93 条 `█`
 - *Marktechpost* 90 条 `█`
 - *InfoQ AI* 85 条 `█`
-- *OpenAI* 80 条 `█`
+- *OpenAI* 81 条 `█`
 - *Simon Willison* 61 条 `█`
 - *Ars Technica* 53 条 `█`
 - *NVIDIA Blog* 37 条 `█`

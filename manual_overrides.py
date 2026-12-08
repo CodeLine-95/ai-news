@@ -3911,6 +3911,7 @@ TITLE_OVERRIDES = {
     'Digital Twins vs. Digital Employees: Who Really Has Access to Your Systems?': '数字孪生与数字员工：谁真正能访问你的系统？',
     'TITAN Group Taps Infosys for Companywide AI and Digital Capability Hub': 'TITAN 集团选择 Infosys 建设全公司 AI 与数字化能力中心',
     'Article Series: Engineering on Shifting Ground: Building Dependable AI Systems': '系列文章：在流沙之上做工程——构建可靠的 AI 系统',
+    'HERE launches app store to bring asset managers’ AI into their everyday applications': 'HERE 推出应用商店，把资产管理机构的 AI 带入日常应用',
 }
 
 SUMMARY_OVERRIDES = {
@@ -7818,4 +7819,5 @@ SUMMARY_OVERRIDES = {
     'Digital Twins vs. Digital Employees: Who Really Has Access to Your Systems?': 'AI 无疑正在改变网络活动的规模与节奏。Anthropic 在近期报告中描述了其称为首例有公开报道的、由 AI orchestrated 的网络间谍行动。该公司称，一名威胁行为者利用其 AI 编程工具试图渗透约 30 个目标，其中少数得手。报告指出，从侦察到凭据窃取，大部分工作由系统完成，人类参与有限。',
     'TITAN Group Taps Infosys for Companywide AI and Digital Capability Hub': 'Infosys 与 TITAN 集团于 2026 年 12 月 8 日宣布长期合作，将 AI 与自动化融入 TITAN 的全球运营并打造全球数字化能力中心。合作把 AI 从单个工厂场景扩展到覆盖制造、供应链、面向客户业务和企业职能的技术底座。',
     'Article Series: Engineering on Shifting Ground: Building Dependable AI Systems': '本系列汇集 QCon AI 工程的多个重点项目，探讨在输出不稳定、模型持续变化的情况下如何构建可靠的 AI 系统。三篇文章分别涉及药品不良事件抽取、可疑活动报告起草和 I-9 表格审查，涵盖可靠性检查、证据溯源、发布闸门、人工复核以及防篡改决策记录。',
+    'HERE launches app store to bring asset managers’ AI into their everyday applications': '企业浏览器公司 HERE Enterprise Inc. 于 2026 年 12 月 8 日宣布推出 HERE for Capital Markets——一个面向资产管理机构和对冲基金的应用商店，把他们现有的 AI 能力嵌入每天使用的应用程序中。HERE for Capital Markets 旨在解决买方机构普遍存在的一处脱节问题。',
 }
