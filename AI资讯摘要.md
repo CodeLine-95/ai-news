@@ -1,8 +1,8 @@
 # AI 领域重点资讯摘要
 
-> 共 **3097** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-08 15:00**
+> 共 **3101** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-08 16:00**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3097/3097 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3101/3101 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
@@ -11,7 +11,7 @@
 **AI Agent** 488 · **融资** 302 · **大模型** 272 · **NVIDIA** 250 · **Anthropic** 188 · **Google** 187 · **OpenAI** 183 · **AI 编程** 120
 
 
-## 2026-12-08（周二）· 55 条
+## 2026-12-08（周二）· 59 条
 
 **当日要点**
 
@@ -21,6 +21,14 @@
 
 **全部资讯**
 
+- `15:54` **Innok Robotics 确认上市交易完成，计划转至 Xetra**（原文：Innok Robotics Confirms Listing Completion and Plans Xetra Move） — *Unite.AI* · [阅读原文](https://www.unite.ai/innok-robotics-confirms-listing-completion-and-plans-xetra-move/)
+  - 德国自主移动机器人公司 Innok Robotics Group AG 于 2026 年 12 月 8 日宣布，已完成上市交易，为国际扩张获得公开市场渠道。相关法律步骤于 2026 年 11 月 24 日完成：运营公司 Innok Robotics GmbH 的全部股份被注入上市集团，并已在商业登记簿登记。
+- `15:51` **Hugging Face 计划用后量子密钥轮换 SSH 主机密钥**（原文：Hugging Face Schedules SSH Host-Key Rotation with Post-Quantum Keys） — *Unite.AI* · [阅读原文](https://www.unite.ai/hugging-face-schedules-ssh-host-key-rotation-with-post-quantum-keys/)
+  - Hugging Face 于 2026 年 12 月 8 日宣布，将于 2026 年 12 月 9 日 09:00 UTC 轮换 hf.co、ssh.hf.space 与 ssh.hf.jobs 的 SSH 主机密钥，每组新密钥都包含一把后量子密钥。使用 SSH 的开发者和自动化流程需信任新的服务器身份；HTTPS 远程地址、令牌与 HTTPS 访问保持不变。
+- `15:23` **亚马逊在奥斯汀与配送员协同测试 RIVR 配送机器人**（原文：Amazon Tests RIVR Delivery Robots Alongside Drivers in Austin） — *Unite.AI* · [阅读原文](https://www.unite.ai/amazon-tests-rivr-delivery-robots-alongside-drivers-in-austin/)
+  - 亚马逊于 2026 年 12 月 7 日宣布，正在美国得克萨斯州奥斯汀实地测试协同配送机器人。此前亚马逊在 2026 年收购了专注门到门配送的物理 AI 与机器人公司 RIVR。小规模试验将检验机器人能否在配送员协同作业下，把包裹从配送车辆送到客户门口。
+- `15:19` **《纽约时报》起诉 SpaceXSI，指控其用数百万篇时报作品开发 Grok**（原文：SpaceXSI Sued Over Alleged Use of Millions of Times Works for Grok） — *Unite.AI* · [阅读原文](https://www.unite.ai/spacexsi-sued-over-alleged-use-of-millions-of-times-works-for-grok/)
+  - 《纽约时报》公司于 2026 年 12 月 7 日在美国加州北区联邦地区法院对 SpaceX Super Intelligence LLC（简称 SpaceXSI）提起诉讼，指控其未经授权使用数百万件受版权保护的《纽约时报》作品开发 Grok，并在聊天机器人回答中复制新闻内容。诉状将训练阶段的复制与实时检索回答分开主张，要求销毁包含时报作品的模型与训练集，并追究赔偿。
 - `14:00` **仅追加 8 小时训练，研究人员让预训练 AI 图像模型支持任意顺序编辑**（原文：Researchers Unlock Image Editing in Pretrained AI Models With Eight Hours of Additional Training） — *Unite.AI* · [阅读原文](https://www.unite.ai/pretrained-ai-image-models-any-order-editing/)
   - 训练一个 AI 图像生成器成本高昂；让现有模型以新方式运用已学到的知识，能让这笔投入发挥更大价值。Rishav Pramanik、Marco Pedersoli 与 Zhaozheng Yin 在论文《解锁预训练自回归图像模型中的任意顺序生成》中提出一种适配方法：只需约 8 小时额外训练，预训练图像生成器即可填补缺失区域、扩展图像边界，并重新生成指定区域。
 - `12:25` **Tahaluf 将在阿联酋为客户部署 Context Labs 的 AI Distillery**（原文：Tahaluf to Deploy Context Labs AI Distillery for UAE Customers） — *Unite.AI* · [阅读原文](https://www.unite.ai/tahaluf-to-deploy-context-labs-ai-distillery-for-uae-customers/)
@@ -6559,7 +6567,7 @@
 
 ## 信源分布
 
-- *Unite.AI* 1450 条 `████████████████████`
+- *Unite.AI* 1454 条 `████████████████████`
 - *SiliconANGLE* 339 条 `█████`
 - *TechCrunch* 267 条 `████`
 - *The Decoder* 236 条 `███`
