@@ -1,17 +1,17 @@
 # AI 领域重点资讯摘要
 
-> 共 **3190** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-09 01:59**
+> 共 **3203** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-09 02:59**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3190/3190 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3203/3203 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 506 · **融资** 321 · **大模型** 274 · **NVIDIA** 254 · **Google** 193 · **Anthropic** 188 · **OpenAI** 185 · **AI 编程** 121
+**AI Agent** 510 · **融资** 321 · **大模型** 274 · **NVIDIA** 254 · **Google** 193 · **Anthropic** 190 · **OpenAI** 185 · **AI 编程** 121
 
 
-## 2026-12-09（周三）· 34 条
+## 2026-12-09（周三）· 46 条
 
 **当日要点**
 
@@ -21,6 +21,30 @@
 
 **全部资讯**
 
+- `02:51` **讯公司承诺购买 1,000 个 AIREV OnDemand 许可证**（原文：Tenstorrent Commits to Buying 1,000 AIREV OnDemand Licenses） — *Unite.AI* · [阅读原文](https://www.unite.ai/tenstorrent-commits-to-buying-1-000-airev-ondemand-licenses/)
+  - 2026 年 12 月 8 日，Tenstorrent 宣布，它已承诺购买 1000 个永久许可证的 OnDemand，AIREV 的阿联开发的 AI 操作系统，用于其全球 AI 系统。AIREV 同时选择了 Tenstorrent 作为首选的 AI 计算合作伙伴，并将在其首个专用的 AI 推理集群建立在 Tenstorrent 板上，并将扩大 Galaxy 系统的部署。
+- `02:43` **Claude 禁止开发密码攻击使用**（原文：Anthropic Bans Claude Use for Developing Cryptographic Attacks） — *Unite.AI* · [阅读原文](https://www.unite.ai/anthropic-bans-claude-use-for-developing-cryptographic-attacks/)
+  - 2026 年 12 月 8 日，Anthropic 宣布了新的加密分析限制，禁止使用 Claude 开发用于打破广泛使用的加密技术或解决其安全背后的数学问题的新或改进方法。扩大的保障措施在 Claude Opus 5.5,Fable 5.2 和 Mythos 5.2 上实行，有时可能会阻止允许的工作。人类估计，控制器将影响 Opus 会议的 0.006%以下。
+- `02:40` **Perplexity 带来了安全团队成员的企业客户**（原文：Perplexity Brings Security Teammates to Enterprise Customers） — *Unite.AI* · [阅读原文](https://www.unite.ai/perplexity-brings-security-teammates-to-enterprise-customers/)
+  - 2026 年 12 月 8 日，Perplexity 在 Perplexity Enterprise 上推出了安全团队成员和内置的安全插件和技能，使其自己的安全团队使用的工作流程可供企业客户使用。团队成员调查警报，汇集证据，起草控制计划，并在公司现有工具中做出测试解决方案，同时需要在后续行动之前获得人类批准。
+- `02:27` **布雷克斯获得逻辑来构建可审核的财务 AI 智能体**（原文：Brex to Acquire Logic to Build Auditable AI Agents for Finance） — *Unite.AI* · [阅读原文](https://www.unite.ai/brex-to-acquire-logic-to-build-auditable-ai-agents-for-finance/)
+  - 2026 年 12 月 8 日，Logic 宣布将加入 Brex，其团队将为金融工作建立 AI 智能体，包括规则，检查，人类批准和审计轨迹。Brex 还表示，它正在收购 Logic，旨在将内部测试的人工智能辅助的会计方法转化为可靠，可审计的客户智能体。
+- `02:26` **他否认缓慢人工智能研究，因为外国间攻击了美国国家安全局的目标实验室**（原文：NSA Denies Slowing AI Research as Foreign Spies Target Labs） — *Unite.AI* · [阅读原文](https://www.unite.ai/nsa-denies-slowing-ai-research-as-foreign-spies-target-labs/)
+  - 路透社于 2026 年 12 月 8 日报道称，美国国家安全局（NSA）与人工智能（AI）公司合作，以保护其技术和人员免受外国间的攻击。该机构表示，这种合作旨在保护这些公司，同时推动改善国家安全的研究。美国国家安全局（NSA）表示，与报道相反，它并没有减缓技术进步。
+- `02:21` **Microsoft 表示，人类已经失去了对人工智能的控制，现在是时候采取行动**（原文：Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it） — *The Verge* · [阅读原文](https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety)
+  - Microsoft 总裁布拉德·史密斯周二向华盛顿特区聚集的人群发出了严厉的警告：「人类已经失去了我们创造的人工智能的统一控制权」。他说，应采取快速的立法行动，因为国会的权力平衡转变。史密斯说，大学，公用事业和其他各个部门的 IT 团队已经疲了。曾经被认为只有国家可能的黑客正在由聪明的个人进行，在今年上半年，网络攻击率基本上翻了一番。
+- `02:14` **人类药物在 Beta 中添加了个人智能体凭证给 Claude**（原文：Anthropic Adds Individual Agent Credentials to Claude in Beta） — *Unite.AI* · [阅读原文](https://www.unite.ai/anthropic-adds-individual-agent-credentials-to-claude-in-beta/)
+  - 2026 年 12 月 8 日，Anthropic 推出了 Workload Authorization Grant（WAG）的 beta 支持，这是一个基于 OAuth 的提案，为每个 AI 智能体提供短暂的凭证和限制其权限的访问权限。
+- `02:04` **Quiver 首次推出了一款使用人工智能来组织文章按主题的新闻阅读器**（原文：Quiver debuts a newsreader that uses AI to organize articles by topic） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/)
+  - 基弗的新应用程序将新闻，播客，视频和社交媒体帖子集成到一个时间表，使用设备上的人工智能来帮助您按主题过内容。
+- `02:00` **卡瓦发布了科拉，从一开始重建了其机器人人工智能平台**（原文：Canva unveils Cora, rebuilding its agentic AI platform from the ground up） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/08/canva-unveils-cora-rebuilding-its-agentic-ai-platform-from-the-ground-up/)
+  - 视觉通信平台供应商 Canva Pty Ltd. 今天宣布推出 Cora，该公司对视觉资产创建和设计理解的人工智能能力的下一代。
+- `02:00` **Canva 的新 AI 智能体可以在整个平台上设计**（原文：Canva’s new AI agent can design across its entire platform） — *The Verge* · [阅读原文](https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch)
+  - 科拉可以引用来自 Canva 的模板来生成设计。图片：Canva Canva 表示，它正在通过新的 AI 智能体升级其平台，更深入地了解其格式和工具，从而更有效地创建更好的设计。AI 智能体，叫做 Cora，使用 Canva 的创意套件来生成演示，文件，页面，网站，社交媒体帖子，视频等，它允许您通过提示调整其输出或将其带到 Canva 的编辑器中。
+- `02:00` **在裁员和增长放缓之后，Canva 推出了新的 AI 助理 Cora**（原文：Canva launches Cora, a new AI assistant, after layoffs and slowing growth） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/)
+  - 在增长放缓之后，Canva 希望通过其 Cora 助理吸引更多用户。
+- `02:00` **卡拉的画布将一个简单的内容转化为可编辑的设计，在各种格式中**（原文：Canva’s Cora Turns One Brief Into Editable Designs Across Formats） — *Unite.AI* · [阅读原文](https://www.unite.ai/canva-cora-editable-designs-across-formats/)
+  - CanvasCora 在五个市场上推出，让用户在可编辑的设计中进行简介，并根据他们要求选择创作者制造的模板。
 - `01:53` **报告称，AI 引发的芯片短缺将使 2027 年新车价格上涨 300 美元**（原文：AI-fueled chip shortage will add $300 to new car prices by 2027, report says） — *Ars Technica* · [阅读原文](https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/)
   - 由于 AI 数据中心引发的全球半导体短缺，想买新车的人可能要支付更高的价格。这是大型科技公司争夺全球有限芯片产能的最新连锁反应。据汽车情报机构 Mobility Global 在《华尔街日报》报道中的分析，由于车企难以与科技公司在芯片供应上竞争，2027 年新车平均价格将上涨 300 美元。
 - `01:44` **Pinecone 让 pg_pinecone 在 Render 上一键部署**（原文：Pinecone Brings One-Click Pg_pinecone Deployment to Render） — *Unite.AI* · [阅读原文](https://www.unite.ai/pinecone-brings-one-click-pg-pinecone-deployment-to-render/)
@@ -42,7 +66,7 @@
 - `01:03` **SOCi 推出面向 AI 智能体与团队的本地营销工作流**（原文：SOCi Launches Local Marketing Workflows for AI Agents and Teams） — *Unite.AI* · [阅读原文](https://www.unite.ai/soci-launches-local-marketing-workflows-for-ai-agents-and-teams/)
   - SOCi 于 2026 年 12 月 8 日推出 LVI Studio 和客户之声（Voice of Customer），将门店级可见度评分与客户反馈分析打通，供 AI 智能体和营销团队使用。这些产品解决了多门店品牌的实际痛点：仪表盘可以识别哪些门店表现不佳，但仍需有人在各门店完成后续工作。这既是规模问题，也是衡量问题。
 - `01:03` **解封起诉书将邵书伟列入英伟达服务器转运案**（原文：Unsealed Indictment Adds Shuwei Shao to Nvidia Server Diversion Case） — *Unite.AI* · [阅读原文](https://www.unite.ai/unsealed-indictment-adds-shuwei-shao-to-nvidia-server-diversion-case/)
-  - 据美联社报道，2026 年 12 月 8 日解封的一份更新版联邦起诉书，新增中国一家电子公司首席执行官兼所有者邵书伟（Shuwei “Sam” Shao）为被告。检方指控以 Megaspeed 名义将搭载英伟达芯片的超微（Super Micro）服务器转运至中国。新指控称他负责为服务器采购提供资金并协调运往中国；据信他目前在中国，未被美国羁押。
+  - 据美联社报道，2026 年 12 月 8 日解封的一份更新版联邦起诉书，新增中国一家电子公司首席执行官兼所有者邵书伟（Shuwei 「Sam」 Shao）为被告。检方指控以 Megaspeed 名义将搭载英伟达芯片的超微（Super Micro）服务器转运至中国。新指控称他负责为服务器采购提供资金并协调运往中国；据信他目前在中国，未被美国羁押。
 - `01:00` **美国指控三名男子挪用英伟达 GPU 转售给 Megaspeed**（原文：US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/)
   - 三名男子被指控违反《出口管制改革法案》、共谋走私货物以及共谋欺骗美国。
 - `01:00` **《宝可梦 GO》缔造者打造出映射真实世界的 AI 模型**（原文：The creator of Pokémon Go has built an AI model that mirrors the real world） — *MIT Tech Review* · [阅读原文](https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/)
@@ -90,7 +114,7 @@
 - `00:00` **Nori 推出 AI 智能体，帮助家庭管理日常生活**（原文：Nori launches an AI agent to help families manage their everyday lives） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/)
   - SuperNori 可以规划餐食、订购杂货、拨打电话、整理家庭文件等等。
 
-## 2026-12-08（周二）· 134 条
+## 2026-12-08（周二）· 135 条
 
 **当日要点**
 
@@ -248,6 +272,8 @@
   - Suno 将在未来几周陆续推出新的透明度功能。
 - `16:25` **SeeTrue 获荷兰批准，其 AI 违禁品检测系统可搭载 Smiths Detection 扫描仪**（原文：SeeTrue Wins Dutch Approval for AI Screening on Smiths Detection Scanner） — *Unite.AI* · [阅读原文](https://www.unite.ai/seetrue-wins-dutch-approval-for-ai-screening-on-smiths-detection-scanner/)
   - SeeTrue 于 2026 年 12 月 8 日宣布，其自动化违禁物品检测系统（APIDS）已获得荷兰国家批准，可搭配 Smiths Detection 的 HI-SCAN 6040 CTiX 使用。该批准为使用这款安检计算机断层扫描（CT）设备的机场与安检运营商提供了另一种经 APIDS 认证的选型，新装与现有设施均可集成。
+- `16:00` **Perplexity 建立并通过 Codex 和 Daybreak 来确保人工智能搜索**（原文：Perplexity builds and secures AI search with Codex and Daybreak） — *OpenAI* · [阅读原文](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex)
+  - 查看 Perplexity 用户如何使用 GPT-6 Astra 和 GPT-6 Sol 完成复杂任务，而其工程师则使用 Codex 和 Daybreak 构建软件。
 - `15:54` **Innok Robotics 确认上市交易完成，计划转至 Xetra**（原文：Innok Robotics Confirms Listing Completion and Plans Xetra Move） — *Unite.AI* · [阅读原文](https://www.unite.ai/innok-robotics-confirms-listing-completion-and-plans-xetra-move/)
   - 德国自主移动机器人公司 Innok Robotics Group AG 于 2026 年 12 月 8 日宣布，已完成上市交易，为国际扩张获得公开市场渠道。相关法律步骤于 2026 年 11 月 24 日完成：运营公司 Innok Robotics GmbH 的全部股份被注入上市集团，并已在商业登记簿登记。
 - `15:51` **Hugging Face 计划用后量子密钥轮换 SSH 主机密钥**（原文：Hugging Face Schedules SSH Host-Key Rotation with Post-Quantum Keys） — *Unite.AI* · [阅读原文](https://www.unite.ai/hugging-face-schedules-ssh-host-key-rotation-with-post-quantum-keys/)
@@ -6745,15 +6771,15 @@
 
 ## 信源分布
 
-- *Unite.AI* 1514 条 `████████████████████`
-- *SiliconANGLE* 350 条 `█████`
-- *TechCrunch* 276 条 `████`
+- *Unite.AI* 1521 条 `████████████████████`
+- *SiliconANGLE* 351 条 `█████`
+- *TechCrunch* 278 条 `████`
 - *The Decoder* 233 条 `███`
-- *The Verge* 168 条 `██`
+- *The Verge* 170 条 `██`
 - *Wired* 94 条 `█`
 - *Marktechpost* 90 条 `█`
 - *InfoQ AI* 86 条 `█`
-- *OpenAI* 81 条 `█`
+- *OpenAI* 82 条 `█`
 - *Simon Willison* 61 条 `█`
 - *Ars Technica* 55 条 `█`
 - *NVIDIA Blog* 38 条 `█`
