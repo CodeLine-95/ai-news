@@ -1,8 +1,8 @@
 # AI 领域重点资讯摘要
 
-> 共 **3095** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-08 12:04**
+> 共 **3096** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-08 13:00**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3095/3095 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3096/3096 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
@@ -11,7 +11,7 @@
 **AI Agent** 488 · **融资** 302 · **大模型** 271 · **NVIDIA** 250 · **Anthropic** 188 · **Google** 187 · **OpenAI** 183 · **AI 编程** 120
 
 
-## 2026-12-08（周二）· 52 条
+## 2026-12-08（周二）· 54 条
 
 **当日要点**
 
@@ -21,6 +21,10 @@
 
 **全部资讯**
 
+- `12:25` **Tahaluf 将在阿联酋为客户部署 Context Labs 的 AI Distillery**（原文：Tahaluf to Deploy Context Labs AI Distillery for UAE Customers） — *Unite.AI* · [阅读原文](https://www.unite.ai/tahaluf-to-deploy-context-labs-ai-distillery-for-uae-customers/)
+  - Context Labs 与 Tahaluf 于 2026 年 12 月 8 日在 GITEX Global 2026 上签署谅解备忘录。根据备忘录，Tahaluf 将成为 Context Labs 的 AI Distillery 在阿联酋的首选系统集成与客户服务合作伙伴，面向政府和企业客户开展集成与部署规划；这并非已完成客户上线。
+- `12:00` **Cognichip 携手 Macnica 将 AI 芯片设计带入日本**（原文：Cognichip Brings AI Chip Design to Japan Through Macnica） — *Unite.AI* · [阅读原文](https://www.unite.ai/cognichip-macnica-ai-chip-design-japan/)
+  - Macnica 旗下 Altima 公司将帮助日本芯片制造商测试并部署 Cognichip 的 ACI Enterprise 平台，同时提供本地工程支持与培训。
 - `10:57` **AI 相关股票普跌，NVIDIA 收盘大幅下挫**（原文：NVIDIA Closes Sharply Lower in Broad AI-Linked Stock Retreat） — *Unite.AI* · [阅读原文](https://www.unite.ai/nvidia-closes-sharply-lower-in-broad-ai-linked-stock-retreat/)
   - 2026 年 12 月 7 日，NVIDIA、Anthropic 与 CoreWeave 股价大幅收低，延续 AI 相关企业与半导体基准股的跌势。纳斯达克收盘数据显示，NVIDIA 在美东时间 16:00 常规交易时段收于 130.82 美元，下跌 7.99 美元，跌幅 5.76%。Anthropic 跌幅在三者中最大，下跌 10.17 美元（8.07%），收于 115.83 美元。
 - `09:58` **涂鸦智能将家庭能源设备接入法国灵活性平台**（原文：Tuya Smart Links Home Energy Assets to French Flexibility Platform） — *Unite.AI* · [阅读原文](https://www.unite.ai/tuya-smart-links-home-energy-assets-to-french-flexibility-platform/)
@@ -6508,7 +6512,7 @@
 - `00:31` **思考机器'Inkling 2 小量降低了 316 F-炸弹在基准运行中**（原文：Thinking Machines' Inkling 2 Small drops 316 F-bombs across benchmark runs） — *The Decoder* · [阅读原文](https://the-decoder.com/thinking-machines-inkling-2-small-drops-316-f-bombs-across-benchmark-runs/)
   - 根据 Vals AI 的分析，智能机器的 AI 模型 Inkling 2 Small 在内部推理过程中发誓了 316 次，在 2,655 个基准运行中发誓，根据 Vals AI 的分析。这种亵行为通常在长跑中出现迟到，但无论如何都失败。但它并不能作为警告信号：96%的失败运行中根本没有诅咒。
 
-## 2026-11-07（周六）· 17 条
+## 2026-11-07（周六）· 16 条
 
 **当日要点**
 
@@ -6550,14 +6554,12 @@
   - OpenAI 已经获得了 110 亿美元的新资本，这是一轮估值该公司为 1.25 万亿美元的第一部分。整轮可能会升到 200 亿美元。OpenAI 已经转向富有的私人投资者，这暗示着人工智能资本市场和投资者警的增长。
 - `16:16` **浮动释放的 Kinference: Kubernetes 和 vLLM 的开源推理控制平面**（原文：Buoyant Releases Kinference: An Open Source Inference Control Plane for Kubernetes and vLLM） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/11/07/buoyant-kinference-open-source-inference-control-plane-kubernetes-vllm/)
   - 链接背后的公司 Buoyant 发布了 Kinference，这是一个开源项目，用于在 Kubernetes 上构建推理平台。Kinference 是 Kubernetes 和 vLLM 的推理控制平面。它坐在 vLLM 工作人员的舰队前面，决定每个请求要去哪里。它在一个层内应用路由政策，token 率限制，KV-cache-aware 负载平衡和每个租户的指标。
-- `12:16` **从前排到热席，中学会对大科技来说意味着什么？**（原文：From the front row to the hot seat — what the midterms mean for Big Tech） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/06/from-the-front-row-to-the-hot-seat-what-the-midterms-mean-for-big-tech/)
-  - 经过两年与白宫保持友，大科技突然试图与民主党人结交友，问题是，这种形象改造是否能够抵御州，当地社区和市场即将采取的措施。
 
 ## 信源分布
 
-- *Unite.AI* 1447 条 `████████████████████`
+- *Unite.AI* 1449 条 `████████████████████`
 - *SiliconANGLE* 339 条 `█████`
-- *TechCrunch* 268 条 `████`
+- *TechCrunch* 267 条 `████`
 - *The Decoder* 236 条 `███`
 - *The Verge* 168 条 `██`
 - *Wired* 93 条 `█`

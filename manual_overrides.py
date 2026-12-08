@@ -3880,6 +3880,8 @@ TITLE_OVERRIDES = {
     'Nvidia, Microsoft, OpenAI and Notion form AI data interoperability consortium': 'NVIDIA、Microsoft、OpenAI 与 Notion 成立 AI 数据互操作性联盟',
     'Tuya Smart Links Home Energy Assets to French Flexibility Platform': '涂鸦智能将家庭能源设备接入法国灵活性平台',
     'NVIDIA Closes Sharply Lower in Broad AI-Linked Stock Retreat': 'AI 相关股票普跌，NVIDIA 收盘大幅下挫',
+    'Tahaluf to Deploy Context Labs AI Distillery for UAE Customers': 'Tahaluf 将在阿联酋为客户部署 Context Labs 的 AI Distillery',
+    'Cognichip Brings AI Chip Design to Japan Through Macnica': 'Cognichip 携手 Macnica 将 AI 芯片设计带入日本',
 }
 
 SUMMARY_OVERRIDES = {
@@ -7756,4 +7758,6 @@ SUMMARY_OVERRIDES = {
     'Nvidia, Microsoft, OpenAI and Notion form AI data interoperability consortium': '微软、NVIDIA、OpenAI Group PBC 与 Notion Labs 于今日共同成立一个新的 AI 联盟。这些公司将该组织命名为「互操作上下文」（Interoperable Context）工作组，将致力于降低在 AI 智能体之间迁移上下文（即数据）的难度。',
     'Tuya Smart Links Home Energy Assets to French Flexibility Platform': '涂鸦智能（Tuya Smart）、Conow 与 Survoltage 于 2026 年 12 月 8 日宣布，Conow 的住宅储能系统以及接入涂鸦平台的高功率设备（包括电动汽车充电桩和暖通空调 HVAC 系统），已完成与 Survoltage 在法国的能源灵活性服务平台的技术对接。',
     'NVIDIA Closes Sharply Lower in Broad AI-Linked Stock Retreat': '2026 年 12 月 7 日，NVIDIA、Anthropic 与 CoreWeave 股价大幅收低，延续 AI 相关企业与半导体基准股的跌势。纳斯达克收盘数据显示，NVIDIA 在美东时间 16:00 常规交易时段收于 130.82 美元，下跌 7.99 美元，跌幅 5.76%。Anthropic 跌幅在三者中最大，下跌 10.17 美元（8.07%），收于 115.83 美元。CoreWeave 收于 45.23 美元，下跌 2.71 美元（5.65%）。卖压蔓延至各类基准指数。',
+    'Tahaluf to Deploy Context Labs AI Distillery for UAE Customers': 'Context Labs 与 Tahaluf 于 2026 年 12 月 8 日在 GITEX Global 2026 上签署谅解备忘录。根据备忘录，Tahaluf 将成为 Context Labs 的 AI Distillery 在阿联酋的首选系统集成与客户服务合作伙伴，面向政府和企业客户开展集成与部署规划；这并非已完成客户上线。',
+    'Cognichip Brings AI Chip Design to Japan Through Macnica': 'Macnica 旗下 Altima 公司将帮助日本芯片制造商测试并部署 Cognichip 的 ACI Enterprise 平台，同时提供本地工程支持与培训。',
 }
