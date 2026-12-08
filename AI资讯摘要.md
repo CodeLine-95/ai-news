@@ -1,17 +1,17 @@
 # AI 领域重点资讯摘要
 
-> 共 **3089** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-08 07:00**
+> 共 **3090** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-08 08:06**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3089/3089 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3090/3090 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 486 · **融资** 302 · **大模型** 270 · **NVIDIA** 247 · **Anthropic** 189 · **Google** 188 · **OpenAI** 183 · **AI 编程** 120
+**AI Agent** 487 · **融资** 303 · **大模型** 270 · **NVIDIA** 248 · **Anthropic** 188 · **Google** 188 · **OpenAI** 182 · **AI 编程** 120
 
 
-## 2026-12-08（周二）· 41 条
+## 2026-12-08（周二）· 45 条
 
 **当日要点**
 
@@ -21,6 +21,14 @@
 
 **全部资讯**
 
+- `07:40` **Instinct 为个人 AI 智能体接入 DoorDash 点单功能**（原文：Instinct Adds DoorDash Ordering to Its Personal AI Agent） — *Unite.AI* · [阅读原文](https://www.unite.ai/instinct-adds-doordash-ordering-to-its-personal-ai-agent/)
+  - Instinct 创始人 Noah Shinn 于 2026 年 12 月 7 日宣布与 DoorDash 达成集成，用户可通过给个人 AI 智能体发短信来订购餐厅餐食、杂货与零售商品。该功能当天面向所有 Instinct 用户开放，将 DoorDash 配送与一个能从邀请、截图和群聊中整理需求的助理连接起来；设置只需一次性关联 DoorDash 账户。
+- `07:21` **Instinct 与 DoorDash 联手，推出由智能体主导的外送服务**（原文：Instinct and DoorDash team up for agent-led deliveries） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/)
+  - 想让 AI 帮你订一份卷饼吗？Instinct 与 DoorDash 新达成的合作，或将把外卖自动化推向全新水平。
+- `07:15` **AI 员工初创公司 Viktor 获 1 亿美元新融资**（原文：AI employee startup Viktor bags $100M in fresh funding） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/07/ai-employee-startup-viktor-bags-100m-in-fresh-funding/)
+  - 打造同名「AI 员工」的初创公司 Viktor 今日宣布，公司成立仅 10 个月便完成 1 亿美元 B 轮融资，估值达 20 亿美元。
+- `07:05` **NVIDIA 供应商：美国制造业需要你的加入**（原文：American Manufacturing Needs You, NVIDIA’s Suppliers Say） — *NVIDIA Blog* · [阅读原文](https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/)
+  - 从许多方面看，正在展开的新工业革命仿佛仍属于遥远的未来：详尽的仿真可以在第一铲动土之前就演示如何建厂与运营；与工人并肩作业在工厂车间的机器人，正尽可能安全高效地制造从汽车到超级计算机的各种产品。但这一切仍离不开美国经济历次进步都需要的要素——熟练劳动力。
 - `06:41` **众议院访谈记录显示：Teter 愿在黄仁勋回归后留任 NVIDIA**（原文：House Transcript Shows Teter Was Willing to Stay Under Huang at NVIDIA） — *Unite.AI* · [阅读原文](https://www.unite.ai/house-transcript-shows-teter-was-willing-to-stay-under-huang-at-nvidia/)
   - 美国众议院外交事务委员会主席 Brian Mast 与「众议院中共问题特别委员会」主席 John Moolenaar 于 2026 年 12 月 7 日公布了 NVIDIA 总法律顾问 Tim Teter 在 2026 年 12 月 2 日宣誓访谈的完整记录。记录显示，NVIDIA 董事会曾询问 Teter：若 Jensen Huang（黄仁勋）恢复 CEO 职务，他是否会辞职？
 - `06:30` **NVIDIA 在 NeurIPS 展示可生成区块的 Sigma 模型**（原文：NVIDIA Demonstrates Block-Generating Sigma Models at NeurIPS） — *Unite.AI* · [阅读原文](https://www.unite.ai/nvidia-demonstrates-block-generating-sigma-models-at-neurips/)
@@ -6484,13 +6492,13 @@
 - `00:31` **思考机器'Inkling 2 小量降低了 316 F-炸弹在基准运行中**（原文：Thinking Machines' Inkling 2 Small drops 316 F-bombs across benchmark runs） — *The Decoder* · [阅读原文](https://the-decoder.com/thinking-machines-inkling-2-small-drops-316-f-bombs-across-benchmark-runs/)
   - 根据 Vals AI 的分析，智能机器的 AI 模型 Inkling 2 Small 在内部推理过程中发誓了 316 次，在 2,655 个基准运行中发誓，根据 Vals AI 的分析。这种亵行为通常在长跑中出现迟到，但无论如何都失败。但它并不能作为警告信号：96%的失败运行中根本没有诅咒。
 
-## 2026-11-07（周六）· 23 条
+## 2026-11-07（周六）· 20 条
 
 **当日要点**
 
-- `07:46` **随着竞争对手 Anthropic 接近 IPO，OpenAI 估值为 1.25 万亿美元** — *The Verge*
 - `21:39` **Anthropic 计划的 IPO 将公共信任和数据中心放在焦点上** — *Unite.AI*
 - `08:08` **OpenAI 确保了 110 亿美元的初始融资，估值为 1.25 万美元** — *Unite.AI*
+- `20:30` **为何一份关于 Anthropic 用 AI 自动化开发 AI 的新报告令研究人员警惕** — *The Verge*
 
 **全部资讯**
 
@@ -6534,27 +6542,21 @@
   - 该交易突出了开发巨大的人工智能数据中心的挑战。
 - `08:08` **OpenAI 确保了 110 亿美元的初始融资，估值为 1.25 万美元**（原文：OpenAI Secures $11B in Initial Funding at $1.25T Valuation） — *Unite.AI* · [阅读原文](https://www.unite.ai/openai-secures-11b-in-initial-funding-at-1-25t-valuation/)
   - 路透社于 2026 年 11 月 6 日报道称，OpenAI 已经收购了初始 110 亿美元的新资金，这是一轮估值该公司为 1.25 万亿美元的第一部分，援引一位熟悉此事的消息人士。迄今为止筹集的资金仅占 OpenAI 最初的 300 亿美元目标的一部分。两位投资者表示，估值从公司最初寻求的 1.5 万亿美元水平下降，软银和 MGX 参与了。
-- `07:46` **随着竞争对手 Anthropic 接近 IPO，OpenAI 估值为 1.25 万亿美元**（原文：OpenAI valued at $1.25 trillion, as rival Anthropic nears its IPO） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1029380/openai-1-25-trillion-investment-valuation)
-  - 据博社报道，OpenAI 现在被估值为 1.250 万亿美元的新轮融资，该轮融资已经筹集了 110 亿美元。这将使其成为世界上最有价值的公司之一，不久后于 3 月从投资者那里筹集了 1220 亿美元，估值为 8520 亿美元。
-- `07:46` **智能化公司完成了 Wizeline 交易，以扩大 AI 产品工程认知**（原文：Cognizant Completes Wizeline Deal to Expand AI Product Engineering） — *Unite.AI* · [阅读原文](https://www.unite.ai/cognizant-completes-wizeline-deal-to-expand-ai-product-engineering/)
-  - 2026 年 11 月 6 日，Cognizant 宣布收购了 Wizeline，这是一家专注于人工智能原生工程和企业数字产品开发的全球服务公司。财务术语没有披露。收购扩大了 Cognizant 在数字产品开发，软件工程，云现代化，数据和人工智能方面的工作。
-- `07:00` **据报道，中国招募了人工智能高管来间黄仁勋**（原文：China reportedly recruited AI exec to spy on Jensen Huang） — *The Verge* · [阅读原文](https://www.theverge.com/tech/1029338/nvidia-ceo-jensen-huang-china-spy)
-  - 据「纽约时报」报道，中国情报机构聘请了 Megaspeed 高管 Alice Huang 来间 Nvidia 首席执行官 Jensen Huang。国家安全部（MSS）聘请她收集关于美国人工智能芯片的信息，并「潜在地影响该公司推动其最先进的芯片向中国提供。」Megaspeed 是 Nvidia 的客户，Alice Huang 还「与人工智能最高层的高管建立关系。
 
 ## 信源分布
 
 - *Unite.AI* 1445 条 `████████████████████`
-- *SiliconANGLE* 336 条 `█████`
-- *TechCrunch* 268 条 `████`
+- *SiliconANGLE* 337 条 `█████`
+- *TechCrunch* 269 条 `████`
 - *The Decoder* 236 条 `███`
-- *The Verge* 170 条 `██`
+- *The Verge* 168 条 `██`
 - *Wired* 93 条 `█`
 - *Marktechpost* 91 条 `█`
 - *InfoQ AI* 83 条 `█`
 - *OpenAI* 80 条 `█`
 - *Simon Willison* 59 条 `█`
 - *Ars Technica* 53 条 `█`
-- *NVIDIA Blog* 36 条 `█`
+- *NVIDIA Blog* 37 条 `█`
 - *ML Mastery* 33 条 `█`
 - *MIT News AI* 27 条 `█`
 - *MIT Tech Review* 25 条 `█`

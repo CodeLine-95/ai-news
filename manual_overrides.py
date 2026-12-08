@@ -3869,6 +3869,14 @@ TITLE_OVERRIDES = {
     'NVIDIA Demonstrates Block-Generating Sigma Models at NeurIPS': 'NVIDIA 在 NeurIPS 展示可生成区块的 Sigma 模型',
     'DatologyAI raises $100M at $1B valuation to help enterprises train their own AI models': 'DatologyAI 以 10 亿美元估值融资 1 亿美元，助力企业训练自有 AI 模型',
     'NVIDIA Open Models Invite Researchers to Break Ground Across Fields': 'NVIDIA 开放模型邀请研究者在各领域开疆拓土',
+    'Instinct Adds DoorDash Ordering to Its Personal AI Agent': 'Instinct 为个人 AI 智能体接入 DoorDash 点单功能',
+
+    'Instinct and DoorDash team up for agent-led deliveries': 'Instinct 与 DoorDash 联手，推出由智能体主导的外送服务',
+
+    'AI employee startup Viktor bags $100M in fresh funding': 'AI 员工初创公司 Viktor 获 1 亿美元新融资',
+
+    'American Manufacturing Needs You, NVIDIA’s Suppliers Say': 'NVIDIA 供应商：美国制造业需要你的加入',
+
 }
 
 SUMMARY_OVERRIDES = {
@@ -7734,4 +7742,12 @@ SUMMARY_OVERRIDES = {
     'NVIDIA Demonstrates Block-Generating Sigma Models at NeurIPS': 'NVIDIA 于 2026 年 12 月 7 日发布其 NeurIPS 研究计划，包括 Nemotron-Labs-Sigma 的首次现场演示，以及涵盖物理 AI 与大气模拟的开放研究。共同目标是消除计算摩擦：智能体需等待每一步生成结果，机器人需要可靠的合成训练数据，而风暴尺度的大气模型反复运行成本高昂。',
     'DatologyAI raises $100M at $1B valuation to help enterprises train their own AI models': '人工智能训练数据筛选初创公司 DatologyAI Inc. 于 2026 年 12 月 7 日宣布，以 10 亿美元估值完成 1 亿美元新融资。除在全球范围扩大客户部署外，这笔资金还将用于加速公司在前沿数据筛选领域的研究。',
     'NVIDIA Open Models Invite Researchers to Break Ground Across Fields': '研究者最有能力解决长期困扰各自领域的问题。在顶级机器学习会议之一 NeurIPS 上，NVIDIA 为研究者提供可自主掌控与改造的开放模型，帮助他们应对这些挑战。会议将持续至 12 月 12 日（周六），在悉尼举行，并在亚特兰大与巴黎设有卫星活动。NVIDIA 将举办活动展示面向智能体的新模型与工具：Nemotron-Labs-Sigma 的首次现场演示揭示了一种新型文本生成方法，为智能体解锁速度；NeMo User Sim 研讨会则介绍测试智能体的新方式。此外，NVIDIA 研究者凭借开放推理模型系列 Nemotron-Cascade 获得 NeurIPS 最佳论文奖。',
+    'Instinct Adds DoorDash Ordering to Its Personal AI Agent': 'Instinct 创始人 Noah Shinn 于 2026 年 12 月 7 日宣布与 DoorDash 达成集成，用户可通过给个人 AI 智能体发短信来订购餐厅餐食、杂货与零售商品。该功能当天面向所有 Instinct 用户开放，将 DoorDash 配送与一个能从邀请、截图和群聊中整理需求的助理连接起来；设置只需一次性关联 DoorDash 账户。',
+
+    'Instinct and DoorDash team up for agent-led deliveries': '想让 AI 帮你订一份卷饼吗？Instinct 与 DoorDash 新达成的合作，或将把外卖自动化推向全新水平。',
+
+    'AI employee startup Viktor bags $100M in fresh funding': '打造同名「AI 员工」的初创公司 Viktor 今日宣布，公司成立仅 10 个月便完成 1 亿美元 B 轮融资，估值达 20 亿美元。',
+
+    'American Manufacturing Needs You, NVIDIA’s Suppliers Say': '从许多方面看，正在展开的新工业革命仿佛仍属于遥远的未来：详尽的仿真可以在第一铲动土之前就演示如何建厂与运营；与工人并肩作业在工厂车间的机器人，正尽可能安全高效地制造从汽车到超级计算机的各种产品。但这一切仍离不开美国经济历次进步都需要的要素——熟练劳动力。NVIDIA 物理 AI 仿真副总裁 Rev Lebaredian 于 12 月 2 日（周三）在华盛顿特区 GTC 大会上主持了一场关于美国再工业化的讨论，与会者包括 NVIDIA 四家主要供应商的代表：Amkor、康宁（Corning）、美光科技（Micron Technology）与罗克韦尔自动化（Rockwell Automation）。从他们各自的角度来看，这波投资浪潮正将制造能力带回美国。',
+
 }
