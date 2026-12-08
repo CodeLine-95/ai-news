@@ -1,8 +1,8 @@
 # AI 领域重点资讯摘要
 
-> 共 **3095** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-08 10:04**
+> 共 **3094** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-08 11:00**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3095/3095 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3094/3094 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
@@ -6506,7 +6506,7 @@
 - `00:31` **思考机器'Inkling 2 小量降低了 316 F-炸弹在基准运行中**（原文：Thinking Machines' Inkling 2 Small drops 316 F-bombs across benchmark runs） — *The Decoder* · [阅读原文](https://the-decoder.com/thinking-machines-inkling-2-small-drops-316-f-bombs-across-benchmark-runs/)
   - 根据 Vals AI 的分析，智能机器的 AI 模型 Inkling 2 Small 在内部推理过程中发誓了 316 次，在 2,655 个基准运行中发誓，根据 Vals AI 的分析。这种亵行为通常在长跑中出现迟到，但无论如何都失败。但它并不能作为警告信号：96%的失败运行中根本没有诅咒。
 
-## 2026-11-07（周六）· 18 条
+## 2026-11-07（周六）· 17 条
 
 **当日要点**
 
@@ -6550,12 +6550,10 @@
   - 链接背后的公司 Buoyant 发布了 Kinference，这是一个开源项目，用于在 Kubernetes 上构建推理平台。Kinference 是 Kubernetes 和 vLLM 的推理控制平面。它坐在 vLLM 工作人员的舰队前面，决定每个请求要去哪里。它在一个层内应用路由政策，token 率限制，KV-cache-aware 负载平衡和每个租户的指标。
 - `12:16` **从前排到热席，中学会对大科技来说意味着什么？**（原文：From the front row to the hot seat — what the midterms mean for Big Tech） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/06/from-the-front-row-to-the-hot-seat-what-the-midterms-mean-for-big-tech/)
   - 经过两年与白宫保持友，大科技突然试图与民主党人结交友，问题是，这种形象改造是否能够抵御州，当地社区和市场即将采取的措施。
-- `10:16` **目前的 Muse 在 Meta 的个人超级智能指数上获得了 47%的分数**（原文：Current Muse Scores 47% on Meta’s Personal Superintelligence Index） — *Unite.AI* · [阅读原文](https://www.unite.ai/current-muse-scores-47-on-metas-personal-superintelligence-index/)
-  - 2026 年 11 月 6 日，Meta AI Research 宣布，它正在推出 Muse 和 Meta AI 背后的模型的专业版本，使用 Muse Wonder 训练，目前的 Muse 模型在个人超级智能指数上获得了 47%的分数，而之前的模型的 38%的分数。该更新将 Active Memory 和 Active Focus 带来两个产品。
 
 ## 信源分布
 
-- *Unite.AI* 1447 条 `████████████████████`
+- *Unite.AI* 1446 条 `████████████████████`
 - *SiliconANGLE* 339 条 `█████`
 - *TechCrunch* 268 条 `████`
 - *The Decoder* 236 条 `███`
