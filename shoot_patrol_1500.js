@@ -1,16 +1,15 @@
 const { chromium } = require('/root/.nvm/versions/node/v22.13.1/lib/node_modules/playwright');
-
 const LOCAL = 'http://127.0.0.1:8080/?sharecode=YM64NRHD37';
-const OUT = '/workspace/ai-news/screenshots';
-const STAMP = 'deliverable_1117_1500';
+const ONLINE = 'https://a7888a7e046ffc95b.app.workbuddy.host/?sharecode=YM64NRHD37';
+const OUT = '/workspace/ai-news';
+const STAMP = '1500_1208_patrol';
 
 async function checkStyles(page) {
   return await page.evaluate(() => {
     const res = {};
     let beforeCount = 0;
     for (const sheet of document.styleSheets) {
-      let rules;
-      try { rules = sheet.cssRules; } catch (e) { continue; }
+      let rules; try { rules = sheet.cssRules; } catch (e) { continue; }
       for (const rule of rules) {
         if (rule.selectorText && rule.selectorText.includes('.entry::before')) beforeCount++;
       }
@@ -32,16 +31,14 @@ async function checkStyles(page) {
   });
 }
 
-async function shoot(pw, name, opts) {
+async function shoot(pw, url, name, opts) {
   const browser = await pw.launch({ args: ['--no-sandbox'] });
   const ctx = await browser.newContext({
-    viewport: { width: 1440, height: 1100 },
-    device_scale_factor: 2,
-    locale: 'zh-CN',
-    colorScheme: opts.colorScheme || 'light',
+    viewport: opts.viewport || { width: 1440, height: 1100 }, device_scale_factor: 2,
+    locale: 'zh-CN', colorScheme: opts.colorScheme || 'light',
   });
   const page = await ctx.newPage();
-  await page.goto(LOCAL, { waitUntil: 'networkidle', timeout: 90000 });
+  await page.goto(url, { waitUntil: 'networkidle', timeout: 90000 });
   await page.waitForFunction("() => document.querySelectorAll('.entry').length > 3", { timeout: 60000 });
   await page.waitForTimeout(2000);
   if (opts.theme) {
@@ -61,10 +58,16 @@ async function shoot(pw, name, opts) {
 }
 
 (async () => {
+  const fs = require('fs');
+  if (!fs.existsSync(OUT)) fs.mkdirSync(OUT, { recursive: true });
   const r = {};
-  r.light = await shoot(chromium, 'light', { theme: 'light', colorScheme: 'light' });
-  r.dark = await shoot(chromium, 'dark', { theme: 'dark', colorScheme: 'dark' });
-  r.auto = await shoot(chromium, 'auto', { theme: 'auto', colorScheme: 'dark' });
-  r.en = await shoot(chromium, 'en', { theme: 'light', mode: 'en', colorScheme: 'light' });
+  r.light = await shoot(chromium, LOCAL, '默认浅色', { theme: 'light', colorScheme: 'light' });
+  r.dark = await shoot(chromium, LOCAL, '暗黑', { theme: 'dark', colorScheme: 'dark' });
+  r.auto_dark = await shoot(chromium, LOCAL, '系统自动-跟随暗黑', { theme: 'auto', colorScheme: 'dark' });
+  r.auto_light = await shoot(chromium, LOCAL, '系统自动-跟随浅色', { theme: 'auto', colorScheme: 'light' });
+  r.en = await shoot(chromium, LOCAL, '英文原文视图', { theme: 'light', mode: 'en', colorScheme: 'light' });
+  r.mobile = await shoot(chromium, LOCAL, '移动端', { theme: 'light', colorScheme: 'light', viewport: { width: 390, height: 844 } });
+  r.online = await shoot(chromium, ONLINE, '线上', { colorScheme: 'light' });
+  fs.writeFileSync(`${OUT}/${STAMP}_checks.json`, JSON.stringify(r, null, 2));
   console.log('\nDONE', JSON.stringify(r));
-})();
+})().catch(e => { console.error('ERR', e); process.exit(1); });
