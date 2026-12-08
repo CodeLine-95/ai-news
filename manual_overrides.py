@@ -3882,6 +3882,7 @@ TITLE_OVERRIDES = {
     'NVIDIA Closes Sharply Lower in Broad AI-Linked Stock Retreat': 'AI 相关股票普跌，NVIDIA 收盘大幅下挫',
     'Tahaluf to Deploy Context Labs AI Distillery for UAE Customers': 'Tahaluf 将在阿联酋为客户部署 Context Labs 的 AI Distillery',
     'Cognichip Brings AI Chip Design to Japan Through Macnica': 'Cognichip 携手 Macnica 将 AI 芯片设计带入日本',
+    'Researchers Unlock Image Editing in Pretrained AI Models With Eight Hours of Additional Training': '仅追加 8 小时训练，研究人员让预训练 AI 图像模型支持任意顺序编辑',
 }
 
 SUMMARY_OVERRIDES = {
@@ -7760,4 +7761,5 @@ SUMMARY_OVERRIDES = {
     'NVIDIA Closes Sharply Lower in Broad AI-Linked Stock Retreat': '2026 年 12 月 7 日，NVIDIA、Anthropic 与 CoreWeave 股价大幅收低，延续 AI 相关企业与半导体基准股的跌势。纳斯达克收盘数据显示，NVIDIA 在美东时间 16:00 常规交易时段收于 130.82 美元，下跌 7.99 美元，跌幅 5.76%。Anthropic 跌幅在三者中最大，下跌 10.17 美元（8.07%），收于 115.83 美元。CoreWeave 收于 45.23 美元，下跌 2.71 美元（5.65%）。卖压蔓延至各类基准指数。',
     'Tahaluf to Deploy Context Labs AI Distillery for UAE Customers': 'Context Labs 与 Tahaluf 于 2026 年 12 月 8 日在 GITEX Global 2026 上签署谅解备忘录。根据备忘录，Tahaluf 将成为 Context Labs 的 AI Distillery 在阿联酋的首选系统集成与客户服务合作伙伴，面向政府和企业客户开展集成与部署规划；这并非已完成客户上线。',
     'Cognichip Brings AI Chip Design to Japan Through Macnica': 'Macnica 旗下 Altima 公司将帮助日本芯片制造商测试并部署 Cognichip 的 ACI Enterprise 平台，同时提供本地工程支持与培训。',
+    'Researchers Unlock Image Editing in Pretrained AI Models With Eight Hours of Additional Training': '训练一个 AI 图像生成器成本高昂；让现有模型以新方式运用已学到的知识，能让这笔投入发挥更大价值。Rishav Pramanik、Marco Pedersoli 与 Zhaozheng Yin 在论文《解锁预训练自回归图像模型中的任意顺序生成》中提出一种适配方法：只需约 8 小时额外训练，预训练图像生成器即可填补缺失区域、扩展图像边界，并重新生成指定区域。',
 }

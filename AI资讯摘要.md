@@ -1,17 +1,17 @@
 # AI 领域重点资讯摘要
 
-> 共 **3096** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-08 14:00**
+> 共 **3097** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-08 15:00**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3096/3096 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3097/3097 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 488 · **融资** 302 · **大模型** 271 · **NVIDIA** 250 · **Anthropic** 188 · **Google** 187 · **OpenAI** 183 · **AI 编程** 120
+**AI Agent** 488 · **融资** 302 · **大模型** 272 · **NVIDIA** 250 · **Anthropic** 188 · **Google** 187 · **OpenAI** 183 · **AI 编程** 120
 
 
-## 2026-12-08（周二）· 54 条
+## 2026-12-08（周二）· 55 条
 
 **当日要点**
 
@@ -21,6 +21,8 @@
 
 **全部资讯**
 
+- `14:00` **仅追加 8 小时训练，研究人员让预训练 AI 图像模型支持任意顺序编辑**（原文：Researchers Unlock Image Editing in Pretrained AI Models With Eight Hours of Additional Training） — *Unite.AI* · [阅读原文](https://www.unite.ai/pretrained-ai-image-models-any-order-editing/)
+  - 训练一个 AI 图像生成器成本高昂；让现有模型以新方式运用已学到的知识，能让这笔投入发挥更大价值。Rishav Pramanik、Marco Pedersoli 与 Zhaozheng Yin 在论文《解锁预训练自回归图像模型中的任意顺序生成》中提出一种适配方法：只需约 8 小时额外训练，预训练图像生成器即可填补缺失区域、扩展图像边界，并重新生成指定区域。
 - `12:25` **Tahaluf 将在阿联酋为客户部署 Context Labs 的 AI Distillery**（原文：Tahaluf to Deploy Context Labs AI Distillery for UAE Customers） — *Unite.AI* · [阅读原文](https://www.unite.ai/tahaluf-to-deploy-context-labs-ai-distillery-for-uae-customers/)
   - Context Labs 与 Tahaluf 于 2026 年 12 月 8 日在 GITEX Global 2026 上签署谅解备忘录。根据备忘录，Tahaluf 将成为 Context Labs 的 AI Distillery 在阿联酋的首选系统集成与客户服务合作伙伴，面向政府和企业客户开展集成与部署规划；这并非已完成客户上线。
 - `12:00` **Cognichip 携手 Macnica 将 AI 芯片设计带入日本**（原文：Cognichip Brings AI Chip Design to Japan Through Macnica） — *Unite.AI* · [阅读原文](https://www.unite.ai/cognichip-macnica-ai-chip-design-japan/)
@@ -6557,7 +6559,7 @@
 
 ## 信源分布
 
-- *Unite.AI* 1449 条 `████████████████████`
+- *Unite.AI* 1450 条 `████████████████████`
 - *SiliconANGLE* 339 条 `█████`
 - *TechCrunch* 267 条 `████`
 - *The Decoder* 236 条 `███`
