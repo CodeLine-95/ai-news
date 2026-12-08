@@ -1,17 +1,17 @@
 # AI 领域重点资讯摘要
 
-> 共 **3090** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-08 08:06**
+> 共 **3091** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-08 09:19**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3090/3090 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3091/3091 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 487 · **融资** 303 · **大模型** 270 · **NVIDIA** 248 · **Anthropic** 188 · **Google** 188 · **OpenAI** 182 · **AI 编程** 120
+**AI Agent** 488 · **融资** 302 · **大模型** 271 · **NVIDIA** 248 · **Anthropic** 188 · **Google** 188 · **OpenAI** 182 · **AI 编程** 120
 
 
-## 2026-12-08（周二）· 45 条
+## 2026-12-08（周二）· 47 条
 
 **当日要点**
 
@@ -21,6 +21,10 @@
 
 **全部资讯**
 
+- `08:03` **Saviynt 推出带委派控制的 AI 智能体身份提供商**（原文：Saviynt Launches AI Agent Identity Provider with Delegation Controls） — *Unite.AI* · [阅读原文](https://www.unite.ai/saviynt-launches-ai-agent-identity-provider-with-delegation-controls/)
+  - Saviynt 于 2026 年 12 月 7 日宣布，其 Zuma 平台内的 AI 智能体与非人类身份身份提供商 Agent Identity Authority 正式全面可用。该服务旨在记录当工作在智能体之间流转时，究竟是哪个人或系统授权了某个智能体，并在动作发生时，依据该委派权限、任务意图以及上下文策略对每一项操作进行校验。
+- `07:57` **LLM CLI 工具新增推理、OpenAI 端点与 Datasette 集成（Datasette 圣诞日历第 7 天）**（原文：The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)） — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Dec/7/llm/)
+  - 作者将圣诞倒计时系列的范围扩展到了 Datasette 生态中的其他项目，今天的视频聚焦 LLM 工具。他演示了今年 LLM 引入的两大特性，均来自 8 月发布的 LLM 0.32：其一是推理支持，LLM 现在可以把模型输出的推理 token 以灰色文本显示在标准错误流中，这些 token 也会被记录并可通过 Python API 获取；其二是 llm openai endpoints 命令…
 - `07:40` **Instinct 为个人 AI 智能体接入 DoorDash 点单功能**（原文：Instinct Adds DoorDash Ordering to Its Personal AI Agent） — *Unite.AI* · [阅读原文](https://www.unite.ai/instinct-adds-doordash-ordering-to-its-personal-ai-agent/)
   - Instinct 创始人 Noah Shinn 于 2026 年 12 月 7 日宣布与 DoorDash 达成集成，用户可通过给个人 AI 智能体发短信来订购餐厅餐食、杂货与零售商品。该功能当天面向所有 Instinct 用户开放，将 DoorDash 配送与一个能从邀请、截图和群聊中整理需求的助理连接起来；设置只需一次性关联 DoorDash 账户。
 - `07:21` **Instinct 与 DoorDash 联手，推出由智能体主导的外送服务**（原文：Instinct and DoorDash team up for agent-led deliveries） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/)
@@ -6492,13 +6496,13 @@
 - `00:31` **思考机器'Inkling 2 小量降低了 316 F-炸弹在基准运行中**（原文：Thinking Machines' Inkling 2 Small drops 316 F-bombs across benchmark runs） — *The Decoder* · [阅读原文](https://the-decoder.com/thinking-machines-inkling-2-small-drops-316-f-bombs-across-benchmark-runs/)
   - 根据 Vals AI 的分析，智能机器的 AI 模型 Inkling 2 Small 在内部推理过程中发誓了 316 次，在 2,655 个基准运行中发誓，根据 Vals AI 的分析。这种亵行为通常在长跑中出现迟到，但无论如何都失败。但它并不能作为警告信号：96%的失败运行中根本没有诅咒。
 
-## 2026-11-07（周六）· 20 条
+## 2026-11-07（周六）· 19 条
 
 **当日要点**
 
 - `21:39` **Anthropic 计划的 IPO 将公共信任和数据中心放在焦点上** — *Unite.AI*
-- `08:08` **OpenAI 确保了 110 亿美元的初始融资，估值为 1.25 万美元** — *Unite.AI*
 - `20:30` **为何一份关于 Anthropic 用 AI 自动化开发 AI 的新报告令研究人员警惕** — *The Verge*
+- `17:49` **开源 pg_vectorsearch 带来了更多可扩展的向量搜索到 PostgreSQL** — *InfoQ AI*
 
 **全部资讯**
 
@@ -6540,8 +6544,6 @@
   - 2026 年 11 月 6 日，Meta AI Research 宣布，它正在推出 Muse 和 Meta AI 背后的模型的专业版本，使用 Muse Wonder 训练，目前的 Muse 模型在个人超级智能指数上获得了 47%的分数，而之前的模型的 38%的分数。该更新将 Active Memory 和 Active Focus 带来两个产品。
 - `09:40` **克鲁索向 Google 出售了麻烦的怀俄明州数据中心项目**（原文：Crusoe sells troubled Wyoming data center project to Google） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/06/crusoe-sells-troubled-wyoming-data-center-project-to-google/)
   - 该交易突出了开发巨大的人工智能数据中心的挑战。
-- `08:08` **OpenAI 确保了 110 亿美元的初始融资，估值为 1.25 万美元**（原文：OpenAI Secures $11B in Initial Funding at $1.25T Valuation） — *Unite.AI* · [阅读原文](https://www.unite.ai/openai-secures-11b-in-initial-funding-at-1-25t-valuation/)
-  - 路透社于 2026 年 11 月 6 日报道称，OpenAI 已经收购了初始 110 亿美元的新资金，这是一轮估值该公司为 1.25 万亿美元的第一部分，援引一位熟悉此事的消息人士。迄今为止筹集的资金仅占 OpenAI 最初的 300 亿美元目标的一部分。两位投资者表示，估值从公司最初寻求的 1.5 万亿美元水平下降，软银和 MGX 参与了。
 
 ## 信源分布
 
@@ -6554,7 +6556,7 @@
 - *Marktechpost* 91 条 `█`
 - *InfoQ AI* 83 条 `█`
 - *OpenAI* 80 条 `█`
-- *Simon Willison* 59 条 `█`
+- *Simon Willison* 60 条 `█`
 - *Ars Technica* 53 条 `█`
 - *NVIDIA Blog* 37 条 `█`
 - *ML Mastery* 33 条 `█`

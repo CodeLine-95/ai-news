@@ -3870,13 +3870,11 @@ TITLE_OVERRIDES = {
     'DatologyAI raises $100M at $1B valuation to help enterprises train their own AI models': 'DatologyAI 以 10 亿美元估值融资 1 亿美元，助力企业训练自有 AI 模型',
     'NVIDIA Open Models Invite Researchers to Break Ground Across Fields': 'NVIDIA 开放模型邀请研究者在各领域开疆拓土',
     'Instinct Adds DoorDash Ordering to Its Personal AI Agent': 'Instinct 为个人 AI 智能体接入 DoorDash 点单功能',
-
     'Instinct and DoorDash team up for agent-led deliveries': 'Instinct 与 DoorDash 联手，推出由智能体主导的外送服务',
-
     'AI employee startup Viktor bags $100M in fresh funding': 'AI 员工初创公司 Viktor 获 1 亿美元新融资',
-
     'American Manufacturing Needs You, NVIDIA’s Suppliers Say': 'NVIDIA 供应商：美国制造业需要你的加入',
-
+    'Saviynt Launches AI Agent Identity Provider with Delegation Controls': 'Saviynt 推出带委派控制的 AI 智能体身份提供商',
+    'The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)': 'LLM CLI 工具新增推理、OpenAI 端点与 Datasette 集成（Datasette 圣诞日历第 7 天）',
 }
 
 SUMMARY_OVERRIDES = {
@@ -7743,11 +7741,9 @@ SUMMARY_OVERRIDES = {
     'DatologyAI raises $100M at $1B valuation to help enterprises train their own AI models': '人工智能训练数据筛选初创公司 DatologyAI Inc. 于 2026 年 12 月 7 日宣布，以 10 亿美元估值完成 1 亿美元新融资。除在全球范围扩大客户部署外，这笔资金还将用于加速公司在前沿数据筛选领域的研究。',
     'NVIDIA Open Models Invite Researchers to Break Ground Across Fields': '研究者最有能力解决长期困扰各自领域的问题。在顶级机器学习会议之一 NeurIPS 上，NVIDIA 为研究者提供可自主掌控与改造的开放模型，帮助他们应对这些挑战。会议将持续至 12 月 12 日（周六），在悉尼举行，并在亚特兰大与巴黎设有卫星活动。NVIDIA 将举办活动展示面向智能体的新模型与工具：Nemotron-Labs-Sigma 的首次现场演示揭示了一种新型文本生成方法，为智能体解锁速度；NeMo User Sim 研讨会则介绍测试智能体的新方式。此外，NVIDIA 研究者凭借开放推理模型系列 Nemotron-Cascade 获得 NeurIPS 最佳论文奖。',
     'Instinct Adds DoorDash Ordering to Its Personal AI Agent': 'Instinct 创始人 Noah Shinn 于 2026 年 12 月 7 日宣布与 DoorDash 达成集成，用户可通过给个人 AI 智能体发短信来订购餐厅餐食、杂货与零售商品。该功能当天面向所有 Instinct 用户开放，将 DoorDash 配送与一个能从邀请、截图和群聊中整理需求的助理连接起来；设置只需一次性关联 DoorDash 账户。',
-
     'Instinct and DoorDash team up for agent-led deliveries': '想让 AI 帮你订一份卷饼吗？Instinct 与 DoorDash 新达成的合作，或将把外卖自动化推向全新水平。',
-
     'AI employee startup Viktor bags $100M in fresh funding': '打造同名「AI 员工」的初创公司 Viktor 今日宣布，公司成立仅 10 个月便完成 1 亿美元 B 轮融资，估值达 20 亿美元。',
-
     'American Manufacturing Needs You, NVIDIA’s Suppliers Say': '从许多方面看，正在展开的新工业革命仿佛仍属于遥远的未来：详尽的仿真可以在第一铲动土之前就演示如何建厂与运营；与工人并肩作业在工厂车间的机器人，正尽可能安全高效地制造从汽车到超级计算机的各种产品。但这一切仍离不开美国经济历次进步都需要的要素——熟练劳动力。NVIDIA 物理 AI 仿真副总裁 Rev Lebaredian 于 12 月 2 日（周三）在华盛顿特区 GTC 大会上主持了一场关于美国再工业化的讨论，与会者包括 NVIDIA 四家主要供应商的代表：Amkor、康宁（Corning）、美光科技（Micron Technology）与罗克韦尔自动化（Rockwell Automation）。从他们各自的角度来看，这波投资浪潮正将制造能力带回美国。',
-
+    'Saviynt Launches AI Agent Identity Provider with Delegation Controls': 'Saviynt 于 2026 年 12 月 7 日宣布，其 Zuma 平台内的 AI 智能体与非人类身份身份提供商 Agent Identity Authority 正式全面可用。该服务旨在记录当工作在智能体之间流转时，究竟是哪个人或系统授权了某个智能体，并在动作发生时，依据该委派权限、任务意图以及上下文策略对每一项操作进行校验。',
+    'The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)': '作者将圣诞倒计时系列的范围扩展到了 Datasette 生态中的其他项目，今天的视频聚焦 LLM 工具。他演示了今年 LLM 引入的两大特性，均来自 8 月发布的 LLM 0.32：其一是推理支持，LLM 现在可以把模型输出的推理 token 以灰色文本显示在标准错误流中，这些 token 也会被记录并可通过 Python API 获取；其二是 llm openai endpoints 命令，只需一条命令即可对任何与 OpenAI 兼容的 API 端点运行提示词。借助 uvx，用户甚至无需预先安装 LLM。',
 }
