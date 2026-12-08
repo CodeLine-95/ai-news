@@ -3910,5 +3910,22 @@
   "Quantum Machines Launches Quanta for Autonomous Qubit Calibration": "Quantum Machines 推出 Quanta，实现量子比特自主校准",
   "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work": "《纽约时报》起诉 SpaceXAI，指控其用受版权保护的作品训练 Grok",
   "EDB Makes Agent Governance Generally Available in Postgres AI": "EDB 在 Postgres AI 中正式推出智能体治理功能",
-  "Amazon Releases Ergo, a 1.1T-Parameter Open-Weight Agentic Model": "亚马逊发布 Ergo：1.1 万亿参数的开放权重智能体模型"
+  "Amazon Releases Ergo, a 1.1T-Parameter Open-Weight Agentic Model": "亚马逊发布 Ergo：1.1 万亿参数的开放权重智能体模型",
+  "Meta Releases Muse Ember 1.1 With Lower Prices and Higher Agent Scores": "Meta 发布 Muse Ember 1.1：价格更低、智能体评分更高",
+  "What Travel AI Should Learn From a Bad Night Out": "旅行 AI 应该从一次糟糕的夜晚学到什么",
+  "Netwrix 1Secure Beta Maps What Enterprise AI Agents Can Access": "Netwrix 1Secure 测试版梳理企业 AI 智能体的访问权限",
+  "NVIDIA Rolls Out Perplexity Computer to Employees Worldwide": "NVIDIA 向全球员工推出 Perplexity Computer",
+  "Neural Concept Opens Tokyo Office to Bring Engineering AI Closer to Japanese Automakers": "Neural Concept 开设东京办公室，拉近工程 AI 与日本车企的距离",
+  "Truven Launches Insight Edge to Prioritize Healthcare Savings": "Truven 推出 Insight Edge，优先挖掘医疗支出节省机会",
+  "Jean-Marc Chanoine, Chief Sales Officer and GM of Americas at Templafy – Interview Series": "Templafy 首席销售官兼美洲区总经理 Jean-Marc Chanoine 访谈",
+  "Furl Adds Staged Windows Patching With Install Verification": "Furl 新增分阶段 Windows 补丁推送与安装验证",
+  "Formal Raises $35M Series A to Expand AI Agent Access Controls": "Formal 完成 3500 万美元 A 轮融资，扩展 AI 智能体访问控制",
+  "LeapXpert Announces Governed AI Agents for Client Messaging": "LeapXpert 推出面向客户沟通的受管控 AI 智能体",
+  "Opmed Raises $30 Million to Help Hospitals Adjust Schedules With AI": "Opmed 融资 3000 万美元，用 AI 帮助医院调整排班",
+  "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA": "Perplexity Computer 运行于 NVIDIA 加速计算之上，提升 NVIDIA 内部生产力",
+  "Gilead to Use Chai Discovery’s AI Platform After Wet-Lab Evaluation": "湿实验评估后，吉利德将采用 Chai Discovery 的 AI 平台",
+  "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones": "Nothing 的 Ear Note：藏在好看耳机里的会议录音笔",
+  "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity": "Nothing 推出 199 美元笔记耳机，首次押注 AI 生产力",
+  "Nori launches an AI agent to help families manage their everyday lives": "Nori 推出 AI 智能体，帮助家庭管理日常生活",
+  "Cresta Links Customer Research and AI Deployment in New CX Tools": "Cresta 推出新客户体验工具，打通客户研究与 AI 落地"
 }
