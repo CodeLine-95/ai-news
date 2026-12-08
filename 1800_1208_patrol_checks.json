@@ -1,0 +1,70 @@
+{
+  "默认浅色": {
+    "entry_before_rules": 0,
+    "entry_before_content": "none",
+    "metrics_padding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "metrics_all_zero": true,
+    "entries": 3104,
+    "sync_buttons": 0,
+    "theme": "light",
+    "body_bg": "rgb(244, 247, 251)"
+  },
+  "暗黑": {
+    "entry_before_rules": 0,
+    "entry_before_content": "none",
+    "metrics_padding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "metrics_all_zero": true,
+    "entries": 3104,
+    "sync_buttons": 0,
+    "theme": "dark",
+    "body_bg": "rgb(7, 12, 22)"
+  },
+  "系统自动": {
+    "entry_before_rules": 0,
+    "entry_before_content": "none",
+    "metrics_padding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "metrics_all_zero": true,
+    "entries": 3104,
+    "sync_buttons": 0,
+    "theme": "auto",
+    "body_bg": "rgb(7, 12, 22)"
+  },
+  "系统自动跟随": {
+    "auto_dark_bg": "rgb(7, 12, 22)",
+    "auto_light_bg": "rgb(244, 247, 251)",
+    "manual_dark_bg": "rgb(7, 12, 22)",
+    "manual_light_bg": "rgb(244, 247, 251)",
+    "follows_dark": true,
+    "follows_light": true
+  },
+  "线上": {
+    "entry_before_rules": 0,
+    "entry_before_content": "none",
+    "metrics_padding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "metrics_all_zero": true,
+    "entries": 3104,
+    "sync_buttons": 0,
+    "theme": "light",
+    "body_bg": "rgb(244, 247, 251)"
+  }
+}
