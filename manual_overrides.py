@@ -3890,6 +3890,10 @@ TITLE_OVERRIDES = {
     'SeeTrue Wins Dutch Approval for AI Screening on Smiths Detection Scanner': 'SeeTrue 获荷兰批准，其 AI 违禁品检测系统可搭载 Smiths Detection 扫描仪',
     "Suno wants to label AI music by human effort but won't explain how it measures creativity": 'Suno 拟按人工投入程度标注 AI 音乐，却不说明如何衡量「创造力」',
     'An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing': '一位前 Anthropic 研究员想要修复 AI 失效的安全测试',
+    'Samsung Electronics Says US Data Center Cooling Deal Is Not Final': '三星电子称收购美国数据中心冷却公司的交易尚未最终敲定',
+    'Reflexivity Raises $52M Series C to Scale AI Investment Research': 'Reflexivity 完成 5200 万美元 C 轮融资，用于扩大 AI 投资研究规模',
+    'Amazon API Gateway Adds API Portal to Discover APIs and AI Endpoints': 'Amazon API Gateway 新增 API 门户，用于发现 API 与 AI 端点',
+    'Article: Dependable Decisions from Probabilistic Components: Distributional Guarantees and Sealed Decision Manifests': '文章：由概率组件构建可靠决策——分布保证与密封决策清单',
 }
 
 SUMMARY_OVERRIDES = {
@@ -7776,4 +7780,8 @@ SUMMARY_OVERRIDES = {
     'SeeTrue Wins Dutch Approval for AI Screening on Smiths Detection Scanner': 'SeeTrue 于 2026 年 12 月 8 日宣布，其自动化违禁物品检测系统（APIDS）已获得荷兰国家批准，可搭配 Smiths Detection 的 HI-SCAN 6040 CTiX 使用。该批准为使用这款安检计算机断层扫描（CT）设备的机场与安检运营商提供了另一种经 APIDS 认证的选型，新装与现有设施均可集成。',
     "Suno wants to label AI music by human effort but won't explain how it measures creativity": 'Suno 将在未来几周陆续推出新的透明度功能。',
     'An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing': 'Denis Shilov 认为前沿实验室只是在做「安全表演」（safety theater），而非真正的安全测试。他认为自己的公司 White Circle 提供了另一种方案。',
+    'Samsung Electronics Says US Data Center Cooling Deal Is Not Final': '三星电子在 2026 年 12 月 7 日提交给韩国交易所的监管文件中表示，有关其处于收购一家美国数据中心冷却公司最后阶段的报道，目前尚未敲定任何事项，并将在具体细节确定后或一个月内提交更新。该回应使外界报道的交易仍未获确认。文件列出 2027 年 1 月 6 日为计划重新披露的日期。',
+    'Reflexivity Raises $52M Series C to Scale AI Investment Research': '该公司在其 2026 年 12 月 8 日的融资公告中表示，Reflexivity 在由 LSEG 领投的 C 轮融资中筹集了 5200 万美元。这笔资金将用于支持产品开发，以及面向金融机构扩大其 AI 投资研究工具的规模。本轮融资有现有投资者继续参与，并建立在 Reflexivity 与 LSEG 既有合作的基础之上。',
+    'Amazon API Gateway Adds API Portal to Discover APIs and AI Endpoints': 'AWS 在 Amazon API Gateway 中推出 API 门户，可为 API Gateway、应用负载均衡器和 CloudFront 背后的 API 建立全组织范围的清单，并从中标识 MCP、A2A 与 LLM 端点。新的 AWS WAF API Security 与 AI Security 规则组为其发现的端点提供保护。',
+    'Article: Dependable Decisions from Probabilistic Components: Distributional Guarantees and Sealed Decision Manifests': '概率式 AI 模型打破了传统的确定性契约——相同的输入重复执行可能产生不同结果，使缺陷无法复现。这份架构蓝图向工程负责人展示如何用确定性护栏包裹模型、落实分布保证，并输出带内容寻址的密封决策清单，从而支持可审计、满足欧盟《AI 法案》要求的生产工作流。',
 }

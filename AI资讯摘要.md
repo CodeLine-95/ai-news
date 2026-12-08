@@ -1,26 +1,34 @@
 # AI 领域重点资讯摘要
 
-> 共 **3103** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-08 17:00**
+> 共 **3104** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-08 18:00**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3103/3103 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3104/3104 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 488 · **融资** 302 · **大模型** 272 · **NVIDIA** 250 · **Anthropic** 188 · **Google** 187 · **OpenAI** 183 · **AI 编程** 120
+**AI Agent** 488 · **融资** 302 · **大模型** 272 · **NVIDIA** 250 · **Anthropic** 188 · **Google** 187 · **OpenAI** 182 · **AI 编程** 120
 
 
-## 2026-12-08（周二）· 62 条
+## 2026-12-08（周二）· 66 条
 
 **当日要点**
 
 - `01:07` **Hoid 获 780 万美元种子融资，打造 AI 推理平台** — *Unite.AI*
 - `04:29` **Color 累计融资 1250 万美元，向所有用户开放 AI 助理** — *Unite.AI*
-- `05:43` **NVIDIA 收购 Mellanox 的保密条款引发出口管制审视** — *Unite.AI*
+- `17:14` **Reflexivity 完成 5200 万美元 C 轮融资，用于扩大 AI 投资研究规模** — *Unite.AI*
 
 **全部资讯**
 
+- `17:30` **文章：由概率组件构建可靠决策——分布保证与密封决策清单**（原文：Article: Dependable Decisions from Probabilistic Components: Distributional Guarantees and Sealed Decision Manifests） — *InfoQ AI* · [阅读原文](https://www.infoq.com/articles/dependable-ai-sealed-decision-manifests/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering)
+  - 概率式 AI 模型打破了传统的确定性契约——相同的输入重复执行可能产生不同结果，使缺陷无法复现。这份架构蓝图向工程负责人展示如何用确定性护栏包裹模型、落实分布保证，并输出带内容寻址的密封决策清单，从而支持可审计、满足欧盟《AI 法案》要求的生产工作流。
+- `17:14` **Reflexivity 完成 5200 万美元 C 轮融资，用于扩大 AI 投资研究规模**（原文：Reflexivity Raises $52M Series C to Scale AI Investment Research） — *Unite.AI* · [阅读原文](https://www.unite.ai/reflexivity-raises-52m-series-c-to-scale-ai-investment-research/)
+  - 该公司在其 2026 年 12 月 8 日的融资公告中表示，Reflexivity 在由 LSEG 领投的 C 轮融资中筹集了 5200 万美元。这笔资金将用于支持产品开发，以及面向金融机构扩大其 AI 投资研究工具的规模。本轮融资有现有投资者继续参与，并建立在 Reflexivity 与 LSEG 既有合作的基础之上。
+- `17:14` **Amazon API Gateway 新增 API 门户，用于发现 API 与 AI 端点**（原文：Amazon API Gateway Adds API Portal to Discover APIs and AI Endpoints） — *InfoQ AI* · [阅读原文](https://www.infoq.com/news/2026/12/aws-api-gateway-api-portal/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering)
+  - AWS 在 Amazon API Gateway 中推出 API 门户，可为 API Gateway、应用负载均衡器和 CloudFront 背后的 API 建立全组织范围的清单，并从中标识 MCP、A2A 与 LLM 端点。新的 AWS WAF API Security 与 AI Security 规则组为其发现的端点提供保护。
+- `17:06` **三星电子称收购美国数据中心冷却公司的交易尚未最终敲定**（原文：Samsung Electronics Says US Data Center Cooling Deal Is Not Final） — *Unite.AI* · [阅读原文](https://www.unite.ai/samsung-electronics-says-us-data-center-cooling-deal-is-not-final/)
+  - 三星电子在 2026 年 12 月 7 日提交给韩国交易所的监管文件中表示，有关其处于收购一家美国数据中心冷却公司最后阶段的报道，目前尚未敲定任何事项，并将在具体细节确定后或一个月内提交更新。该回应使外界报道的交易仍未获确认。文件列出 2027 年 1 月 6 日为计划重新披露的日期。
 - `16:53` **一位前 Anthropic 研究员想要修复 AI 失效的安全测试**（原文：An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing） — *Wired* · [阅读原文](https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/)
   - Denis Shilov 认为前沿实验室只是在做「安全表演」（safety theater），而非真正的安全测试。他认为自己的公司 White Circle 提供了另一种方案。
 - `16:52` **Suno 拟按人工投入程度标注 AI 音乐，却不说明如何衡量「创造力」**（原文：Suno wants to label AI music by human effort but won't explain how it measures creativity） — *The Decoder* · [阅读原文](https://the-decoder.com/suno-wants-to-label-ai-music-by-human-effort-but-wont-explain-how-it-measures-creativity/)
@@ -6528,13 +6536,13 @@
 - `00:31` **思考机器'Inkling 2 小量降低了 316 F-炸弹在基准运行中**（原文：Thinking Machines' Inkling 2 Small drops 316 F-bombs across benchmark runs） — *The Decoder* · [阅读原文](https://the-decoder.com/thinking-machines-inkling-2-small-drops-316-f-bombs-across-benchmark-runs/)
   - 根据 Vals AI 的分析，智能机器的 AI 模型 Inkling 2 Small 在内部推理过程中发誓了 316 次，在 2,655 个基准运行中发誓，根据 Vals AI 的分析。这种亵行为通常在长跑中出现迟到，但无论如何都失败。但它并不能作为警告信号：96%的失败运行中根本没有诅咒。
 
-## 2026-11-07（周六）· 15 条
+## 2026-11-07（周六）· 12 条
 
 **当日要点**
 
 - `21:39` **Anthropic 计划的 IPO 将公共信任和数据中心放在焦点上** — *Unite.AI*
 - `20:30` **为何一份关于 Anthropic 用 AI 自动化开发 AI 的新报告令研究人员警惕** — *The Verge*
-- `17:49` **开源 pg_vectorsearch 带来了更多可扩展的向量搜索到 PostgreSQL** — *InfoQ AI*
+- `23:43` **美国允许 Nvidia 向中国空办公室出售芯片** — *The Verge*
 
 **全部资讯**
 
@@ -6562,23 +6570,17 @@
   - 帮助家庭护理人员管理亲人的需求的应用程序和平台正在变得越来越有效，但更广泛的护理人员福利问题仍然未解决。
 - `19:00` **如何通过安全处理人工智能生成代码变化的增长来提高移动应用程序稳定性？**（原文：How Grab Improved Mobile App Stability by Safely Handling Surge in AI-Generated Code Changes） — *InfoQ AI* · [阅读原文](https://www.infoq.com/news/2026/11/grab-ai-generated-code-safety/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering)
   - 根据 Grab 的说法，人工智能编码助手的日益普及加速了开发，并增加了每次发布的代码更改量，为缺陷和崩带来了更多的机会。为了应对这些挑战，他们实施了一种层次的防御策略，以防止，检测和控制整个开发和发布生命周期中的崩。
-- `17:54` **Google 的人工智能可以从普通的智能手表中检测到没有袖手套的高血压**（原文：Google's AI detects high blood pressure from a regular smartwatch without a cuff） — *The Decoder* · [阅读原文](https://the-decoder.com/googles-ai-detects-high-blood-pressure-from-a-regular-smartwatch-without-a-cuff/)
-  - 在一项 196 人的研究中，其 65.8%的检测率超过了传统的办公室测量。该方法已经在 Google 健康应用程序中使用，尽管它并没有取代正式诊断。
-- `17:49` **开源 pg_vectorsearch 带来了更多可扩展的向量搜索到 PostgreSQL**（原文：Open Source pg_vectorsearch Brings More Scalable Vector Search to PostgreSQL） — *InfoQ AI* · [阅读原文](https://www.infoq.com/news/2026/11/postgresql-vector-search/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering)
-  - 泰格数据发布了 pg_vectorsearch，这是一个开源的 PostgreSQL 扩展，用于向量相似性搜索，目前处于 alpha 状态。它的 PRISM 指数使用数据分区和压缩，而不是 pgvectors HNSW 指数使用的图形方法，从而减少了存储需求和指数构建时间。
-- `17:45` **OpenAI 获得了 110 亿美元的资金，但必须向牙医诉求更多资金**（原文：OpenAI lands an $11 billion funding round, but has to court dentists for more capital） — *The Decoder* · [阅读原文](https://the-decoder.com/openai-lands-an-11-billion-funding-round-but-has-to-court-dentists-for-more-capital/)
-  - OpenAI 已经获得了 110 亿美元的新资本，这是一轮估值该公司为 1.25 万亿美元的第一部分。整轮可能会升到 200 亿美元。OpenAI 已经转向富有的私人投资者，这暗示着人工智能资本市场和投资者警的增长。
 
 ## 信源分布
 
-- *Unite.AI* 1455 条 `████████████████████`
+- *Unite.AI* 1457 条 `████████████████████`
 - *SiliconANGLE* 339 条 `█████`
 - *TechCrunch* 267 条 `████`
-- *The Decoder* 237 条 `███`
+- *The Decoder* 235 条 `███`
 - *The Verge* 168 条 `██`
 - *Wired* 94 条 `█`
 - *Marktechpost* 90 条 `█`
-- *InfoQ AI* 83 条 `█`
+- *InfoQ AI* 84 条 `█`
 - *OpenAI* 80 条 `█`
 - *Simon Willison* 61 条 `█`
 - *Ars Technica* 53 条 `█`
