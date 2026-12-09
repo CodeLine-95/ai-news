@@ -1,8 +1,8 @@
 # AI 领域重点资讯摘要
 
-> 共 **3352** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-10 02:59**
+> 共 **3353** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-10 03:07**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3352/3352 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3353/3353 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
@@ -11,7 +11,7 @@
 **AI Agent** 545 · **融资** 344 · **大模型** 284 · **NVIDIA** 254 · **Google** 211 · **Anthropic** 199 · **OpenAI** 194 · **芯片** 123
 
 
-## 2026-12-10（周四）· 46 条
+## 2026-12-10（周四）· 47 条
 
 **当日要点**
 
@@ -23,6 +23,8 @@
 
 - `03:20` **MIT 研究：数据中心产生的污染可从太空探测到**（原文：Data centers can produce pollution that is detectable from space, MIT study finds） — *MIT News AI* · [阅读原文](https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208)
   - 一些人工智能数据中心的耗电量相当于一座小城市。这类设施可容纳数万台昼夜运转的计算机，供电与冷却需要消耗巨额电力。许多数据中心由天然气涡轮机供电，若缺乏排放控制，它们可能成为严重的空气污染来源。如今，MIT 航空航天工程师发现，美国最大的 AI 数据中心之一产生的空气污染可从太空探测到。研究人员表示，这是科学家首次利用卫星观测数据量化一座数据中心的排放。
+- `02:56` **LlamaIndex 推出评估测试文件 AI 质量和成本**（原文：LlamaIndex Launches Evaluate to Test Document AI Quality and Cost） — *Unite.AI* · [阅读原文](https://www.unite.ai/llamaindex-launches-evaluate-to-test-document-ai-quality-and-cost/)
+  - 文件人工智能团队现在可以使用 LlamaParse 中的评估来测试对自己的文件的分析和提取，并将质量分数和分数中的处理成本一起显示。LlamaIndex 于 2026 年 12 月 9 日推出了工作流程，提供了一个控制的方式来将层次和配置与用户审查的地面真相进行比较。一个免费的内置样本组，准备的地面真相让用户在上传自己的文件之前尝试这个过程。
 - `02:52` **Evolve Orchestrate 为受监管行业的服务工作流带来管控能力**（原文：Evolve Orchestrate Brings Controls to Regulated Service Workflows） — *Unite.AI* · [阅读原文](https://www.unite.ai/evolve-orchestrate-brings-controls-to-regulated-service-workflows/)
   - Zenarate 于 2026 年 12 月 9 日正式推出 Evolve Orchestrate，为企业提供一个平台，可从初始触发到结案全程协调客服案例，串联 AI 智能体、人工团队与企业系统。它支持跨行业的复杂服务工作流，重点面向银行、信用合作社与保险公司。由业务定义的规则管控必需步骤、时限与审批，确保关键操作不依赖 AI 自行裁量。
 - `02:51` **OpenAI 称其内部模型由算力驱动的跃升解锁了「令人兴奋的前沿能力」**（原文：OpenAI says its internal model's compute-driven jump unlocks "exciting frontier capabilities"） — *The Decoder* · [阅读原文](https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/)
@@ -7069,7 +7071,7 @@
 
 ## 信源分布
 
-- *Unite.AI* 1615 条 `████████████████████`
+- *Unite.AI* 1616 条 `████████████████████`
 - *SiliconANGLE* 367 条 `█████`
 - *TechCrunch* 290 条 `████`
 - *The Decoder* 235 条 `███`
