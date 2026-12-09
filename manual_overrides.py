@@ -4163,6 +4163,15 @@ TITLE_OVERRIDES = {
     'Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China': '解密短信显示 Alice Huang 涉嫌参与向中国走私 NVIDIA 芯片',
     'Hawley Proposes Conditional One-Year Pause on AI Data Center Projects': '霍利提议对 AI 数据中心项目实施有条件的一年期暂停',
     'OpenAI ‘Power Users’ Are Driving Up Water and Energy Use': 'OpenAI「重度用户」正在推高用水与能源消耗',
+    'Tackling society’s biggest challenges with interdisciplinary expertise': '以跨学科专长应对社会最重大的挑战',
+    'AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z': 'AI 药物研发初创公司 Valkai 获红杉、Index、a16z 投资，估值达 15 亿美元',
+    'NVIDIA Files Delayed 10-Q With Reporting Controls Still Ineffective': 'NVIDIA 提交延期的 10-Q 报告，财务报告内部控制仍被认定无效',
+    'Xage Security raises $65M to protect critical infrastructure and AI agents': 'Xage Security 融资 6500 万美元，用于保护关键基础设施与 AI 智能体',
+    'Former product chief at X launches trust infrastructure startup called Foil': 'X 前产品负责人创办信任基础设施初创公司 Foil',
+    'Try your Google AI Ultra plan in eligible coding agents': '在支持的编码智能体中体验 Google AI Ultra 套餐',
+    'Globant Launches AI Application Support Priced Per Resolved Ticket': 'Globant 推出按已解决工单计费的 AI 应用支持服务',
+    'Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal': 'NVIDIA 警告投资者：黄仁勋丑闻或带来潜在财务影响',
+    'NVIDIA Cuts CEO Salary and Grants Four Executives Retention RSUs': 'NVIDIA 将首席执行官薪酬降至 1 美元，并向四名高管授予留任限制性股票',
 }
 
 SUMMARY_OVERRIDES = {
@@ -8322,4 +8331,13 @@ SUMMARY_OVERRIDES = {
     'Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China': '本周，美国首次着手起诉三名被指控帮助 Megaspeed 等公司违反美国出口管制、向中国走私 NVIDIA 芯片的男子。在司法部一份新闻稿中，官员们称短信暴露了一场涉及一名 52 岁中国公民邵树伟（音，「Sam」Shao）、一名 71 岁美国公民 Yih-Shyan「Wally」Liaw 以及一名 53 岁中国台湾公民张瑞仓（音，「Steven」Chang）的数十亿美元阴谋。纽约南区联邦检察官 Jamie McDonald 向 ABC News 表示，他们的「精密诡计」依靠空壳公司和一支 100 人的队伍搭建「虚假服务器」，以向海关隐瞒发给 Megaspeed 及其他客户、最终运往中国的订单。',
     'Hawley Proposes Conditional One-Year Pause on AI Data Center Projects': '根据参议员 Josh Hawley 于 2026 年 12 月 9 日提出的立法，大型 AI 数据中心的建设与升级将在法案通过后暂停一年，除非项目满足涉及居民公用事业费率、信息披露、社区意见和土地所有者补偿的要求。《AI 数据中心暂停法案》不会立即生效禁止，符合要求的项目在暂停期内可继续推进。',
     'OpenAI ‘Power Users’ Are Driving Up Water and Energy Use': '一份新报告揭示了单次查询的资源成本，但该公司仍未披露其整体用水或能源使用量。',
+    'Tackling society’s biggest challenges with interdisciplinary expertise': '自 2016 年招收首批学生以来，由数据、系统与社会研究所（IDSS）发起的麻省理工学院社会与工程系统（SES）博士项目，已形成一批致力于以跨学科专长应对社会最重大挑战的学生与校友群体。该项目目前有 52 名学生和 38 名校友。IDSS 主任、麻省理工学院政治学系福特国际社会科学教授 Fotini Christia 表示：「最重大的问题并非单纯属于工程学，也并非单纯属于社会科学。要真正解决这些问题，需要结合统计学、数据科学及其他学科。」',
+    'AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z': '由 29 岁的 Vignesh Rajendran 运营的初创公司 Valkai 于周三宣布完成 B 轮融资，这家成立近两年的公司估值达 15 亿美元。',
+    'NVIDIA Files Delayed 10-Q With Reporting Controls Still Ineffective': '据美国证券交易委员会（SEC）备案记录，NVIDIA 截至 2026 年 10 月 25 日财季的 10-Q 季度报告延期提交，于 2026 年 12 月 9 日获受理，仍在公司申请的五个日历日延期期限内。在已完成的报告中，NVIDIA 首席执行官与首席财务官得出结论：由于财务报告内部控制存在重大缺陷，截至 10 月 25 日，披露控制与程序无效。',
+    'Xage Security raises $65M to protect critical infrastructure and AI agents': '零信任安全公司 Xage Security Inc. 提供基于身份识别的平台，用于保护关键基础设施与人工智能智能体。该公司今日宣布获得 6500 万美元新融资。',
+    'Former product chief at X launches trust infrastructure startup called Foil': '随着智能体日益融入数字生活的各个环节，一家新初创公司试图帮助企业区分善意机器人与恶意机器人。',
+    'Try your Google AI Ultra plan in eligible coding agents': '一张简洁的说明横幅展示了 Gemini 图标与 Google AI Ultra，配文为「在支持的编码智能体中直接使用 Gemini 4」，并列出 Amp Code、Vercel 的 fx、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi 等标签。',
+    'Globant Launches AI Application Support Priced Per Resolved Ticket': '运行 SAP、Oracle JD Edwards 或 Salesforce 的企业，如今可以按经核实的工单解决量购买应用管理服务，而非按工时、席位或支持人员数量计费。Globant 于 2026 年 12 月 9 日通过其 Glob.AI 平台推出这三项服务，将受监督的 AI 智能体工作流扩展到核心企业系统的持续运营中。常规工单通过标准化的智能体工作流完成分流、诊断与解决。',
+    'Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal': '在一份延期的财报文件中，该公司披露了有关政府调查的新细节，以及白宫在恢复黄仁勋首席执行官职务中所扮演的角色。',
+    'NVIDIA Cuts CEO Salary and Grants Four Executives Retention RSUs': '在 11 月领导层变动之后，NVIDIA 将恢复职务的首席执行官黄仁勋（Jen-Hsun Huang）截至 2028 财年的年度基本工资降至 1 美元，同时向四名高级高管授予留任股权。Colette Kress 也因 2026 年 11 月代理首席执行官一职获得单独报酬。该薪酬方案于 2026 年 12 月 7 日经董事会薪酬委员会批准，NVIDIA 在 2026 年 12 月 9 日公开的一份证券备案文件中予以披露。',
 }

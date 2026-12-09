@@ -1,17 +1,17 @@
 # AI 领域重点资讯摘要
 
-> 共 **3380** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-10 06:04**
+> 共 **3387** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-10 07:00**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3380/3380 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3387/3387 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 546 · **融资** 348 · **大模型** 284 · **NVIDIA** 253 · **Google** 211 · **Anthropic** 203 · **OpenAI** 200 · **芯片** 124
+**AI Agent** 548 · **融资** 350 · **大模型** 284 · **NVIDIA** 255 · **Google** 212 · **Anthropic** 203 · **OpenAI** 200 · **芯片** 124
 
 
-## 2026-12-10（周四）· 78 条
+## 2026-12-10（周四）· 87 条
 
 **当日要点**
 
@@ -21,6 +21,24 @@
 
 **全部资讯**
 
+- `06:49` **NVIDIA 将首席执行官薪酬降至 1 美元，并向四名高管授予留任限制性股票**（原文：NVIDIA Cuts CEO Salary and Grants Four Executives Retention RSUs） — *Unite.AI* · [阅读原文](https://www.unite.ai/nvidia-cuts-ceo-salary-and-grants-four-executives-retention-rsus/)
+  - 在 11 月领导层变动之后，NVIDIA 将恢复职务的首席执行官黄仁勋（Jen-Hsun Huang）截至 2028 财年的年度基本工资降至 1 美元，同时向四名高级高管授予留任股权。Colette Kress 也因 2026 年 11 月代理首席执行官一职获得单独报酬。
+- `06:45` **NVIDIA 警告投资者：黄仁勋丑闻或带来潜在财务影响**（原文：Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal） — *Wired* · [阅读原文](https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/)
+  - 在一份延期的财报文件中，该公司披露了有关政府调查的新细节，以及白宫在恢复黄仁勋首席执行官职务中所扮演的角色。
+- `06:33` **Globant 推出按已解决工单计费的 AI 应用支持服务**（原文：Globant Launches AI Application Support Priced Per Resolved Ticket） — *Unite.AI* · [阅读原文](https://www.unite.ai/globant-launches-ai-application-support-priced-per-resolved-ticket/)
+  - 运行 SAP、Oracle JD Edwards 或 Salesforce 的企业，如今可以按经核实的工单解决量购买应用管理服务，而非按工时、席位或支持人员数量计费。Globant 于 2026 年 12 月 9 日通过其 Glob.AI 平台推出这三项服务，将受监督的 AI 智能体工作流扩展到核心企业系统的持续运营中。常规工单通过标准化的智能体工作流完成分流、诊断与解决。
+- `06:30` **在支持的编码智能体中体验 Google AI Ultra 套餐**（原文：Try your Google AI Ultra plan in eligible coding agents） — *Google Blog* · [阅读原文](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/)
+  - 一张简洁的说明横幅展示了 Gemini 图标与 Google AI Ultra，配文为「在支持的编码智能体中直接使用 Gemini 4」，并列出 Amp Code、Vercel 的 fx、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi 等标签。
+- `06:26` **X 前产品负责人创办信任基础设施初创公司 Foil**（原文：Former product chief at X launches trust infrastructure startup called Foil） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/)
+  - 随着智能体日益融入数字生活的各个环节，一家新初创公司试图帮助企业区分善意机器人与恶意机器人。
+- `06:24` **Xage Security 融资 6500 万美元，用于保护关键基础设施与 AI 智能体**（原文：Xage Security raises $65M to protect critical infrastructure and AI agents） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/09/xage-security-raises-65m-to-protect-critical-infrastructure-and-ai-agents/)
+  - 零信任安全公司 Xage Security Inc. 提供基于身份识别的平台，用于保护关键基础设施与人工智能智能体。该公司今日宣布获得 6500 万美元新融资。
+- `06:23` **NVIDIA 提交延期的 10-Q 报告，财务报告内部控制仍被认定无效**（原文：NVIDIA Files Delayed 10-Q With Reporting Controls Still Ineffective） — *Unite.AI* · [阅读原文](https://www.unite.ai/nvidia-files-delayed-10-q-with-reporting-controls-still-ineffective/)
+  - 据美国证券交易委员会（SEC）备案记录，NVIDIA 截至 2026 年 10 月 25 日财季的 10-Q 季度报告延期提交，于 2026 年 12 月 9 日获受理，仍在公司申请的五个日历日延期期限内。在已完成的报告中，NVIDIA 首席执行官与首席财务官得出结论：由于财务报告内部控制存在重大缺陷，截至 10 月 25 日，披露控制与程序无效。
+- `06:19` **AI 药物研发初创公司 Valkai 获红杉、Index、a16z 投资，估值达 15 亿美元**（原文：AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/)
+  - 由 29 岁的 Vignesh Rajendran 运营的初创公司 Valkai 于周三宣布完成 B 轮融资，这家成立近两年的公司估值达 15 亿美元。
+- `06:15` **以跨学科专长应对社会最重大的挑战**（原文：Tackling society’s biggest challenges with interdisciplinary expertise） — *MIT News AI* · [阅读原文](https://news.mit.edu/2026/tackling-biggest-challenges-with-interdisciplinary-expertise-1209)
+  - 自 2016 年招收首批学生以来，由数据、系统与社会研究所（IDSS）发起的麻省理工学院社会与工程系统（SES）博士项目，已形成一批致力于以跨学科专长应对社会最重大挑战的学生与校友群体。该项目目前有 52 名学生和 38 名校友。IDSS 主任、麻省理工学院政治学系福特国际社会科学教授 Fotini Christia 表示：「最重大的问题并非单纯属于工程学，也并非单纯属于社会科学。
 - `05:51` **DealerCopilot 完成 500 万美元种子轮融资，扩展经销商 AI 服务工具**（原文：DealerCopilot Raises $5M Seed to Expand AI Service-Lane Tools） — *Unite.AI* · [阅读原文](https://www.unite.ai/dealercopilot-raises-5m-seed-to-expand-ai-service-lane-tools/)
   - DealerCopilot 于 2026 年 12 月 9 日宣布完成由 Autotech Ventures 领投的超额认购 500 万美元种子轮融资，用于扩展面向经销商服务部门的 AI 工具。资金将支持 WriteIQ 的更大规模推广——这款软件帮助服务顾问为与客户预约做好准备。预约前，顾问可通过 WriteIQ 查看客户与车辆的整合信息，包括过往维修记录。
 - `05:48` **NVIDIA 将首席执行官黄仁勋的薪酬降至 1 美元**（原文：Nvidia has reduced CEO Jensen Huang’s salary to $1） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/)
@@ -6950,13 +6968,13 @@
 - `00:12` **介质的新 TK 应用程序将人工智能援助直接带入编写过程中**（原文：Medium’s new TK app brings AI assistance directly into the writing process） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/09/mediums-new-tk-app-brings-ai-assistance-directly-into-the-writing-process/)
   - 介质的新写作应用程序采用人工智能辅助的写作，尽管技术在出版方面的作用越来越引起争议。
 
-## 2026-11-09（周一）· 81 条
+## 2026-11-09（周一）· 79 条
 
 **当日要点**
 
 - `19:38` **英伟达间谍丑闻削弱黄仁勋反对收紧 AI 芯片出口管制的游说** — *The Decoder*
-- `06:54` **这里是 Jensen Huang 的 Nvidia 备忘录的全文** — *The Verge*
 - `13:00` **人工智能辅助学习平台帮助机器人超越字面命令** — *MIT News AI*
+- `20:59` **在一年内，Google 将推出四种 TPU 变体，因为它加强了与 Nvidia 的竞争** — *The Decoder*
 
 **全部资讯**
 
@@ -7118,29 +7136,25 @@
   - 2026 年 11 月 9 日，LG AI Research 宣布将 K-EXAONE 2.5 免费 API 访问，通过 EXAONE API 平台启动了 7500 亿参数模型的托管使用。开发人员，初创企业，公司和研究机构可以获得 API 密钥，以使用该模型进行服务开发和研究。LG 将 K-EXAONE 2.5 描述为通过在 2026 年 8 月发布的版本上应用额外培训而产生的技术验证模型。
 - `08:00` **维斯塔普林如何帮助小企业传播信息？**（原文：How VistaPrint helps small businesses get the word out） — *OpenAI* · [阅读原文](https://openai.com/ads/customers/vistaprint)
   - 准备推出或活动的小企业主往往知道自己想要实现的目标，然后才知道要打印什么。VistaPrint 使用 ChatGPT 广告来展示如何像标签和品牌商品这样的产品可以帮助他们传播信息。
-- `06:54` **这里是 Jensen Huang 的 Nvidia 备忘录的全文**（原文：Here’s the full text of Jensen Huang’s memo to Nvidia） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1029595/full-text-jensen-huang-affair-memo-nvidia)
-  - Nvidia 公司首席执行官黄仁勋在 2026 年 7 月 16 日星期四在日本东京举行的公司「日本人工智能生态系统」接待会后参加了新闻发布会。日本计划从 Nvidia 公司购买 27,500 个下一代的鲁宾芯片，以构建机器人家用基础人工智能模型。
-- `06:26` **(parse_number（）作为一个 SQLite 扩展：C vs Rust**（原文：parse_number() as a SQLite extension: C vs Rust） — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Nov/8/sqlite-parse-number-c-vs-rust/)
-  - 研究：parse_number（）作为一个 SQLite 扩展：C vs Rust 我在散步狗当我好奇写一个 SQLite C 扩展将添加 parse_number（）函数如何将像 -$1,234.56 或'12.5%'这样的字符串转化为数值，可以总和排序。
 
 ## 信源分布
 
-- *Unite.AI* 1633 条 `████████████████████`
-- *SiliconANGLE* 368 条 `█████`
-- *TechCrunch* 294 条 `████`
+- *Unite.AI* 1636 条 `████████████████████`
+- *SiliconANGLE* 369 条 `█████`
+- *TechCrunch* 296 条 `████`
 - *The Decoder* 237 条 `███`
-- *The Verge* 173 条 `██`
-- *Wired* 96 条 `█`
+- *The Verge* 172 条 `██`
+- *Wired* 97 条 `█`
 - *InfoQ AI* 91 条 `█`
 - *Marktechpost* 87 条 `█`
 - *OpenAI* 86 条 `█`
-- *Simon Willison* 63 条 `█`
+- *Simon Willison* 62 条 `█`
 - *Ars Technica* 59 条 `█`
 - *NVIDIA Blog* 38 条 `█`
 - *ML Mastery* 35 条 `█`
-- *MIT News AI* 33 条 `█`
+- *MIT News AI* 34 条 `█`
 - *MIT Tech Review* 28 条 `█`
-- *Google Blog* 23 条 `█`
+- *Google Blog* 24 条 `█`
 - *IEEE Spectrum AI* 22 条 `█`
 - *Google DeepMind* 14 条 `█`
 
