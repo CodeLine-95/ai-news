@@ -1,8 +1,8 @@
 # AI 领域重点资讯摘要
 
-> 共 **3239** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-09 09:19**
+> 共 **3240** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-09 10:05**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3239/3239 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3240/3240 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
@@ -11,7 +11,7 @@
 **AI Agent** 516 · **融资** 326 · **大模型** 279 · **NVIDIA** 254 · **Google** 198 · **Anthropic** 197 · **OpenAI** 186 · **芯片** 121
 
 
-## 2026-12-09（周三）· 85 条
+## 2026-12-09（周三）· 86 条
 
 **当日要点**
 
@@ -21,6 +21,8 @@
 
 **全部资讯**
 
+- `09:44` **美国司法部将 Megaspeed 与数十亿美元英伟达芯片走私案相关联**（原文：DOJ links Megaspeed to multibillion-dollar Nvidia-chip smuggling scheme） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/08/doj-links-megaspeed-to-multibillion-dollar-nvidia-chip-smuggling-scheme/)
+  - 美国司法部今日解封一份替代起诉书，指控三名男子涉嫌参与一项数十亿美元的计划，非法将装载英伟达（Nvidia Corp.）人工智能芯片的计算机服务器转移至中国。
 - `09:18` **Overland AI 融资 3.6 亿美元，研发自主军用车辆**（原文：Overland AI raises $360M to develop autonomous military vehicles） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/08/overland-ai-raises-360m-to-develop-autonomous-military-vehicles/)
   - 为美国军方研发自动驾驶车辆的初创公司 Overland AI Inc. 已筹集 3.6 亿美元资金，其中包括由 Benchmark 领投的 3 亿美元股权融资轮。Overland AI 今日表示，NEA、Sands Capital 及其他多家投资方也参与了本轮融资。
 - `08:47` **Foil 将 AI 智能体检测与早期访问浏览器相结合**（原文：Foil Combines AI-Agent Detection With an Early-Access Browser） — *Unite.AI* · [阅读原文](https://www.unite.ai/foil-combines-ai-agent-detection-with-an-early-access-browser/)
@@ -6844,7 +6846,7 @@
 ## 信源分布
 
 - *Unite.AI* 1536 条 `████████████████████`
-- *SiliconANGLE* 357 条 `█████`
+- *SiliconANGLE* 358 条 `█████`
 - *TechCrunch* 282 条 `████`
 - *The Decoder* 235 条 `███`
 - *The Verge* 172 条 `██`

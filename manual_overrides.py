@@ -4010,6 +4010,7 @@ TITLE_OVERRIDES = {
     'Elon Musk’s Tesla-SpaceX mega-merger was never going to add up': '埃隆·马斯克的 Tesla-SpaceX 超级合并本就难以成立',
     'Overland AI raises $360M to develop autonomous military vehicles': 'Overland AI 融资 3.6 亿美元，研发自主军用车辆',
     'Foil Combines AI-Agent Detection With an Early-Access Browser': 'Foil 将 AI 智能体检测与早期访问浏览器相结合',
+    'DOJ links Megaspeed to multibillion-dollar Nvidia-chip smuggling scheme': '美国司法部将 Megaspeed 与数十亿美元英伟达芯片走私案相关联',
 }
 
 SUMMARY_OVERRIDES = {
@@ -8016,4 +8017,5 @@ SUMMARY_OVERRIDES = {
     'Elon Musk’s Tesla-SpaceX mega-merger was never going to add up': '一连串原因最终让这场合并告吹。即便如此，这两家公司仍会继续走近。',
     'Overland AI raises $360M to develop autonomous military vehicles': '为美国军方研发自动驾驶车辆的初创公司 Overland AI Inc. 已筹集 3.6 亿美元资金，其中包括由 Benchmark 领投的 3 亿美元股权融资轮。Overland AI 今日表示，NEA、Sands Capital 及其他多家投资方也参与了本轮融资。',
     'Foil Combines AI-Agent Detection With an Early-Access Browser': 'Foil 以双线策略切入 AI 智能体安全：一方面提供软件，帮助企业识别并拦截滥用型自动化；另一方面推出浏览器，让可信智能体能够穿过机器人防御机制正常工作。Nikita Bier 于 2026 年 12 月 8 日宣布该公司成立，称他与 Alain Meier 共同创立，并将在 Meier 领导初创公司期间担任顾问。',
+    'DOJ links Megaspeed to multibillion-dollar Nvidia-chip smuggling scheme': '美国司法部今日解封一份替代起诉书，指控三名男子涉嫌参与一项数十亿美元的计划，非法将装载英伟达（Nvidia Corp.）人工智能芯片的计算机服务器转移至中国。',
 }
