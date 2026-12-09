@@ -4011,6 +4011,8 @@ TITLE_OVERRIDES = {
     'Overland AI raises $360M to develop autonomous military vehicles': 'Overland AI 融资 3.6 亿美元，研发自主军用车辆',
     'Foil Combines AI-Agent Detection With an Early-Access Browser': 'Foil 将 AI 智能体检测与早期访问浏览器相结合',
     'DOJ links Megaspeed to multibillion-dollar Nvidia-chip smuggling scheme': '美国司法部将 Megaspeed 与数十亿美元英伟达芯片走私案相关联',
+    'Samsung Deploys AI RAN Systems for Industrial Robots in Korea': '三星在韩国为工业机器人部署 AI RAN 系统',
+    'TIER IV Plans Level 2 Autonomous Truck Trials for Port Logistics': 'TIER IV 计划开展 L2 级自动驾驶卡车试验，服务港口物流',
 }
 
 SUMMARY_OVERRIDES = {
@@ -8018,4 +8020,6 @@ SUMMARY_OVERRIDES = {
     'Overland AI raises $360M to develop autonomous military vehicles': '为美国军方研发自动驾驶车辆的初创公司 Overland AI Inc. 已筹集 3.6 亿美元资金，其中包括由 Benchmark 领投的 3 亿美元股权融资轮。Overland AI 今日表示，NEA、Sands Capital 及其他多家投资方也参与了本轮融资。',
     'Foil Combines AI-Agent Detection With an Early-Access Browser': 'Foil 以双线策略切入 AI 智能体安全：一方面提供软件，帮助企业识别并拦截滥用型自动化；另一方面推出浏览器，让可信智能体能够穿过机器人防御机制正常工作。Nikita Bier 于 2026 年 12 月 8 日宣布该公司成立，称他与 Alain Meier 共同创立，并将在 Meier 领导初创公司期间担任顾问。',
     'DOJ links Megaspeed to multibillion-dollar Nvidia-chip smuggling scheme': '美国司法部今日解封一份替代起诉书，指控三名男子涉嫌参与一项数十亿美元的计划，非法将装载英伟达（Nvidia Corp.）人工智能芯片的计算机服务器转移至中国。',
+    'Samsung Deploys AI RAN Systems for Industrial Robots in Korea': '三星电子已在韩国一家造船厂和石化工厂与 KT、SK Telecom 联合部署 AI RAN 系统，完成现场测试，并于 2026 年 11 月实现与现场机器人的端到端集成。2026 年 12 月 9 日的公告标志着这些项目从供应商遴选阶段迈入实体 AI 的工业实测：机器人通过融合 5G 连接与本地 AI 处理的网络执行焊接和安全任务。',
+    'TIER IV Plans Level 2 Autonomous Truck Trials for Port Logistics': 'TIER IV 于 2026 年 12 月 9 日宣布，正与 Suzuyo（铃与）及 Suzuyo Auto Transportation 合作开发连接日本港口与内陆物流枢纽的自动驾驶干线运输基础设施。高速公路路段计划先以 L2 级示范驾驶形式运行，而非无人驾驶商业服务；将在 2027 年 1 月和 2 月使用集装箱半挂车在东名高速公路的部分路段开展试验。',
 }

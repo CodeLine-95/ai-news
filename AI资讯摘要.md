@@ -1,8 +1,8 @@
 # AI 领域重点资讯摘要
 
-> 共 **3240** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-09 10:05**
+> 共 **3242** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-09 11:00**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3240/3240 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3242/3242 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
@@ -11,7 +11,7 @@
 **AI Agent** 516 · **融资** 326 · **大模型** 279 · **NVIDIA** 254 · **Google** 198 · **Anthropic** 197 · **OpenAI** 186 · **芯片** 121
 
 
-## 2026-12-09（周三）· 86 条
+## 2026-12-09（周三）· 88 条
 
 **当日要点**
 
@@ -21,6 +21,10 @@
 
 **全部资讯**
 
+- `10:48` **TIER IV 计划开展 L2 级自动驾驶卡车试验，服务港口物流**（原文：TIER IV Plans Level 2 Autonomous Truck Trials for Port Logistics） — *Unite.AI* · [阅读原文](https://www.unite.ai/tier-iv-plans-level-2-autonomous-truck-trials-for-port-logistics/)
+  - TIER IV 于 2026 年 12 月 9 日宣布，正与 Suzuyo（铃与）及 Suzuyo Auto Transportation 合作开发连接日本港口与内陆物流枢纽的自动驾驶干线运输基础设施。高速公路路段计划先以 L2 级示范驾驶形式运行，而非无人驾驶商业服务；将在 2027 年 1 月和 2 月使用集装箱半挂车在东名高速公路的部分路段开展试验。
+- `10:30` **三星在韩国为工业机器人部署 AI RAN 系统**（原文：Samsung Deploys AI RAN Systems for Industrial Robots in Korea） — *Unite.AI* · [阅读原文](https://www.unite.ai/samsung-deploys-ai-ran-systems-for-industrial-robots-in-korea/)
+  - 三星电子已在韩国一家造船厂和石化工厂与 KT、SK Telecom 联合部署 AI RAN 系统，完成现场测试，并于 2026 年 11 月实现与现场机器人的端到端集成。2026 年 12 月 9 日的公告标志着这些项目从供应商遴选阶段迈入实体 AI 的工业实测：机器人通过融合 5G 连接与本地 AI 处理的网络执行焊接和安全任务。
 - `09:44` **美国司法部将 Megaspeed 与数十亿美元英伟达芯片走私案相关联**（原文：DOJ links Megaspeed to multibillion-dollar Nvidia-chip smuggling scheme） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/08/doj-links-megaspeed-to-multibillion-dollar-nvidia-chip-smuggling-scheme/)
   - 美国司法部今日解封一份替代起诉书，指控三名男子涉嫌参与一项数十亿美元的计划，非法将装载英伟达（Nvidia Corp.）人工智能芯片的计算机服务器转移至中国。
 - `09:18` **Overland AI 融资 3.6 亿美元，研发自主军用车辆**（原文：Overland AI raises $360M to develop autonomous military vehicles） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/08/overland-ai-raises-360m-to-develop-autonomous-military-vehicles/)
@@ -6845,7 +6849,7 @@
 
 ## 信源分布
 
-- *Unite.AI* 1536 条 `████████████████████`
+- *Unite.AI* 1538 条 `████████████████████`
 - *SiliconANGLE* 358 条 `█████`
 - *TechCrunch* 282 条 `████`
 - *The Decoder* 235 条 `███`
