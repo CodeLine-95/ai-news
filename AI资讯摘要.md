@@ -1,34 +1,66 @@
 # AI 领域重点资讯摘要
 
-> 共 **3324** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-10 01:06**
+> 共 **3339** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-10 01:59**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3324/3324 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3339/3339 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 541 · **融资** 339 · **大模型** 281 · **NVIDIA** 254 · **Google** 207 · **Anthropic** 197 · **OpenAI** 192 · **芯片** 122
+**AI Agent** 542 · **融资** 342 · **大模型** 282 · **NVIDIA** 254 · **Google** 210 · **Anthropic** 198 · **OpenAI** 193 · **芯片** 123
 
 
-## 2026-12-10（周四）· 17 条
+## 2026-12-10（周四）· 33 条
 
 **当日要点**
 
 - `00:07` **Xage Security 完成 6500 万美元股权融资，扩展 AI 身份安全业务** — *Unite.AI*
-- `00:00` **初创公司 AgentPhone 融资 450 万美元，让 AI 智能体拥有自己的电话号码** — *SiliconANGLE*
-- `00:00` **AgentPhone 融资 450 万美元，为 AI 智能体配备专属电话号码** — *Unite.AI*
+- `01:00` **曾将 Fig 出售给亚马逊的创始人融资 4100 万美元，将「氛围编程」带入企业** — *TechCrunch*
+- `01:55` **LiteLLM 融资 2470 万美元，帮助企业管控 AI 访问与支出** — *SiliconANGLE*
 
 **全部资讯**
 
 - `03:20` **MIT 研究：数据中心产生的污染可从太空探测到**（原文：Data centers can produce pollution that is detectable from space, MIT study finds） — *MIT News AI* · [阅读原文](https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208)
   - 一些人工智能数据中心的耗电量相当于一座小城市。这类设施可容纳数万台昼夜运转的计算机，供电与冷却需要消耗巨额电力。许多数据中心由天然气涡轮机供电，若缺乏排放控制，它们可能成为严重的空气污染来源。如今，MIT 航空航天工程师发现，美国最大的 AI 数据中心之一产生的空气污染可从太空探测到。研究人员表示，这是科学家首次利用卫星观测数据量化一座数据中心的排放。
+- `01:55` **LiteLLM 融资 2470 万美元，帮助企业管控 AI 访问与支出**（原文：LiteLLM raises $24.7M to help companies control AI access and spending） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/09/litellm-raises-24-7m-to-help-companies-control-ai-access-and-spending/)
+  - LiteLLM 是一款广受欢迎的开源网关与代理，位于生产应用与 AI 模型之间。该公司周二宣布完成由 Kleiner Perkins 领投的 2470 万美元早期融资。First Harmonic、Y Combinator、Gravity Fund 与 Pioneer Fund 也参与了这轮 A 轮融资。
+- `01:50` **Google 推出 AI 智能体「Minis」之际，Meta 的 Muse 登陆 Messenger**（原文：As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/)
+  - Meta 的 Muse 现已在 Messenger 应用及 Facebook 内的 Messenger 中上线。
+- `01:48` **ElevenLabs 详解 ElevenAI 桌面应用与企业管控功能**（原文：ElevenLabs Details ElevenAI Desktop App and Enterprise Controls） — *Unite.AI* · [阅读原文](https://www.unite.ai/elevenlabs-details-elevenai-desktop-app-and-enterprise-controls/)
+  - ElevenLabs 详细介绍了其早期体验桌面应用 ElevenAI 如何将会议与口述语音转化为笔记，供获准的 AI 工具检索，为团队提供可跟进工作的共享记录。这份 2026 年 12 月 9 日的产品公告列出了本地存储与企业管控功能，随附文档则说明了 Mac 配置要求与团队分批开放的安排。
+- `01:47` **ChatGPT 再度成为美国苹果 App Store 下载量最高的免费 iPhone 应用**（原文：ChatGPT is once again Apple’s most downloaded free iPhone app in the US） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/)
+  - 紧随 ChatGPT 之后的是 Google Gemini、TikTok、WhatsApp、Google、Threads、YouTube、Instagram、Gmail 和 CapCut。
+- `01:46` **Spyne 联合创始人兼 CEO Sanjay Varnwal 访谈**（原文：Sanjay Varnwal, Co-Founder and CEO of Spyne – Interview Series） — *Unite.AI* · [阅读原文](https://www.unite.ai/sanjay-varnwal-co-founder-and-ceo-of-spyne-interview-series/)
+  - Sanjay Varnwal 是 Spyne 的联合创始人兼 CEO，正在为汽车零售业打造 AI 工具。他拥有超过 15 年技术产品开发经验，曾在 Amazon、OYO 与 Yatra 任职，专注于打通车辆展示、客户互动与经销商运营。Spyne 为经销商开发 AI 驱动的视觉营销与对话工具。
+- `01:43` **Cirrascale 将为一家私有 AI 与 HPC 客户托管 72 块 NextSilicon 加速器**（原文：Cirrascale to Host 72 NextSilicon Accelerators for a Private AI and HPC Customer） — *Unite.AI* · [阅读原文](https://www.unite.ai/cirrascale-nextsilicon-maverick-2-private-ai-hpc/)
+  - 美国一座 Cirrascale 设施预计将在 2027 年上半年上线托管式 Maverick-2 系统。
+- `01:40` **Reflection Robotics 正式亮相，推出新模型革新电子制造**（原文：Reflection Robotics launches with new model to revolutionize electronics manufacturing） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/09/reflection-robotics-launches-with-new-model-to-revolutionize-electronics-manufacturing/)
+  - 总部位于西雅图的机器人初创公司 Reflection Robotics Inc. 今日正式亮相，发布了一款精密制造机器人基础模型，可在一天内学会新工作流，而非数月。公司还宣布已于 7 月完成 1200 万美元种子轮融资，由 Cota Capital 与 Fusion Fund 联合领投，用于推动研发。
+- `01:39` **富士通开发实体 AI 平台，协调多台机器人**（原文：Fujitsu Develops Physical AI Platform to Coordinate Multiple Robots） — *Unite.AI* · [阅读原文](https://www.unite.ai/fujitsu-develops-physical-ai-platform-to-coordinate-multiple-robots/)
+  - 富士通开发了 Fujitsu Kozuchi Physical OS V1.0，这是一个用于在人与机器人共享的工作场所中协调多台机器人、并阻止网络攻击引发危险物理动作的平台。该系统采用实体 AI——即分析物理世界并将理解转化为行动的 AI——覆盖任务规划、机器人控制与安全。富士通于 2026 年 12 月 9 日发布 V1.0，并计划与日本及海外的合作伙伴和客户开展实地验证。
+- `01:33` **Anthropic 为 Claude Enterprise 新增 Microsoft Purview 标签拦截**（原文：Anthropic Adds Microsoft Purview Label Blocking to Claude Enterprise） — *Unite.AI* · [阅读原文](https://www.unite.ai/anthropic-adds-microsoft-purview-label-blocking-to-claude-enterprise/)
+  - Anthropic 已向 Claude Enterprise 全面开放 Microsoft Purview 敏感度标签拦截功能，管理员可阻止 Claude 通过 Microsoft 365 连接器与 Office 插件处理指定的机密文件和邮件。2026 年 12 月 9 日的公告还引入了上传检查测试版、合规 API 标签报告，以及 Claude 安全中心的正式上线。
+- `01:28` **Hack The Box 研究：半数热门新攻防安全项目出现 AI 身影**（原文：AI Appears in Half of Popular New Offensive Security Projects in Hack The Box Study） — *Unite.AI* · [阅读原文](https://www.unite.ai/hack-the-box-threatready-ai-security-research-2027/)
+  - Hack The Box 发现，在其 2026 年归类的热门新攻防安全项目中，50.8% 用到了 AI。该发现衡量的是研究与工具，而非攻击行为。
+- `01:26` **AI-Blox 选用 Axelera 的 Metis 芯片打造新边缘系统**（原文：AI-Blox Picks Axelera’s Metis Chip for New Edge Systems） — *Unite.AI* · [阅读原文](https://www.unite.ai/ai-blox-axelera-metis-edge-ai/)
+  - AI-Blox 将把 Axelera 的 Metis 加速器集成到摄像头与边缘系统的主板上，并计划在 CES 2027 进行联合演示。
+- `01:26` **Google DeepMind 资助研究基金，为癌症研究打造 AI 工具**（原文：Google DeepMind Funds Fellowship to Build AI Tools for Cancer Research） — *Unite.AI* · [阅读原文](https://www.unite.ai/google-deepmind-funds-fellowship-to-build-ai-tools-for-cancer-research/)
+  - Google DeepMind 正在资助一项为期三年的独立博士后研究基金，帮助癌症研究人员打通分散的基因组学、影像与实验室数据，并围绕这些数据构建 AI 工具。该职位于 2026 年 12 月 9 日宣布，将设在英国癌症研究中心（Cancer Research UK）苏格兰研究所，更多基金与申请细节预计将于新年公布。
+- `01:18` **Black Forest Labs 推出 FLUX 3.1 Video，支持多输入视频片段创作**（原文：Black Forest Labs Adds FLUX 3.1 Video for Multi-Input Clip Creation） — *Unite.AI* · [阅读原文](https://www.unite.ai/black-forest-labs-adds-flux-3-1-video-for-multi-input-clip-creation/)
+  - Black Forest Labs 发布了 FLUX 3.1 Video，让开发者与创意团队可通过一个同时引用图像、视频片段和音频的请求，生成带同步音效的短视频。BFL 表示，该模型专为在用户切换镜头、场景或运动时保持人物与产品的一致性而设计。该模型于 2026 年 12 月 9 日通过 BFL API 正式开放，并可在 FLUX Studio 中试用。
+- `01:17` **Gemini 4 Carbon 在《Earthborne Rangers》上的练习收益接近人类水平**（原文：Gemini 4 Carbon nears human practice gains on Earthborne Rangers） — *The Decoder* · [阅读原文](https://the-decoder.com/gemini-4-carbon-nears-human-practice-gains-on-earthborne-rangers/)
+  - 据 Epoch AI 称，AI 模型首次通过练习实现显著进步：Gemini 4 Carbon 在桌游《Earthborne Rangers》中经过八轮练习后多完成 7.2 个目标，达到人类学习收益的 80%。不过，该测试衡量的是累积的事实性知识，而非真正的游戏技巧。
+- `01:13` **Skild AI 测试中 AirPods 装配成功率从 64% 提升至 92%**（原文：AirPods Assembly Success Rose From 64% to 92% in Skild AI Tests） — *Unite.AI* · [阅读原文](https://www.unite.ai/airpods-assembly-success-rose-from-64-to-92-in-skild-ai-tests/)
+  - Skild AI 在 2026 年 12 月 9 日发布的研究报告中称，双臂 AirPods 装配的成功率从基于演示训练的行为克隆策略的 64%，提升至在线强化学习后的 92%。FlowDPG 实验还改善了有人干扰任务时的恢复能力，展示了部署经验如何弥补录制演示中缺失的场景。实验证据仍限于两个机器人平台上的两项任务。
 - `01:00` **Enclave 推出机器人，为网络安全工程师推送主动告警与一键处置方案**（原文：Enclave launches bot that connects cybersecurity engineers with proactive alerts and one-click solutions） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/09/enclave-launches-bot-that-connects-cybersecurity-engineers-with-proactive-alerts-and-one-click-solutions/)
   - 智能体 AI 网络安全平台 Enclave AI Inc. 今日宣布推出一款新界面，可直接向工程师发送消息，在情况发生变化或需要他们关注时提前提醒。新推出的 Enclave Bot 会将安全告警发送到工程师的 Slack 和 Microsoft Teams，让他们能在问题酿成事故之前先行处置。
 - `01:00` **我们正与决策者共同设计一款 AI 研究助理**（原文：We’re co-designing an AI research assistant for policymakers.） — *Google Blog* · [阅读原文](https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/)
   - Google 正在共同设计 Policy Compass——一款帮助决策者在南非测试政策草案的 AI 助理。了解更多详情。
 - `01:00` **为 AI 智能体选择搜索 API：Octen 的基准测试结果说明了什么**（原文：Choosing a Search API for AI Agents: What Octen’s Benchmark Results Reveal） — *Unite.AI* · [阅读原文](https://www.unite.ai/choosing-search-api-ai-agents-octen-benchmark/)
   - Octen 与 Parallel 说明了为什么 AI 团队应当基于答案质量、任务耗时和总成本来比较搜索工具，而不只是看单次查询的表现。
+- `01:00` **曾将 Fig 出售给亚马逊的创始人融资 4100 万美元，将「氛围编程」带入企业**（原文：Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/)
+  - 由 General Catalyst 和 a16z 支持的 Hercules 旨在帮助企业用 AI 生成的定制应用取代现成软件。
 - `00:57` **ekai 联合创始人兼 CEO Mo Aidrus 访谈**（原文：Mo Aidrus, Co-Founder and CEO of ekai – Interview Series） — *Unite.AI* · [阅读原文](https://www.unite.ai/mo-aidrus-co-founder-and-ceo-of-ekai-interview-series/)
   - Mo Aidrus 是 ekai 的联合创始人兼 CEO。他的经历横跨企业数据工程与咨询，包括在埃森哲任职二十年，并曾参与创建 Rayn Group。他联合创办 ekai，旨在帮助业务与数据团队把自身知识转化为 AI 系统可用的定义和数据产品。ekai 提供软件，用于为企业 AI 构建业务上下文与语义模型。
 - `00:56` **OpenAI 将为 14 个新增 Axios 本地市场提供启动资金**（原文：OpenAI to Provide Launch Funding for 14 New Axios Local Markets） — *Unite.AI* · [阅读原文](https://www.unite.ai/openai-to-provide-launch-funding-for-14-new-axios-local-markets/)
@@ -6826,7 +6858,7 @@
 - `00:12` **介质的新 TK 应用程序将人工智能援助直接带入编写过程中**（原文：Medium’s new TK app brings AI assistance directly into the writing process） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/09/mediums-new-tk-app-brings-ai-assistance-directly-into-the-writing-process/)
   - 介质的新写作应用程序采用人工智能辅助的写作，尽管技术在出版方面的作用越来越引起争议。
 
-## 2026-11-09（周一）· 87 条
+## 2026-11-09（周一）· 86 条
 
 **当日要点**
 
@@ -7008,16 +7040,14 @@
   - 2026 年 11 月 8 日，美联社报道称，超级智能发展创新和标准中心（CAISSI）的官员最近被要求向白宫办公室非正式报告，这引发了对联邦 AI 安全评估的独立性的担忧。两位熟悉正在进行的对话的前政府官员在匿名条件下描述了该请求，以避免对现任工作人员产生影响。
 - `03:18` **苹果正加速让 Siri 具备更强的智能体能力**（原文：Apple is racing to make Siri more agentic） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1029552/apple-siri-ai-agentic)
   - 博公司的马克·格尔曼（Mark Gurman）表示，首席执行官约翰·特尔努斯正在施加压力给 AI 王者克雷格·费德里希（Craig Federighi）加速 Siri 路线图并提供一个强大的 AI 智能体，可以与 OpenAI 的 Dots 或 Meta 的 Muse 竞争。虽然 Federighi 在极短的时间内提供了 Siri AI 的功能版本，但该公司并没有错觉自己跟上竞争对手的步伐。
-- `01:23` **埃尔维斯和埃米尼姆的权利持有人正在起诉苏诺**（原文：Elvis and Eminem rights holders are suing Suno） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1029533/elvis-eminem-suno-ai-music-clone-lawsuit)
-  - 一群拥有埃尔维斯·普雷斯利音乐的权利人和 Eminem 的一些最大唱片的出版商正在起诉 AI 音乐公司，声称它非法产生模仿这些艺术家的音乐和歌词。普雷斯利诉讼的律师声称苏诺违反了田纳西州的确保像度声音和图像安全（ELVIS）法案，这使得 AI 公司对歌手的声音进行克隆是非法的。
 
 ## 信源分布
 
-- *Unite.AI* 1598 条 `████████████████████`
-- *SiliconANGLE* 364 条 `█████`
-- *TechCrunch* 287 条 `████`
-- *The Decoder* 232 条 `███`
-- *The Verge* 174 条 `██`
+- *Unite.AI* 1608 条 `████████████████████`
+- *SiliconANGLE* 366 条 `█████`
+- *TechCrunch* 290 条 `████`
+- *The Decoder* 233 条 `███`
+- *The Verge* 173 条 `██`
 - *Wired* 94 条 `█`
 - *InfoQ AI* 90 条 `█`
 - *Marktechpost* 87 条 `█`
