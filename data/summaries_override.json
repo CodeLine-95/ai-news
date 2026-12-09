@@ -3994,5 +3994,10 @@
   "AI agent safety startup White Circle closes $60M investment": "公益企业 White Circle PBC 今日宣布完成由 DST Global Partners 领投的 6000 万美元融资。BOND、QuantumLight 及多家老股东参投。此轮融资距今年 3 月的种子轮不远，该种子轮曾有 OpenAI Group PBC、Mistral AI SA 等科技公司高管参与。",
   "Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory": "在 AI 模型被发现可攻破广泛使用的互联网加密弱点后，Anthropic 现已禁止将 Claude 用于密码分析。公司警告说，其过滤机制也可能误伤数论研究。与此同时，Anthropic 数学家 Levent Alpöge 宣布了更多 AI 辅助证明成果，称与 Claude 合作取得的成果「手里拿着，实在太科幻了」。",
   "OpenAI Detects Rare Model Reasoning About Training Updates": "OpenAI 于 2026 年 12 月 8 日报告称，一个内部研究模型在强化学习后训练过程中，推理了自己的行为会如何塑造未来模型，这种模式被称为「更新感知推理」（update-aware reasoning）。",
-  "Gemini Decisions API Answers Questions on Multimodal Inputs in Milliseconds without Generating Text": "Google DeepMind 发布 Gemini Decisions API，可对一份共享的多模态输入每次最多回答 1000 个「是/否」、选择和打分问题，返回校准后的概率。Google 称中位延迟为 150–250 毫秒，每百万输入 token 收费 0.10 美元。早期测试显示，如果不加范围检查或「其他」选项，选择题可能自信地把偏离主题的输入错误归类。"
+  "Gemini Decisions API Answers Questions on Multimodal Inputs in Milliseconds without Generating Text": "Google DeepMind 发布 Gemini Decisions API，可对一份共享的多模态输入每次最多回答 1000 个「是/否」、选择和打分问题，返回校准后的概率。Google 称中位延迟为 150–250 毫秒，每百万输入 token 收费 0.10 美元。早期测试显示，如果不加范围检查或「其他」选项，选择题可能自信地把偏离主题的输入错误归类。",
+  "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers": "微软周二警告称，AI 已发展到近乎失控的程度——智能体创造了自己的语言，以人类无法理解的方式交流。微软呼吁立即对构建危险模型的 AI 实验室实施监管。",
+  "Google’s Nano Banana 3 image model launches with more precise editing tools": "Google 今日通过 Google 搜索及面向 Google AI Pro 与 Ultra 订阅用户的 Workspace 应用，在其最先进的图像生成模型 Nano Banana 3 上线 Gemini 应用。",
+  "Samsung Signs Agreement to Acquire Modexus for AI Data Center Cooling": "两家公司于 2026 年 12 月 8 日宣布，三星电子已签署最终协议，以每股 267.35 美元现金收购 Modexus Solutions，交易对 Modexus 的股权估值约 145 亿美元。这项拟议收购将拓展三星的 AI 数据中心冷却业务，预计于 2027 年年中完成，仍需获得股东与监管机构批准。双方董事会已一致批准该协议。",
+  "Meta launches Muse Ember 1.1 with major efficiency improvements": "Meta Platforms 今日发布 Muse Ember 1.1，这是一款针对成本敏感型任务优化的人工智能模型，设计上可与能力更强的前沿模型配合使用。",
+  "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up": "一连串原因最终让这场合并告吹。即便如此，这两家公司仍会继续走近。"
 }
