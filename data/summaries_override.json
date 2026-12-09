@@ -4017,5 +4017,6 @@
   "Unclear ownership and superficial security checks leave companies weeks behind AI-driven attackers, SACR finds": "自主 AI 智能体已将漏洞发现变为寻常手段，但企业在修复上仍滞后数周。软件分析师网络研究机构（SACR）的分析指出，这一差距源于三方面：漏洞归属责任不清、安全检查给用户带来虚假的安全感，以及安全市场碎片化。",
   "Punctua Launches with Lightspeed-Led Funding to Deploy Claude": "据 Axios 2026 年 12 月 9 日报道，Punctua 完成一轮由 Lightspeed 领投、Anthropic 参与的融资。这家总部位于旧金山的初创公司将把工程团队派驻到大型企业内部，帮助把 Claude 集成到现有系统与工作流中，但交易条款未披露。公司在发布公告中称，其业务目标是推动企业 AI 从试点走向生产。",
   "ICEBERG 2.0 Improves Molecular Structure Ranking From Mass Spectra": "由 MIT 主导的研究团队推出 ICEBERG 2.0——一个深度学习模型，通过模拟分子在串联质谱中的碎裂方式，对未知分子的候选结构进行排序。据 MIT News 2026 年 12 月 9 日公告，其目标是在实测碎裂模式于参考库中找不到相近匹配时，把实验室验证聚焦于更小的候选集合。这篇经过同行评审、发表于《自然·方法》（Nature Methods）的论文报告：在 NIST'20 随机划分基准（M+H+ 加合物）上，ICEBERG 2.0 有 40.0% 的查询将正确结构排在第一位，而 ICEBERG 1.0 为 25.1%；对其中 92% 的查询，正确结构进入前十。在训练集与测试集结构互不相似的 MassSpecGym 上，该模型 top-1 准确率为 42%，top-10 为 81%。这些数字衡量的是从给定候选集中检索的能力，而非真实世界样本中可被确证识别的比例。",
-  "JIJZEPT Turns Business Rules Into Optimization Models Teams Can Deploy": "JIJ 的商业平台帮助团队把规划规则转化为数学模型、核验结果，并通过 API 加以运行。"
+  "JIJZEPT Turns Business Rules Into Optimization Models Teams Can Deploy": "JIJ 的商业平台帮助团队把规划规则转化为数学模型、核验结果，并通过 API 加以运行。",
+  "A better way to identify unknown molecules": "一种新的深度学习模型使科学家能够比现有方法更准确地识别未知化学化合物、新型临床生物标志物或环境污染物。该模型由 MIT 及其他机构的研究人员开发，通过模拟分子可能碎裂的方式来帮助科学家反推出未知分子的结构。它模拟了串联质谱分析过程的一部分——这是一种实验技术，把未知分子打碎成更小的碎片并测量这些碎片。科学家将碎片与参考数据进行比对以识别分子，但多数碎裂模式在参考库中找不到相近匹配，因此研究人员借助计算预测来缩小候选范围。这一新 AI 模型内建了相关物理与化学过程知识。"
 }

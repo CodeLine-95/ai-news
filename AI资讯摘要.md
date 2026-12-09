@@ -1,8 +1,8 @@
 # AI 领域重点资讯摘要
 
-> 共 **3251** 条 · 覆盖 **33** 天 · 最后更新 **2026-12-09 19:00**
+> 共 **3252** 条 · 覆盖 **33** 天 · 最后更新 **2026-12-09 19:06**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3251/3251 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3252/3252 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
@@ -22,7 +22,7 @@
 - `03:20` **MIT 研究：数据中心产生的污染可从太空探测到**（原文：Data centers can produce pollution that is detectable from space, MIT study finds） — *MIT News AI* · [阅读原文](https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208)
   - 一些人工智能数据中心的耗电量相当于一座小城市。这类设施可容纳数万台昼夜运转的计算机，供电与冷却需要消耗巨额电力。许多数据中心由天然气涡轮机供电，若缺乏排放控制，它们可能成为严重的空气污染来源。如今，MIT 航空航天工程师发现，美国最大的 AI 数据中心之一产生的空气污染可从太空探测到。研究人员表示，这是科学家首次利用卫星观测数据量化一座数据中心的排放。
 
-## 2026-12-09（周三）· 102 条
+## 2026-12-09（周三）· 103 条
 
 **当日要点**
 
@@ -38,6 +38,8 @@
   - 由 MIT 主导的研究团队推出 ICEBERG 2.0——一个深度学习模型，通过模拟分子在串联质谱中的碎裂方式，对未知分子的候选结构进行排序。据 MIT News 2026 年 12 月 9 日公告，其目标是在实测碎裂模式于参考库中找不到相近匹配时，把实验室验证聚焦于更小的候选集合。
 - `18:00` **JIJZEPT 把业务规则转化为团队可部署的优化模型**（原文：JIJZEPT Turns Business Rules Into Optimization Models Teams Can Deploy） — *Unite.AI* · [阅读原文](https://www.unite.ai/jijzept-ai-business-optimization-models/)
   - JIJ 的商业平台帮助团队把规划规则转化为数学模型、核验结果，并通过 API 加以运行。
+- `18:00` **识别未知分子的更好方法**（原文：A better way to identify unknown molecules） — *MIT News AI* · [阅读原文](https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209)
+  - 一种新的深度学习模型使科学家能够比现有方法更准确地识别未知化学化合物、新型临床生物标志物或环境污染物。该模型由 MIT 及其他机构的研究人员开发，通过模拟分子可能碎裂的方式来帮助科学家反推出未知分子的结构。它模拟了串联质谱分析过程的一部分——这是一种实验技术，把未知分子打碎成更小的碎片并测量这些碎片。
 - `17:49` **SACR 研究：所有权归属不清、安全检查流于形式，令企业应对 AI 驱动攻击滞后数周**（原文：Unclear ownership and superficial security checks leave companies weeks behind AI-driven attackers, SACR finds） — *The Decoder* · [阅读原文](https://the-decoder.com/unclear-ownership-and-superficial-security-checks-leave-companies-weeks-behind-ai-driven-attackers-sacr-finds/)
   - 自主 AI 智能体已将漏洞发现变为寻常手段，但企业在修复上仍滞后数周。软件分析师网络研究机构（SACR）的分析指出，这一差距源于三方面：漏洞归属责任不清、安全检查给用户带来虚假的安全感，以及安全市场碎片化。
 - `17:44` **联邦调查局表示，ARTEX 攻击可以在三小时内泄露数据**（原文：FBI Says ARTEX Attacks Can Exfiltrate Data in Under Three Hours） — *Unite.AI* · [阅读原文](https://www.unite.ai/fbi-says-artex-attacks-can-exfiltrate-data-in-under-three-hours/)
@@ -6889,7 +6891,7 @@
 - *Ars Technica* 58 条 `█`
 - *NVIDIA Blog* 38 条 `█`
 - *ML Mastery* 34 条 `█`
-- *MIT News AI* 30 条 `█`
+- *MIT News AI* 31 条 `█`
 - *MIT Tech Review* 26 条 `█`
 - *Google Blog* 22 条 `█`
 - *IEEE Spectrum AI* 21 条 `█`
