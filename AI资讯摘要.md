@@ -1,14 +1,14 @@
 # AI 领域重点资讯摘要
 
-> 共 **3266** 条 · 覆盖 **33** 天 · 最后更新 **2026-12-09 21:00**
+> 共 **3278** 条 · 覆盖 **33** 天 · 最后更新 **2026-12-09 22:04**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3266/3266 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3278/3278 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 519 · **融资** 327 · **大模型** 278 · **NVIDIA** 254 · **Google** 200 · **Anthropic** 198 · **OpenAI** 188 · **芯片** 122
+**AI Agent** 523 · **融资** 329 · **大模型** 279 · **NVIDIA** 254 · **Google** 200 · **Anthropic** 198 · **OpenAI** 188 · **芯片** 122
 
 
 ## 2026-12-10（周四）· 1 条
@@ -22,7 +22,7 @@
 - `03:20` **MIT 研究：数据中心产生的污染可从太空探测到**（原文：Data centers can produce pollution that is detectable from space, MIT study finds） — *MIT News AI* · [阅读原文](https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208)
   - 一些人工智能数据中心的耗电量相当于一座小城市。这类设施可容纳数万台昼夜运转的计算机，供电与冷却需要消耗巨额电力。许多数据中心由天然气涡轮机供电，若缺乏排放控制，它们可能成为严重的空气污染来源。如今，MIT 航空航天工程师发现，美国最大的 AI 数据中心之一产生的空气污染可从太空探测到。研究人员表示，这是科学家首次利用卫星观测数据量化一座数据中心的排放。
 
-## 2026-12-09（周三）· 120 条
+## 2026-12-09（周三）· 134 条
 
 **当日要点**
 
@@ -32,40 +32,68 @@
 
 **全部资讯**
 
-- `20:39` **对于计划的南方人工智能校园，Transpower 拥有马卡瓦瓦子站提供了所有人工智能**（原文：Transpower to Own Makarewa Substation for Planned Southland AI Campus） — *Unite.AI* · [阅读原文](https://www.unite.ai/transpower-to-own-makarewa-substation-for-planned-southland-ai-campus/)
-  - 达塔格里德已经签署了计划的苏格兰人工智能数据中心园区的电网连接合同，并与 Transpower 签署了一项与马卡瓦的新子站的开发协议。2026 年 12 月 9 日的公告描述了一个拥有约 300MW 的 IT 负载和最大总电力需求的校园，最大的总电力需求高达 350MW，Transpower 在现场建设将于 2027 年初开始。
-- `20:24` **高考草案提出了 516 项在 AI 审查后的纽约监管变更**（原文：Hochul Draft Proposes 516 New York Regulatory Changes After AI Review） — *Unite.AI* · [阅读原文](https://www.unite.ai/hochul-draft-proposes-516-new-york-regulatory-changes-after-ai-review/)
-  - 2026 年 12 月 9 日，The Verge 报道说，纽约州长卡蒂·霍克鲁办公室共享的一份文件草案概述了 42 个州机构中 516 项拟议的监管变更，这是由于人工智能协助审查州法规。这些项目是提案，而不是完成的改革，草案本身没有改变居民或企业面临的法律义务。卫生，劳动和金融服务部门是其中之一。
-- `20:22` **为什么市场研究必须赶上人工智能驱动的消费者行为速度？**（原文：Why Market Research Must Catch Up to the Speed of AI-Driven Consumer Behavior） — *Unite.AI* · [阅读原文](https://www.unite.ai/ai-market-research-synthetic-data-social-listening/)
-  - 人工智能在日常生活的各个方面被普遍采用，发展速度如此之快，市场研究人员几乎无法跟上人工智能驱动的消费者行为的速度。到目前为止，市场研究行业的进化已经看到引入了使用人工智能来调度，自动化或分析的研究平台。这些公司包括 Qualtrics，Quanttilop 和 Remesh 等公司。
-- `20:21` **反射机器人揭示了 RM-1 的精密电子组合**（原文：Reflection Robotics Reveals RM-1 for Precision Electronics Assembly） — *Unite.AI* · [阅读原文](https://www.unite.ai/reflection-robotics-reveals-rm-1-for-precision-electronics-assembly/)
-  - 反思机器人已经揭示了 RM-1，这是其第一个机器人基础模型，旨在向制造商自动化现有机器人手臂上的精密电子设备组装，TechCrunch 报道于 2026 年 12 月 9 日。创业公司表示，该模型可以在简短的演示后学习分类和固定等任务，并且正在与几家大型制造商合作，以使 RM-1 在生产线上运行。
-- `20:00` **纽约州长说，她通过人工智能进行了 500 多次改革**（原文：New York governor says she made ‘over 500’ reforms with the help of AI） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms)
-  - 纽约州长卡西·霍赫尔（Kathy Hochul）周三宣布了数十个州机构的数百项监管改革和变化，这是削减人工智能官僚主义的全面努力的一部分——未来还有更多变化。在一份与 The Verge 分享的文件草案中，Hochul 办公室概述了 42 个州机构的 516 项拟议的监管变更——包括州，卫生，劳动，运输和金融服务部门，以及州游戏委员会和大麻管理局——针对其描述为过时的规则和负担性费用。
-- `20:00` **马计划阿布扎比总部和支持阿联 AI 创业公司 NARVO**（原文：Huma Plans Abu Dhabi Headquarters and Backs UAE AI Venture NARVO） — *Unite.AI* · [阅读原文](https://www.unite.ai/huma-abu-dhabi-headquarters-narvo-investment/)
-  - 胡马计划在阿布扎比全球市场设立国际总部，并表示 NARVO 将是首次投资阿联技术公司。
-- `20:00` **反射机器人新型车型旨在一次性制造电子产品**（原文：Reflection Robotics’ new model aims to one-shot electronics manufacturing） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/)
-  - 这是一个对物理人工智能的热门赛季，但反思机器人采取了更平静的方法。该团队于 7 月完成了 1200 万美元的种子轮，由 Cota Capital 和 Fusion Fund 共同领导，计划培训一个可以快速教导执行精确任务的深度学习模型。
-- `19:52` **麻省理工学院计划在基础上进行 Google 量子计算机用于共享研究**（原文：MIT Plans On-Premises Google Quantum Computer for Shared Research） — *Unite.AI* · [阅读原文](https://www.unite.ai/mit-plans-on-premises-google-quantum-computer-for-shared-research/)
-  - 麻省理工学院和 Google 量子人工智能计划在 MIT 的即将到来的量子系统实验室安装一个 Google 量子计算机，专门为 MIT 和其他有资格的机构的研究人员提供本地访问。MIT 于 2026 年 12 月 9 日宣布了该协议，预计该系统将在 2028 年开放实验室后可供研究使用；安装和设置仍然是未来的工作。
-- `19:48` **马欣达和 HPE 计划的行业特定智能体 AI 系统**（原文：Tech Mahindra and HPE Plan Industry-Specific Agentic AI Systems） — *Unite.AI* · [阅读原文](https://www.unite.ai/tech-mahindra-and-hpe-plan-industry-specific-agentic-ai-systems/)
-  - 科技和惠普将为企业开发特定行业的智能体人工智能系统，从计划的制造参考产品和潜在的电信应用程序开始。Tech Mahindra 于 2026 年 12 月 9 日宣布了合作，交付旨在衡量每个客户的业务关键绩效指标（KPIs）的运营结果。
-- `19:45` **这位前机器人救了我不要打我的前机器人，不要惹我的朋友**（原文：The Ex-Bot Saved Me From Hitting Up My Ex—and Annoying My Friends） — *Wired* · [阅读原文](https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/)
-  - 这个故意粗鲁的聊天机器人旨在阻止你接触前火焰。它能帮助我继续前进吗？
-- `19:40` **Uber 如何测试智能体技能是否改善结果？**（原文：How Uber Tests Whether Agent Skills Improve Results） — *InfoQ AI* · [阅读原文](https://www.infoq.com/news/2026/12/uber-agent-skills/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering)
-  - Uber 工程公司（Uber Engineering）最近描述了它如何测试一个智能体技能是否通过在一个孤立的环境中运行相同的提示和无需的提示来提高结果，而一个法官却选择了更好的答案，而不知道哪个运行使用了技能。Uber 还测试了部分技能的版本，以看看哪些说明仍然有帮助，随着模型的变化。
-- `19:34` **Google 发布了 Gemini 4 Live 和 Live Translate With 0.39s 语音延迟**（原文：Google Releases Gemini 4 Live and Live Translate With 0.39s Voice Latency） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/12/09/google-gemini-4-live-and-live-translate-release/)
-  - Google DeepMind 发布了 Gemini 4Live 和 Gemini 4Live 翻译。Gemini 4Live 是一个实时语音模型，可以在一个流媒体会议中收听，观看和说话。Google 表示，它在 0.39 秒内达到第一个音频，比 Gemini 3.8Live 快 3 倍。Gemini 4Live 翻译是 70 多种语言的语音到语音翻译的兄弟。
-- `19:30` **麻省理工学院将在新的量子系统实验室设置 Google 量子计算机**（原文：MIT to site a Google quantum computer at its new Quantum Systems Laboratory） — *MIT News AI* · [阅读原文](https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209)
-  - 虽然量子计算有潜力推进各种领域，从生命科学和医学到材料开发和能源技术，但对量子硬件的本地访问对于探讨其科学和实用应用至关重要。在迈向下一个计算领域的飞跃中，MIT 和 Google 量子人工智能宣布，MIT 的量子系统实验室将是首个先进的 Google 量子计算系统的本地站点。这将使麻省理工学院和其他合格机构的研究人员能够获得量子研究能力，因为他们正在寻找解决世界上一些最紧迫的挑战的解决方案。
-- `19:22` **乌诺斯卡获得了下一个理由添加 AI 智能体身份控制**（原文：Unosquare Acquires Next Reason to Add AI Agent Identity Controls） — *Unite.AI* · [阅读原文](https://www.unite.ai/unosquare-acquires-next-reason-to-add-ai-agent-identity-controls/)
-  - 乌诺斯卡收购了波特兰，俄勒冈州的客户身份和访问管理（CIAM）专家 Next Reason，该公司于 2026 年 12 月 9 日宣布。该交易将 Next Reason 的客户身份专业知识和管理操作与 Unosquare 的 AI 工程结合起来，组合的团队将建立控制权，控制 AI 智能体可以访问和做什么。
-- `19:06` **人工智能复习了一本瘟疫年期刊**（原文：AI Revisits A Journal of the Plague Year） — *Unite.AI* · [阅读原文](https://www.unite.ai/ai-revisits-a-journal-of-the-plague-year/)
-  - 在「瘟疫年报」中，丹尼尔·德福描述了十七世纪伦敦的机会主义者，即子和先知掠夺害怕的人群：「[他们]跑到巫师和巫师，以及各种欺骗者那里，想知道他们应该怎么样；」谁养了他们的恐惧，并让他们总是醒，醒着，故意欺骗他们，并挑选他们的口袋'我在 2026 年中经常想到这个部分，尤其是讨论与可能的新工作时。
-- `19:04` **合成发起了其 AI 生成视频的免费探测器**（原文：Synthesia Launches Free Detector for Its AI-Generated Videos） — *Unite.AI* · [阅读原文](https://www.unite.ai/synthesia-launches-free-detector-for-its-ai-generated-videos/)
-  - 2026 年 12 月 9 日发布的一款免费的 AI 视频探测器，允许任何人在没有帐户的情况下上传片段，并检查它是在公司平台上制作的证据。2026 年 12 月 9 日发布的版本还包括开发人员的视频验证 API，尽管这两种工具都仅限于 Synthesia 的识别器，无法确定其他 AI 系统是否生成了视频。网络探测器可以接受 MP4,MOV 和 WebM 文件。
-- `19:00` **5 个错误调整错误，浪费了你的 GPU 预算**（原文：5 Fine-Tuning Mistakes That Waste Your GPU Budget） — *ML Mastery* · [阅读原文](https://machinelearningmastery.com/5-fine-tuning-mistakes-that-waste-your-gpu-budget/)
-  - 在本文中，你将了解五个常见的细节调整错误，这些错误浪费了 GPU 的时间和预算，以及如何使用短代码示例发现和避免每一个错误。
+- `22:00` **新数据中心展示节能模式**（原文：New Data Center Demos an Energy-Saving Mode） — *IEEE Spectrum AI* · [阅读原文](https://spectrum.ieee.org/aurora-energy-flexible-data-center)
+  - 当电网运营商急于满足 AI 数据中心暴涨的用电需求时，有一座数据中心反其道而行之：按电网的需求来建设。这座 96 兆瓦的设施预计 2027 年初投运，收到电网紧张信号时将自动降低用电量，而且方式颇为新颖——不是切换到现场备用电源，而是放慢、暂停和推迟计算工作负载。这一策略与全球其他所有 AI 数据中心截然相反：它们的存在就是为了以尽可能多的电力每秒生成尽可能多的 AI token。
+- `22:00` **这款来自 Amazon 的粉红色小小小的设备四天都听了我的谈话，其他人也听了**（原文：This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/)
+  - Amazon 的「蜜蜂」是一款始终启动的人工智能设备，继续对隐私威胁的设备进行令人不安的袭击。
+- `21:40` **Lumana 完成与 BLAZE VMS 的初步 AI 智能体集成**（原文：Lumana Completes Initial AI Agent Integration with BLAZE VMS） — *Unite.AI* · [阅读原文](https://www.unite.ai/lumana-completes-initial-ai-agent-integration-with-blaze-vms/)
+  - Lumana 完成初步集成，将基于 AI 的安全、安保和运营告警接入韩华视觉（Hanwha Vision）的 BLAZE 视频管理系统（VMS），使操作员能在同一控制台查看并采取行动。公司于 2026 年 12 月 9 日宣布该集成，并计划于 2027 年第一季度正式发布。
+- `21:38` **Calyx 完成 1000 万美元 B 轮融资，扩展 AI 家禽供应规划平台**（原文：Calyx Raises $10M Series B to Expand AI Poultry Supply Planning） — *Unite.AI* · [阅读原文](https://www.unite.ai/calyx-raises-10m-series-b-to-expand-ai-poultry-supply-planning/)
+  - Calyx 完成 1000 万美元 B 轮融资，用于扩展其 AI 平台——该平台让家禽一体化企业在收获前 10 天即可掌握鸡群供应情况。在 2026 年 12 月 9 日的公告中，公司表示这笔资金将加速全球部署，并扩大客户支持与物流能力。WI Harper Group 与 PIDC 联合领投，其他现有及战略投资方跟投。
+- `21:25` **Dragos 详解 TURNTAG 工控恶意软件与借助 LLM 的 STRUVITE 组织**（原文：Dragos Details TURNTAG ICS Malware and LLM-Assisted STRUVITE Group） — *Unite.AI* · [阅读原文](https://www.unite.ai/dragos-details-turntag-ics-malware-and-llm-assisted-struvite-group/)
+  - Dragos 于 2026 年 12 月 9 日公开披露 TURNTAG，将其列为第十种已知的工业控制系统（ICS）恶意软件，并指出 STRUVITE 组织是 7 月两轮针对暴露在互联网工业控制器的攻击浪潮幕后黑手。该恶意软件既不需要漏洞利用也不需要凭据即可覆盖可达设备上的数值，因此后果更多取决于控制器周边的流程与防护措施，而非代码本身的复杂度。
+- `21:20` **Genedata 与 HighRes 扩大合作，打通 AI 与实验室工作流**（原文：Genedata and HighRes Expand Partnership to Connect AI and Lab Workflows） — *Unite.AI* · [阅读原文](https://www.unite.ai/genedata-and-highres-expand-partnership-to-connect-ai-and-lab-workflows/)
+  - Genedata 与 HighRes 扩大合作，将 AI 支持的实验设计与自动化实验室执行相连接，目标是为生物制药研发构建持续学习闭环。完整的「自动驾驶实验室」架构仍是双方的目标，不过目前已与生物制药机构开展多个联合项目。
+- `21:01` **Artprice 向全球订阅用户开放测试版视觉搜索**（原文：Artprice Opens Beta Visual Search to Subscribers Worldwide） — *Unite.AI* · [阅读原文](https://www.unite.ai/artprice-opens-beta-visual-search-to-subscribers-worldwide/)
+  - Artprice 订阅用户现可通过视觉搜索上传图片，检索相关艺术品及其市场数据，该功能处于测试阶段。Artmarket.com 于 2026 年 12 月 9 日宣布该服务全球上线，为收藏家和艺术专业人士在不知道艺术家姓名或作品标题时提供以图搜图的途径。上线期间，所有订阅均免费包含该功能。
+- `21:00` **Lensing 以沙盒式自动化将 AI 智能体引入 ERP**（原文：Lensing brings AI agents to ERP with a sandboxed approach to automation） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/09/lensing-brings-ai-agents-to-erp-with-a-sandboxed-approach-to-automation/)
+  - AI 原生企业资源规划（ERP）软件开发商 Lensing Inc. 今日推出对话式界面、自然语言仪表板创建功能，以及七个旨在自动化日常财务操作的 AI 智能体，同时让财务团队掌控哪些内容会被记入公司账目。
+- `21:00` **AI 销售智能体初创公司 Gojiberry 年经常性收入达 500 万美元后融资 400 万美元**（原文：AI sales agent startup Gojiberry raises $4M after hitting $5M in recurring revenue） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/09/ai-sales-agent-startup-gojiberry-raises-4m-after-hitting-5m-in-recurring-revenue/)
+  - 销售拓客初创公司 Gojiberry 为小型 B2B 销售团队提供 AI 智能体。该公司今日宣布完成 400 万美元新融资，用于在美股市场扩大业务。
+- `21:00` **Familiar 让文本 AI 在说话时也能听**（原文：Familiar Adapts Text AI to Listen While It Speaks） — *Unite.AI* · [阅读原文](https://www.unite.ai/familiar-adapts-text-models-full-duplex-voice-ai/)
+  - Familiar 表示，其方案允许语音模型在来电者插入纠正或新问题时，动态改变正在说出的内容。
+- `21:00` **Alice 基准揭示 AI 护栏背后的取舍**（原文：Alice Benchmark Shows the Trade-Off Behind AI Guardrails） — *Unite.AI* · [阅读原文](https://www.unite.ai/alice-ai-guardrails-benchmark-false-alarms/)
+  - 一项由厂商运行的基准测试，在统一测试设置下比较了不同 AI 护栏的漏报攻击与误报情况。
+- `21:00` **伊朗用于攻击美国水利设施的恶意软件破坏力强、技术简单，且可能由 AI 编写**（原文：The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded） — *Wired* · [阅读原文](https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/)
+  - 安全公司 Dragos 发现了 Turntag 恶意软件。它并不复杂，却在伊朗针对美国一百多家水利设施的黑客行动中造成了严重破坏。
+- `20:55` **「人在回路」是训练信号，而不只是安全闸门**（原文：Human-in-the-Loop Is a Training Signal, Not Just a Safety Gate） — *Unite.AI* · [阅读原文](https://www.unite.ai/human-feedback-enterprise-ai-agents/)
+  - 企业正急于部署 AI 智能体，其中不少项目举步维艰。Gartner 预计到 2027 年底，超过 40% 的智能体 AI 项目将被取消，原因包括成本上升、业务价值不清和风险控制不足。针对风险控制问题，常见的解决办法是引入人工环节：智能体起草，人类批准，工作继续推进。这合乎逻辑，但它把人当作一道只负责发现错误的闸门。
+- `20:39` **Transpower 将为拟建的南地 AI 园区拥有马卡雷瓦变电站**（原文：Transpower to Own Makarewa Substation for Planned Southland AI Campus） — *Unite.AI* · [阅读原文](https://www.unite.ai/transpower-to-own-makarewa-substation-for-planned-southland-ai-campus/)
+  - Datagrid 已为其拟建的南地（Southland）AI 数据中心园区的电网接入签订合同，与 Transpower 签署了在马卡雷瓦（Makarewa）新建变电站的开发协议。2026 年 12 月 9 日的公告显示，该园区 IT 负载约 300MW，最大总电力需求最高 350MW，Transpower 的现场建设计划于 2027 年初启动。该电网协议仍待更大规模的项目决策落地。
+- `20:24` **霍楚尔草案拟在 AI 审查后推动纽约州 516 项监管变更**（原文：Hochul Draft Proposes 516 New York Regulatory Changes After AI Review） — *Unite.AI* · [阅读原文](https://www.unite.ai/hochul-draft-proposes-516-new-york-regulatory-changes-after-ai-review/)
+  - 据 The Verge 2026 年 12 月 9 日报道，纽约州长凯西·霍楚尔（Kathy Hochul）办公室分享的一份文件草案概述了 42 个州机构的 516 项拟议监管变更，此前州法规已由 AI 协助审查。这些项目均为提案而非已完成的改革，草案本身并未改变居民或企业面临的法律义务。卫生、劳工和金融服务等部门均在覆盖范围内。
+- `20:22` **为何市场研究必须跟上 AI 驱动的消费者行为速度**（原文：Why Market Research Must Catch Up to the Speed of AI-Driven Consumer Behavior） — *Unite.AI* · [阅读原文](https://www.unite.ai/ai-market-research-synthetic-data-social-listening/)
+  - 人工智能在日常生活各个层面的主流化采纳正在飞速演进，市场研究人员几乎难以跟上 AI 驱动的消费者行为变化速度。迄今为止，市场研究行业的演进表现为引入使用 AI 进行主持、自动化或分析的研究平台，包括 Qualtrics、Quantilop 和 Remesh 等公司。
+- `20:21` **Reflection Robotics 发布 RM-1，用于精密电子装配**（原文：Reflection Robotics Reveals RM-1 for Precision Electronics Assembly） — *Unite.AI* · [阅读原文](https://www.unite.ai/reflection-robotics-reveals-rm-1-for-precision-electronics-assembly/)
+  - 据 TechCrunch 2026 年 12 月 9 日报道，Reflection Robotics 发布了其首个机器人基础模型 RM-1，面向希望在现有机械臂上实现精密电子装配自动化的制造商。这家初创公司表示，该模型经过简短演示即可学会分拣、紧固等任务，目前正与多家大型制造商合作，推动 RM-1 进入其生产线。
+- `20:11` **Meta AI 发布 Muse Ember 1.1：价格降低 30%、面向智能体子任务的小型模型**（原文：Meta AI Releases Muse Ember 1.1: 30% Cheaper Small Model Built for Agent Subtasks） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/12/09/meta-muse-ember-1-1-release/)
+  - Meta 刚刚发布 Muse Ember 1.1，这是 Muse 家族最小模型 Muse Ember 1.0 的更新版。Muse Ember 1.1 是 Meta 专有的多模态推理模型，面向重复的智能体任务。Meta 称它在智能体、编码和多模态测试中得分更高，而每项任务成本约为一半。标价降低 30%，至每百万输入 token 0.07 美元；1.0 版本的长提示附加费被取消。
+- `20:00` **纽约州长称在 AI 帮助下完成了「500 多项」改革**（原文：New York governor says she made ‘over 500’ reforms with the help of AI） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms)
+  - 纽约州长凯西·霍楚尔（Kathy Hochul）周三宣布，在数十个州机构推进数百项监管改革与调整，这是借助人工智能削减繁文缛节的大规模行动的一部分，未来还将有更多调整。在提交给 The Verge 的一份文件草案中，霍楚尔办公室列出了 42 个州机构的 516 项拟议监管变更，涉及州务、卫生、劳工、交通、金融服务等部门，以及州博彩委员会和大麻管理局，目标是她所称的过时规定和繁重费用。
+- `20:00` **Huma 计划在阿布扎比设立总部并投资阿联酋 AI 初创公司 NARVO**（原文：Huma Plans Abu Dhabi Headquarters and Backs UAE AI Venture NARVO） — *Unite.AI* · [阅读原文](https://www.unite.ai/huma-abu-dhabi-headquarters-narvo-investment/)
+  - Huma 计划在阿布扎比全球市场（ADGM）设立国际总部，并表示 NARVO 将是其扩张过程中在阿联酋科技公司的首笔投资。
+- `20:00` **Reflection Robotics 的新模型瞄准「一次成型」电子产品制造**（原文：Reflection Robotics’ new model aims to one-shot electronics manufacturing） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/)
+  - 实体 AI 正处在 hype 高涨的季节，但 Reflection Robotics 选择了更低调的路径。该团队于 7 月完成 1200 万美元种子轮融资，由 Cota Capital 与 Fusion Fund 联合领投，计划训练一个深度学习模型，使其能被快速教会执行精确任务。
+- `19:52` **MIT 计划在校内部署 Google 量子计算机供共享研究**（原文：MIT Plans On-Premises Google Quantum Computer for Shared Research） — *Unite.AI* · [阅读原文](https://www.unite.ai/mit-plans-on-premises-google-quantum-computer-for-shared-research/)
+  - MIT 与 Google Quantum AI 计划在 MIT 即将建成的量子系统实验室安装一台 Google 量子计算机，供 MIT 及其他合资格机构的研究人员专用本地访问。MIT 于 2026 年 12 月 9 日宣布该协议，系统预计在 2028 年实验室开放时投入研究使用；安装与调试仍属后续工作。
+- `19:48` **Tech Mahindra 与 HPE 计划打造行业专用智能体 AI 系统**（原文：Tech Mahindra and HPE Plan Industry-Specific Agentic AI Systems） — *Unite.AI* · [阅读原文](https://www.unite.ai/tech-mahindra-and-hpe-plan-industry-specific-agentic-ai-systems/)
+  - Tech Mahindra 与 HPE 将为企业开发行业专用智能体 AI 系统，从计划中的制造业参考方案以及潜在的电信应用起步。Tech Mahindra 于 2026 年 12 月 9 日宣布这项合作，交付方案旨在对照每位客户的业务关键绩效指标（KPI）衡量运营成效。
+- `19:45` **「前任机器人」阻止我联系前任——也让我朋友不胜其扰**（原文：The Ex-Bot Saved Me From Hitting Up My Ex—and Annoying My Friends） — *Wired* · [阅读原文](https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/)
+  - 这个故意表现粗鲁的聊天机器人，目的是阻止你联系前任。它真能帮我放下过去吗？
+- `19:40` **Uber 如何测试智能体技能是否真的改善结果**（原文：How Uber Tests Whether Agent Skills Improve Results） — *InfoQ AI* · [阅读原文](https://www.infoq.com/news/2026/12/uber-agent-skills/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering)
+  - Uber 工程团队最近介绍了他们如何测试智能体技能是否改善结果：在隔离环境中用相同提示分别运行带技能与不带技能的版本，再由裁判在不知哪次使用了技能的情况下挑选更好的答案。Uber 还会测试删去技能部分内容的版本，观察随着模型变化哪些指令仍然有效。
+- `19:34` **Google 发布 Gemini 4 Live 与 Live Translate，语音延迟 0.39 秒**（原文：Google Releases Gemini 4 Live and Live Translate With 0.39s Voice Latency） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/12/09/google-gemini-4-live-and-live-translate-release/)
+  - Google DeepMind 发布 Gemini 4 Live 和 Gemini 4 Live Translate。Gemini 4 Live 是一个实时语音模型，能在单次流式会话中同时听、看和说。Google 称其首段音频延迟仅 0.39 秒，比 Gemini 3.8 Live 快三倍以上。Gemini 4 Live Translate 则是支持 70 多种语言语音到语音翻译的姊妹模型。
+- `19:30` **MIT 将在新量子系统实验室部署 Google 量子计算机**（原文：MIT to site a Google quantum computer at its new Quantum Systems Laboratory） — *MIT News AI* · [阅读原文](https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209)
+  - 量子计算有潜力推动生命科学、医学、材料开发和能源技术等诸多领域，而本地访问量子硬件对于探索其科学与实际应用至关重要。在迈向下计算前沿的跃迁中，MIT 与 Google Quantum AI 宣布，MIT 量子系统实验室将成为先进 Google 量子计算系统的首个本地部署站点，使 MIT 及其他合资格机构的研究人员在应对紧迫挑战时能够使用量子研究能力。
+- `19:22` **Unosquare 收购 Next Reason，补强 AI 智能体身份管控**（原文：Unosquare Acquires Next Reason to Add AI Agent Identity Controls） — *Unite.AI* · [阅读原文](https://www.unite.ai/unosquare-acquires-next-reason-to-add-ai-agent-identity-controls/)
+  - Unosquare 于 2026 年 12 月 9 日宣布收购总部位于俄勒冈州波特兰的客户身份与访问管理（CIAM）专业公司 Next Reason。该交易将 Next Reason 的客户身份专长与托管运营能力，同 Unosquare 的 AI 工程能力结合，联合团队将构建管控机制，约束 AI 智能体可访问和可执行的操作。
+- `19:06` **AI 重访《瘟疫年纪事》**（原文：AI Revisits A Journal of the Plague Year） — *Unite.AI* · [阅读原文](https://www.unite.ai/ai-revisits-a-journal-of-the-plague-year/)
+  - 在《瘟疫年纪事》中，丹尼尔·笛福描述了 17 世纪伦敦的机会主义者——欺压惊恐民众的江湖郎中与预言者：「他们跑向占卜师、女巫和各种骗子，想知道自己会怎样；这些人喂养他们的恐惧，让他们始终处于警觉和清醒之中，故意欺骗他们、掏空他们的口袋。」整个 2026 年我常常想起这段描述，尤其是在讨论与新工作合作的时候。
+- `19:04` **Synthesia 推出免费检测器，识别其 AI 生成视频**（原文：Synthesia Launches Free Detector for Its AI-Generated Videos） — *Unite.AI* · [阅读原文](https://www.unite.ai/synthesia-launches-free-detector-for-its-ai-generated-videos/)
+  - Synthesia 推出一款免费 AI 视频检测器，任何人无需账户即可上传片段，检查其是否带有该公司平台生成的证据。2026 年 12 月 9 日发布的版本还包含面向开发者的视频验证 API，但这两款工具仅限于识别 Synthesia 自身的标记，无法判断视频是否由其他 AI 系统生成。网页检测器支持 MP4、MOV 和 WebM 文件。
+- `19:00` **5 个浪费 GPU 预算的微调常见错误**（原文：5 Fine-Tuning Mistakes That Waste Your GPU Budget） — *ML Mastery* · [阅读原文](https://machinelearningmastery.com/5-fine-tuning-mistakes-that-waste-your-gpu-budget/)
+  - 本文中，你将了解五个常见的微调错误，它们会浪费 GPU 时间与预算，并通过简短代码示例学习如何发现并避免每一个错误。
 - `18:39` **Punctua 完成 Lightspeed 领投融资，推进 Claude 部署**（原文：Punctua Launches with Lightspeed-Led Funding to Deploy Claude） — *Unite.AI* · [阅读原文](https://www.unite.ai/punctua-launches-with-lightspeed-led-funding-to-deploy-claude/)
   - 据 Axios 2026 年 12 月 9 日报道，Punctua 完成一轮由 Lightspeed 领投、Anthropic 参与的融资。这家总部位于旧金山的初创公司将把工程团队派驻到大型企业内部，帮助把 Claude 集成到现有系统与工作流中，但交易条款未披露。公司在发布公告中称，其业务目标是推动企业 AI 从试点走向生产。
 - `18:18` **ICEBERG 2.0 提升基于质谱的分子结构排序能力**（原文：ICEBERG 2.0 Improves Molecular Structure Ranking From Mass Spectra） — *Unite.AI* · [阅读原文](https://www.unite.ai/iceberg-2-0-improves-molecular-structure-ranking-from-mass-spectra/)
@@ -76,10 +104,10 @@
   - 一种新的深度学习模型使科学家能够比现有方法更准确地识别未知化学化合物、新型临床生物标志物或环境污染物。该模型由 MIT 及其他机构的研究人员开发，通过模拟分子可能碎裂的方式来帮助科学家反推出未知分子的结构。它模拟了串联质谱分析过程的一部分——这是一种实验技术，把未知分子打碎成更小的碎片并测量这些碎片。
 - `17:49` **SACR 研究：所有权归属不清、安全检查流于形式，令企业应对 AI 驱动攻击滞后数周**（原文：Unclear ownership and superficial security checks leave companies weeks behind AI-driven attackers, SACR finds） — *The Decoder* · [阅读原文](https://the-decoder.com/unclear-ownership-and-superficial-security-checks-leave-companies-weeks-behind-ai-driven-attackers-sacr-finds/)
   - 自主 AI 智能体已将漏洞发现变为寻常手段，但企业在修复上仍滞后数周。软件分析师网络研究机构（SACR）的分析指出，这一差距源于三方面：漏洞归属责任不清、安全检查给用户带来虚假的安全感，以及安全市场碎片化。
-- `17:44` **联邦调查局表示，ARTEX 攻击可以在三小时内泄露数据**（原文：FBI Says ARTEX Attacks Can Exfiltrate Data in Under Three Hours） — *Unite.AI* · [阅读原文](https://www.unite.ai/fbi-says-artex-attacks-can-exfiltrate-data-in-under-three-hours/)
-  - 根据 CNBC2026 年 12 月 9 日报道，联邦调查局已经观察到涉及 ARTEX 透测试框架的攻击在不到三个小时内实现数据泄露，压缩了以前可能需要几周或几个月的活动。联邦调查局网络运营副助理总监 Jason Bilnoski 在 2026 年 12 月 8 日接受采访时发表了这些言论，并敦促组织采用机器速度防御，称人类团队无法跟上自动攻击的步伐。
-- `17:32` **Zscaler 推出了调查和控制企业 AI 智能体的工具**（原文：Zscaler Launches Tools to Investigate and Control Enterprise AI Agents） — *Unite.AI* · [阅读原文](https://www.unite.ai/zscaler-launches-tools-to-investigate-and-control-enterprise-ai-agents/)
-  - 部署 AI 智能体的企业于 2026 年 12 月 9 日获得了重建事件和阻止恶意行动的工具，当时 Zscaler 推出了其人工智能安全平台的六个补充版本。该版本结合了活动重播，端点控制和内容检查在端点和云环境中。
+- `17:44` **FBI 称 ARTEX 攻击可在三小时内完成数据外泄**（原文：FBI Says ARTEX Attacks Can Exfiltrate Data in Under Three Hours） — *Unite.AI* · [阅读原文](https://www.unite.ai/fbi-says-artex-attacks-can-exfiltrate-data-in-under-three-hours/)
+  - 据 CNBC 2026 年 12 月 9 日报道，FBI 已观察到涉及 ARTEX 渗透测试框架的攻击在三小时内即可实现数据外泄，将过去可能需要数周甚至数月的活动大幅压缩。FBI 网络行动副助理总监 Jason Bilnoski 在 2026 年 12 月 8 日接受采访时作出上述表态，并敦促组织采用机器速度的防御，称人类团队无法跟上自动化攻击的节奏。
+- `17:32` **Zscaler 推出调查与管控企业 AI 智能体的工具**（原文：Zscaler Launches Tools to Investigate and Control Enterprise AI Agents） — *Unite.AI* · [阅读原文](https://www.unite.ai/zscaler-launches-tools-to-investigate-and-control-enterprise-ai-agents/)
+  - 2026 年 12 月 9 日，Zscaler 为其 AI 安全平台推出六项新增功能，部署 AI 智能体的企业由此获得了重建事件经过和阻止恶意操作的工具。该版本在端点与云环境中结合了活动回放、端点管控和内容检查能力。
 - `16:01` **AI 智能体有身份，Zscaler 希望让它们承担责任**（原文：AI agents have identities. Zscaler wants to hold them accountable） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/09/ai-agents-have-identities-zscaler-wants-to-hold-them-accountable/)
   - 为 AI 智能体赋予身份只是容易的部分。弄清它被构建出来要做什么、并证明它实际做了什么才是难点，而这正是当今大多数企业的薄弱环节所在。Zscaler Inc. 今日宣布的 AI 安全产品瞄准的正是这一缺口。
 - `13:31` **阿布扎比证券交易所上市人形机器人 ETF**（原文：Abu Dhabi Securities Exchange Lists Humanoid Robotics ETF） — *Unite.AI* · [阅读原文](https://www.unite.ai/abu-dhabi-securities-exchange-lists-humanoid-robotics-etf/)
@@ -6885,13 +6913,12 @@
 - `01:23` **埃尔维斯和埃米尼姆的权利持有人正在起诉苏诺**（原文：Elvis and Eminem rights holders are suing Suno） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1029533/elvis-eminem-suno-ai-music-clone-lawsuit)
   - 一群拥有埃尔维斯·普雷斯利音乐的权利人和 Eminem 的一些最大唱片的出版商正在起诉 AI 音乐公司，声称它非法产生模仿这些艺术家的音乐和歌词。普雷斯利诉讼的律师声称苏诺违反了田纳西州的确保像度声音和图像安全（ELVIS）法案，这使得 AI 公司对歌手的声音进行克隆是非法的。
 
-## 2026-11-08（周日）· 4 条
+## 2026-11-08（周日）· 2 条
 
 **当日要点**
 
-- `21:34` **Amazon 为新世界机器人建立了家庭机器人团队** — *Unite.AI*
 - `22:23` **安德烈·卡帕蒂在一个周末使用 Claude 和 20 年的黑客新闻创建了一个策划的视频平台** — *The Decoder*
-- `21:49` **大脑作为计算机的比喻塑造了现代人工智能，但可能会误导意识辩论** — *The Decoder*
+- `23:49` **人工智能网络弹性和信任差距** — *SiliconANGLE*
 
 **全部资讯**
 
@@ -6899,21 +6926,17 @@
   - 备份和恢复已经演变为数据保护，安全和网络恢复。今天，重点是企业的弹性。范围不断扩大，越来越关注攻击者如何使用人工智能以及防御者如何使用它来更好地保护他们的资产。
 - `22:23` **安德烈·卡帕蒂在一个周末使用 Claude 和 20 年的黑客新闻创建了一个策划的视频平台**（原文：Andrej Karpathy built a curated video platform in a weekend using Claude and 20 years of Hacker News） — *The Decoder* · [阅读原文](https://the-decoder.com/andrej-karpathy-built-a-curated-video-platform-in-a-weekend-using-claude-and-20-years-of-hacker-news/)
   - OpenAI 联合创始人 Andrej Karpathy 使用 Claude 的 Opus 5.5 来过 4300 万 Hacker News 评论到 6,454 个策划的视频。结果超过了 YouTube 自己的建议，他说。
-- `21:49` **大脑作为计算机的比喻塑造了现代人工智能，但可能会误导意识辩论**（原文：The brain-as-computer metaphor shaped modern AI but may be misleading the consciousness debate） — *The Decoder* · [阅读原文](https://the-decoder.com/the-brain-as-computer-metaphor-shaped-modern-ai-but-may-be-misleading-the-consciousness-debate/)
-  - 意识研究人员 Anil Seth，Ned Block 和 Giulio Tononi 在「自然」评论中认为，今天的人工智能系统没有意识，并不会在硬件上变得如此。他们认为意识依赖单独计算的假设是「致命的缺陷」，并警告不要赋予 AI 系统权利。
-- `21:34` **Amazon 为新世界机器人建立了家庭机器人团队**（原文：Amazon Builds Home Robotics Team for New-to-World Robot） — *Unite.AI* · [阅读原文](https://www.unite.ai/amazon-builds-home-robotics-team-for-new-to-world-robot/)
-  - 2026 年 11 月 8 日，CNBC 报道称，Amazon 在过去几个月里已经组建了一个家庭机器人团队，并正在聘请一个新世界机器人产品，基于其对工作位的分析。自此删除的工程列表描述了在家庭环境中不断变化的导航和家庭成员周围的自主操作。另一个列表强调了有用性和吸引力。
 
 ## 信源分布
 
-- *Unite.AI* 1557 条 `████████████████████`
-- *SiliconANGLE* 359 条 `█████`
-- *TechCrunch* 283 条 `████`
-- *The Decoder* 234 条 `███`
+- *Unite.AI* 1564 条 `████████████████████`
+- *SiliconANGLE* 361 条 `█████`
+- *TechCrunch* 284 条 `████`
+- *The Decoder* 233 条 `███`
 - *The Verge* 173 条 `██`
-- *Wired* 93 条 `█`
+- *Wired* 94 条 `█`
 - *InfoQ AI* 89 条 `█`
-- *Marktechpost* 86 条 `█`
+- *Marktechpost* 87 条 `█`
 - *OpenAI* 83 条 `█`
 - *Simon Willison* 63 条 `█`
 - *Ars Technica* 58 条 `█`
@@ -6921,7 +6944,7 @@
 - *ML Mastery* 35 条 `█`
 - *MIT News AI* 32 条 `█`
 - *MIT Tech Review* 26 条 `█`
+- *IEEE Spectrum AI* 22 条 `█`
 - *Google Blog* 22 条 `█`
-- *IEEE Spectrum AI* 21 条 `█`
 - *Google DeepMind* 14 条 `█`
 
