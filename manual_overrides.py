@@ -4023,6 +4023,9 @@ TITLE_OVERRIDES = {
     'Designing deep-learning models that require less memory and power when deployed': '设计部署时更省内存与功耗的深度学习模型',
     'AI agents have identities. Zscaler wants to hold them accountable': 'AI 智能体有身份，Zscaler 希望让它们承担责任',
     'Unclear ownership and superficial security checks leave companies weeks behind AI-driven attackers, SACR finds': 'SACR 研究：所有权归属不清、安全检查流于形式，令企业应对 AI 驱动攻击滞后数周',
+    'Punctua Launches with Lightspeed-Led Funding to Deploy Claude': 'Punctua 完成 Lightspeed 领投融资，推进 Claude 部署',
+    'ICEBERG 2.0 Improves Molecular Structure Ranking From Mass Spectra': 'ICEBERG 2.0 提升基于质谱的分子结构排序能力',
+    'JIJZEPT Turns Business Rules Into Optimization Models Teams Can Deploy': 'JIJZEPT 把业务规则转化为团队可部署的优化模型',
 }
 
 SUMMARY_OVERRIDES = {
@@ -8042,4 +8045,7 @@ SUMMARY_OVERRIDES = {
     'Designing deep-learning models that require less memory and power when deployed': '构建深度学习模型时，工程师往往被迫采用某些更易训练的设计，即便模型部署后效率较低或可解释性较差（即其推理过程难以被人理解）。一种由 MIT 及其他机构研究人员开发的全新 AI 训练方法可消除这一限制，让工程师将一种深度学习模型架构迁移到另一种更适合部署或更高效的架构，同时保持原模型的性能。例如，可摄入式健康监测设备通常没有足够的算力或电池容量，在本地部署深度学习模型来分析传入的患者数据。',
     'AI agents have identities. Zscaler wants to hold them accountable': '为 AI 智能体赋予身份只是容易的部分。弄清它被构建出来要做什么、并证明它实际做了什么才是难点，而这正是当今大多数企业的薄弱环节所在。Zscaler Inc. 今日宣布的 AI 安全产品瞄准的正是这一缺口。',
     'Unclear ownership and superficial security checks leave companies weeks behind AI-driven attackers, SACR finds': '自主 AI 智能体已将漏洞发现变为寻常手段，但企业在修复上仍滞后数周。软件分析师网络研究机构（SACR）的分析指出，这一差距源于三方面：漏洞归属责任不清、安全检查给用户带来虚假的安全感，以及安全市场碎片化。',
+    'Punctua Launches with Lightspeed-Led Funding to Deploy Claude': '据 Axios 2026 年 12 月 9 日报道，Punctua 完成一轮由 Lightspeed 领投、Anthropic 参与的融资。这家总部位于旧金山的初创公司将把工程团队派驻到大型企业内部，帮助把 Claude 集成到现有系统与工作流中，但交易条款未披露。公司在发布公告中称，其业务目标是推动企业 AI 从试点走向生产。',
+    'ICEBERG 2.0 Improves Molecular Structure Ranking From Mass Spectra': "由 MIT 主导的研究团队推出 ICEBERG 2.0——一个深度学习模型，通过模拟分子在串联质谱中的碎裂方式，对未知分子的候选结构进行排序。据 MIT News 2026 年 12 月 9 日公告，其目标是在实测碎裂模式于参考库中找不到相近匹配时，把实验室验证聚焦于更小的候选集合。这篇经过同行评审、发表于《自然·方法》（Nature Methods）的论文报告：在 NIST'20 随机划分基准（M+H+ 加合物）上，ICEBERG 2.0 有 40.0% 的查询将正确结构排在第一位，而 ICEBERG 1.0 为 25.1%；对其中 92% 的查询，正确结构进入前十。在训练集与测试集结构互不相似的 MassSpecGym 上，该模型 top-1 准确率为 42%，top-10 为 81%。这些数字衡量的是从给定候选集中检索的能力，而非真实世界样本中可被确证识别的比例。",
+    'JIJZEPT Turns Business Rules Into Optimization Models Teams Can Deploy': 'JIJ 的商业平台帮助团队把规划规则转化为数学模型、核验结果，并通过 API 加以运行。',
 }

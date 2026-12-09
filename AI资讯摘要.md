@@ -1,14 +1,14 @@
 # AI 领域重点资讯摘要
 
-> 共 **3250** 条 · 覆盖 **33** 天 · 最后更新 **2026-12-09 18:04**
+> 共 **3251** 条 · 覆盖 **33** 天 · 最后更新 **2026-12-09 19:00**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3250/3250 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3251/3251 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 517 · **融资** 326 · **大模型** 280 · **NVIDIA** 254 · **Google** 198 · **Anthropic** 197 · **OpenAI** 188 · **芯片** 121
+**AI Agent** 517 · **融资** 327 · **大模型** 279 · **NVIDIA** 254 · **Anthropic** 198 · **Google** 197 · **OpenAI** 188 · **芯片** 121
 
 
 ## 2026-12-10（周四）· 1 条
@@ -22,7 +22,7 @@
 - `03:20` **MIT 研究：数据中心产生的污染可从太空探测到**（原文：Data centers can produce pollution that is detectable from space, MIT study finds） — *MIT News AI* · [阅读原文](https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208)
   - 一些人工智能数据中心的耗电量相当于一座小城市。这类设施可容纳数万台昼夜运转的计算机，供电与冷却需要消耗巨额电力。许多数据中心由天然气涡轮机供电，若缺乏排放控制，它们可能成为严重的空气污染来源。如今，MIT 航空航天工程师发现，美国最大的 AI 数据中心之一产生的空气污染可从太空探测到。研究人员表示，这是科学家首次利用卫星观测数据量化一座数据中心的排放。
 
-## 2026-12-09（周三）· 99 条
+## 2026-12-09（周三）· 102 条
 
 **当日要点**
 
@@ -32,6 +32,12 @@
 
 **全部资讯**
 
+- `18:39` **Punctua 完成 Lightspeed 领投融资，推进 Claude 部署**（原文：Punctua Launches with Lightspeed-Led Funding to Deploy Claude） — *Unite.AI* · [阅读原文](https://www.unite.ai/punctua-launches-with-lightspeed-led-funding-to-deploy-claude/)
+  - 据 Axios 2026 年 12 月 9 日报道，Punctua 完成一轮由 Lightspeed 领投、Anthropic 参与的融资。这家总部位于旧金山的初创公司将把工程团队派驻到大型企业内部，帮助把 Claude 集成到现有系统与工作流中，但交易条款未披露。公司在发布公告中称，其业务目标是推动企业 AI 从试点走向生产。
+- `18:18` **ICEBERG 2.0 提升基于质谱的分子结构排序能力**（原文：ICEBERG 2.0 Improves Molecular Structure Ranking From Mass Spectra） — *Unite.AI* · [阅读原文](https://www.unite.ai/iceberg-2-0-improves-molecular-structure-ranking-from-mass-spectra/)
+  - 由 MIT 主导的研究团队推出 ICEBERG 2.0——一个深度学习模型，通过模拟分子在串联质谱中的碎裂方式，对未知分子的候选结构进行排序。据 MIT News 2026 年 12 月 9 日公告，其目标是在实测碎裂模式于参考库中找不到相近匹配时，把实验室验证聚焦于更小的候选集合。
+- `18:00` **JIJZEPT 把业务规则转化为团队可部署的优化模型**（原文：JIJZEPT Turns Business Rules Into Optimization Models Teams Can Deploy） — *Unite.AI* · [阅读原文](https://www.unite.ai/jijzept-ai-business-optimization-models/)
+  - JIJ 的商业平台帮助团队把规划规则转化为数学模型、核验结果，并通过 API 加以运行。
 - `17:49` **SACR 研究：所有权归属不清、安全检查流于形式，令企业应对 AI 驱动攻击滞后数周**（原文：Unclear ownership and superficial security checks leave companies weeks behind AI-driven attackers, SACR finds） — *The Decoder* · [阅读原文](https://the-decoder.com/unclear-ownership-and-superficial-security-checks-leave-companies-weeks-behind-ai-driven-attackers-sacr-finds/)
   - 自主 AI 智能体已将漏洞发现变为寻常手段，但企业在修复上仍滞后数周。软件分析师网络研究机构（SACR）的分析指出，这一差距源于三方面：漏洞归属责任不清、安全检查给用户带来虚假的安全感，以及安全市场碎片化。
 - `17:44` **联邦调查局表示，ARTEX 攻击可以在三小时内泄露数据**（原文：FBI Says ARTEX Attacks Can Exfiltrate Data in Under Three Hours） — *Unite.AI* · [阅读原文](https://www.unite.ai/fbi-says-artex-attacks-can-exfiltrate-data-in-under-three-hours/)
@@ -6843,13 +6849,13 @@
 - `01:23` **埃尔维斯和埃米尼姆的权利持有人正在起诉苏诺**（原文：Elvis and Eminem rights holders are suing Suno） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1029533/elvis-eminem-suno-ai-music-clone-lawsuit)
   - 一群拥有埃尔维斯·普雷斯利音乐的权利人和 Eminem 的一些最大唱片的出版商正在起诉 AI 音乐公司，声称它非法产生模仿这些艺术家的音乐和歌词。普雷斯利诉讼的律师声称苏诺违反了田纳西州的确保像度声音和图像安全（ELVIS）法案，这使得 AI 公司对歌手的声音进行克隆是非法的。
 
-## 2026-11-08（周日）· 9 条
+## 2026-11-08（周日）· 7 条
 
 **当日要点**
 
 - `21:34` **Amazon 为新世界机器人建立了家庭机器人团队** — *Unite.AI*
-- `18:46` **Google 人工智能发布了 Elephant-Goldfish Model Plugin 对于 Spec-First Coding 进行了测量** — *Marktechpost*
-- `18:27` **每个 MoE 模型使用哪种路由？DeepSeek，Qwen，Mixtral，Llama 4,gpt-oss Compared** — *Marktechpost*
+- `22:23` **安德烈·卡帕蒂在一个周末使用 Claude 和 20 年的黑客新闻创建了一个策划的视频平台** — *The Decoder*
+- `21:49` **大脑作为计算机的比喻塑造了现代人工智能，但可能会误导意识辩论** — *The Decoder*
 
 **全部资讯**
 
@@ -6867,21 +6873,17 @@
   - 「纽约时报」在其「」应用程序中添加了一个 beta 功能，帮助读者交换食材或调整食谱以适应他们的需求。它主要达到标志。
 - `19:44` **「苦涩的教训」的提出者给 LLM 规模化拥趸上了一课**（原文：The inventor of the bitter lesson has a bitter lesson for LLM scaling enthusiasts） — *The Decoder* · [阅读原文](https://the-decoder.com/the-inventor-of-the-bitter-lesson-has-a-bitter-lesson-for-llm-scaling-enthusiasts/)
   - 图灵奖得主理查德·萨顿重申，仅靠原始算力不足以实现智能，需要根本性的新学习方法。前 OpenAI 研究员 Tworek 表示赞同，称盲目扩展 Transformer「已经让整整一代科学家的思维被奖励机制劫持」。已有越来越多初创公司正押注于这一空白。
-- `18:46` **Google 人工智能发布了 Elephant-Goldfish Model Plugin 对于 Spec-First Coding 进行了测量**（原文：Google AI Releases Elephant-Goldfish Model Plugin for Spec-First Coding） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/11/08/google-elephant-goldfish-model-plugin-spec-review-coding-agents/)
-  - Google 已经开源了 Elephant-Goldfish Model（EGM）插件，这是人工智能编码智能体的设计和审查层。The Elephant-Goldfish Model 插件让智能体在编写代码之前编写规格。没有对话历史的新型副客则攻击该规格。Google 说有成千上万的工程师使用它。它很简单：在 Markdown 文件中捕获错误的假设，而不是在拉取请求中。
-- `18:27` **每个 MoE 模型使用哪种路由？DeepSeek，Qwen，Mixtral，Llama 4,gpt-oss Compared**（原文：Which Routing Does Each MoE Model Use? DeepSeek, Qwen, Mixtral, Llama 4, gpt-oss Compared） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/11/08/moe-model-routing-comparison/)
-  - 开放混合专家（MoE）模型共享一个想法，但在几乎每个路由细节上不同意。专家计数范围从 8 到 384。Top-k 范围从 1 到 8。有些模型保持总能共享专家；其他则放弃它。TL;DR 尺寸：10 个模型，从 Qwen 3.6-35B-A3B（35B 总数，3B 活跃）到 DeepSeek-V4-Pro（1.6T 总数，49B 活跃）。
 
 ## 信源分布
 
-- *Unite.AI* 1545 条 `████████████████████`
+- *Unite.AI* 1548 条 `████████████████████`
 - *SiliconANGLE* 359 条 `█████`
 - *TechCrunch* 282 条 `████`
 - *The Decoder* 235 条 `███`
 - *The Verge* 172 条 `██`
 - *Wired* 93 条 `█`
 - *InfoQ AI* 88 条 `█`
-- *Marktechpost* 87 条 `█`
+- *Marktechpost* 85 条 `█`
 - *OpenAI* 83 条 `█`
 - *Simon Willison* 63 条 `█`
 - *Ars Technica* 58 条 `█`
