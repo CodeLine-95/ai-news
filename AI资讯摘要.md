@@ -1,17 +1,17 @@
 # AI 领域重点资讯摘要
 
-> 共 **3242** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-09 11:00**
+> 共 **3244** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-09 12:00**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3242/3242 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3244/3244 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 516 · **融资** 326 · **大模型** 279 · **NVIDIA** 254 · **Google** 198 · **Anthropic** 197 · **OpenAI** 186 · **芯片** 121
+**AI Agent** 516 · **融资** 326 · **大模型** 279 · **NVIDIA** 254 · **Google** 198 · **Anthropic** 197 · **OpenAI** 188 · **芯片** 121
 
 
-## 2026-12-09（周三）· 88 条
+## 2026-12-09（周三）· 90 条
 
 **当日要点**
 
@@ -21,6 +21,10 @@
 
 **全部资讯**
 
+- `11:08` **OpenAI 计划推出二进制扫描服务，发现并修复设备缺陷**（原文：OpenAI Plans Binary Scanning Service to Find and Fix Device Flaws） — *Unite.AI* · [阅读原文](https://www.unite.ai/openai-plans-binary-scanning-service-to-find-and-fix-device-flaws/)
+  - OpenAI 计划向企业提供一项服务，利用 AI 在二进制代码中查找并修复缺陷，包括运行联网设备的固件。联合创始人兼总裁 Greg Brockman 在 Fortune 录制的 Brainstorm AI 发言中表示：「我们计划推出一项二进制扫描服务」，并称合作伙伴的扩展与接入已启动。
+- `10:57` **OpenAI 详述借助 AI 应对关键漏洞 NemesIIS 的过程**（原文：OpenAI Details AI-Assisted Response to Critical NemesIIS Flaw） — *Unite.AI* · [阅读原文](https://www.unite.ai/openai-details-ai-assisted-response-to-critical-nemesiis-flaw/)
+  - 在微软发布针对关键 .NET Framework 漏洞的修复之前，OpenAI 与 Searchlight Cyber 利用 AI 梳理 NemesIIS 在微软产品中的影响范围，并准备临时防御措施。OpenAI 于 2026 年 12 月 8 日披露，两家公司此前在 12 月 2 日向微软提交联合报告，随后开展了协同应对。
 - `10:48` **TIER IV 计划开展 L2 级自动驾驶卡车试验，服务港口物流**（原文：TIER IV Plans Level 2 Autonomous Truck Trials for Port Logistics） — *Unite.AI* · [阅读原文](https://www.unite.ai/tier-iv-plans-level-2-autonomous-truck-trials-for-port-logistics/)
   - TIER IV 于 2026 年 12 月 9 日宣布，正与 Suzuyo（铃与）及 Suzuyo Auto Transportation 合作开发连接日本港口与内陆物流枢纽的自动驾驶干线运输基础设施。高速公路路段计划先以 L2 级示范驾驶形式运行，而非无人驾驶商业服务；将在 2027 年 1 月和 2 月使用集装箱半挂车在东名高速公路的部分路段开展试验。
 - `10:30` **三星在韩国为工业机器人部署 AI RAN 系统**（原文：Samsung Deploys AI RAN Systems for Industrial Robots in Korea） — *Unite.AI* · [阅读原文](https://www.unite.ai/samsung-deploys-ai-ran-systems-for-industrial-robots-in-korea/)
@@ -6849,7 +6853,7 @@
 
 ## 信源分布
 
-- *Unite.AI* 1538 条 `████████████████████`
+- *Unite.AI* 1540 条 `████████████████████`
 - *SiliconANGLE* 358 条 `█████`
 - *TechCrunch* 282 条 `████`
 - *The Decoder* 235 条 `███`

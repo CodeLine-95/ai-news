@@ -4013,6 +4013,8 @@ TITLE_OVERRIDES = {
     'DOJ links Megaspeed to multibillion-dollar Nvidia-chip smuggling scheme': '美国司法部将 Megaspeed 与数十亿美元英伟达芯片走私案相关联',
     'Samsung Deploys AI RAN Systems for Industrial Robots in Korea': '三星在韩国为工业机器人部署 AI RAN 系统',
     'TIER IV Plans Level 2 Autonomous Truck Trials for Port Logistics': 'TIER IV 计划开展 L2 级自动驾驶卡车试验，服务港口物流',
+    'OpenAI Plans Binary Scanning Service to Find and Fix Device Flaws': 'OpenAI 计划推出二进制扫描服务，发现并修复设备缺陷',
+    'OpenAI Details AI-Assisted Response to Critical NemesIIS Flaw': 'OpenAI 详述借助 AI 应对关键漏洞 NemesIIS 的过程',
 }
 
 SUMMARY_OVERRIDES = {
@@ -8022,4 +8024,6 @@ SUMMARY_OVERRIDES = {
     'DOJ links Megaspeed to multibillion-dollar Nvidia-chip smuggling scheme': '美国司法部今日解封一份替代起诉书，指控三名男子涉嫌参与一项数十亿美元的计划，非法将装载英伟达（Nvidia Corp.）人工智能芯片的计算机服务器转移至中国。',
     'Samsung Deploys AI RAN Systems for Industrial Robots in Korea': '三星电子已在韩国一家造船厂和石化工厂与 KT、SK Telecom 联合部署 AI RAN 系统，完成现场测试，并于 2026 年 11 月实现与现场机器人的端到端集成。2026 年 12 月 9 日的公告标志着这些项目从供应商遴选阶段迈入实体 AI 的工业实测：机器人通过融合 5G 连接与本地 AI 处理的网络执行焊接和安全任务。',
     'TIER IV Plans Level 2 Autonomous Truck Trials for Port Logistics': 'TIER IV 于 2026 年 12 月 9 日宣布，正与 Suzuyo（铃与）及 Suzuyo Auto Transportation 合作开发连接日本港口与内陆物流枢纽的自动驾驶干线运输基础设施。高速公路路段计划先以 L2 级示范驾驶形式运行，而非无人驾驶商业服务；将在 2027 年 1 月和 2 月使用集装箱半挂车在东名高速公路的部分路段开展试验。',
+    'OpenAI Plans Binary Scanning Service to Find and Fix Device Flaws': "OpenAI 计划向企业提供一项服务，利用 AI 在二进制代码中查找并修复缺陷，包括运行联网设备的固件。联合创始人兼总裁 Greg Brockman 在 Fortune 录制的 Brainstorm AI 发言中表示：「我们计划推出一项二进制扫描服务」，并称合作伙伴的扩展与接入已启动。这番话出自「Don't Wait for AGI」（别等 AGI）环节；Fortune 官方会议页面将该环节标注为 2026 年 12 月 8 日。",
+    'OpenAI Details AI-Assisted Response to Critical NemesIIS Flaw': '在微软发布针对关键 .NET Framework 漏洞的修复之前，OpenAI 与 Searchlight Cyber 利用 AI 梳理 NemesIIS 在微软产品中的影响范围，并准备临时防御措施。OpenAI 于 2026 年 12 月 8 日披露，两家公司此前在 12 月 2 日向微软提交联合报告，随后开展了协同应对。',
 }
