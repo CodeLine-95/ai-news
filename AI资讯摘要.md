@@ -1,17 +1,17 @@
 # AI 领域重点资讯摘要
 
-> 共 **3362** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-10 03:59**
+> 共 **3370** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-10 04:59**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3362/3362 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3370/3370 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 545 · **融资** 345 · **大模型** 284 · **NVIDIA** 254 · **Google** 211 · **Anthropic** 201 · **OpenAI** 195 · **芯片** 123
+**AI Agent** 545 · **融资** 346 · **大模型** 284 · **NVIDIA** 252 · **Google** 211 · **Anthropic** 202 · **OpenAI** 198 · **芯片** 123
 
 
-## 2026-12-10（周四）· 58 条
+## 2026-12-10（周四）· 68 条
 
 **当日要点**
 
@@ -21,6 +21,24 @@
 
 **全部资讯**
 
+- `04:53` **霍利参议员提出数据中心暂停法案，为共和党人首次**（原文：Senator Hawley introduces a data center moratorium bill, the first from a Republican） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/)
+  - 中期选举显示数据中心在选民中多么不受欢迎，共和党议员此后可能面临更大的选民压力。
+- `04:46` **Cloudflare 重写开源安全审计技能，用于 AI 代码审查**（原文：Cloudflare Rebuilds Open-Source Security Skill for AI Code Audits） — *Unite.AI* · [阅读原文](https://www.unite.ai/cloudflare-rebuilds-open-source-security-skill-for-ai-code-audits/)
+  - 2026 年 12 月 9 日，Cloudflare 发布了 security-audit-skill 的重写版本，为兼容的编码智能体提供一套脚本化工作流，用于审计代码仓库并用独立模型逐一核查所报告的每处弱点。使用 OpenCode、Claude Code、Codex 或 Pi/oh-my-pi 的开发者可对整个代码库执行审计或审查单项改动，采用现代通用模型而非专门的网络安全模型。
+- `04:33` **OpenAI 开始在 ChatGPT 中推出暴力风险干预措施**（原文：OpenAI Begins Rolling Out Violence-Risk Interventions in ChatGPT） — *Unite.AI* · [阅读原文](https://www.unite.ai/openai-begins-rolling-out-violence-risk-interventions-in-chatgpt/)
+  - OpenAI 正在 ChatGPT 中引入自动警告、对话关闭和临时账号暂停等措施，针对那些对话中持续、令人担忧地执着于暴力的用户。OpenAI 于 2026 年 12 月 9 日宣布逐步推出，并强调仅仅讨论暴力本身并不构成结束对话的理由。这些措施在模型拒绝协助与永久停用账号之间提供了中间层级的应对。
+- `04:31` **Tenstorrent 将 Ideogram 4.6 Dev 引入 Blackhole Galaxy**（原文：Tenstorrent Brings Ideogram 4.6 Dev to Blackhole Galaxy） — *Unite.AI* · [阅读原文](https://www.unite.ai/tenstorrent-brings-ideogram-4-6-dev-to-blackhole-galaxy/)
+  - 开发者现可通过 Tenstorrent Console，在 Tenstorrent Blackhole Galaxy 系统上使用 Ideogram 开放权重的 4.6 Dev 模型生成和编辑图像：1K 或 2K 图像每张 0.03 美元，4K 图像每张 0.06 美元。
+- `04:27` **OpenAI 的 ChatGPT 文本水印在日常使用中可靠性不足**（原文：OpenAI's ChatGPT text watermark is too unreliable for everyday use） — *The Decoder* · [阅读原文](https://the-decoder.com/openais-chatgpt-text-watermark-is-too-unreliable-for-everyday-use/)
+  - OpenAI 的 textGrain 技术对未经编辑、带有水印的 GPT-5.4 样本检出率约为 90%。随机删除 20% 的词会使检出率降至 47%；用同义词替换约 6% 的词则降至 80%。这些检出率对日常使用而言可能过低，OpenAI 也承认在可靠检测与文本质量之间存在权衡。
+- `04:12` **HPE 捐赠 1000 万美元，支持休斯顿大学扩展 AI 教学与研究**（原文：HPE Gives $10 Million to Expand AI Teaching and Research at the University of Houston） — *Unite.AI* · [阅读原文](https://www.unite.ai/hpe-university-of-houston-10-million-ai-education-research/)
+  - 这笔捐款将资助设立一个 AI 教授席位，支持现有的微证书（microcredentials）项目，并扩大面向研究人员的共享算力资源。
+- `04:06` **Astrocade 完成 6000 万美元 B-1 轮融资，扩张 AI 创作平台**（原文：Astrocade Raises $60M Series B-1 to Expand AI Creation Platform） — *Unite.AI* · [阅读原文](https://www.unite.ai/astrocade-raises-60m-series-b-1-to-expand-ai-creation-platform/)
+  - Astrocade 完成由红杉资本与 Peak XV 联合领投、谷歌风投（Google Ventures）参投的 6000 万美元 B-1 轮融资，用于扩张其 AI 驱动的游戏与互动内容平台。2026 年 12 月 9 日的融资公告使这家公司累计融资额达到 1.25 亿美元，用户数与游戏数量同步快速增长。
+- `04:04` **AI 的杰文斯悖论可能正在失去动力**（原文：AI’s Jevons paradox may be losing steam） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/)
+  - 来自城堡证券（Citadel Securities）和企业支出平台 Ramp 的新研究表明，曾为 AI 基础设施支出热潮提供支撑的「杰文斯悖论」正开始显现裂痕。
+- `03:58` **Claude 探索对重复使用共享文物的 Beta**（原文：Anthropic Launches Claude Explore Beta for Reusing Shared Artifacts） — *Unite.AI* · [阅读原文](https://www.unite.ai/anthropic-launches-claude-explore-beta-for-reusing-shared-artifacts/)
+  - 2026 年 12 月 9 日，Anthropic 推出了 Claude Explore 在 Beta 中，为符合条件的团队和企业组织提供了一个网页和桌面页面，以便找到同事文物，这些文物是通过向 Claude 描述它们的工具和其他创作。员工可以调整这些文物，而不是构建重复工具，而一个独立的公共画廊允许任何人在没有登录的情况下浏览选定的作品；公开页面在欧盟和英国无法使用。
 - `03:52` **Nscale 终止收购 Anyscale，改为建立推理合作伙伴关系**（原文：Nscale Replaces Anyscale Takeover with Inference Partnership） — *Unite.AI* · [阅读原文](https://www.unite.ai/nscale-replaces-anyscale-takeover-with-inference-partnership/)
   - Nscale 与 Anyscale 已共同终止原定的收购计划，转而以战略合作伙伴关系取而代之，两家公司均保持独立。在 2026 年 12 月 9 日的公告中，Nscale 表示双方将通过 OpenRouter 提供由 Nscale 基础设施驱动的、Anyscale 构建的推理服务，现有客户合同与支持安排不变。
 - `03:45` **Siri 幕后推手想让在线购物不再充满骗局**（原文：The Guy Behind Siri Wants to Make Online Shopping Less Scammy） — *Wired* · [阅读原文](https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/)
@@ -65,6 +83,8 @@
   - 团队现在可使用 LangChain 的 LangSmith Managed Agents，构建能在后台持续推进目标、保留此前工作信息、并通过 Slack 和 Gmail 等渠道与多名用户互动的 AI 智能体。
 - `02:00` **World Mechanics 正式亮相，获 3000 万美元揭开物理 AI 的黑箱**（原文：World Mechanics debuts with $30M to open the black box of physical AI） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/09/world-mechanics-debuts-with-30m-to-open-the-black-box-of-physical-ai/)
   - World Mechanics 正式亮相，完成 3000 万美元融资，致力于打开物理 AI 的黑箱。
+- `02:00` **OpenAI 和 Moonshot 合作，推出了早期的干预措施，以帮助预防与暴力有关的伤害**（原文：OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm） — *OpenAI* · [阅读原文](https://openai.com/index/violence-interventions-in-chatgpt)
+  - 了解 OpenAI 和 Moonshot 如何通过聊天警告和临时帐户暂停加强 ChatGPT 保护措施，以帮助预防与暴力有关的伤害。
 - `01:59` **Google 将竞争对手的 AI 模型引入 Gemini 商业智能体，同时推出「Minis」作为 AI 队友**（原文：Google brings rival AI models into its Gemini business agent while launching "Minis" as AI teammates） — *The Decoder* · [阅读原文](https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/)
   - Google 正面向全球企业推出其 Gemini 智能体，允许它在自有模型之外，同时使用 Anthropic 的 Claude 和 OpenAI 的模型。新推出的「Minis」定位为 AI 队友，拥有各自的公司邮箱地址。
 - `01:58` **AI 应用构建平台 Hercules 完成 4100 万美元 A 轮融资，General Catalyst 领投**（原文：AI App Builder Hercules Raises $41M Series A Led by General Catalyst） — *Unite.AI* · [阅读原文](https://www.unite.ai/ai-app-builder-hercules-raises-41m-series-a-led-by-general-catalyst/)
@@ -6908,13 +6928,13 @@
 - `00:12` **介质的新 TK 应用程序将人工智能援助直接带入编写过程中**（原文：Medium’s new TK app brings AI assistance directly into the writing process） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/09/mediums-new-tk-app-brings-ai-assistance-directly-into-the-writing-process/)
   - 介质的新写作应用程序采用人工智能辅助的写作，尽管技术在出版方面的作用越来越引起争议。
 
-## 2026-11-09（周一）· 84 条
+## 2026-11-09（周一）· 82 条
 
 **当日要点**
 
-- `04:22` **美国 Nvidia 正在调查 Jensen Huang 与一名中国间的关系** — *The Verge*
 - `19:38` **英伟达间谍丑闻削弱黄仁勋反对收紧 AI 芯片出口管制的游说** — *The Decoder*
 - `06:54` **这里是 Jensen Huang 的 Nvidia 备忘录的全文** — *The Verge*
+- `13:00` **人工智能辅助学习平台帮助机器人超越字面命令** — *MIT News AI*
 
 **全部资讯**
 
@@ -7082,22 +7102,18 @@
   - 研究：parse_number（）作为一个 SQLite 扩展：C vs Rust 我在散步狗当我好奇写一个 SQLite C 扩展将添加 parse_number（）函数如何将像 -$1,234.56 或'12.5%'这样的字符串转化为数值，可以总和排序。
 - `05:00` **公司表示，它正在调查首席执行官黄仁勋与可能的中国间关系**（原文：Nvidia says it’s investigating CEO Jensen Huang’s relationship with possible Chinese spy） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/08/nvidia-says-its-investigating-ceo-jensen-huangs-relationship-with-possible-chinese-spy/)
   - 在向公司发送的备忘录中，黄承认自己有了情侣关系。
-- `04:26` **据报道，NVIDIA 董事会在报告外情工作后开启了审查**（原文：NVIDIA Board Opens Review After Reported Foreign Intelligence Effort） — *Unite.AI* · [阅读原文](https://www.unite.ai/nvidia-board-opens-review-after-reported-foreign-intelligence-effort/)
-  - 2026 年 11 月 8 日，NVIDIA 董事会宣布，在最近报道称创始人兼首席执行官 Jensen Huang 被外国情报机构攻击后，它正在启动独立调查。该声明并没有证明外国情报机构成功。独立董事组成的委员会将监督调查，由外部独立律师协助。
-- `04:22` **美国 Nvidia 正在调查 Jensen Huang 与一名中国间的关系**（原文：Nvidia is investigating Jensen Huang’s relationship with a Chinese spy） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1029562/nvidia-investigating-jensen-huang-relationship-chinese-spy)
-  - 公司宣布正在对首席执行官黄仁勋（Jensen Huang）和他与 Megaspeed 高管阿丽丝·胡安（Alice Huang）的关系进行调查。据报道，他被中国国家安全部聘请为间公司。董事会发布的一份声明说：NVIDIA 董事会正在最近报道称创始人兼首席执行官 Jensen Huang 是外国情报工作的目标的情况下启动独立调查。由外部独立律师协助的独立董事会将监督调查。董事会优先考虑美国
 
 ## 信源分布
 
-- *Unite.AI* 1623 条 `████████████████████`
+- *Unite.AI* 1628 条 `████████████████████`
 - *SiliconANGLE* 367 条 `█████`
-- *TechCrunch* 291 条 `████`
-- *The Decoder* 236 条 `███`
-- *The Verge* 174 条 `██`
+- *TechCrunch* 293 条 `████`
+- *The Decoder* 237 条 `███`
+- *The Verge* 173 条 `██`
 - *Wired* 95 条 `█`
 - *InfoQ AI* 91 条 `█`
 - *Marktechpost* 87 条 `█`
-- *OpenAI* 84 条 `█`
+- *OpenAI* 85 条 `█`
 - *Simon Willison* 63 条 `█`
 - *Ars Technica* 58 条 `█`
 - *NVIDIA Blog* 38 条 `█`
