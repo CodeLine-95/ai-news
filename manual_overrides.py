@@ -4021,6 +4021,7 @@ TITLE_OVERRIDES = {
     'MIT’s Network of Theseus Converts AI Models for Efficient Deployment': 'MIT 的「忒修斯网络」转换 AI 模型以实现高效部署',
     'Geekplus Ships Gino 1 Humanoids for Live Warehouse Validation': '极智嘉出货 Gino 1 人形机器人，投入真实仓库验证',
     'Designing deep-learning models that require less memory and power when deployed': '设计部署时更省内存与功耗的深度学习模型',
+    'AI agents have identities. Zscaler wants to hold them accountable': 'AI 智能体有身份，Zscaler 希望让它们承担责任',
 }
 
 SUMMARY_OVERRIDES = {
@@ -8038,4 +8039,5 @@ SUMMARY_OVERRIDES = {
     'MIT’s Network of Theseus Converts AI Models for Efficient Deployment': 'MIT 及合作机构的研究人员开发出一种方法，可将神经网络转换为另一种架构以供部署，把用于优化的设计与最终处理数据的设计分离开来。MIT News 于 2026 年 12 月 9 日介绍了这一名为「忒修斯网络」（Network of Theseus，NoT）的方法，该方法将在神经信息处理系统大会（NeurIPS 2026）上报告。',
     'Geekplus Ships Gino 1 Humanoids for Live Warehouse Validation': '极智嘉（Geekplus）的 Gino 1 人形机器人已开始批量出货，将被部署到多家客户的实际运营仓库中，在真实运营场景下接受验证。2026 年 12 月 9 日的这份公告距 Gino 1 在世界人工智能大会上线下首秀不到五个月，标志着这款面向仓库场景的机器人超越了极智嘉所称行业内常见的单机演示阶段。',
     'Designing deep-learning models that require less memory and power when deployed': '构建深度学习模型时，工程师往往被迫采用某些更易训练的设计，即便模型部署后效率较低或可解释性较差（即其推理过程难以被人理解）。一种由 MIT 及其他机构研究人员开发的全新 AI 训练方法可消除这一限制，让工程师将一种深度学习模型架构迁移到另一种更适合部署或更高效的架构，同时保持原模型的性能。例如，可摄入式健康监测设备通常没有足够的算力或电池容量，在本地部署深度学习模型来分析传入的患者数据。',
+    'AI agents have identities. Zscaler wants to hold them accountable': '为 AI 智能体赋予身份只是容易的部分。弄清它被构建出来要做什么、并证明它实际做了什么才是难点，而这正是当今大多数企业的薄弱环节所在。Zscaler Inc. 今日宣布的 AI 安全产品瞄准的正是这一缺口。',
 }

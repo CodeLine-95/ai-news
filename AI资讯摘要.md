@@ -1,14 +1,14 @@
 # AI 领域重点资讯摘要
 
-> 共 **3248** 条 · 覆盖 **33** 天 · 最后更新 **2026-12-09 16:00**
+> 共 **3249** 条 · 覆盖 **33** 天 · 最后更新 **2026-12-09 17:00**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3248/3248 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3249/3249 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 516 · **融资** 326 · **大模型** 281 · **NVIDIA** 254 · **Google** 198 · **Anthropic** 197 · **OpenAI** 188 · **芯片** 121
+**AI Agent** 517 · **融资** 326 · **大模型** 281 · **NVIDIA** 254 · **Google** 198 · **Anthropic** 197 · **OpenAI** 188 · **芯片** 121
 
 
 ## 2026-12-10（周四）· 1 条
@@ -22,7 +22,7 @@
 - `03:20` **MIT 研究：数据中心产生的污染可从太空探测到**（原文：Data centers can produce pollution that is detectable from space, MIT study finds） — *MIT News AI* · [阅读原文](https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208)
   - 一些人工智能数据中心的耗电量相当于一座小城市。这类设施可容纳数万台昼夜运转的计算机，供电与冷却需要消耗巨额电力。许多数据中心由天然气涡轮机供电，若缺乏排放控制，它们可能成为严重的空气污染来源。如今，MIT 航空航天工程师发现，美国最大的 AI 数据中心之一产生的空气污染可从太空探测到。研究人员表示，这是科学家首次利用卫星观测数据量化一座数据中心的排放。
 
-## 2026-12-09（周三）· 95 条
+## 2026-12-09（周三）· 96 条
 
 **当日要点**
 
@@ -32,6 +32,8 @@
 
 **全部资讯**
 
+- `16:01` **AI 智能体有身份，Zscaler 希望让它们承担责任**（原文：AI agents have identities. Zscaler wants to hold them accountable） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/09/ai-agents-have-identities-zscaler-wants-to-hold-them-accountable/)
+  - 为 AI 智能体赋予身份只是容易的部分。弄清它被构建出来要做什么、并证明它实际做了什么才是难点，而这正是当今大多数企业的薄弱环节所在。Zscaler Inc. 今日宣布的 AI 安全产品瞄准的正是这一缺口。
 - `13:31` **阿布扎比证券交易所上市人形机器人 ETF**（原文：Abu Dhabi Securities Exchange Lists Humanoid Robotics ETF） — *Unite.AI* · [阅读原文](https://www.unite.ai/abu-dhabi-securities-exchange-lists-humanoid-robotics-etf/)
   - 阿布扎比证券交易所的投资者如今可通过一只以阿联酋迪拉姆（AED）交易的基金，投资人形机器人供应链上的 41 家公司，而无需逐一挑选机器人个股。该交易所 2026 年 12 月 8 日的公告确认，Lunate 旗下的 Boreas VettaFi 人形机器人 UCITS ETF 已上市，年度总费用率为 0.49%。
 - `13:26` **MIT 的「忒修斯网络」转换 AI 模型以实现高效部署**（原文：MIT’s Network of Theseus Converts AI Models for Efficient Deployment） — *Unite.AI* · [阅读原文](https://www.unite.ai/mits-network-of-theseus-converts-ai-models-for-efficient-deployment/)
@@ -6871,7 +6873,7 @@
 ## 信源分布
 
 - *Unite.AI* 1543 条 `████████████████████`
-- *SiliconANGLE* 358 条 `█████`
+- *SiliconANGLE* 359 条 `█████`
 - *TechCrunch* 282 条 `████`
 - *The Decoder* 235 条 `███`
 - *The Verge* 172 条 `██`
