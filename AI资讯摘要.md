@@ -1,17 +1,17 @@
 # AI 领域重点资讯摘要
 
-> 共 **3353** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-10 03:07**
+> 共 **3362** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-10 03:59**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3353/3353 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3362/3362 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 545 · **融资** 344 · **大模型** 284 · **NVIDIA** 254 · **Google** 211 · **Anthropic** 199 · **OpenAI** 194 · **芯片** 123
+**AI Agent** 545 · **融资** 345 · **大模型** 284 · **NVIDIA** 254 · **Google** 211 · **Anthropic** 201 · **OpenAI** 195 · **芯片** 123
 
 
-## 2026-12-10（周四）· 47 条
+## 2026-12-10（周四）· 58 条
 
 **当日要点**
 
@@ -21,8 +21,30 @@
 
 **全部资讯**
 
+- `03:52` **Nscale 终止收购 Anyscale，改为建立推理合作伙伴关系**（原文：Nscale Replaces Anyscale Takeover with Inference Partnership） — *Unite.AI* · [阅读原文](https://www.unite.ai/nscale-replaces-anyscale-takeover-with-inference-partnership/)
+  - Nscale 与 Anyscale 已共同终止原定的收购计划，转而以战略合作伙伴关系取而代之，两家公司均保持独立。在 2026 年 12 月 9 日的公告中，Nscale 表示双方将通过 OpenRouter 提供由 Nscale 基础设施驱动的、Anyscale 构建的推理服务，现有客户合同与支持安排不变。
+- `03:45` **Siri 幕后推手想让在线购物不再充满骗局**（原文：The Guy Behind Siri Wants to Make Online Shopping Less Scammy） — *Wired* · [阅读原文](https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/)
+  - 这个假期季，Meta 的 Muse、OpenAI 的 Dots 等 AI 智能体疯狂购物。Tom Gruber 希望确保它们的行为符合我们的最佳利益。
+- `03:41` **英国 CMA 调查 Meta 在 WhatsApp 上限制竞争对手 AI 智能体的行为**（原文：UK CMA Probes Meta’s WhatsApp Restrictions on Rival AI Agents） — *Unite.AI* · [阅读原文](https://www.unite.ai/uk-cma-probes-metas-whatsapp-restrictions-on-rival-ai-agents/)
+  - 英国竞争与市场管理局（CMA）于 2026 年 12 月 9 日启动调查，核查 Meta 是否通过在 WhatsApp 上限制竞争对手的 AI 助理与智能体来滥用市场主导地位。监管机构还在考虑采取紧急临时措施，以在调查期间维持竞品智能体的可用性，不过这些措施目前仍只是提议，尚未实施。
+- `03:33` **Perimeter Compute 完成 4100 万美元种子轮融资，部署 AI 推理枢纽**（原文：Perimeter Compute Raises $41M Seed to Deploy AI Inference Hubs） — *Unite.AI* · [阅读原文](https://www.unite.ai/perimeter-compute-raises-41m-seed-to-deploy-ai-inference-hubs/)
+  - Perimeter Compute 融资 4100 万美元，计划将 AI 推理硬件部署到现有商业楼宇内，利用其富余的电力与制冷能力，而非新建数据中心。公司 2026 年 12 月 9 日的公告称，Prelude Ventures 领投了这轮超额认购的种子轮融资，将加快在美国主要城市及国际大都市的部署。
+- `03:29` **Exa 完成 5 亿美元 D 轮融资，估值 70 亿美元，拓展网页搜索之外的业务**（原文：Exa Raises $500M Series D at $7B Valuation to Move Beyond Web Search） — *Unite.AI* · [阅读原文](https://www.unite.ai/exa-raises-500m-series-d-at-7b-valuation-to-move-beyond-web-search/)
+  - AI 搜索公司 Exa 宣布完成由 Menlo Ventures 领投的 5 亿美元 D 轮融资，估值达 70 亿美元。2026 年 12 月 9 日的这笔融资将用于推动公司超越网页搜索，打造面向 AI 智能体、覆盖公开与专有数据的更广泛信息引擎。Menlo Ventures 在投资公告中表示，Exa 过去三年每年增长超过十倍，近期年度经常性收入已突破 1 亿美元。
+- `03:20` **Rivian 计划集成 Claude，预览全新车载 AI 功能**（原文：Rivian Plans Claude Integration and Previews New Vehicle AI Features） — *Unite.AI* · [阅读原文](https://www.unite.ai/rivian-plans-claude-integration-and-previews-new-vehicle-ai-features/)
+  - Rivian 计划将 Anthropic 的 Claude 集成到 Rivian Assistant 中，把车载系统从车辆控制扩展到由语音处理的工作、购物和个人任务。该公司于 2026 年 12 月 9 日在第二届 Autonomy & AI Day 上宣布该计划，并进行了早期演示，而非正式上线；现场预览的其他 Assistant 升级计划于 2027 年推出，部分会在年初落地。
 - `03:20` **MIT 研究：数据中心产生的污染可从太空探测到**（原文：Data centers can produce pollution that is detectable from space, MIT study finds） — *MIT News AI* · [阅读原文](https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208)
   - 一些人工智能数据中心的耗电量相当于一座小城市。这类设施可容纳数万台昼夜运转的计算机，供电与冷却需要消耗巨额电力。许多数据中心由天然气涡轮机供电，若缺乏排放控制，它们可能成为严重的空气污染来源。如今，MIT 航空航天工程师发现，美国最大的 AI 数据中心之一产生的空气污染可从太空探测到。研究人员表示，这是科学家首次利用卫星观测数据量化一座数据中心的排放。
+- `03:14` **据报道，美国中央情报局首次与美国私人 AI 公司分享了密钥的情报**（原文：The CIA is reportedly sharing top-secret intelligence with private US AI companies for the first time） — *The Decoder* · [阅读原文](https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/)
+  - 根据「华盛顿邮报」报道，中央情报局正在与美国领先的公司，如 OpenAI，Anthropic 和 Google 分享中国人工智能研究的最高机密情报。一个新的单位专门为此努力而建立。这次转变违反了长期以来禁止与私人公司分享间调查结果的规则。
+- `03:14` **纳税 GPT 调查：18%的人表示 AI 改变了他们的公司服务，定价或员工**（原文：TaxGPT Survey: 18% Say AI Changed Their Firm’s Services, Pricing or Staffing） — *Unite.AI* · [阅读原文](https://www.unite.ai/taxgpt-ai-adoption-study-tax-firm-workflows/)
+  - 一项针对已经使用人工智能的 572 名税务专业人员的 TaxGPT 调查发现，很少有人说它改变了他们的公司的销售，收费或员工参与方式。
+- `03:11` **超手发布了 F1 精华手，配备了无皮的生物关节**（原文：Hyperhands Unveils F1 Dexterous Hand With Pin-Free Bionic Joints） — *Unite.AI* · [阅读原文](https://www.unite.ai/hyperhands-unveils-f1-dexterous-hand-with-pin-free-bionic-joints/)
+  - F1Tendon-Driven Bionic Dexterous Hand 在迪拜举行的 GITEX Global 2026 展览会上首次亮相，该公司于 2026 年 12 月 9 日宣布。凭借 37 度自由度（DOF），这款手将无的生物关节和部驱动的传输结合在一起，旨在为在现实环境中执行复杂任务的机器人进行更适应性，更精确，更像人类的操纵。迪拜的演讲超越了单个硬件组件。
+- `03:09` **胆拖带来了 CRM 和后办公室工作流程到 ChatGPT**（原文：BoldTrail Brings CRM and Back-Office Workflows to ChatGPT） — *Unite.AI* · [阅读原文](https://www.unite.ai/boldtrail-brings-crm-and-back-office-workflows-to-chatgpt/)
+  - 通过单独的 BoldTrail 和 BoldTrail BackOffice 插件，房地产经纪人，团队领导者和经纪人现在可以在 ChatGPT 中处理客户关系管理（CRM），交易和佣金。连接将销售和运营记录集成到一个助理中，同时保持每个用户在现有 BoldTrail 帐户的权限中。
+- `03:00` **Claude 的新探索页面将让你找到由你的同事创造的文物**（原文：Claude’s new explore page will let you find artifacts created by your colleagues） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/)
+  - Anthropic 还正在发布一个公共文物的策划页面。
 - `02:56` **LlamaIndex 推出评估测试文件 AI 质量和成本**（原文：LlamaIndex Launches Evaluate to Test Document AI Quality and Cost） — *Unite.AI* · [阅读原文](https://www.unite.ai/llamaindex-launches-evaluate-to-test-document-ai-quality-and-cost/)
   - 文件人工智能团队现在可以使用 LlamaParse 中的评估来测试对自己的文件的分析和提取，并将质量分数和分数中的处理成本一起显示。LlamaIndex 于 2026 年 12 月 9 日推出了工作流程，提供了一个控制的方式来将层次和配置与用户审查的地面真相进行比较。一个免费的内置样本组，准备的地面真相让用户在上传自己的文件之前尝试这个过程。
 - `02:52` **Evolve Orchestrate 为受监管行业的服务工作流带来管控能力**（原文：Evolve Orchestrate Brings Controls to Regulated Service Workflows） — *Unite.AI* · [阅读原文](https://www.unite.ai/evolve-orchestrate-brings-controls-to-regulated-service-workflows/)
@@ -6886,13 +6908,13 @@
 - `00:12` **介质的新 TK 应用程序将人工智能援助直接带入编写过程中**（原文：Medium’s new TK app brings AI assistance directly into the writing process） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/09/mediums-new-tk-app-brings-ai-assistance-directly-into-the-writing-process/)
   - 介质的新写作应用程序采用人工智能辅助的写作，尽管技术在出版方面的作用越来越引起争议。
 
-## 2026-11-09（周一）· 86 条
+## 2026-11-09（周一）· 84 条
 
 **当日要点**
 
 - `04:22` **美国 Nvidia 正在调查 Jensen Huang 与一名中国间的关系** — *The Verge*
-- `22:47` **Spines 通过 A-1 系列股权和增长融资筹集了 6400 万美元** — *Unite.AI*
 - `19:38` **英伟达间谍丑闻削弱黄仁勋反对收紧 AI 芯片出口管制的游说** — *The Decoder*
+- `06:54` **这里是 Jensen Huang 的 Nvidia 备忘录的全文** — *The Verge*
 
 **全部资讯**
 
@@ -7064,19 +7086,15 @@
   - 2026 年 11 月 8 日，NVIDIA 董事会宣布，在最近报道称创始人兼首席执行官 Jensen Huang 被外国情报机构攻击后，它正在启动独立调查。该声明并没有证明外国情报机构成功。独立董事组成的委员会将监督调查，由外部独立律师协助。
 - `04:22` **美国 Nvidia 正在调查 Jensen Huang 与一名中国间的关系**（原文：Nvidia is investigating Jensen Huang’s relationship with a Chinese spy） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1029562/nvidia-investigating-jensen-huang-relationship-chinese-spy)
   - 公司宣布正在对首席执行官黄仁勋（Jensen Huang）和他与 Megaspeed 高管阿丽丝·胡安（Alice Huang）的关系进行调查。据报道，他被中国国家安全部聘请为间公司。董事会发布的一份声明说：NVIDIA 董事会正在最近报道称创始人兼首席执行官 Jensen Huang 是外国情报工作的目标的情况下启动独立调查。由外部独立律师协助的独立董事会将监督调查。董事会优先考虑美国
-- `03:34` **白宫要求提高美国人工智能安全中心独立问题**（原文：White House Request Raises US AI Safety Center Independence Concerns） — *Unite.AI* · [阅读原文](https://www.unite.ai/white-house-request-raises-us-ai-safety-center-independence-concerns/)
-  - 2026 年 11 月 8 日，美联社报道称，超级智能发展创新和标准中心（CAISSI）的官员最近被要求向白宫办公室非正式报告，这引发了对联邦 AI 安全评估的独立性的担忧。两位熟悉正在进行的对话的前政府官员在匿名条件下描述了该请求，以避免对现任工作人员产生影响。
-- `03:18` **苹果正加速让 Siri 具备更强的智能体能力**（原文：Apple is racing to make Siri more agentic） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1029552/apple-siri-ai-agentic)
-  - 博公司的马克·格尔曼（Mark Gurman）表示，首席执行官约翰·特尔努斯正在施加压力给 AI 王者克雷格·费德里希（Craig Federighi）加速 Siri 路线图并提供一个强大的 AI 智能体，可以与 OpenAI 的 Dots 或 Meta 的 Muse 竞争。虽然 Federighi 在极短的时间内提供了 Siri AI 的功能版本，但该公司并没有错觉自己跟上竞争对手的步伐。
 
 ## 信源分布
 
-- *Unite.AI* 1616 条 `████████████████████`
+- *Unite.AI* 1623 条 `████████████████████`
 - *SiliconANGLE* 367 条 `█████`
-- *TechCrunch* 290 条 `████`
-- *The Decoder* 235 条 `███`
-- *The Verge* 175 条 `██`
-- *Wired* 94 条 `█`
+- *TechCrunch* 291 条 `████`
+- *The Decoder* 236 条 `███`
+- *The Verge* 174 条 `██`
+- *Wired* 95 条 `█`
 - *InfoQ AI* 91 条 `█`
 - *Marktechpost* 87 条 `█`
 - *OpenAI* 84 条 `█`

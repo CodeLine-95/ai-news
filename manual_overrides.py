@@ -4132,6 +4132,12 @@ TITLE_OVERRIDES = {
     'Google brings rival AI models into its Gemini business agent while launching "Minis" as AI teammates': 'Google 将竞争对手的 AI 模型引入 Gemini 商业智能体，同时推出「Minis」作为 AI 队友',
     'AI App Builder Hercules Raises $41M Series A Led by General Catalyst': 'AI 应用构建平台 Hercules 完成 4100 万美元 A 轮融资，General Catalyst 领投',
     'Hugging Face Introduces Container Repos to Host OCI Images Alongside Models': 'Hugging Face 推出 Container Repos，可与模型一同托管 OCI 镜像',
+    'Rivian Plans Claude Integration and Previews New Vehicle AI Features': 'Rivian 计划集成 Claude，预览全新车载 AI 功能',
+    'Exa Raises $500M Series D at $7B Valuation to Move Beyond Web Search': 'Exa 完成 5 亿美元 D 轮融资，估值 70 亿美元，拓展网页搜索之外的业务',
+    'Perimeter Compute Raises $41M Seed to Deploy AI Inference Hubs': 'Perimeter Compute 完成 4100 万美元种子轮融资，部署 AI 推理枢纽',
+    'UK CMA Probes Meta’s WhatsApp Restrictions on Rival AI Agents': '英国 CMA 调查 Meta 在 WhatsApp 上限制竞争对手 AI 智能体的行为',
+    'The Guy Behind Siri Wants to Make Online Shopping Less Scammy': 'Siri 幕后推手想让在线购物不再充满骗局',
+    'Nscale Replaces Anyscale Takeover with Inference Partnership': 'Nscale 终止收购 Anyscale，改为建立推理合作伙伴关系',
 }
 
 SUMMARY_OVERRIDES = {
@@ -8260,4 +8266,10 @@ SUMMARY_OVERRIDES = {
     'Google brings rival AI models into its Gemini business agent while launching "Minis" as AI teammates': 'Google 正面向全球企业推出其 Gemini 智能体，允许它在自有模型之外，同时使用 Anthropic 的 Claude 和 OpenAI 的模型。新推出的「Minis」定位为 AI 队友，拥有各自的公司邮箱地址。',
     'AI App Builder Hercules Raises $41M Series A Led by General Catalyst': '据 TechCrunch 2026 年 12 月 9 日报道，AI 应用构建平台 Hercules 完成由 General Catalyst 领投的 4100 万美元 A 轮融资，致力于将 AI 生成的软件置于企业日常运营的核心。Andreessen Horowitz 参与本轮，并曾在 2025 年进行过一笔未披露金额的 500 万美元种子投资，使 Hercules 已披露的融资总额达到 4600 万美元。',
     'Hugging Face Introduces Container Repos to Host OCI Images Alongside Models': 'Hugging Face 新增 Container Repos——一个位于 cr.hf.co 的 OCI 镜像仓库，与 Hub 上的模型并列，并使用 Xet 在分块级别对镜像层进行去重。',
+    'Rivian Plans Claude Integration and Previews New Vehicle AI Features': 'Rivian 计划将 Anthropic 的 Claude 集成到 Rivian Assistant 中，把车载系统从车辆控制扩展到由语音处理的工作、购物和个人任务。该公司于 2026 年 12 月 9 日在第二届 Autonomy & AI Day 上宣布该计划，并进行了早期演示，而非正式上线；现场预览的其他 Assistant 升级计划于 2027 年推出，部分会在年初落地。',
+    'Exa Raises $500M Series D at $7B Valuation to Move Beyond Web Search': 'AI 搜索公司 Exa 宣布完成由 Menlo Ventures 领投的 5 亿美元 D 轮融资，估值达 70 亿美元。2026 年 12 月 9 日的这笔融资将用于推动公司超越网页搜索，打造面向 AI 智能体、覆盖公开与专有数据的更广泛信息引擎。Menlo Ventures 在投资公告中表示，Exa 过去三年每年增长超过十倍，近期年度经常性收入已突破 1 亿美元。',
+    'Perimeter Compute Raises $41M Seed to Deploy AI Inference Hubs': 'Perimeter Compute 融资 4100 万美元，计划将 AI 推理硬件部署到现有商业楼宇内，利用其富余的电力与制冷能力，而非新建数据中心。公司 2026 年 12 月 9 日的公告称，Prelude Ventures 领投了这轮超额认购的种子轮融资，将加快在美国主要城市及国际大都市的部署。',
+    'UK CMA Probes Meta’s WhatsApp Restrictions on Rival AI Agents': '英国竞争与市场管理局（CMA）于 2026 年 12 月 9 日启动调查，核查 Meta 是否通过在 WhatsApp 上限制竞争对手的 AI 助理与智能体来滥用市场主导地位。监管机构还在考虑采取紧急临时措施，以在调查期间维持竞品智能体的可用性，不过这些措施目前仍只是提议，尚未实施。',
+    'The Guy Behind Siri Wants to Make Online Shopping Less Scammy': '这个假期季，Meta 的 Muse、OpenAI 的 Dots 等 AI 智能体疯狂购物。Tom Gruber 希望确保它们的行为符合我们的最佳利益。',
+    'Nscale Replaces Anyscale Takeover with Inference Partnership': 'Nscale 与 Anyscale 已共同终止原定的收购计划，转而以战略合作伙伴关系取而代之，两家公司均保持独立。在 2026 年 12 月 9 日的公告中，Nscale 表示双方将通过 OpenRouter 提供由 Nscale 基础设施驱动的、Anyscale 构建的推理服务，现有客户合同与支持安排不变。这一决定推翻了 Nscale 于 2026 年 7 月 28 日达成、并于 7 月 30 日对外宣布的交易。',
 }
