@@ -1,8 +1,8 @@
 # AI 领域重点资讯摘要
 
-> 共 **3244** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-09 12:00**
+> 共 **3245** 条 · 覆盖 **33** 天 · 最后更新 **2026-12-09 13:00**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3244/3244 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3245/3245 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
@@ -11,7 +11,18 @@
 **AI Agent** 516 · **融资** 326 · **大模型** 279 · **NVIDIA** 254 · **Google** 198 · **Anthropic** 197 · **OpenAI** 188 · **芯片** 121
 
 
-## 2026-12-09（周三）· 90 条
+## 2026-12-10（周四）· 1 条
+
+**当日要点**
+
+- `03:20` **MIT 研究：数据中心产生的污染可从太空探测到** — *MIT News AI*
+
+**全部资讯**
+
+- `03:20` **MIT 研究：数据中心产生的污染可从太空探测到**（原文：Data centers can produce pollution that is detectable from space, MIT study finds） — *MIT News AI* · [阅读原文](https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208)
+  - 一些人工智能数据中心的耗电量相当于一座小城市。这类设施可容纳数万台昼夜运转的计算机，供电与冷却需要消耗巨额电力。许多数据中心由天然气涡轮机供电，若缺乏排放控制，它们可能成为严重的空气污染来源。如今，MIT 航空航天工程师发现，美国最大的 AI 数据中心之一产生的空气污染可从太空探测到。研究人员表示，这是科学家首次利用卫星观测数据量化一座数据中心的排放。
+
+## 2026-12-09（周三）· 91 条
 
 **当日要点**
 
@@ -51,6 +62,8 @@
   - 作者昨天写过 Cohere Transcript 2 Nano，以及如何在 Mac 上实现实时转录，但该模型仍有 933 MB，体积太大，难以在浏览器中流畅运行 WebAssembly——至少作者原本这么认为。
 - `06:30` **安全初创公司 Formal 融资 3500 万美元，为网络层 AI 智能体实施最小权限安全**（原文：Formal raises $35M to enforce least-privilege security for AI agents at the network layer） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/08/formal-raises-35m-to-enforce-least-privilege-security-for-ai-agents-at-the-network-layer/)
   - 安全初创公司 Formal 提供旨在保护 AI 智能体访问企业数据的平台，该公司今日宣布获得 3500 万美元新融资。
+- `05:50` **MIT 举办首届莱因贝尔物理学博士后年度聚会，探讨物理学的未来**（原文：MIT hosts first annual gathering of Leinweber Physics Postdoctoral Fellows to discuss the future of physics） — *MIT News AI* · [阅读原文](https://news.mit.edu/2026/mit-hosts-first-annual-gathering-leinweber-physics-postdoctoral-fellows-1208)
+  - 来自全国九所莱因贝尔研究所的博士后于 10 月 21 日至 23 日齐聚 MIT，出席本届莱因贝尔物理学博士后研究员的首次年度会议。在三天时间里，20 位莱因贝尔研究员分享想法、探讨彼此的研究，并开始建立有望发展为未来合作的联系。会议报告主题涵盖从塑造地球的暗物质到黑洞中的量子引力、弦理论等。
 - `05:46` **丹佛野马队的案例表明：客服 AI 应解决问题，而非更高效地推诿**（原文：Denver Broncos show customer service AI should resolve problems, not deflect them more efficiently） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/08/denver-broncos-show-customer-service-ai-should-resolve-problems-not-deflect-them-more-efficiently/)
   - 客户服务是为数不多的、几十年技术投入并未实质改善客户结果的商业领域之一。企业增加了聊天、应用、机器人和自助服务门户，但遇到问题的客户仍要承担大部分工作：反复陈述问题，在不同系统之间被转来转去，而这些系统彼此并不互通。
 - `05:39` **Fal 将基于 Claude 的创意智能体上线 Claude Marketplace**（原文：Fal Brings Claude-Powered Creative Agent to Claude Marketplace） — *Unite.AI* · [阅读原文](https://www.unite.ai/fal-brings-claude-powered-creative-agent-to-claude-marketplace/)
@@ -6814,13 +6827,13 @@
 - `01:23` **埃尔维斯和埃米尼姆的权利持有人正在起诉苏诺**（原文：Elvis and Eminem rights holders are suing Suno） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1029533/elvis-eminem-suno-ai-music-clone-lawsuit)
   - 一群拥有埃尔维斯·普雷斯利音乐的权利人和 Eminem 的一些最大唱片的出版商正在起诉 AI 音乐公司，声称它非法产生模仿这些艺术家的音乐和歌词。普雷斯利诉讼的律师声称苏诺违反了田纳西州的确保像度声音和图像安全（ELVIS）法案，这使得 AI 公司对歌手的声音进行克隆是非法的。
 
-## 2026-11-08（周日）· 13 条
+## 2026-11-08（周日）· 12 条
 
 **当日要点**
 
 - `18:46` **Google 人工智能发布了 Elephant-Goldfish Model Plugin 对于 Spec-First Coding 进行了测量** — *Marktechpost*
-- `12:45` **我们的研究发布了 Arete-27B，将 Qwen 3.8-27B 宣传从 22%降至 0.9%** — *Marktechpost*
 - `18:27` **每个 MoE 模型使用哪种路由？DeepSeek，Qwen，Mixtral，Llama 4,gpt-oss Compared** — *Marktechpost*
+- `14:18` **MoE 路由策略详解：Top-K、专家选择、Sigmoid 门控与动态路由（2026 指南）** — *Marktechpost*
 
 **全部资讯**
 
@@ -6848,8 +6861,6 @@
   - Alibaba 的新编码智能体基准，Co-Design Bench，在实际用户请求上测试了 AI 智能体，这已经使他们陷入了实践中。即使是顶级执行者 GPT-6 Astra 也完全解决了只有 26.4%的任务。在旧基准上，相同的模型得分超过 99%。
 - `14:18` **MoE 路由策略详解：Top-K、专家选择、Sigmoid 门控与动态路由（2026 指南）**（原文：MoE Routing Strategies Explained: Top-K, Expert-Choice, Sigmoid Gating and Dynamic Routing (2026 Guide)） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/11/07/moe-routing-strategies-explained/)
   - 每个专家组合（MoE）模型都会对每个 token 重复一个决定：哪些专家应该处理它。该决定属于路由器。MoE 路由策略在每个主要开放模型中塑造质量，负载平衡和服务成本。本指南解释了生产中使用的 7 个路由策略，以及使用每个模型的模型。TL;DR 尺寸：路由器可以从 8 个专家（Mixtral）到 384（DeepSeek-V4-Pro）之间选择，每 token 激活 1 到 8 个。
-- `12:45` **我们的研究发布了 Arete-27B，将 Qwen 3.8-27B 宣传从 22%降至 0.9%**（原文：Nous Research Releases Arete-27B that Cuts Qwen3.8-27B Propaganda From 22% to 0.9%） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/11/07/nous-research-arete-27b-qwen3-8-27b-propaganda-fine-tune/)
-  - 我们的研究发布了 Arete-27B，这是 AlibabasQwen3.8-27B 的监督细节调整。Arete-27B 是一个 27B 开放权重模型，从 Qwens 答案中剥夺了中国国家框架。在 Noss 自己的 803-prompt eval 上，含有宣传的答案从 22%下降到 0.9%。开发人员获得了 Qwen 级的智能体技能，而没有国家一致的答案。权重，评估和训练数据都是公开的。
 
 ## 信源分布
 
@@ -6859,14 +6870,14 @@
 - *The Decoder* 235 条 `███`
 - *The Verge* 172 条 `██`
 - *Wired* 94 条 `█`
-- *Marktechpost* 89 条 `█`
 - *InfoQ AI* 88 条 `█`
+- *Marktechpost* 88 条 `█`
 - *OpenAI* 83 条 `█`
 - *Simon Willison* 63 条 `█`
 - *Ars Technica* 58 条 `█`
 - *NVIDIA Blog* 38 条 `█`
 - *ML Mastery* 34 条 `█`
-- *MIT News AI* 27 条 `█`
+- *MIT News AI* 29 条 `█`
 - *MIT Tech Review* 26 条 `█`
 - *Google Blog* 22 条 `█`
 - *IEEE Spectrum AI* 21 条 `█`
