@@ -34,8 +34,8 @@
 
 - `22:00` **新数据中心展示节能模式**（原文：New Data Center Demos an Energy-Saving Mode） — *IEEE Spectrum AI* · [阅读原文](https://spectrum.ieee.org/aurora-energy-flexible-data-center)
   - 当电网运营商急于满足 AI 数据中心暴涨的用电需求时，有一座数据中心反其道而行之：按电网的需求来建设。这座 96 兆瓦的设施预计 2027 年初投运，收到电网紧张信号时将自动降低用电量，而且方式颇为新颖——不是切换到现场备用电源，而是放慢、暂停和推迟计算工作负载。这一策略与全球其他所有 AI 数据中心截然相反：它们的存在就是为了以尽可能多的电力每秒生成尽可能多的 AI token。
-- `22:00` **这款来自 Amazon 的粉红色小小小的设备四天都听了我的谈话，其他人也听了**（原文：This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/)
-  - Amazon 的「蜜蜂」是一款始终启动的人工智能设备，继续对隐私威胁的设备进行令人不安的袭击。
+- `22:00` **亚马逊这款粉色小装置偷听了我和所有人的对话，长达四天**（原文：This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/)
+  - 亚马逊的 Bee Eclipse 是一款始终开启的 AI 设备，延续了那类威胁隐私的小工具令人不安的涌入趋势。
 - `21:40` **Lumana 完成与 BLAZE VMS 的初步 AI 智能体集成**（原文：Lumana Completes Initial AI Agent Integration with BLAZE VMS） — *Unite.AI* · [阅读原文](https://www.unite.ai/lumana-completes-initial-ai-agent-integration-with-blaze-vms/)
   - Lumana 完成初步集成，将基于 AI 的安全、安保和运营告警接入韩华视觉（Hanwha Vision）的 BLAZE 视频管理系统（VMS），使操作员能在同一控制台查看并采取行动。公司于 2026 年 12 月 9 日宣布该集成，并计划于 2027 年第一季度正式发布。
 - `21:38` **Calyx 完成 1000 万美元 B 轮融资，扩展 AI 家禽供应规划平台**（原文：Calyx Raises $10M Series B to Expand AI Poultry Supply Planning） — *Unite.AI* · [阅读原文](https://www.unite.ai/calyx-raises-10m-series-b-to-expand-ai-poultry-supply-planning/)

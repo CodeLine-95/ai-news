@@ -140,6 +140,10 @@ FINAL = {
         "title": "伊朗用于攻击美国水利设施的恶意软件破坏力强、技术简单，且可能由 AI 编写",
         "summary": "安全公司 Dragos 发现了 Turntag 恶意软件。它并不复杂，却在伊朗针对美国一百多家水利设施的黑客行动中造成了严重破坏。",
     },
+    "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too": {
+        "title": "亚马逊这款粉色小装置偷听了我和所有人的对话，长达四天",
+        "summary": "亚马逊的 Bee Eclipse 是一款始终开启的 AI 设备，延续了那类威胁隐私的小工具令人不安的涌入趋势。",
+    },
     "New Data Center Demos an Energy-Saving Mode": {
         "title": "新数据中心展示节能模式",
         "summary": "当电网运营商急于满足 AI 数据中心暴涨的用电需求时，有一座数据中心反其道而行之：按电网的需求来建设。这座 96 兆瓦的设施预计 2027 年初投运，收到电网紧张信号时将自动降低用电量，而且方式颇为新颖——不是切换到现场备用电源，而是放慢、暂停和推迟计算工作负载。这一策略与全球其他所有 AI 数据中心截然相反：它们的存在就是为了以尽可能多的电力每秒生成尽可能多的 AI token。放慢速度通常不具备商业可行性，因此数据中心正迅速成为电网规模最大、最缺乏灵活性的电力负荷。",

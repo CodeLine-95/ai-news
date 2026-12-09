@@ -4050,5 +4050,6 @@
   "Alice Benchmark Shows the Trade-Off Behind AI Guardrails": "一项由厂商运行的基准测试，在统一测试设置下比较了不同 AI 护栏的漏报攻击与误报情况。",
   "Human-in-the-Loop Is a Training Signal, Not Just a Safety Gate": "企业正急于部署 AI 智能体，其中不少项目举步维艰。Gartner 预计到 2027 年底，超过 40% 的智能体 AI 项目将被取消，原因包括成本上升、业务价值不清和风险控制不足。针对风险控制问题，常见的解决办法是引入人工环节：智能体起草，人类批准，工作继续推进。这合乎逻辑，但它把人当作一道只负责发现错误的闸门。",
   "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded": "安全公司 Dragos 发现了 Turntag 恶意软件。它并不复杂，却在伊朗针对美国一百多家水利设施的黑客行动中造成了严重破坏。",
-  "New Data Center Demos an Energy-Saving Mode": "当电网运营商急于满足 AI 数据中心暴涨的用电需求时，有一座数据中心反其道而行之：按电网的需求来建设。这座 96 兆瓦的设施预计 2027 年初投运，收到电网紧张信号时将自动降低用电量，而且方式颇为新颖——不是切换到现场备用电源，而是放慢、暂停和推迟计算工作负载。这一策略与全球其他所有 AI 数据中心截然相反：它们的存在就是为了以尽可能多的电力每秒生成尽可能多的 AI token。放慢速度通常不具备商业可行性，因此数据中心正迅速成为电网规模最大、最缺乏灵活性的电力负荷。"
+  "New Data Center Demos an Energy-Saving Mode": "当电网运营商急于满足 AI 数据中心暴涨的用电需求时，有一座数据中心反其道而行之：按电网的需求来建设。这座 96 兆瓦的设施预计 2027 年初投运，收到电网紧张信号时将自动降低用电量，而且方式颇为新颖——不是切换到现场备用电源，而是放慢、暂停和推迟计算工作负载。这一策略与全球其他所有 AI 数据中心截然相反：它们的存在就是为了以尽可能多的电力每秒生成尽可能多的 AI token。放慢速度通常不具备商业可行性，因此数据中心正迅速成为电网规模最大、最缺乏灵活性的电力负荷。",
+  "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too": "亚马逊的 Bee Eclipse 是一款始终开启的 AI 设备，延续了那类威胁隐私的小工具令人不安的涌入趋势。"
 }
