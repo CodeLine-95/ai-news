@@ -1,14 +1,14 @@
 # AI 领域重点资讯摘要
 
-> 共 **3249** 条 · 覆盖 **33** 天 · 最后更新 **2026-12-09 17:00**
+> 共 **3250** 条 · 覆盖 **33** 天 · 最后更新 **2026-12-09 18:04**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3249/3249 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3250/3250 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 517 · **融资** 326 · **大模型** 281 · **NVIDIA** 254 · **Google** 198 · **Anthropic** 197 · **OpenAI** 188 · **芯片** 121
+**AI Agent** 517 · **融资** 326 · **大模型** 280 · **NVIDIA** 254 · **Google** 198 · **Anthropic** 197 · **OpenAI** 188 · **芯片** 121
 
 
 ## 2026-12-10（周四）· 1 条
@@ -22,7 +22,7 @@
 - `03:20` **MIT 研究：数据中心产生的污染可从太空探测到**（原文：Data centers can produce pollution that is detectable from space, MIT study finds） — *MIT News AI* · [阅读原文](https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208)
   - 一些人工智能数据中心的耗电量相当于一座小城市。这类设施可容纳数万台昼夜运转的计算机，供电与冷却需要消耗巨额电力。许多数据中心由天然气涡轮机供电，若缺乏排放控制，它们可能成为严重的空气污染来源。如今，MIT 航空航天工程师发现，美国最大的 AI 数据中心之一产生的空气污染可从太空探测到。研究人员表示，这是科学家首次利用卫星观测数据量化一座数据中心的排放。
 
-## 2026-12-09（周三）· 96 条
+## 2026-12-09（周三）· 99 条
 
 **当日要点**
 
@@ -32,6 +32,12 @@
 
 **全部资讯**
 
+- `17:49` **SACR 研究：所有权归属不清、安全检查流于形式，令企业应对 AI 驱动攻击滞后数周**（原文：Unclear ownership and superficial security checks leave companies weeks behind AI-driven attackers, SACR finds） — *The Decoder* · [阅读原文](https://the-decoder.com/unclear-ownership-and-superficial-security-checks-leave-companies-weeks-behind-ai-driven-attackers-sacr-finds/)
+  - 自主 AI 智能体已将漏洞发现变为寻常手段，但企业在修复上仍滞后数周。软件分析师网络研究机构（SACR）的分析指出，这一差距源于三方面：漏洞归属责任不清、安全检查给用户带来虚假的安全感，以及安全市场碎片化。
+- `17:44` **联邦调查局表示，ARTEX 攻击可以在三小时内泄露数据**（原文：FBI Says ARTEX Attacks Can Exfiltrate Data in Under Three Hours） — *Unite.AI* · [阅读原文](https://www.unite.ai/fbi-says-artex-attacks-can-exfiltrate-data-in-under-three-hours/)
+  - 根据 CNBC2026 年 12 月 9 日报道，联邦调查局已经观察到涉及 ARTEX 透测试框架的攻击在不到三个小时内实现数据泄露，压缩了以前可能需要几周或几个月的活动。联邦调查局网络运营副助理总监 Jason Bilnoski 在 2026 年 12 月 8 日接受采访时发表了这些言论，并敦促组织采用机器速度防御，称人类团队无法跟上自动攻击的步伐。
+- `17:32` **Zscaler 推出了调查和控制企业 AI 智能体的工具**（原文：Zscaler Launches Tools to Investigate and Control Enterprise AI Agents） — *Unite.AI* · [阅读原文](https://www.unite.ai/zscaler-launches-tools-to-investigate-and-control-enterprise-ai-agents/)
+  - 部署 AI 智能体的企业于 2026 年 12 月 9 日获得了重建事件和阻止恶意行动的工具，当时 Zscaler 推出了其人工智能安全平台的六个补充版本。该版本结合了活动重播，端点控制和内容检查在端点和云环境中。
 - `16:01` **AI 智能体有身份，Zscaler 希望让它们承担责任**（原文：AI agents have identities. Zscaler wants to hold them accountable） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/09/ai-agents-have-identities-zscaler-wants-to-hold-them-accountable/)
   - 为 AI 智能体赋予身份只是容易的部分。弄清它被构建出来要做什么、并证明它实际做了什么才是难点，而这正是当今大多数企业的薄弱环节所在。Zscaler Inc. 今日宣布的 AI 安全产品瞄准的正是这一缺口。
 - `13:31` **阿布扎比证券交易所上市人形机器人 ETF**（原文：Abu Dhabi Securities Exchange Lists Humanoid Robotics ETF） — *Unite.AI* · [阅读原文](https://www.unite.ai/abu-dhabi-securities-exchange-lists-humanoid-robotics-etf/)
@@ -6837,13 +6843,13 @@
 - `01:23` **埃尔维斯和埃米尼姆的权利持有人正在起诉苏诺**（原文：Elvis and Eminem rights holders are suing Suno） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1029533/elvis-eminem-suno-ai-music-clone-lawsuit)
   - 一群拥有埃尔维斯·普雷斯利音乐的权利人和 Eminem 的一些最大唱片的出版商正在起诉 AI 音乐公司，声称它非法产生模仿这些艺术家的音乐和歌词。普雷斯利诉讼的律师声称苏诺违反了田纳西州的确保像度声音和图像安全（ELVIS）法案，这使得 AI 公司对歌手的声音进行克隆是非法的。
 
-## 2026-11-08（周日）· 11 条
+## 2026-11-08（周日）· 9 条
 
 **当日要点**
 
+- `21:34` **Amazon 为新世界机器人建立了家庭机器人团队** — *Unite.AI*
 - `18:46` **Google 人工智能发布了 Elephant-Goldfish Model Plugin 对于 Spec-First Coding 进行了测量** — *Marktechpost*
 - `18:27` **每个 MoE 模型使用哪种路由？DeepSeek，Qwen，Mixtral，Llama 4,gpt-oss Compared** — *Marktechpost*
-- `22:23` **安德烈·卡帕蒂在一个周末使用 Claude 和 20 年的黑客新闻创建了一个策划的视频平台** — *The Decoder*
 
 **全部资讯**
 
@@ -6865,19 +6871,15 @@
   - Google 已经开源了 Elephant-Goldfish Model（EGM）插件，这是人工智能编码智能体的设计和审查层。The Elephant-Goldfish Model 插件让智能体在编写代码之前编写规格。没有对话历史的新型副客则攻击该规格。Google 说有成千上万的工程师使用它。它很简单：在 Markdown 文件中捕获错误的假设，而不是在拉取请求中。
 - `18:27` **每个 MoE 模型使用哪种路由？DeepSeek，Qwen，Mixtral，Llama 4,gpt-oss Compared**（原文：Which Routing Does Each MoE Model Use? DeepSeek, Qwen, Mixtral, Llama 4, gpt-oss Compared） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/11/08/moe-model-routing-comparison/)
   - 开放混合专家（MoE）模型共享一个想法，但在几乎每个路由细节上不同意。专家计数范围从 8 到 384。Top-k 范围从 1 到 8。有些模型保持总能共享专家；其他则放弃它。TL;DR 尺寸：10 个模型，从 Qwen 3.6-35B-A3B（35B 总数，3B 活跃）到 DeepSeek-V4-Pro（1.6T 总数，49B 活跃）。
-- `18:00` **世界模型很快就会成为不可避免的。这里是你需要知道的东西**（原文：World Models Will Soon Be Inescapable. Here’s What You Need to Know） — *Wired* · [阅读原文](https://www.wired.com/story/world-models-will-soon-be-inescapable-what-you-need-to-know/)
-  - 通过将人工智能从文本转移到 3D 空间，世界模型模拟了现实世界的物理学，教导机器人和自动驾驶汽车如何导航现实。
-- `17:50` **人工智能编码智能体仍然需要人类在现实世界的测试中完成四项任务中几乎三项**（原文：AI coding agents still need human cleanup on nearly three out of four tasks in a real-world test） — *The Decoder* · [阅读原文](https://the-decoder.com/ai-coding-agents-still-need-human-cleanup-on-nearly-three-out-of-four-tasks-in-a-real-world-test/)
-  - Alibaba 的新编码智能体基准，Co-Design Bench，在实际用户请求上测试了 AI 智能体，这已经使他们陷入了实践中。即使是顶级执行者 GPT-6 Astra 也完全解决了只有 26.4%的任务。在旧基准上，相同的模型得分超过 99%。
 
 ## 信源分布
 
-- *Unite.AI* 1543 条 `████████████████████`
+- *Unite.AI* 1545 条 `████████████████████`
 - *SiliconANGLE* 359 条 `█████`
 - *TechCrunch* 282 条 `████`
 - *The Decoder* 235 条 `███`
 - *The Verge* 172 条 `██`
-- *Wired* 94 条 `█`
+- *Wired* 93 条 `█`
 - *InfoQ AI* 88 条 `█`
 - *Marktechpost* 87 条 `█`
 - *OpenAI* 83 条 `█`
