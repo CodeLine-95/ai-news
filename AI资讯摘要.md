@@ -1,17 +1,17 @@
 # AI 领域重点资讯摘要
 
-> 共 **3370** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-10 04:59**
+> 共 **3380** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-10 05:59**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3370/3370 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3380/3380 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 545 · **融资** 346 · **大模型** 284 · **NVIDIA** 252 · **Google** 211 · **Anthropic** 202 · **OpenAI** 198 · **芯片** 123
+**AI Agent** 546 · **融资** 348 · **大模型** 284 · **NVIDIA** 253 · **Google** 211 · **Anthropic** 203 · **OpenAI** 200 · **芯片** 124
 
 
-## 2026-12-10（周四）· 68 条
+## 2026-12-10（周四）· 78 条
 
 **当日要点**
 
@@ -21,6 +21,26 @@
 
 **全部资讯**
 
+- `05:51` **DealerCopilot 完成 500 万美元种子轮融资，扩展经销商 AI 服务工具**（原文：DealerCopilot Raises $5M Seed to Expand AI Service-Lane Tools） — *Unite.AI* · [阅读原文](https://www.unite.ai/dealercopilot-raises-5m-seed-to-expand-ai-service-lane-tools/)
+  - DealerCopilot 于 2026 年 12 月 9 日宣布完成由 Autotech Ventures 领投的超额认购 500 万美元种子轮融资，用于扩展面向经销商服务部门的 AI 工具。资金将支持 WriteIQ 的更大规模推广——这款软件帮助服务顾问为与客户预约做好准备。预约前，顾问可通过 WriteIQ 查看客户与车辆的整合信息，包括过往维修记录。
+- `05:48` **NVIDIA 将首席执行官黄仁勋的薪酬降至 1 美元**（原文：Nvidia has reduced CEO Jensen Huang’s salary to $1） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/)
+  - 在周三收盘后提交的一份 8-K 公告中，公司宣布首席执行官黄仁勋的薪酬将在本财年结束前降至 1 美元。
+- `05:37` **IBM 与 AWS 将企业 AI 智能体计划与后量子迁移相结合**（原文：IBM and AWS Tie Enterprise AI Agent Plans to Post-Quantum Migration） — *Unite.AI* · [阅读原文](https://www.unite.ai/ibm-and-aws-tie-enterprise-ai-agent-plans-to-post-quantum-migration/)
+  - IBM 与亚马逊云科技（AWS）正成立一个联合咨询与工程团队，帮助企业在向抗量子密码迁移的过程中将 AI 智能体接入核心业务系统。2026 年 12 月 9 日公布的 IBM AWS Transformation Group（IATG）整合了规划中的 IBM 认证智能体、应用现代化、受监管行业运营及密码服务。这些为拟议中的服务，而非已报告完成的客户部署。
+- `05:30` **Anthropic 在 Messages API 中全面开放异步工具**（原文：Anthropic Makes Async Tools Generally Available in the Messages API） — *Unite.AI* · [阅读原文](https://www.unite.ai/anthropic-makes-async-tools-generally-available-in-the-messages-api/)
+  - 在 Messages API 中使用受支持 Claude 模型的开发者，现可借助异步工具让 Claude 在长时间工具运行期间执行其他工作；Anthropic 于 2026 年 12 月 9 日宣布该功能正式可用。该功能同样适用于 Claude Managed Agents（仍处公开测试阶段），使智能体及其子智能体在工具运行时可继续工作并回复消息。
+- `05:23` **Labcorp 将化验结果与按需检测预约接入 ChatGPT**（原文：Labcorp Links Lab Results and OnDemand Test Booking to ChatGPT） — *Unite.AI* · [阅读原文](https://www.unite.ai/labcorp-links-lab-results-and-ondemand-test-booking-to-chatgpt/)
+  - MyLabcorp 账户持有人现在可将可用的化验结果连接到 ChatGPT 的 Health 功能，无需额外支付 Labcorp 连接费用，随后即可询问近期结果或为就诊准备问题。Labcorp 于 2026 年 12 月 9 日宣布与 OpenAI 的合作，还为用户提供了从聊天机器人跳转到 Labcorp OnDemand 的路径，在那里可购买符合条件的检测项目，并在全美 2200…
+- `05:21` **Exa 再融资 5 亿美元，助力 AI 应用搜索网络**（原文：Exa raises $500M more to help AI applications search the web） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/09/exa-raises-500m-more-to-help-ai-applications-search-the-web/)
+  - 为人工智能应用开发搜索工具的初创公司 Exa Labs Inc. 已以 70 亿美元估值完成 5 亿美元融资，由 Menlo Ventures 领投。据《财富》今日报道，TCV、Tiger Global、Evantic Capital 和 Sapphire Ventures 也参与了投资。
+- `05:17` **World Mechanics 成立并获 3000 万美元融资，探究驱动机器人的 AI 内部机制**（原文：World Mechanics launches with $30 million to peer inside the AI that powers robots） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/)
+  - 这家新实验室表示将深入神经网络内部，探究生成式 AI 如何理解物理世界。
+- `05:15` **解密短信显示 Alice Huang 涉嫌参与向中国走私 NVIDIA 芯片**（原文：Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China） — *Ars Technica* · [阅读原文](https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/)
+  - 本周，美国首次着手起诉三名被指控帮助 Megaspeed 等公司违反美国出口管制、向中国走私 NVIDIA 芯片的男子。在司法部一份新闻稿中，官员们称短信暴露了一场涉及一名 52 岁中国公民邵树伟（音，「Sam」Shao）、一名 71 岁美国公民 Yih-Shyan「Wally」Liaw 以及一名 53 岁中国台湾公民张瑞仓（音，「Steven」Chang）的数十亿美元阴谋。
+- `05:09` **霍利提议对 AI 数据中心项目实施有条件的一年期暂停**（原文：Hawley Proposes Conditional One-Year Pause on AI Data Center Projects） — *Unite.AI* · [阅读原文](https://www.unite.ai/hawley-proposes-conditional-one-year-pause-on-ai-data-center-projects/)
+  - 根据参议员 Josh Hawley 于 2026 年 12 月 9 日提出的立法，大型 AI 数据中心的建设与升级将在法案通过后暂停一年，除非项目满足涉及居民公用事业费率、信息披露、社区意见和土地所有者补偿的要求。《AI 数据中心暂停法案》不会立即生效禁止，符合要求的项目在暂停期内可继续推进。
+- `05:00` **OpenAI「重度用户」正在推高用水与能源消耗**（原文：OpenAI ‘Power Users’ Are Driving Up Water and Energy Use） — *Wired* · [阅读原文](https://www.wired.com/story/openai-power-users-water-and-energy-use/)
+  - 一份新报告揭示了单次查询的资源成本，但该公司仍未披露其整体用水或能源使用量。
 - `04:53` **霍利参议员提出数据中心暂停法案，为共和党人首次**（原文：Senator Hawley introduces a data center moratorium bill, the first from a Republican） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/)
   - 中期选举显示数据中心在选民中多么不受欢迎，共和党议员此后可能面临更大的选民压力。
 - `04:46` **Cloudflare 重写开源安全审计技能，用于 AI 代码审查**（原文：Cloudflare Rebuilds Open-Source Security Skill for AI Code Audits） — *Unite.AI* · [阅读原文](https://www.unite.ai/cloudflare-rebuilds-open-source-security-skill-for-ai-code-audits/)
@@ -37,8 +57,8 @@
   - Astrocade 完成由红杉资本与 Peak XV 联合领投、谷歌风投（Google Ventures）参投的 6000 万美元 B-1 轮融资，用于扩张其 AI 驱动的游戏与互动内容平台。2026 年 12 月 9 日的融资公告使这家公司累计融资额达到 1.25 亿美元，用户数与游戏数量同步快速增长。
 - `04:04` **AI 的杰文斯悖论可能正在失去动力**（原文：AI’s Jevons paradox may be losing steam） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/)
   - 来自城堡证券（Citadel Securities）和企业支出平台 Ramp 的新研究表明，曾为 AI 基础设施支出热潮提供支撑的「杰文斯悖论」正开始显现裂痕。
-- `03:58` **Claude 探索对重复使用共享文物的 Beta**（原文：Anthropic Launches Claude Explore Beta for Reusing Shared Artifacts） — *Unite.AI* · [阅读原文](https://www.unite.ai/anthropic-launches-claude-explore-beta-for-reusing-shared-artifacts/)
-  - 2026 年 12 月 9 日，Anthropic 推出了 Claude Explore 在 Beta 中，为符合条件的团队和企业组织提供了一个网页和桌面页面，以便找到同事文物，这些文物是通过向 Claude 描述它们的工具和其他创作。员工可以调整这些文物，而不是构建重复工具，而一个独立的公共画廊允许任何人在没有登录的情况下浏览选定的作品；公开页面在欧盟和英国无法使用。
+- `03:58` **Anthropic 推出 Claude Explore 测试版，支持复用共享「工件」**（原文：Anthropic Launches Claude Explore Beta for Reusing Shared Artifacts） — *Unite.AI* · [阅读原文](https://www.unite.ai/anthropic-launches-claude-explore-beta-for-reusing-shared-artifacts/)
+  - 2026 年 12 月 9 日，Anthropic 推出 Claude Explore 测试版，为符合条件的团队与企业组织提供网页和桌面入口，用于查找同事制作的「工件」——即通过向 Claude 描述而生成的工具和其他创作成果。员工可改造这些工件，而不必重复造轮子；另设独立公共画廊，任何人无需登录即可浏览精选作品；该公共页面在欧盟和英国不可用。
 - `03:52` **Nscale 终止收购 Anyscale，改为建立推理合作伙伴关系**（原文：Nscale Replaces Anyscale Takeover with Inference Partnership） — *Unite.AI* · [阅读原文](https://www.unite.ai/nscale-replaces-anyscale-takeover-with-inference-partnership/)
   - Nscale 与 Anyscale 已共同终止原定的收购计划，转而以战略合作伙伴关系取而代之，两家公司均保持独立。在 2026 年 12 月 9 日的公告中，Nscale 表示双方将通过 OpenRouter 提供由 Nscale 基础设施驱动的、Anyscale 构建的推理服务，现有客户合同与支持安排不变。
 - `03:45` **Siri 幕后推手想让在线购物不再充满骗局**（原文：The Guy Behind Siri Wants to Make Online Shopping Less Scammy） — *Wired* · [阅读原文](https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/)
@@ -53,18 +73,18 @@
   - Rivian 计划将 Anthropic 的 Claude 集成到 Rivian Assistant 中，把车载系统从车辆控制扩展到由语音处理的工作、购物和个人任务。该公司于 2026 年 12 月 9 日在第二届 Autonomy & AI Day 上宣布该计划，并进行了早期演示，而非正式上线；现场预览的其他 Assistant 升级计划于 2027 年推出，部分会在年初落地。
 - `03:20` **MIT 研究：数据中心产生的污染可从太空探测到**（原文：Data centers can produce pollution that is detectable from space, MIT study finds） — *MIT News AI* · [阅读原文](https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208)
   - 一些人工智能数据中心的耗电量相当于一座小城市。这类设施可容纳数万台昼夜运转的计算机，供电与冷却需要消耗巨额电力。许多数据中心由天然气涡轮机供电，若缺乏排放控制，它们可能成为严重的空气污染来源。如今，MIT 航空航天工程师发现，美国最大的 AI 数据中心之一产生的空气污染可从太空探测到。研究人员表示，这是科学家首次利用卫星观测数据量化一座数据中心的排放。
-- `03:14` **据报道，美国中央情报局首次与美国私人 AI 公司分享了密钥的情报**（原文：The CIA is reportedly sharing top-secret intelligence with private US AI companies for the first time） — *The Decoder* · [阅读原文](https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/)
-  - 根据「华盛顿邮报」报道，中央情报局正在与美国领先的公司，如 OpenAI，Anthropic 和 Google 分享中国人工智能研究的最高机密情报。一个新的单位专门为此努力而建立。这次转变违反了长期以来禁止与私人公司分享间调查结果的规则。
-- `03:14` **纳税 GPT 调查：18%的人表示 AI 改变了他们的公司服务，定价或员工**（原文：TaxGPT Survey: 18% Say AI Changed Their Firm’s Services, Pricing or Staffing） — *Unite.AI* · [阅读原文](https://www.unite.ai/taxgpt-ai-adoption-study-tax-firm-workflows/)
-  - 一项针对已经使用人工智能的 572 名税务专业人员的 TaxGPT 调查发现，很少有人说它改变了他们的公司的销售，收费或员工参与方式。
-- `03:11` **超手发布了 F1 精华手，配备了无皮的生物关节**（原文：Hyperhands Unveils F1 Dexterous Hand With Pin-Free Bionic Joints） — *Unite.AI* · [阅读原文](https://www.unite.ai/hyperhands-unveils-f1-dexterous-hand-with-pin-free-bionic-joints/)
-  - F1Tendon-Driven Bionic Dexterous Hand 在迪拜举行的 GITEX Global 2026 展览会上首次亮相，该公司于 2026 年 12 月 9 日宣布。凭借 37 度自由度（DOF），这款手将无的生物关节和部驱动的传输结合在一起，旨在为在现实环境中执行复杂任务的机器人进行更适应性，更精确，更像人类的操纵。迪拜的演讲超越了单个硬件组件。
-- `03:09` **胆拖带来了 CRM 和后办公室工作流程到 ChatGPT**（原文：BoldTrail Brings CRM and Back-Office Workflows to ChatGPT） — *Unite.AI* · [阅读原文](https://www.unite.ai/boldtrail-brings-crm-and-back-office-workflows-to-chatgpt/)
-  - 通过单独的 BoldTrail 和 BoldTrail BackOffice 插件，房地产经纪人，团队领导者和经纪人现在可以在 ChatGPT 中处理客户关系管理（CRM），交易和佣金。连接将销售和运营记录集成到一个助理中，同时保持每个用户在现有 BoldTrail 帐户的权限中。
-- `03:00` **Claude 的新探索页面将让你找到由你的同事创造的文物**（原文：Claude’s new explore page will let you find artifacts created by your colleagues） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/)
-  - Anthropic 还正在发布一个公共文物的策划页面。
-- `02:56` **LlamaIndex 推出评估测试文件 AI 质量和成本**（原文：LlamaIndex Launches Evaluate to Test Document AI Quality and Cost） — *Unite.AI* · [阅读原文](https://www.unite.ai/llamaindex-launches-evaluate-to-test-document-ai-quality-and-cost/)
-  - 文件人工智能团队现在可以使用 LlamaParse 中的评估来测试对自己的文件的分析和提取，并将质量分数和分数中的处理成本一起显示。LlamaIndex 于 2026 年 12 月 9 日推出了工作流程，提供了一个控制的方式来将层次和配置与用户审查的地面真相进行比较。一个免费的内置样本组，准备的地面真相让用户在上传自己的文件之前尝试这个过程。
+- `03:14` **据报道，美国中央情报局首次向美国私营 AI 公司共享最高机密情报**（原文：The CIA is reportedly sharing top-secret intelligence with private US AI companies for the first time） — *The Decoder* · [阅读原文](https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/)
+  - 据《华盛顿邮报》报道，美国中央情报局（CIA）正在向 OpenAI、Anthropic、Google 等美国领先企业共享有关中国 AI 研究的最高机密情报，并专门为此成立了一个新部门。此举打破了长期以来的规定，即不得与私营公司分享间谍活动成果。
+- `03:14` **TaxGPT 调查：18% 受访者称 AI 改变了所在公司的服务、定价或人员配置**（原文：TaxGPT Survey: 18% Say AI Changed Their Firm’s Services, Pricing or Staffing） — *Unite.AI* · [阅读原文](https://www.unite.ai/taxgpt-ai-adoption-study-tax-firm-workflows/)
+  - TaxGPT 对 572 名已使用 AI 的税务专业人士开展的调查发现，很少有人表示 AI 改变了其公司的销售内容、收费方式或项目人员配置。
+- `03:11` **Hyperhands 发布 F1 灵巧手，采用无销钉仿生关节**（原文：Hyperhands Unveils F1 Dexterous Hand With Pin-Free Bionic Joints） — *Unite.AI* · [阅读原文](https://www.unite.ai/hyperhands-unveils-f1-dexterous-hand-with-pin-free-bionic-joints/)
+  - Hyperhands 于 2026 年 12 月 9 日宣布，其 F1 肌腱驱动仿生灵巧手在迪拜 GITEX Global 2026 展会上完成海外首秀。该手拥有 37 个自由度（DOF），结合无销钉仿生关节与肌腱驱动传动，旨在让机器人在真实环境中执行复杂任务时具备更强的适应性、精度与类人操作能力。迪拜的展示不止于单一硬件组件。
+- `03:09` **BoldTrail 将 CRM 与后台办公工作流带入 ChatGPT**（原文：BoldTrail Brings CRM and Back-Office Workflows to ChatGPT） — *Unite.AI* · [阅读原文](https://www.unite.ai/boldtrail-brings-crm-and-back-office-workflows-to-chatgpt/)
+  - Inside Real Estate 在一份公司新闻稿中宣布，房地产经纪人、团队负责人和经纪商现在可通过 BoldTrail 与 BoldTrail BackOffice 两个独立插件，在 ChatGPT 中处理客户关系管理（CRM）、交易和佣金事务。这些连接将销售与运营记录整合到同一个助理中，同时确保每位用户仍受其现有 BoldTrail 账户权限的约束。
+- `03:00` **Claude 新探索页面可查找同事创建的「工件」**（原文：Claude’s new explore page will let you find artifacts created by your colleagues） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/)
+  - Anthropic 还将发布一个精选的公共「工件」页面。
+- `02:56` **LlamaIndex 推出 Evaluate，测试文档 AI 的质量与成本**（原文：LlamaIndex Launches Evaluate to Test Document AI Quality and Cost） — *Unite.AI* · [阅读原文](https://www.unite.ai/llamaindex-launches-evaluate-to-test-document-ai-quality-and-cost/)
+  - 文档 AI 团队现在可使用 LlamaParse 中的 Evaluate，对自己的文档测试解析与提取效果，并同时查看质量分数与以积分计的处理成本。LlamaIndex 于 2026 年 12 月 9 日推出该工作流，提供一种可控方式，将不同层级和配置与经用户审核的基准真相进行比较。内置的免费样本集附带准备好的基准真相，让用户上传自己的文件前即可试用该流程。
 - `02:52` **Evolve Orchestrate 为受监管行业的服务工作流带来管控能力**（原文：Evolve Orchestrate Brings Controls to Regulated Service Workflows） — *Unite.AI* · [阅读原文](https://www.unite.ai/evolve-orchestrate-brings-controls-to-regulated-service-workflows/)
   - Zenarate 于 2026 年 12 月 9 日正式推出 Evolve Orchestrate，为企业提供一个平台，可从初始触发到结案全程协调客服案例，串联 AI 智能体、人工团队与企业系统。它支持跨行业的复杂服务工作流，重点面向银行、信用合作社与保险公司。由业务定义的规则管控必需步骤、时限与审批，确保关键操作不依赖 AI 自行裁量。
 - `02:51` **OpenAI 称其内部模型由算力驱动的跃升解锁了「令人兴奋的前沿能力」**（原文：OpenAI says its internal model's compute-driven jump unlocks "exciting frontier capabilities"） — *The Decoder* · [阅读原文](https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/)
@@ -158,7 +178,7 @@
 - `00:00` **马自达与 OpenAI 如何借助 Astra 重新思考汽车设计**（原文：How Mazda and OpenAI are rethinking automotive design with Astra） — *OpenAI* · [阅读原文](https://openai.com/index/mazda-openai-automotive-design-astra)
   - 马自达与 OpenAI 探索将 AI 智能体用于汽车设计，通过仿真测试碰撞部件、改进空气动力学，并为未来研究提供依据。
 
-## 2026-12-09（周三）· 166 条
+## 2026-12-09（周三）· 167 条
 
 **当日要点**
 
@@ -308,6 +328,8 @@
   - 据 CNBC 2026 年 12 月 9 日报道，FBI 已观察到涉及 ARTEX 渗透测试框架的攻击在三小时内即可实现数据外泄，将过去可能需要数周甚至数月的活动大幅压缩。FBI 网络行动副助理总监 Jason Bilnoski 在 2026 年 12 月 8 日接受采访时作出上述表态，并敦促组织采用机器速度的防御，称人类团队无法跟上自动化攻击的节奏。
 - `17:32` **Zscaler 推出调查与管控企业 AI 智能体的工具**（原文：Zscaler Launches Tools to Investigate and Control Enterprise AI Agents） — *Unite.AI* · [阅读原文](https://www.unite.ai/zscaler-launches-tools-to-investigate-and-control-enterprise-ai-agents/)
   - 2026 年 12 月 9 日，Zscaler 为其 AI 安全平台推出六项新增功能，部署 AI 智能体的企业由此获得了重建事件经过和阻止恶意操作的工具。该版本在端点与云环境中结合了活动回放、端点管控和内容检查能力。
+- `17:00` **人工智能使用了多少水和电力？**（原文：How much water and electricity does AI use?） — *OpenAI* · [阅读原文](https://openai.com/index/how-much-water-and-electricity-does-ai-use)
+  - 新的研究估计了回答 ChatGPT 和 Codex 查询所使用的能量，水和排放量。探索发现，方法和限制。
 - `16:01` **AI 智能体有身份，Zscaler 希望让它们承担责任**（原文：AI agents have identities. Zscaler wants to hold them accountable） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/09/ai-agents-have-identities-zscaler-wants-to-hold-them-accountable/)
   - 为 AI 智能体赋予身份只是容易的部分。弄清它被构建出来要做什么、并证明它实际做了什么才是难点，而这正是当今大多数企业的薄弱环节所在。Zscaler Inc. 今日宣布的 AI 安全产品瞄准的正是这一缺口。
 - `13:31` **阿布扎比证券交易所上市人形机器人 ETF**（原文：Abu Dhabi Securities Exchange Lists Humanoid Robotics ETF） — *Unite.AI* · [阅读原文](https://www.unite.ai/abu-dhabi-securities-exchange-lists-humanoid-robotics-etf/)
@@ -6741,8 +6763,8 @@
   - 2026 年 11 月 10 日，Quantinuum 和 RIKEN 宣布了扩大合作伙伴关系，完成了 Reimeis 升级到 56 量子位系统模型 H2。计划包括共同努力实现一个耐缺陷的与日本制造的量子计算机和一个独立的软银协议，以探索将量子-AI 混合服务带到日本 AI 数据中心。瑞肯在 Wako 校园举行了一场仪式，标志着扩张。
 - `15:28` **介绍我们的最小，最有效的模型：Muse Ember**（原文：Introducing Our Smallest, Most Efficient Model: Muse Ember） — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Nov/10/muse-ember/)
   - 介绍我们的最小，最有效的模型：Muse Ember Meta AI 刚刚推出了他们在 Claude Haiku/GPT Luna 类别中的入口：Muse Ember，他们描述为：[...]我们的最小，最有效的模型，旨在执行复杂的推理，工作智能体整天重复：工具调用，编码子任务，路由，提取和长文档解析。
-- `15:24` **云匠将 AI 智能体技能置于人工物注册管理下**（原文：Cloudsmith Puts AI Agent Skills Under Artifact Registry Controls） — *Unite.AI* · [阅读原文](https://www.unite.ai/cloudsmith-puts-ai-agent-skills-under-artifact-registry-controls/)
-  - 2026 年 11 月 9 日，Cloudsmith 在 KubeCon 上宣布了一份 AI 智能体技能注册表，将其文物管理平台扩展到人工智能编码智能体使用的指令文件和脚本。该版本在现有软件包中增加了技能来源，版本和访问控制。技能和 Claude 插件现在位于 Cloudsmith 的多格式存储库中，该公司表示支持超过 30 个文物格式。
+- `15:24` **Cloudsmith 将 AI 智能体技能纳入制品仓库管控**（原文：Cloudsmith Puts AI Agent Skills Under Artifact Registry Controls） — *Unite.AI* · [阅读原文](https://www.unite.ai/cloudsmith-puts-ai-agent-skills-under-artifact-registry-controls/)
+  - 2026 年 11 月 9 日，Cloudsmith 在 KubeCon 上宣布推出 AI 智能体技能注册表，将其制品管理平台扩展到 AI 编码智能体使用的指令文件与脚本。该版本在现有软件包基础上增加了技能来源、版本与访问控制。技能与 Claude 插件现存放于 Cloudsmith 的多格式仓库中，该公司称其支持超过 30 种制品格式。
 - `15:00` **在英国政府网站上发现的安全缺陷是 God-Tier 信息**（原文：Security Flaws Across UK Government Sites Exposed ‘God-Tier’ Information） — *Wired* · [阅读原文](https://www.wired.com/story/security-flaws-across-uk-government-sites-exposed-god-tier-information/)
   - 一位研究人员通过公开可用的代码搜索，发现多个部门的私人信息处于危险之中。
 - `15:00` **鼠 AI 现在可以追踪 30 多种语言的对话**（原文：Otter AI can now follow conversations across 30+ languages） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/09/otter-ai-can-now-follow-conversations-across-30-languages/)
@@ -6928,7 +6950,7 @@
 - `00:12` **介质的新 TK 应用程序将人工智能援助直接带入编写过程中**（原文：Medium’s new TK app brings AI assistance directly into the writing process） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/09/mediums-new-tk-app-brings-ai-assistance-directly-into-the-writing-process/)
   - 介质的新写作应用程序采用人工智能辅助的写作，尽管技术在出版方面的作用越来越引起争议。
 
-## 2026-11-09（周一）· 82 条
+## 2026-11-09（周一）· 81 条
 
 **当日要点**
 
@@ -7100,22 +7122,20 @@
   - Nvidia 公司首席执行官黄仁勋在 2026 年 7 月 16 日星期四在日本东京举行的公司「日本人工智能生态系统」接待会后参加了新闻发布会。日本计划从 Nvidia 公司购买 27,500 个下一代的鲁宾芯片，以构建机器人家用基础人工智能模型。
 - `06:26` **(parse_number（）作为一个 SQLite 扩展：C vs Rust**（原文：parse_number() as a SQLite extension: C vs Rust） — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Nov/8/sqlite-parse-number-c-vs-rust/)
   - 研究：parse_number（）作为一个 SQLite 扩展：C vs Rust 我在散步狗当我好奇写一个 SQLite C 扩展将添加 parse_number（）函数如何将像 -$1,234.56 或'12.5%'这样的字符串转化为数值，可以总和排序。
-- `05:00` **公司表示，它正在调查首席执行官黄仁勋与可能的中国间关系**（原文：Nvidia says it’s investigating CEO Jensen Huang’s relationship with possible Chinese spy） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/08/nvidia-says-its-investigating-ceo-jensen-huangs-relationship-with-possible-chinese-spy/)
-  - 在向公司发送的备忘录中，黄承认自己有了情侣关系。
 
 ## 信源分布
 
-- *Unite.AI* 1628 条 `████████████████████`
-- *SiliconANGLE* 367 条 `█████`
-- *TechCrunch* 293 条 `████`
+- *Unite.AI* 1633 条 `████████████████████`
+- *SiliconANGLE* 368 条 `█████`
+- *TechCrunch* 294 条 `████`
 - *The Decoder* 237 条 `███`
 - *The Verge* 173 条 `██`
-- *Wired* 95 条 `█`
+- *Wired* 96 条 `█`
 - *InfoQ AI* 91 条 `█`
 - *Marktechpost* 87 条 `█`
-- *OpenAI* 85 条 `█`
+- *OpenAI* 86 条 `█`
 - *Simon Willison* 63 条 `█`
-- *Ars Technica* 58 条 `█`
+- *Ars Technica* 59 条 `█`
 - *NVIDIA Blog* 38 条 `█`
 - *ML Mastery* 35 条 `█`
 - *MIT News AI* 33 条 `█`
