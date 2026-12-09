@@ -1,17 +1,17 @@
 # AI 领域重点资讯摘要
 
-> 共 **3237** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-09 08:07**
+> 共 **3239** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-09 09:19**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3237/3237 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3239/3239 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 516 · **融资** 325 · **大模型** 279 · **NVIDIA** 254 · **Google** 198 · **Anthropic** 197 · **OpenAI** 186 · **芯片** 121
+**AI Agent** 516 · **融资** 326 · **大模型** 279 · **NVIDIA** 254 · **Google** 198 · **Anthropic** 197 · **OpenAI** 186 · **芯片** 121
 
 
-## 2026-12-09（周三）· 83 条
+## 2026-12-09（周三）· 85 条
 
 **当日要点**
 
@@ -21,6 +21,10 @@
 
 **全部资讯**
 
+- `09:18` **Overland AI 融资 3.6 亿美元，研发自主军用车辆**（原文：Overland AI raises $360M to develop autonomous military vehicles） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/08/overland-ai-raises-360m-to-develop-autonomous-military-vehicles/)
+  - 为美国军方研发自动驾驶车辆的初创公司 Overland AI Inc. 已筹集 3.6 亿美元资金，其中包括由 Benchmark 领投的 3 亿美元股权融资轮。Overland AI 今日表示，NEA、Sands Capital 及其他多家投资方也参与了本轮融资。
+- `08:47` **Foil 将 AI 智能体检测与早期访问浏览器相结合**（原文：Foil Combines AI-Agent Detection With an Early-Access Browser） — *Unite.AI* · [阅读原文](https://www.unite.ai/foil-combines-ai-agent-detection-with-an-early-access-browser/)
+  - Foil 以双线策略切入 AI 智能体安全：一方面提供软件，帮助企业识别并拦截滥用型自动化；另一方面推出浏览器，让可信智能体能够穿过机器人防御机制正常工作。Nikita Bier 于 2026 年 12 月 8 日宣布该公司成立，称他与 Alain Meier 共同创立，并将在 Meier 领导初创公司期间担任顾问。
 - `07:54` **埃隆·马斯克的 Tesla-SpaceX 超级合并本就难以成立**（原文：Elon Musk’s Tesla-SpaceX mega-merger was never going to add up） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/)
   - 一连串原因最终让这场合并告吹。即便如此，这两家公司仍会继续走近。
 - `07:54` **Meta 发布 Muse Ember 1.1，效率大幅提升**（原文：Meta launches Muse Ember 1.1 with major efficiency improvements） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/08/meta-launches-muse-ember-1-1-with-major-efficiency-improvements/)
@@ -6839,8 +6843,8 @@
 
 ## 信源分布
 
-- *Unite.AI* 1535 条 `████████████████████`
-- *SiliconANGLE* 356 条 `█████`
+- *Unite.AI* 1536 条 `████████████████████`
+- *SiliconANGLE* 357 条 `█████`
 - *TechCrunch* 282 条 `████`
 - *The Decoder* 235 条 `███`
 - *The Verge* 172 条 `██`

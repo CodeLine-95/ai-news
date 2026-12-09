@@ -4008,6 +4008,8 @@ TITLE_OVERRIDES = {
     'Samsung Signs Agreement to Acquire Modexus for AI Data Center Cooling': '三星签署协议收购 Modexus，加码 AI 数据中心冷却业务',
     'Meta launches Muse Ember 1.1 with major efficiency improvements': 'Meta 发布 Muse Ember 1.1，效率大幅提升',
     'Elon Musk’s Tesla-SpaceX mega-merger was never going to add up': '埃隆·马斯克的 Tesla-SpaceX 超级合并本就难以成立',
+    'Overland AI raises $360M to develop autonomous military vehicles': 'Overland AI 融资 3.6 亿美元，研发自主军用车辆',
+    'Foil Combines AI-Agent Detection With an Early-Access Browser': 'Foil 将 AI 智能体检测与早期访问浏览器相结合',
 }
 
 SUMMARY_OVERRIDES = {
@@ -8012,4 +8014,6 @@ SUMMARY_OVERRIDES = {
     'Samsung Signs Agreement to Acquire Modexus for AI Data Center Cooling': '两家公司于 2026 年 12 月 8 日宣布，三星电子已签署最终协议，以每股 267.35 美元现金收购 Modexus Solutions，交易对 Modexus 的股权估值约 145 亿美元。这项拟议收购将拓展三星的 AI 数据中心冷却业务，预计于 2027 年年中完成，仍需获得股东与监管机构批准。双方董事会已一致批准该协议。',
     'Meta launches Muse Ember 1.1 with major efficiency improvements': 'Meta Platforms 今日发布 Muse Ember 1.1，这是一款针对成本敏感型任务优化的人工智能模型，设计上可与能力更强的前沿模型配合使用。',
     'Elon Musk’s Tesla-SpaceX mega-merger was never going to add up': '一连串原因最终让这场合并告吹。即便如此，这两家公司仍会继续走近。',
+    'Overland AI raises $360M to develop autonomous military vehicles': '为美国军方研发自动驾驶车辆的初创公司 Overland AI Inc. 已筹集 3.6 亿美元资金，其中包括由 Benchmark 领投的 3 亿美元股权融资轮。Overland AI 今日表示，NEA、Sands Capital 及其他多家投资方也参与了本轮融资。',
+    'Foil Combines AI-Agent Detection With an Early-Access Browser': 'Foil 以双线策略切入 AI 智能体安全：一方面提供软件，帮助企业识别并拦截滥用型自动化；另一方面推出浏览器，让可信智能体能够穿过机器人防御机制正常工作。Nikita Bier 于 2026 年 12 月 8 日宣布该公司成立，称他与 Alain Meier 共同创立，并将在 Meier 领导初创公司期间担任顾问。',
 }
