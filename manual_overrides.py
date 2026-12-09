@@ -4017,6 +4017,10 @@ TITLE_OVERRIDES = {
     'OpenAI Details AI-Assisted Response to Critical NemesIIS Flaw': 'OpenAI 详述借助 AI 应对关键漏洞 NemesIIS 的过程',
     'Data centers can produce pollution that is detectable from space, MIT study finds': 'MIT 研究：数据中心产生的污染可从太空探测到',
     'MIT hosts first annual gathering of Leinweber Physics Postdoctoral Fellows to discuss the future of physics': 'MIT 举办首届莱因贝尔物理学博士后年度聚会，探讨物理学的未来',
+    'Abu Dhabi Securities Exchange Lists Humanoid Robotics ETF': '阿布扎比证券交易所上市人形机器人 ETF',
+    'MIT’s Network of Theseus Converts AI Models for Efficient Deployment': 'MIT 的「忒修斯网络」转换 AI 模型以实现高效部署',
+    'Geekplus Ships Gino 1 Humanoids for Live Warehouse Validation': '极智嘉出货 Gino 1 人形机器人，投入真实仓库验证',
+    'Designing deep-learning models that require less memory and power when deployed': '设计部署时更省内存与功耗的深度学习模型',
 }
 
 SUMMARY_OVERRIDES = {
@@ -8030,4 +8034,8 @@ SUMMARY_OVERRIDES = {
     'OpenAI Details AI-Assisted Response to Critical NemesIIS Flaw': '在微软发布针对关键 .NET Framework 漏洞的修复之前，OpenAI 与 Searchlight Cyber 利用 AI 梳理 NemesIIS 在微软产品中的影响范围，并准备临时防御措施。OpenAI 于 2026 年 12 月 8 日披露，两家公司此前在 12 月 2 日向微软提交联合报告，随后开展了协同应对。',
     'Data centers can produce pollution that is detectable from space, MIT study finds': '一些人工智能数据中心的耗电量相当于一座小城市。这类设施可容纳数万台昼夜运转的计算机，供电与冷却需要消耗巨额电力。许多数据中心由天然气涡轮机供电，若缺乏排放控制，它们可能成为严重的空气污染来源。如今，MIT 航空航天工程师发现，美国最大的 AI 数据中心之一产生的空气污染可从太空探测到。研究人员表示，这是科学家首次利用卫星观测数据量化一座数据中心的排放。在这项发表于《美国国家科学院院刊》（PNAS）的研究中，团队利用卫星数据估算了 SpaceX Colossus 2 数据中心场址及其周边的氮氧化物（NOx）排放。',
     'MIT hosts first annual gathering of Leinweber Physics Postdoctoral Fellows to discuss the future of physics': '来自全国九所莱因贝尔研究所的博士后于 10 月 21 日至 23 日齐聚 MIT，出席本届莱因贝尔物理学博士后研究员的首次年度会议。在三天时间里，20 位莱因贝尔研究员分享想法、探讨彼此的研究，并开始建立有望发展为未来合作的联系。会议报告主题涵盖从塑造地球的暗物质到黑洞中的量子引力、弦理论等。成为莱因贝尔物理学研究员意味着融入一个联系紧密的研究者网络；此次会议旨在激活这些初生的联系，把来自全国网络的早期职业理论物理学家汇聚一堂。',
+    'Abu Dhabi Securities Exchange Lists Humanoid Robotics ETF': '阿布扎比证券交易所的投资者如今可通过一只以阿联酋迪拉姆（AED）交易的基金，投资人形机器人供应链上的 41 家公司，而无需逐一挑选机器人个股。该交易所 2026 年 12 月 8 日的公告确认，Lunate 旗下的 Boreas VettaFi 人形机器人 UCITS ETF 已上市，年度总费用率为 0.49%。',
+    'MIT’s Network of Theseus Converts AI Models for Efficient Deployment': 'MIT 及合作机构的研究人员开发出一种方法，可将神经网络转换为另一种架构以供部署，把用于优化的设计与最终处理数据的设计分离开来。MIT News 于 2026 年 12 月 9 日介绍了这一名为「忒修斯网络」（Network of Theseus，NoT）的方法，该方法将在神经信息处理系统大会（NeurIPS 2026）上报告。',
+    'Geekplus Ships Gino 1 Humanoids for Live Warehouse Validation': '极智嘉（Geekplus）的 Gino 1 人形机器人已开始批量出货，将被部署到多家客户的实际运营仓库中，在真实运营场景下接受验证。2026 年 12 月 9 日的这份公告距 Gino 1 在世界人工智能大会上线下首秀不到五个月，标志着这款面向仓库场景的机器人超越了极智嘉所称行业内常见的单机演示阶段。',
+    'Designing deep-learning models that require less memory and power when deployed': '构建深度学习模型时，工程师往往被迫采用某些更易训练的设计，即便模型部署后效率较低或可解释性较差（即其推理过程难以被人理解）。一种由 MIT 及其他机构研究人员开发的全新 AI 训练方法可消除这一限制，让工程师将一种深度学习模型架构迁移到另一种更适合部署或更高效的架构，同时保持原模型的性能。例如，可摄入式健康监测设备通常没有足够的算力或电池容量，在本地部署深度学习模型来分析传入的患者数据。',
 }

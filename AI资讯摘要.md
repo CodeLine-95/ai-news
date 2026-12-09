@@ -1,14 +1,14 @@
 # AI 领域重点资讯摘要
 
-> 共 **3245** 条 · 覆盖 **33** 天 · 最后更新 **2026-12-09 13:00**
+> 共 **3249** 条 · 覆盖 **33** 天 · 最后更新 **2026-12-09 14:00**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3245/3245 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3249/3249 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 516 · **融资** 326 · **大模型** 279 · **NVIDIA** 254 · **Google** 198 · **Anthropic** 197 · **OpenAI** 188 · **芯片** 121
+**AI Agent** 516 · **融资** 326 · **大模型** 281 · **NVIDIA** 254 · **Google** 198 · **Anthropic** 197 · **OpenAI** 188 · **芯片** 121
 
 
 ## 2026-12-10（周四）· 1 条
@@ -22,7 +22,7 @@
 - `03:20` **MIT 研究：数据中心产生的污染可从太空探测到**（原文：Data centers can produce pollution that is detectable from space, MIT study finds） — *MIT News AI* · [阅读原文](https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208)
   - 一些人工智能数据中心的耗电量相当于一座小城市。这类设施可容纳数万台昼夜运转的计算机，供电与冷却需要消耗巨额电力。许多数据中心由天然气涡轮机供电，若缺乏排放控制，它们可能成为严重的空气污染来源。如今，MIT 航空航天工程师发现，美国最大的 AI 数据中心之一产生的空气污染可从太空探测到。研究人员表示，这是科学家首次利用卫星观测数据量化一座数据中心的排放。
 
-## 2026-12-09（周三）· 91 条
+## 2026-12-09（周三）· 95 条
 
 **当日要点**
 
@@ -32,6 +32,14 @@
 
 **全部资讯**
 
+- `13:31` **阿布扎比证券交易所上市人形机器人 ETF**（原文：Abu Dhabi Securities Exchange Lists Humanoid Robotics ETF） — *Unite.AI* · [阅读原文](https://www.unite.ai/abu-dhabi-securities-exchange-lists-humanoid-robotics-etf/)
+  - 阿布扎比证券交易所的投资者如今可通过一只以阿联酋迪拉姆（AED）交易的基金，投资人形机器人供应链上的 41 家公司，而无需逐一挑选机器人个股。该交易所 2026 年 12 月 8 日的公告确认，Lunate 旗下的 Boreas VettaFi 人形机器人 UCITS ETF 已上市，年度总费用率为 0.49%。
+- `13:26` **MIT 的「忒修斯网络」转换 AI 模型以实现高效部署**（原文：MIT’s Network of Theseus Converts AI Models for Efficient Deployment） — *Unite.AI* · [阅读原文](https://www.unite.ai/mits-network-of-theseus-converts-ai-models-for-efficient-deployment/)
+  - MIT 及合作机构的研究人员开发出一种方法，可将神经网络转换为另一种架构以供部署，把用于优化的设计与最终处理数据的设计分离开来。MIT News 于 2026 年 12 月 9 日介绍了这一名为「忒修斯网络」（Network of Theseus，NoT）的方法，该方法将在神经信息处理系统大会（NeurIPS 2026）上报告。
+- `13:16` **极智嘉出货 Gino 1 人形机器人，投入真实仓库验证**（原文：Geekplus Ships Gino 1 Humanoids for Live Warehouse Validation） — *Unite.AI* · [阅读原文](https://www.unite.ai/geekplus-ships-gino-1-humanoids-for-live-warehouse-validation/)
+  - 极智嘉（Geekplus）的 Gino 1 人形机器人已开始批量出货，将被部署到多家客户的实际运营仓库中，在真实运营场景下接受验证。2026 年 12 月 9 日的这份公告距 Gino 1 在世界人工智能大会上线下首秀不到五个月，标志着这款面向仓库场景的机器人超越了极智嘉所称行业内常见的单机演示阶段。
+- `13:00` **设计部署时更省内存与功耗的深度学习模型**（原文：Designing deep-learning models that require less memory and power when deployed） — *MIT News AI* · [阅读原文](https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209)
+  - 构建深度学习模型时，工程师往往被迫采用某些更易训练的设计，即便模型部署后效率较低或可解释性较差（即其推理过程难以被人理解）。一种由 MIT 及其他机构研究人员开发的全新 AI 训练方法可消除这一限制，让工程师将一种深度学习模型架构迁移到另一种更适合部署或更高效的架构，同时保持原模型的性能。例如，可摄入式健康监测设备通常没有足够的算力或电池容量，在本地部署深度学习模型来分析传入的患者数据。
 - `11:08` **OpenAI 计划推出二进制扫描服务，发现并修复设备缺陷**（原文：OpenAI Plans Binary Scanning Service to Find and Fix Device Flaws） — *Unite.AI* · [阅读原文](https://www.unite.ai/openai-plans-binary-scanning-service-to-find-and-fix-device-flaws/)
   - OpenAI 计划向企业提供一项服务，利用 AI 在二进制代码中查找并修复缺陷，包括运行联网设备的固件。联合创始人兼总裁 Greg Brockman 在 Fortune 录制的 Brainstorm AI 发言中表示：「我们计划推出一项二进制扫描服务」，并称合作伙伴的扩展与接入已启动。
 - `10:57` **OpenAI 详述借助 AI 应对关键漏洞 NemesIIS 的过程**（原文：OpenAI Details AI-Assisted Response to Critical NemesIIS Flaw） — *Unite.AI* · [阅读原文](https://www.unite.ai/openai-details-ai-assisted-response-to-critical-nemesiis-flaw/)
@@ -6864,7 +6872,7 @@
 
 ## 信源分布
 
-- *Unite.AI* 1540 条 `████████████████████`
+- *Unite.AI* 1543 条 `████████████████████`
 - *SiliconANGLE* 358 条 `█████`
 - *TechCrunch* 282 条 `████`
 - *The Decoder* 235 条 `███`
@@ -6877,7 +6885,7 @@
 - *Ars Technica* 58 条 `█`
 - *NVIDIA Blog* 38 条 `█`
 - *ML Mastery* 34 条 `█`
-- *MIT News AI* 29 条 `█`
+- *MIT News AI* 30 条 `█`
 - *MIT Tech Review* 26 条 `█`
 - *Google Blog* 22 条 `█`
 - *IEEE Spectrum AI* 21 条 `█`
