@@ -1,8 +1,8 @@
 # AI 领域重点资讯摘要
 
-> 共 **3249** 条 · 覆盖 **33** 天 · 最后更新 **2026-12-09 14:05**
+> 共 **3248** 条 · 覆盖 **33** 天 · 最后更新 **2026-12-09 15:04**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3249/3249 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3248/3248 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
@@ -389,8 +389,8 @@
   - Hugging Face 于 2026 年 12 月 8 日宣布，将于 2026 年 12 月 9 日 09:00 UTC 轮换 hf.co、ssh.hf.space 与 ssh.hf.jobs 的 SSH 主机密钥，每组新密钥都包含一把后量子密钥。使用 SSH 的开发者和自动化流程需信任新的服务器身份；HTTPS 远程地址、令牌与 HTTPS 访问保持不变。
 - `15:23` **亚马逊在奥斯汀与配送员协同测试 RIVR 配送机器人**（原文：Amazon Tests RIVR Delivery Robots Alongside Drivers in Austin） — *Unite.AI* · [阅读原文](https://www.unite.ai/amazon-tests-rivr-delivery-robots-alongside-drivers-in-austin/)
   - 亚马逊于 2026 年 12 月 7 日宣布，正在美国得克萨斯州奥斯汀实地测试协同配送机器人。此前亚马逊在 2026 年收购了专注门到门配送的物理 AI 与机器人公司 RIVR。小规模试验将检验机器人能否在配送员协同作业下，把包裹从配送车辆送到客户门口。
-- `15:19` **《纽约时报》起诉 SpaceXSI，指控其用数百万篇时报作品开发 Grok**（原文：SpaceXSI Sued Over Alleged Use of Millions of Times Works for Grok） — *Unite.AI* · [阅读原文](https://www.unite.ai/spacexsi-sued-over-alleged-use-of-millions-of-times-works-for-grok/)
-  - 《纽约时报》公司于 2026 年 12 月 7 日在美国加州北区联邦地区法院对 SpaceX Super Intelligence LLC（简称 SpaceXSI）提起诉讼，指控其未经授权使用数百万件受版权保护的《纽约时报》作品开发 Grok，并在聊天机器人回答中复制新闻内容。诉状将训练阶段的复制与实时检索回答分开主张，要求销毁包含时报作品的模型与训练集，并追究赔偿。
+- `15:19` **《纽约时报》起诉 SpaceXAI，指控其用数百万篇时报作品开发 Grok**（原文：SpaceXSI Sued Over Alleged Use of Millions of Times Works for Grok） — *Unite.AI* · [阅读原文](https://www.unite.ai/spacexsi-sued-over-alleged-use-of-millions-of-times-works-for-grok/)
+  - 《纽约时报》公司于 2026 年 12 月 7 日在美国加州北区联邦地区法院对 SpaceX Super Intelligence LLC（即 SpaceXAI）提起诉讼，指控其未经授权使用数百万件受版权保护的《纽约时报》作品开发 Grok，并在聊天机器人回答中复制新闻内容。诉状将训练阶段的复制与实时检索回答分开主张，要求销毁包含时报作品的模型与训练集，并追究赔偿。
 - `14:00` **仅追加 8 小时训练，研究人员让预训练 AI 图像模型支持任意顺序编辑**（原文：Researchers Unlock Image Editing in Pretrained AI Models With Eight Hours of Additional Training） — *Unite.AI* · [阅读原文](https://www.unite.ai/pretrained-ai-image-models-any-order-editing/)
   - 训练一个 AI 图像生成器成本高昂；让现有模型以新方式运用已学到的知识，能让这笔投入发挥更大价值。Rishav Pramanik、Marco Pedersoli 与 Zhaozheng Yin 在论文《解锁预训练自回归图像模型中的任意顺序生成》中提出一种适配方法：只需约 8 小时额外训练，预训练图像生成器即可填补缺失区域、扩展图像边界，并重新生成指定区域。
 - `13:00` **千年扩大了对 OpenAI 模型和专业知识的访问**（原文：Millennium expands access to OpenAI models and expertise） — *OpenAI* · [阅读原文](https://openai.com/index/millennium-expands-openai-access)
@@ -6835,13 +6835,13 @@
 - `01:23` **埃尔维斯和埃米尼姆的权利持有人正在起诉苏诺**（原文：Elvis and Eminem rights holders are suing Suno） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1029533/elvis-eminem-suno-ai-music-clone-lawsuit)
   - 一群拥有埃尔维斯·普雷斯利音乐的权利人和 Eminem 的一些最大唱片的出版商正在起诉 AI 音乐公司，声称它非法产生模仿这些艺术家的音乐和歌词。普雷斯利诉讼的律师声称苏诺违反了田纳西州的确保像度声音和图像安全（ELVIS）法案，这使得 AI 公司对歌手的声音进行克隆是非法的。
 
-## 2026-11-08（周日）· 12 条
+## 2026-11-08（周日）· 11 条
 
 **当日要点**
 
 - `18:46` **Google 人工智能发布了 Elephant-Goldfish Model Plugin 对于 Spec-First Coding 进行了测量** — *Marktechpost*
 - `18:27` **每个 MoE 模型使用哪种路由？DeepSeek，Qwen，Mixtral，Llama 4,gpt-oss Compared** — *Marktechpost*
-- `14:18` **MoE 路由策略详解：Top-K、专家选择、Sigmoid 门控与动态路由（2026 指南）** — *Marktechpost*
+- `22:23` **安德烈·卡帕蒂在一个周末使用 Claude 和 20 年的黑客新闻创建了一个策划的视频平台** — *The Decoder*
 
 **全部资讯**
 
@@ -6867,8 +6867,6 @@
   - 通过将人工智能从文本转移到 3D 空间，世界模型模拟了现实世界的物理学，教导机器人和自动驾驶汽车如何导航现实。
 - `17:50` **人工智能编码智能体仍然需要人类在现实世界的测试中完成四项任务中几乎三项**（原文：AI coding agents still need human cleanup on nearly three out of four tasks in a real-world test） — *The Decoder* · [阅读原文](https://the-decoder.com/ai-coding-agents-still-need-human-cleanup-on-nearly-three-out-of-four-tasks-in-a-real-world-test/)
   - Alibaba 的新编码智能体基准，Co-Design Bench，在实际用户请求上测试了 AI 智能体，这已经使他们陷入了实践中。即使是顶级执行者 GPT-6 Astra 也完全解决了只有 26.4%的任务。在旧基准上，相同的模型得分超过 99%。
-- `14:18` **MoE 路由策略详解：Top-K、专家选择、Sigmoid 门控与动态路由（2026 指南）**（原文：MoE Routing Strategies Explained: Top-K, Expert-Choice, Sigmoid Gating and Dynamic Routing (2026 Guide)） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/11/07/moe-routing-strategies-explained/)
-  - 每个专家组合（MoE）模型都会对每个 token 重复一个决定：哪些专家应该处理它。该决定属于路由器。MoE 路由策略在每个主要开放模型中塑造质量，负载平衡和服务成本。本指南解释了生产中使用的 7 个路由策略，以及使用每个模型的模型。TL;DR 尺寸：路由器可以从 8 个专家（Mixtral）到 384（DeepSeek-V4-Pro）之间选择，每 token 激活 1 到 8 个。
 
 ## 信源分布
 
@@ -6879,7 +6877,7 @@
 - *The Verge* 172 条 `██`
 - *Wired* 94 条 `█`
 - *InfoQ AI* 88 条 `█`
-- *Marktechpost* 88 条 `█`
+- *Marktechpost* 87 条 `█`
 - *OpenAI* 83 条 `█`
 - *Simon Willison* 63 条 `█`
 - *Ars Technica* 58 条 `█`
