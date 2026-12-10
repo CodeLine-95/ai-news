@@ -1,17 +1,17 @@
 # AI 领域重点资讯摘要
 
-> 共 **3384** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-10 22:00**
+> 共 **3390** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-10 22:59**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3384/3384 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3390/3390 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 551 · **融资** 356 · **大模型** 291 · **NVIDIA** 243 · **Google** 210 · **Anthropic** 205 · **OpenAI** 203 · **芯片** 121
+**AI Agent** 553 · **融资** 354 · **大模型** 292 · **NVIDIA** 243 · **Google** 211 · **Anthropic** 206 · **OpenAI** 203 · **芯片** 121
 
 
-## 2026-12-10（周四）· 140 条
+## 2026-12-10（周四）· 158 条
 
 **当日要点**
 
@@ -21,8 +21,44 @@
 
 **全部资讯**
 
+- `22:58` **英伟达收紧开支波及 Nscale，为 Anthropic 建设的数据中心停工**（原文：Nscale’s Anthropic data center on hold as Nvidia’s austerity bites） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/)
+  - 英伟达的紧缩时代似乎影响到了 Nscale——该公司表示，已暂停为其客户 Anthropic 建设的数据中心施工。
+- `22:53` **小鹏汽车在中国香港设立中心，纳入全球具身 AI 研究网络**（原文：XPENG Adds Hong Kong Centre to Global Physical AI Research Network） — *Unite.AI* · [阅读原文](https://www.unite.ai/xpeng-adds-hong-kong-centre-to-global-physical-ai-research-network/)
+  - 小鹏汽车于 2026 年 12 月 10 日宣布，已在中国香港科学园设立研发中心，为其国际研究网络新增一处专注机器人与通用智能的站点。小鹏已将其具身 AI 实验室迁至该地，并计划把该中心发展成其在中国内地以外最大的研发设施。
+- `22:47` **美国官员警告前沿 AI 实验室存在办公场所安全漏洞**（原文：US Officials Warn Frontier AI Labs Over Office Security Gaps） — *Unite.AI* · [阅读原文](https://www.unite.ai/us-officials-warn-frontier-ai-labs-over-office-security-gaps/)
+  - 据 Axios 于 2026 年 12 月 10 日报道，美国国家安全官员警告称，前沿 AI 公司正在普通、安防松懈的湾区办公室中开发强大的未发布模型，他们担心这些场所容易遭到黑客攻击与间谍活动。相关担忧涉及员工访问权限、远程办公与办公室布局，与此同时，美国国家安全局（NSA）正在对这些模型开展安全风险审查。
+- `22:36` **AlphaFold Kinome 预测六种物种中的激酶—底物关联**（原文：AlphaFold Kinome Predicts Kinase–Substrate Links in Six Species） — *Unite.AI* · [阅读原文](https://www.unite.ai/alphafold-kinome-predicts-kinase-substrate-links-in-six-species/)
+  - 生物学家现在可以查询 Google DeepMind 的 AlphaFold Kinome 预测结果，该图谱对最可能在蛋白质丝氨酸与苏氨酸位点上添加磷酸标签的酶进行排序，数据来自覆盖六种物种、包含 1.547 亿组激酶—位点配对的新图谱。该资源于 2026 年 12 月 10 日与 EMBL 欧洲生物信息学研究所（EMBL-EBI）联合发布，旨在缩小实验室对协调细胞决策的分子开关的搜索范围。
+- `22:25` **CoreWeave 计划在佛罗里达州印第安敦建设 192.5 兆瓦 AI 数据中心园区**（原文：CoreWeave Plans 192.5 MW AI Data Center Campus in Indiantown, Florida） — *Unite.AI* · [阅读原文](https://www.unite.ai/coreweave-plans-192-5-mw-ai-data-center-campus-in-indiantown-florida/)
+  - CoreWeave 提议在佛罗里达州印第安敦原佛罗里达钢铁厂旧址建设一座 192.5 兆瓦的 AI 数据中心园区，以扩展其 AI 云平台背后的基础设施。CoreWeave 于 2026 年 12 月 10 日发布公告，列明招聘、公用事业与环境方面的承诺，但该园区仍需获得审批、完成公用事业审查并敲定最终协议，尚无确定的建设或运营时间表。
+- `22:18` **Tech Mahindra 将智能体 AI 引入医疗器械安全监测**（原文：Tech Mahindra Brings Agentic AI to Medical Device Safety Monitoring） — *Unite.AI* · [阅读原文](https://www.unite.ai/tech-mahindra-brings-agentic-ai-to-medical-device-safety-monitoring/)
+  - 医疗健康与生命科学机构现可委托 Tech Mahindra 部署一套用于上市后监管（PMS）的智能体 AI 平台，整合医疗器械投诉处理、安全信号检测与法规监测。Tech Mahindra 于 2026 年 12 月 10 日宣布这套由 3Analytics 驱动的系统正式可用；其在 AWS Marketplace 上的上架采用专业服务交付模式，通过私有报价而非自助订阅来定制定价。
+- `22:11` **ZoomInfo 收购 Lavender，为 AI 智能体加入回复智能**（原文：ZoomInfo Acquires Lavender to Add Reply Intelligence to AI Agents） — *Unite.AI* · [阅读原文](https://www.unite.ai/zoominfo-acquires-lavender-to-add-reply-intelligence-to-ai-agents/)
+  - ZoomInfo 已收购 Lavender，为销售、营销人员及 AI 智能体开发者提供模型，用于预测每位收件人会如何回复销售邮件。ZoomInfo 于 2026 年 12 月 10 日宣布，该技术将整合进 GTM One 与 GTM.ai，让用户自身的回复结果反过来指导后续外联。Lavender 的专有模型基于超过 20 亿封邮件训练，可估计某位读者是否会打开、阅读或回复消息。
+- `22:01` **从实验到落地：AI 的信任鸿沟**（原文：From Experimentation to Adoption: The Trust Gap in AI） — *Unite.AI* · [阅读原文](https://www.unite.ai/enterprise-ai-governance-trust/)
+  - 企业正快速扩大 AI 的使用。然而随着采用加速，许多组织发现，部署 AI 比建立支撑其规模化所需的信任更容易。麦肯锡《AI 信任成熟度调查》显示，仅有 30% 的组织在 AI 战略、治理与智能体 AI 方面达到较成熟的阶段。随着新工具不断涌现、试点项目激增，领导团队正面临拿出可衡量成果的压力。
+- `22:00` **独家：Arcjet 将运行时安全扩展至影子 AI、智能体身份与内容审核**（原文：Exclusive: Arcjet extends runtime security to shadow AI, agent identity and content moderation） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/10/exclusive-arcjet-extends-runtime-security-to-shadow-ai-agent-identity-and-content-moderation/)
+  - 运行时安全公司 Arcjet Labs Inc. 今日宣布一系列新产品，旨在为企业使用的、自建的或接触到的每一个 AI 智能体提供一套统一规则。
+- `22:00` **下一个 LM 推出了 Savant 4.0，一种人工智能模型，帮助从商业勘探中删除猜测**（原文：NextLM launches Savant 4.0, an AI model that helps take guesswork out of business prospecting） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/10/nextlm-launches-savant-4-0-an-ai-model-that-helps-take-guesswork-out-of-business-prospecting/)
+  - 为销售团队提供 AI 智能体公司 NextLM Inc. 今天宣布推出了 Savant 4.0，这是其下一代人工智能模型，帮助企业识别和优先考虑买家的下一代。
 - `22:00` **独家：Speakeasy 推出「面向智能体的 Okta」以管理身份**（原文：Exclusive: Speakeasy introduces ‘Okta for agents’ to manage identities） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/10/exclusive-speakeasy-introduces-okta-for-agents/)
   - AI 治理初创公司 Speakeasy Development Inc. 今日推出一个专为 AI 智能体设计的身份管理模块，以应对企业部署自主软件时面临的日益突出的安全问题——这类软件不符合传统的身份与访问管理模型。
+- `22:00` **创业公司正在竞争，为您的创意应用程序构建一个「人工智能利用力」**（原文：AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps） — *Wired* · [阅读原文](https://www.wired.com/story/flora-ai-ivy-agent/)
+  - 弗洛拉的新 AI 智能体艾维（Ivy）放弃了聊天机器人提示框，为一个可以连接到 Photoshop 和 Figma 的数字白板。
+- `22:00` **致敬人权捍卫者**（原文：Honoring human rights defenders） — *OpenAI* · [阅读原文](https://openai.com/index/honoring-human-rights-defenders)
+  - 在人权日，OpenAI 为使用人工智能的人权捍卫者分享资源。学习如何保护您的帐户，管理数据和报告担忧。
+- `22:00` **我一周穿着 Google 的时尚新型 AI 眼镜**（原文：I wore Google’s trendy new AI glasses for a week） — *The Verge* · [阅读原文](https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on)
+  - 一个陌生人和一个同事说我看起来像一个坏的子在温柔怪物。本周早些时候，我站在纽约公共图书馆外面，尖叫着出租车和双胞胎聊天。人工智能助理通过一双 AndroidXR 眼镜在我的头听着，推了几家附近的咖啡馆，它们提供了轻微的口味，并且在照片中看起来很酷。它的顶级选择，一台步行之遥的 La Colombe，看起来很棒。但当我试图将这些信息传递给我喝咖啡的人时，双胞胎一直在着。
+- `22:00` **拉瓦安全报告说，RunPod 修复了云存储隔离漏洞**（原文：Lava Security Reports RunPod Fixed a Cloud Storage Isolation Flaw） — *Unite.AI* · [阅读原文](https://www.unite.ai/runpod-gpu-cloud-storage-isolation-disclosure/)
+  - 研究人员说，RunPod 解决了一个问题，让他们的团队接触到客户存储目录的问题。报告没有确定其他人是否访问了数据。
+- `22:00` **赛西米增加了多个位置品牌的 AI 辅助大规模广告创建**（原文：Sesimi Adds AI-Assisted Bulk Ad Creation for Multi-Location Brands） — *Unite.AI* · [阅读原文](https://www.unite.ai/sesimi-bulk-create-ai-localized-ad-creation/)
+  - Sesimis Bulk Create 将批准的模板和结构化竞选数据转化为本地化广告，通过人工智能编写和人类批准。
+- `22:00` **一 Trust Adds Live Vendor Evidence 风险评论与工厂对于风险的评估，还提供了现场供应商证据**（原文：OneTrust Adds Live Vendor Evidence to Risk Reviews With Fabrik） — *Unite.AI* · [阅读原文](https://www.unite.ai/onetrust-fabrik-live-vendor-evidence-risk-reviews/)
+  - 这种集成将供应商批准的证据引入现有的 OneTrust 评估中，切断了重复请求，而不取代人类风险决策。
+- `22:00` **在支持结束后，HeroDevs 研究发现了开源安全差距**（原文：HeroDevs Study Finds Open-Source Security Gaps After Support Ends） — *Unite.AI* · [阅读原文](https://www.unite.ai/herodevs-open-source-security-gaps-after-support-ends/)
+  - A HeroDev 对八个开源框架的分析发现，它跟踪的近四分之三的漏洞也影响了已经不支持的版本。
+- `22:00` **2027 年人工智能和寿命：试验将生物时代钟进行测试**（原文：AI and Longevity in 2027: Trials Will Put Biological Age Clocks to the Test） — *Unite.AI* · [阅读原文](https://www.unite.ai/ai-and-longevity-in-2027-trials-will-put-biological-age-clocks-to-the-test/)
+  - 一份生物年龄报告带来了一个看起来更年轻的数字。这是一个吸引人的结果。但是，该人的健康状况是否改善了，短暂的生理变化是否移动了测量，或者测试是否捕获了普通变化？仅仅这个数字无法解决这个问题。人工智能为长寿研究提供了组织生物信号的新方法。
 - `21:59` **AlphaFold Kinome：绘制细胞内部信号通路图**（原文：AlphaFold Kinome: Mapping the internal wiring of the cell） — *Google DeepMind* · [阅读原文](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/)
   - AlphaFold Kinome 利用三维蛋白质结构，绘制六种物种中细胞传递信号的方式。
 - `21:45` **Layer Health 将在宾夕法尼亚大学医学院扩展 AI 辅助登记工作**（原文：Layer Health to Expand AI-Assisted Registry Work at Penn Medicine） — *Unite.AI* · [阅读原文](https://www.unite.ai/layer-health-to-expand-ai-assisted-registry-work-at-penn-medicine/)
@@ -7074,13 +7110,13 @@
 - `00:12` **介质的新 TK 应用程序将人工智能援助直接带入编写过程中**（原文：Medium’s new TK app brings AI assistance directly into the writing process） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/09/mediums-new-tk-app-brings-ai-assistance-directly-into-the-writing-process/)
   - 介质的新写作应用程序采用人工智能辅助的写作，尽管技术在出版方面的作用越来越引起争议。
 
-## 2026-11-09（周一）· 23 条
+## 2026-11-09（周一）· 11 条
 
 **当日要点**
 
-- `22:47` **Spines 通过 A-1 系列股权和增长融资筹集了 6400 万美元** — *Unite.AI*
 - `23:44` **Google 发布了机器人控制，模拟和政策改进的 Gemini 4 Argon** — *InfoQ AI*
 - `23:23` **Nvidia 首席执行官的事件成为国家安全问题** — *Ars Technica*
+- `23:48` **埃奇瓦纳签署了多年协议，将 NVIDIA Blackwell 部署到 Edgevana** — *Unite.AI*
 
 **全部资讯**
 
@@ -7106,42 +7142,18 @@
   - 据报道，两天前，Nvidia 公司首席执行官黄仁勋承认他和一名美国情报界认为是为中国间的女人建立了据称浪漫关系。黄在周日向员工发送的内部信息中透露了这件事情。我欠我的家人和你们所有的人道歉，黄在消息中说。我不忠于我的妻子。我的行为伤害了她和我们的孩子。我所做的没有借口。我深感抱歉。
 - `23:11` **埃斯佩德拉展示了边缘人工智能子系统与率结合**（原文：Expedera Demonstrates Edge AI Subsystem Pairing with Cadence） — *Unite.AI* · [阅读原文](https://www.unite.ai/expedera-demonstrates-edge-ai-subsystem-pairing-with-cadence/)
   - 2026 年 11 月 9 日，Expedera 宣布，它将其原始进化神经处理单元（NPU） IP 与 Cadences Tensilica NeuroEdge 130 AI 联合处理器结合在预化模拟中，展示了两个半导体 IP 块如何分开和执行 AI 推理工作负载。埃斯佩德拉将结果描述为验证的预集成，而不是客户-基准。
-- `22:58` **天空之路开始生产其自主飞行天空货运飞机**（原文：Skyways Starts Production of Its Autonomous Skyreach Cargo Aircraft） — *Unite.AI* · [阅读原文](https://www.unite.ai/skyways-starts-production-of-its-autonomous-skyreach-cargo-aircraft/)
-  - 2026 年 11 月 9 日，Skyways 宣布生产自主垂直起降货物飞机 Skyreach，并表示在德克萨斯州奥斯已经开始生产。现有国防和商业客户的航班计划于 2026 年 12 月开始，飞机设计用于 10 磅货物上飞行超过 1,300 英里。
-- `22:47` **Spines 通过 A-1 系列股权和增长融资筹集了 6400 万美元**（原文：Spines Raises $64M Through Series A-1 Equity and Growth Financing） — *Unite.AI* · [阅读原文](https://www.unite.ai/spines-raises-64m-through-series-a-1-equity-and-growth-financing/)
-  - 2026 年 11 月 9 日，斯皮恩斯宣布了 6400 万美元的增长资本，将 2900 万美元的 A-1 系列股权轮融资与 3500 万美元的非稀释增长融资设施结合起来，以加速其 AI 出版平台的扩张。Zeev Ventures 领导了股权轮流，其中包括 Aleph，NordStar，M-Fund，LionTree 和天使投资者 Dan Senor。十二个提供了单独的设施。
-- `22:39` **NVIDIA 介绍了 GR00T 2 用于机器人从人类视频学习**（原文：NVIDIA Introduces GR00T 2 for Robots Learning From Human Video） — *Unite.AI* · [阅读原文](https://www.unite.ai/nvidia-introduces-gr00t-2-for-robots-learning-from-human-video/)
-  - 2026 年 11 月 9 日，NVIDIA 在奥斯举行的机器人学习会议（CoRL）上介绍了 GR00T 2，并报告了在目标机器人训练数据中缺少的 50 项任务中 40%的零射击成功，用于部分基于人类视频训练的模型。GR00T 2 使用了基于 Cosmos-Predict2.5-2B 的 200 亿参数变压器。它结合了最近的摄像头视图，机器人状态和书面指示，以生成预期的未来视图和下一个行动序列。
-- `22:35` **人工智能发明列表如何欺骗租户，如何发现他们？**（原文：How AI-Generated Listings Are Fooling Renters & How to Spot Them） — *Unite.AI* · [阅读原文](https://www.unite.ai/ai-generated-rental-scams/)
-  - 寻找租房地产已经变得越来越数字化，潜在租户依赖于在线列表，照片和虚拟通信来缩小他们的选择。生成人工智能正在为租搜索过程带来新的挑战。诈骗者现在可以制作令人信服的列表，他们很难区分于合法的列表。对于租户来说，知道要寻找什么是保护他们的个人信息和财务信息至关重要的。
-- `22:35` **Cloudflare 开发了后数量网络安全公认证权威**（原文：Cloudflare Develops Public Certificate Authority for Post-Quantum Web Security） — *InfoQ AI* · [阅读原文](https://www.infoq.com/news/2026/11/cloudflare-merkle-certificates/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering)
-  - Cloudflare 正在开发一个公共证书权限 Merkle Tree Certificates（MTCs）降低后量子加密的带宽费用。一个 Chrome 实验服务了数十亿的 MTC 到 50%的 Chromebeta146 选定的域名，报告了 9%更快的中位性能。更广泛的部署取决于浏览器支持，透明度和生产规模验证。
-- `22:34` **阿斯特拉筹集了 550 万美元的总资金，以扩大人工智能数学教学**（原文：Astral Raises $5.5M in Total Funding to Expand AI Math Tutoring） — *Unite.AI* · [阅读原文](https://www.unite.ai/astral-raises-5-5m-in-total-funding-to-expand-ai-math-tutoring/)
-  - 2026 年 11 月 9 日，Astral 宣布已经筹集了 550 万美元，将其定制的人工智能数学导师带到 50 个州的家庭中。该公司报告说，超过 33 个州的数千个家庭已经使用导师。因此，全国性可用性是扩张目标，而不是完成的足迹或新产品推出。
-- `22:30` **去年，黄仁勋聘请了一家已知处理性丑闻的公关公司**（原文：Jensen Huang Hired a PR Firm Known for Handling Sex Scandals Last Year） — *Wired* · [阅读原文](https://www.wired.com/story/nvidia-ceo-jensen-huang-hired-a-pr-firm-known-for-handling-sex-scandals-last-year/)
-  - Nvidia 首席执行官早在 2025 年 10 月就开始与赫勒的顾问合作，大约是当年他第一次与一名涉嫌中国间联系在一起。
-- `22:30` **乔纳森·坎特正在使用人工智能来打击大科技**（原文：Jonathan Kanter is using AI to take on Big Tech） — *The Verge* · [阅读原文](https://www.theverge.com/policy/1029652/kanter-doj-biden-legal-tech)
-  - 当乔纳森·坎特于 2024 年辞去司法部反断部门负责人时，他开始继续打击非法断。但这一次，他正在继续私营部门的斗争，并使用可能意想不到的工具：AI。与前代理反断部门负责人多哈梅基一起，坎特最近推出了一个新的科技初创公司，FluxCap。
-- `22:23` **Q.ANT 在 IONOS Bare Metal 上打开了光学人工智能硬件试点**（原文：Q.ANT Opens Photonic AI Hardware Pilot on IONOS Bare Metal） — *Unite.AI* · [阅读原文](https://www.unite.ai/q-ant-opens-photonic-ai-hardware-pilot-on-ionos-bare-metal/)
-  - 2026 年 11 月 9 日，Q.ANT 宣布，选定的申请人可以通过在德国的专用 IONOS 裸金属服务器，通过其第二代光子处理器测试自己的人工智能工作负载，在一个旨在识别商业用途的免费封闭 beta 试点中。该计划仅限于具有具体使用情况和足够的专业知识的参与者，可以独立管理裸体服务器。IONOS 手动提供每个系统，提供 SSH 根访问和可选的 KVM 控制台。
-- `22:05` **AAA 将 AI 仲裁员扩大到仅用于商业案件的文件**（原文：AAA Expands AI Arbitrator to Documents-Only Commercial Cases） — *Unite.AI* · [阅读原文](https://www.unite.ai/aaa-expands-ai-arbitrator-to-documents-only-commercial-cases/)
-  - 美国仲裁协会于 2026 年 11 月 9 日宣布，其人工智能仲裁员现在可用于跨行业的两方，仅为文件的商业至商业的商业纠纷，扩大了此前仅限于建筑案件的服务。该系统评估了索赔的实质，生成可解释的建议，并准备了一项奖励草案。
-- `22:00` **Diagrids Dapr 1.19 减轻了 AI 智能体工作流程，并降低了控制平面服务**（原文：Diagrid’s Dapr 1.19 lightens AI agent workflows and drops a control-plane service） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/09/diagrids-dapr-1-19-lightens-ai-agent-workflows-and-drops-a-control-plane-service/)
-  - 智能体基础设施创业公司 Diagrid Inc. 今天发布了 Dapr 1.19 的变化，这些变化削减了长期运行的 AI 智能体的持久工作流程的费用。开源运行时间的运营商也可以放弃其控制平面服务之一。直到 1.19,Dapr 的工作流程引擎将整个执行历史向每一步的工人发送。
-- `22:00` **AWS 承诺将 1 亿美元的人工智能和云信贷款捐给贫困社区的卫生团体**（原文：AWS commits $100M in AI and cloud credits to health groups in underserved communities） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/09/aws-commits-100m-in-ai-and-cloud-credits-to-health-groups-in-underserved-communities/)
-  - 今天，Amazon Web Services Inc. 致力于向全球贫困社区工作的卫生组织提供 5 年内价值 1 亿美元的人工智能和云技术，并将其作为 AWS 学分向收件人提供。
 
 ## 信源分布
 
-- *Unite.AI* 1638 条 `████████████████████`
+- *Unite.AI* 1643 条 `████████████████████`
 - *SiliconANGLE* 371 条 `█████`
-- *TechCrunch* 297 条 `████`
+- *TechCrunch* 298 条 `████`
 - *The Decoder* 239 条 `███`
 - *The Verge* 173 条 `██`
 - *Wired* 96 条 `█`
-- *InfoQ AI* 89 条 `█`
 - *Marktechpost* 88 条 `█`
-- *OpenAI* 81 条 `█`
+- *InfoQ AI* 88 条 `█`
+- *OpenAI* 82 条 `█`
 - *Simon Willison* 64 条 `█`
 - *Ars Technica* 59 条 `█`
 - *ML Mastery* 35 条 `█`
