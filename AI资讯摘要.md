@@ -1,17 +1,17 @@
 # AI 领域重点资讯摘要
 
-> 共 **3401** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-10 12:00**
+> 共 **3395** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-10 13:00**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3401/3401 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3395/3395 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 550 · **融资** 351 · **大模型** 288 · **NVIDIA** 255 · **Google** 213 · **Anthropic** 204 · **OpenAI** 202 · **芯片** 126
+**AI Agent** 550 · **融资** 351 · **大模型** 286 · **NVIDIA** 253 · **Google** 213 · **Anthropic** 204 · **OpenAI** 202 · **芯片** 125
 
 
-## 2026-12-10（周四）· 105 条
+## 2026-12-10（周四）· 106 条
 
 **当日要点**
 
@@ -21,6 +21,8 @@
 
 **全部资讯**
 
+- `12:21` **MiniMax 开源 MFlashKV：以 HBM 速度运行的 SSD KV 缓存引擎**（原文：MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/12/09/minimax-mflashkv-ssd-kv-cache-engine/)
+  - MiniMax 开源了 MFlashKV——支撑其 MiniMax-M4 服务栈的 SSD KV 缓存引擎。MFlashKV 采用模型与存储协同设计，通过 GPU HBM 加 NVMe SSD 提供稀疏注意力服务，无需为主机 DRAM 中的 KV 缓存单独设置分层。此次开源的代码是采用 MIT 许可证的 GPU 驱动 NVMe 读写引擎。
 - `11:42` **裁员三分之一后，初创公司 Magic 从前沿模型研发转向 AI 安全研究**（原文：Startup Magic pivots from frontier model development to AI safety research after laying off a third of its staff） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/09/startup-magic-pivots-from-frontier-model-development-to-ai-safety-research-after-laying-off-a-third-of-its-staff/)
   - 人工智能初创公司 Magic AI Inc. 曾专注于训练专用编程模型，与 Cursor、Anthropic PBC 的 Claude Code 等产品竞争。在裁员约三分之一后，该公司宣布重大战略转向。
 - `11:22` **美联社发现九个州失业网站离线；是否与攻击有关尚不明确**（原文：AP Found Nine State Unemployment Sites Offline; Attack Ties Were Unclear） — *Unite.AI* · [阅读原文](https://www.unite.ai/ap-found-nine-state-unemployment-sites-offline-attack-ties-were-unclear/)
@@ -7004,13 +7006,13 @@
 - `00:12` **介质的新 TK 应用程序将人工智能援助直接带入编写过程中**（原文：Medium’s new TK app brings AI assistance directly into the writing process） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/09/mediums-new-tk-app-brings-ai-assistance-directly-into-the-writing-process/)
   - 介质的新写作应用程序采用人工智能辅助的写作，尽管技术在出版方面的作用越来越引起争议。
 
-## 2026-11-09（周一）· 75 条
+## 2026-11-09（周一）· 68 条
 
 **当日要点**
 
-- `19:38` **英伟达间谍丑闻削弱黄仁勋反对收紧 AI 芯片出口管制的游说** — *The Decoder*
-- `13:00` **人工智能辅助学习平台帮助机器人超越字面命令** — *MIT News AI*
+- `22:47` **Spines 通过 A-1 系列股权和增长融资筹集了 6400 万美元** — *Unite.AI*
 - `20:59` **在一年内，Google 将推出四种 TPU 变体，因为它加强了与 Nvidia 的竞争** — *The Decoder*
+- `16:21` **NXP 推出了物理人工智能开发的模块化机器人平台** — *Unite.AI*
 
 **全部资讯**
 
@@ -7150,37 +7152,23 @@
   - 通过利用该国制造和工程方面的优势，NVIDIA 正在帮助朝鲜推进物理人工智能生态系统。该国行业的领导者正在将加速计算，人工智能和模拟应用到从半导体制造到机器人和自动驾驶汽车的一切。这些努力正在帮助将物理人工智能从开发中引入现实生产。Samsung 推进半导体工程与加速计算和 AI 物理。Samsung 正在扩大与 NVIDIA 的合作，通过加速计算和 AI 物理来推进半导体创新。
 - `13:00` **韩国的 AI 生态系统通过 NVIDIA 来提升和保护智能体 AI**（原文：Korea’s AI Ecosystem Advances and Secures Agentic AI With NVIDIA） — *NVIDIA Blog* · [阅读原文](https://blogs.nvidia.com/blog/korea-secure-agentic-ai/)
   - 随着 AI 智能体承担更多的工作，他们需要有能力的开放模型和与他们一起进步的安全。现代汽车集团正在探索 NVIDIA NemoClaw 蓝图和 NVIDIA OpenShell 运行时间，而 AIM Intelligence 正在将其 Starfort 平台与 NVIDIA OpenShell 整合起来，以支持员工生产力和企业工作流程的安全 AI 智能体。
-- `13:00` **从芯片到技能，NVIDIA 和韩国扩大了主权人工智能合作**（原文：From Chips to Skills, NVIDIA and Korea Expand Sovereign AI Collaboration） — *NVIDIA Blog* · [阅读原文](https://blogs.nvidia.com/blog/korea-sovereign-ai-collaboration/)
-  - 诺维迪亚和韩国科学与信息通信部（MSIT）正在扩大其在全国主权人工智能生态系统中的合作，从人工智能半导体和数据中心基础设施到人才，初创公司，模型，智能体和安全。这项合作为韩国 NPU 和 XPU 公司奠定了基础，以探索参与 NVIDIANVLink Fusion 生态系统的参与，并包括 NVIDIA 培训和认证计划，黑卡松和技术研讨会，以加强 GPU 利用。
-- `13:00` **NVIDIA Dynamo 配方将韩国领先的开放模型带入生产**（原文：NVIDIA Dynamo Recipes Bring Korea’s Leading Open Models to Production） — *NVIDIA Blog* · [阅读原文](https://blogs.nvidia.com/blog/nvidia-dynamo-korea-open-models/)
-  - NVIDIA 正在为韩国领先的开放模型发布 Dynamo 优化的部署配方：SK Telecom 的 A.X K2 ,LG AI Research 的 K-EXAONE 2.0 ,Upstage 的 Solar Open 2 和 Motif Technologies 的 Motif-3。随着模型的增长超出了单个 GPU 的容量，它们必须分为多个 GPU，需要仔细协调请求路由和通信以保持性能。
-- `13:00` **一个人工智能模型模拟了许多物质的行为，从滑动的沙子到折叠的蛋白质**（原文：A single AI model simulates the behavior of many substances, from sliding sand to folding proteins） — *MIT News AI* · [阅读原文](https://news.mit.edu/2026/single-ai-model-simulates-many-substances-behavior-1109)
-  - 如今，想要模拟物理过程的科学家必须选择适合这个任务的工具，比如为流水而建造的溶剂或用于模拟蛋白质折叠方式的另一种溶剂。每一个都是手工编码的，围绕着具体的方程来决定该过程的行为。麻省理工学院，英国哥伦比亚大学（UBC）和其他地方的研究人员现在已经用一个叫做世界粒子的深度学习系统取代了这一补丁，该系统可以帮助工程师用一个统一的人工智能架构来建模从滑砂到折叠蛋白质的不同物理现象。
-- `13:00` **人工智能辅助学习平台帮助机器人超越字面命令**（原文：AI-assisted learning platform helps robots reason beyond literal commands） — *MIT News AI* · [阅读原文](https://news.mit.edu/2026/ai-assisted-learning-platform-helps-robots-reason-beyond-literal-commands-1109)
-  - 人类本质上是直观的。我们可以感觉到超越我们遇到的字面词的含义。现在，由麻省理工学院的工程师开发的新人工智能辅助学习平台正在使机器人能够将更大的含义读到人类的自然语言命令中。在本月举行的年度机器人学习会议上将发表的一项研究中，麻省理工学院和纽约大学的研究人员介绍了 FLEX，这是机器人运动规划的灵活功能编辑管道。通过 FLEX，人类可以通过使用自然，对话语言向机器人提供指示来与机器人互动。
-- `13:00` **SolidUltra 为 AI 数据中心构建的模块化电力变压器保证了 300 万欧元**（原文：SolidUltra Secures €3 Million for Modular Power Transformers Built for AI Data Centers） — *Unite.AI* · [阅读原文](https://www.unite.ai/solidultra-3-million-modular-power-transformers-ai-data-centers/)
-  - 法国公司正在准基础设施堆的一个特别重要部分：将中电网电力转换为未来高密度计算设施正在准备分发的 800 伏直流电力。
-- `12:32` **网络比足够多，保罗·福德**（原文：The Web Is More Than Enough, by Paul Ford） — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Nov/9/hn-50421091/)
-  - 好吧，这个评论说服了我给这个机会。这里有一件事我今天早上在三。js 做了 - 一个 Nudibranch 主题的蛋：https://static.simonwillison.net/static/2026/Hidden-Reef-Egg..。
-- `12:25` **隐藏你的坡公关描述后**（原文：Hide your slop PR descriptions behind） — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Nov/9/details-summary/)
-  - 最近我对我的项目进行的大部分变化都以 Claude 代码或 Codex 为我打开的公关形式进行。公关是我的工作单位——我使用它们来捆绑承诺，再重复它们，直到功能完成，记录决策，然后合并完成的结果。今天的编码智能体擅长写公关描述。问题是他们太好了。经纪人撰写的公关描述是准确的，全面的。它描述了问题，详细的解决方案和验证的步骤。这是大量的信息。它不一定是斜率，但它看起来像斜率！
 
 ## 信源分布
 
-- *Unite.AI* 1642 条 `████████████████████`
+- *Unite.AI* 1641 条 `████████████████████`
 - *SiliconANGLE* 371 条 `█████`
 - *TechCrunch* 298 条 `████`
 - *The Decoder* 237 条 `███`
 - *The Verge* 173 条 `██`
 - *Wired* 97 条 `█`
 - *InfoQ AI* 91 条 `█`
-- *Marktechpost* 88 条 `█`
+- *Marktechpost* 89 条 `█`
 - *OpenAI* 85 条 `█`
-- *Simon Willison* 65 条 `█`
+- *Simon Willison* 63 条 `█`
 - *Ars Technica* 59 条 `█`
-- *NVIDIA Blog* 38 条 `█`
+- *NVIDIA Blog* 36 条 `█`
 - *ML Mastery* 35 条 `█`
-- *MIT News AI* 34 条 `█`
+- *MIT News AI* 32 条 `█`
 - *MIT Tech Review* 28 条 `█`
 - *Google Blog* 24 条 `█`
 - *IEEE Spectrum AI* 22 条 `█`
