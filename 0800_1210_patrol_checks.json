@@ -1,0 +1,103 @@
+{
+  "light": {
+    "entry_before_rules": 0,
+    "entry_before_content": "none",
+    "metrics_padding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "metrics_padding_all_zero": true,
+    "sync_buttons": [],
+    "entries": 3392,
+    "data_theme": "light",
+    "view_mode": null,
+    "body_bg": "rgb(244, 247, 251)"
+  },
+  "dark": {
+    "entry_before_rules": 0,
+    "entry_before_content": "none",
+    "metrics_padding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "metrics_padding_all_zero": true,
+    "sync_buttons": [],
+    "entries": 3392,
+    "data_theme": "dark",
+    "view_mode": null,
+    "body_bg": "rgb(7, 12, 22)"
+  },
+  "auto_dark": {
+    "entry_before_rules": 0,
+    "entry_before_content": "none",
+    "metrics_padding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "metrics_padding_all_zero": true,
+    "sync_buttons": [],
+    "entries": 3392,
+    "data_theme": "dark",
+    "view_mode": null,
+    "body_bg": "rgb(7, 12, 22)"
+  },
+  "auto_light": {
+    "entry_before_rules": 0,
+    "entry_before_content": "none",
+    "metrics_padding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "metrics_padding_all_zero": true,
+    "sync_buttons": [],
+    "entries": 3392,
+    "data_theme": "light",
+    "view_mode": null,
+    "body_bg": "rgb(244, 247, 251)"
+  },
+  "en": {
+    "entry_before_rules": 0,
+    "entry_before_content": "none",
+    "metrics_padding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "metrics_padding_all_zero": true,
+    "sync_buttons": [],
+    "entries": 3392,
+    "data_theme": "light",
+    "view_mode": "en",
+    "body_bg": "rgb(244, 247, 251)"
+  },
+  "online": {
+    "entry_before_rules": 0,
+    "entry_before_content": "none",
+    "metrics_padding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "metrics_padding_all_zero": true,
+    "sync_buttons": [],
+    "entries": 3392,
+    "data_theme": "light",
+    "view_mode": null,
+    "body_bg": "rgb(244, 247, 251)"
+  },
+  "online_entries": {
+    "total": 3392,
+    "translated": 3392,
+    "polished_titles_present": 5
+  }
+}
