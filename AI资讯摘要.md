@@ -1,17 +1,17 @@
 # AI 领域重点资讯摘要
 
-> 共 **3403** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-11 06:00**
+> 共 **3400** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-11 07:00**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3403/3403 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3400/3400 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 553 · **融资** 359 · **大模型** 294 · **NVIDIA** 242 · **Google** 217 · **OpenAI** 204 · **Anthropic** 203 · **芯片** 123
+**AI Agent** 554 · **融资** 358 · **大模型** 293 · **NVIDIA** 239 · **Google** 217 · **Anthropic** 204 · **OpenAI** 204 · **芯片** 123
 
 
-## 2026-12-11（周五）· 70 条
+## 2026-12-11（周五）· 74 条
 
 **当日要点**
 
@@ -21,6 +21,14 @@
 
 **全部资讯**
 
+- `06:55` **Latent Labs 推出 Latent-X3，实现零样本抗体设计**（原文：Latent Labs Introduces Latent-X3 for Zero-Shot Antibody Design） — *Unite.AI* · [阅读原文](https://www.unite.ai/latent-labs-introduces-latent-x3-for-zero-shot-antibody-design/)
+  - 研究人员现在可以申请审核后使用 Latent-X3——Latent Labs 推出的抗体设计模型，可针对难靶点的膜蛋白设计抗体、区分高度相近的蛋白，并在无需反复实验室优化的情况下构建双特异性格式。Latent Labs 报告称，在伴随 2026 年 12 月 10 日发布的 24 蛋白基准测试中，每个靶点都得到了经验证的结合物；同时强调所有结果均处于临床前阶段，尚未在活体系统中确立安全性或有效性。
+- `06:50` **Anthropic 的职场 AI 智能体 Claude Duet 结束研究预览并取消等待名单**（原文：Anthropic’s Claude Duet AI agent for work leaves research preview and drops its waitlist） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/10/anthropics-claude-duet-ai-agent-for-work-leaves-research-preview-and-drops-its-waitlist/)
+  - 人工智能模型开发商 Anthropic PBC 今日宣布，其主动式职场 AI 智能体 Claude Duet 已结束研究预览，自 10 月发布以来一直用于管控访问的等待名单也已取消。该智能体最初仅面向美国的 Pro 与 Max 订阅用户推出。
+- `06:19` **Databricks 推出 Genie for Financial Services，让 AI 智能体对接企业自有数据**（原文：Databricks launches Genie for Financial Services to tie AI agents to a firm’s own data） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/10/databricks-launches-genie-for-financial-services-to-tie-ai-agents-to-a-firms-own-data/)
+  - 数据与人工智能公司 Databricks Inc. 今日推出 Genie for Financial Services，这是一项面向银行、保险公司和资本市场公司的新产品，让 AI 智能体能够基于企业自身的数据与定义给出答案。
+- `05:59` **The HomeView 的首个大更新让你与像 ChatGPT 和 Claude 这样的 AI 助理聊天**（原文：The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude） — *The Verge* · [阅读原文](https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants)
+  - 果现在允许 HomeView 用户与 ChatGPT，Gemini 和 Claude 等第三方人工智能聊天机器人交谈，因为 HomeView 软件版本 27.3，这是 9to5Mac 发布的最新智能显示器的首个重大软件更新。作为更新的一部分，果说：「支持的第三方基于语音的对话应用程序在连接到运行 iOS 27.3 或以后的 iPhone 时会自动显示在 HomeView 上。
 - `05:47` **REMATIQ 完成 2300 万美元 A 轮融资，扩展美国 AI 产品合规业务**（原文：REMATIQ Raises $23M Series A to Expand AI Product Compliance in the US） — *Unite.AI* · [阅读原文](https://www.unite.ai/rematiq-raises-23m-series-a-to-expand-ai-product-compliance-in-the-us/)
   - REMATIQ 完成 2300 万美元 A 轮融资，用于在美国扩张，并将其 AI 智能体从监管文档拓展到制造、质量管理和上市后环节。该公司在 2026 年 12 月 10 日的公告中称，Acton Capital 与 Karma Ventures 联合领投，现有投资方 Project A、Amino Collective 和 HelloWorld 参与跟投。
 - `05:40` **Adobe 将创意与文档工具引入 Meta 的 Muse AI 智能体**（原文：Adobe Brings Creative and Document Tools to Meta’s Muse AI Agent） — *Unite.AI* · [阅读原文](https://www.unite.ai/adobe-brings-creative-and-document-tools-to-metas-muse-ai-agent/)
@@ -6932,7 +6940,7 @@
 - `00:00` **指纹发射欺诈成绩，报告在客户测试中发现了近 50%更多的欺诈**（原文：Fingerprint Launches Fraud Score, Reporting Nearly 50% More Fraud Detected in Customer Test） — *Unite.AI* · [阅读原文](https://www.unite.ai/fingerprint-fraud-score-customer-trained-models/)
   - 指纹推出了欺诈得分，这是一个预测欺诈信号，它结合了设备智能与机器学习模型，这些模型基于每个客户的欺诈结果训练。该公司报告说，该产品在一个客户内部模型的面对面评估中发现了近 50%的欺诈率，而没有增加被阻止的合法用户数量。
 
-## 2026-11-10（周二）· 113 条
+## 2026-11-10（周二）· 106 条
 
 **当日要点**
 
@@ -7154,28 +7162,14 @@
   - 企业正在超越人工智能试点，更重视治理，生产准备性和可测量的业务成果。德勤公司的研究突出了企业人工智能雄心和执行之间的巨大差距：有 54%的组织计划在六个月内将至少 40%的人工智能计划转移到生产中。然而，目前只有 25%。
 - `07:07` **我们到目前为止所知道的关于 Nvidia 间丑闻的一切都是针对 CEOJensen Huang 的**（原文：Everything we know so far about the Nvidia spy scandal targeting CEO Jensen Huang） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1030422/nvidia-jensen-huang-ai-china-alice-huang)
   - 戴着皮的 Nvidia 首席执行官 Jensen Huang 承认与 Megaspeed 高管 Alice Huang 发生了情侣关系，这促使他的公司进行调查，并引发了全球激烈的讨论。最近的报道指出，自去年以来，美国情报报告已经确定了 Alice Huang（没有关系）不仅是租用 Nvidia GPU 的 AI 计算公司的执行官，而且是中国国务院的间。
-- `07:00` **标名保护 2.4 亿美元的 C 系列在 30 亿美元的估值为 AI 扩张**（原文：Nominal Secures $240M Series C at $3B Valuation for AI Expansion） — *Unite.AI* · [阅读原文](https://www.unite.ai/nominal-secures-240m-series-c-at-3b-valuation-for-ai-expansion/)
-  - 2026 年 11 月 9 日，诺米纳尔宣布，在 3 亿美元的估值下，在一轮系列 C 中筹集了 2.40 亿美元。光时风险合作伙伴率先融资，洞察合作伙伴共同领导，为扩大诺米纳尔的硬件工程人工智能平台提供资金。这笔资金将支持工程师和工程企业的更深入产品，扩张到新行业和地区，以及战略收购。
-- `06:57` **红帽推出了 OpenShift 5 与 Agentic 集群操作**（原文：Red Hat Launches OpenShift 5 with Agentic Cluster Operations） — *Unite.AI* · [阅读原文](https://www.unite.ai/red-hat-launches-openshift-5-with-agentic-cluster-operations/)
-  - 红帽于 2026 年 11 月 9 日在北美 KubeCon + CloudNativeCon 上宣布了 OpenShift 5 的通用可用性，带来了机器人故障解决和人工智能工作负载，虚拟机和容器的单一操作平台。基于 Kubernetes 的版本可通过 Red Hat 客户端为已有的订阅客户提供。
-- `06:49` **推了 NVIDIA 套装中心的 Megaspeed 披露 Rosen**（原文：Rosen’s Proposed NVIDIA Suit Centers on Megaspeed Disclosures） — *Unite.AI* · [阅读原文](https://www.unite.ai/rosens-proposed-nvidia-suit-centers-on-megaspeed-disclosures/)
-  - 罗森律师事务所于 2026 年 11 月 9 日宣布，该公司已针对 NVIDIA 和首席执行官 Jensen Huang 提起了一项拟议的联邦证券集团诉讼，指控 Huang 与 Megaspeed 高管的关系以及相关 AI-chip 出口控制风险的误导性披露。拟议的类别涵盖 2025 年 10 月 9 日至 2026 年 11 月 8 日期间的证券购买。
-- `06:46` **一名短卖商标记了 Nvidia 首席执行官与一个涉嫌中国间的联系，这起丑闻发生前六个月**（原文：A short seller flagged Nvidia CEO’s ties to a suspected Chinese spy six months before the scandal） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/09/a-short-seller-flagged-nvidia-ceos-ties-to-a-suspected-chinese-spy-six-months-before-the-scandal/)
-  - 在 Nvidia 的间丑闻爆发前六个月，Culper Research 已经质疑了 Jensen Huang 与中国高管的异常密切关系。
-- `06:45` **JPMorganChase 广告 Claude 代码使用超越工程团队的代码**（原文：JPMorganChase Broadens Claude Code Use Beyond Engineering Teams） — *Unite.AI* · [阅读原文](https://www.unite.ai/jpmorganchase-broadens-claude-code-use-beyond-engineering-teams/)
-  - 2026 年 11 月 9 日，Anthropic 宣布，JPMorganChase 将 Claude 推出给更多的员工，不仅仅是工程师，将人工智能辅助工作扩展到产品开发，基础设施，风险评估和资产和财富管理等领域。扩展将更广泛的访问与严格的限制对智能体可以达到什么，谁可以批准生产变化。
-- `06:23` **竞赛正在继续起诉 Nvidia**（原文：The race is on to sue Nvidia） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/09/the-race-is-on-to-sue-nvidia/)
-  - 在董事会对黄仁勋与一名涉嫌中国间的关系进行调查后，Nvidia 股票下跌了 4%，一名证券法专家说，该公司之前坚持认为一切正常，可能会变成一个非常昂贵的问题。
-- `06:10` **OpenAI 部署了控制室，以切断研究模型输出**（原文：OpenAI Deploys Control Room to Cut Off Research Model Output） — *Unite.AI* · [阅读原文](https://www.unite.ai/openai-deploys-control-room-to-cut-off-research-model-output/)
-  - 2026 年 11 月 9 日，OpenAI 推出了控制室，这是一个已经部署的研究工作负载的中央授权层，可以在安全或安全干预后切断模型输出。该公司报告说，在接收停止指示和进一步进展成为不可能之间的最大 35 秒的延迟。它的范围包括所有研究推断活动，从智能体采样，模型培训和评估到数据处理工作。
 
 ## 信源分布
 
-- *Unite.AI* 1655 条 `████████████████████`
-- *SiliconANGLE* 373 条 `█████`
-- *TechCrunch* 298 条 `████`
+- *Unite.AI* 1651 条 `████████████████████`
+- *SiliconANGLE* 375 条 `█████`
+- *TechCrunch* 296 条 `████`
 - *The Decoder* 239 条 `███`
-- *The Verge* 169 条 `██`
+- *The Verge* 170 条 `██`
 - *Wired* 98 条 `█`
 - *InfoQ AI* 88 条 `█`
 - *Marktechpost* 87 条 `█`
