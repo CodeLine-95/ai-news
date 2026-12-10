@@ -1,0 +1,79 @@
+{
+  "默认浅色": {
+    "entry_before_rules": 0,
+    "entry_before_content": "none",
+    "metrics_padding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "metrics_all_zero": true,
+    "entries": 3394,
+    "sync_buttons": 0,
+    "theme": "light",
+    "viewMode": null
+  },
+  "暗黑": {
+    "entry_before_rules": 0,
+    "entry_before_content": "none",
+    "metrics_padding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "metrics_all_zero": true,
+    "entries": 3394,
+    "sync_buttons": 0,
+    "theme": "dark",
+    "viewMode": null
+  },
+  "系统自动": {
+    "entry_before_rules": 0,
+    "entry_before_content": "none",
+    "metrics_padding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "metrics_all_zero": true,
+    "entries": 3394,
+    "sync_buttons": 0,
+    "theme": "auto",
+    "viewMode": null
+  },
+  "系统自动-跟随深色": "dark",
+  "系统自动-跟随浅色": "light",
+  "英文原文": {
+    "entry_before_rules": 0,
+    "entry_before_content": "none",
+    "metrics_padding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "metrics_all_zero": true,
+    "entries": 3394,
+    "sync_buttons": 0,
+    "theme": "light",
+    "viewMode": "en"
+  },
+  "线上": {
+    "entry_before_rules": 0,
+    "entry_before_content": "none",
+    "metrics_padding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "metrics_all_zero": true,
+    "entries": 3394,
+    "sync_buttons": 0,
+    "theme": "light",
+    "viewMode": null
+  }
+}

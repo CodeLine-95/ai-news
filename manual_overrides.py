@@ -4285,6 +4285,16 @@ TITLE_OVERRIDES = {
     'Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans': '只有 AI 能懂「神经语」，这对人类是个问题',
     'Cox Automotive Unveils Dealer Data Links for Claude and ChatGPT': 'Cox Automotive 推出面向 Claude 与 ChatGPT 的经销商数据连接',
     'Gemini in Chrome can now automatically apply saved AI skills': 'Chrome 中的 Gemini 现可自动应用已保存的 AI 技能',
+    'Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.': '亚马逊将于 2027 年推出移动 AI 设备，Panay 称客户「想要它」',
+    'Nvidia Plans to Retain Ownership of AI Systems at Smaller Clouds': '英伟达计划在小型云服务商处保留 AI 系统所有权',
+    'NVIDIA Details 72 Public Datasets Behind Nemotron Model Training': '英伟达详解支撑 Nemotron 模型训练的 72 个公开数据集',
+    'Black Forest Labs releases Flung 8B, its first language model built with its Flux image-generation technique': '黑森林实验室发布 Flung 8B，这是其首个运用 Flux 图像生成技术打造的语言模型',
+    'Google’s new Gemini transcription models are built right into the app': '谷歌新款 Gemini 转录模型直接内建于应用中',
+    'Getty Images Loses UK Copyright Appeal Over Model Weights': '因模型权重问题，盖蒂图片社在英国版权上诉中败诉',
+    'AWS Brings SageMaker AI Assets and Lineage to Glue Data Catalog': 'AWS 将 SageMaker AI 资产与血缘信息引入 Glue 数据目录',
+    'Perplexity Adds Chromium Browser Control to Its Agent API': 'Perplexity 为其智能体 API 增加 Chromium 浏览器控制能力',
+    'US Air Force Limits Platform One Access After Chinese Code Findings': '发现中国代码后，美国空军限制对 Platform One 的访问',
+    "UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation": '英国法院裁定：用受版权保护照片训练的 AI 模型本身不构成侵权',
 }
 
 SUMMARY_OVERRIDES = {
@@ -8566,4 +8576,14 @@ SUMMARY_OVERRIDES = {
     'Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans': '随着 AI 模型变得越来越智能，只有机器才能理解的隐秘语言所带来的风险只会越来越大。',
     'Cox Automotive Unveils Dealer Data Links for Claude and ChatGPT': 'Cox Automotive 正通过新的模型上下文协议（MCP）连接器，把经销商数据接入 Claude 和 ChatGPT，让符合条件的经销商用户能在自己的 AI 助手中提问并批准操作。据 Cox Automotive 2026 年 12 月 10 日公告，Fullpath MCP 已向符合条件的用户开放，vAuto 处于邀请制测试阶段，Autotrader 的邀请制测试计划于 12 月晚些时候推出。测试期间功能可能发生变化。',
     'Gemini in Chrome can now automatically apply saved AI skills': '现在你可以让 Chrome 自动应用技能、与 Gemini 聊天创建技能，并在指令旁附加参考文件。',
+    'Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.': '亚马逊设备与服务高级副总裁 Panos Panay 告诉彭博社 Power On 播客，亚马逊明年「肯定」会进军移动 AI 设备领域。Panay 没有具体说明亚马逊正在探索哪类移动 AI 设备，但称公司未来几年计划推出「一大批新设备」，并指向「不同的产品形态」。他说：「毫无疑问，我们正在带来的智能体能力——以及即将进入家庭场景中核心 Alexa 的更深层推理——现在需要转化为口袋设备中的更深层推理与智能体能力。我们的客户在要求这个，他们想要它。」',
+    'Nvidia Plans to Retain Ownership of AI Systems at Smaller Clouds': '据 CNBC 2026 年 12 月 10 日报道，英伟达计划向较小的云服务商提供完整的 AI 系统但不出售，在系统使用寿命内保留所有权，以便监测其位置和使用者。首席执行官黄仁勋在 CNBC 获取的书面证词中披露了这一提案，该证词用于当天闭门的众议院情报委员会听证；参与的服务商将被要求向英伟达披露其最终客户。',
+    'NVIDIA Details 72 Public Datasets Behind Nemotron Model Training': '英伟达发布了一份综合指南，列出用于训练 7 个 Nemotron 3 和 3.5 模型的 72 个公开 Hugging Face 数据集，为开发者提供该系列模型所用经过过滤的网络文本、代码、合成对话与强化学习任务的统一图谱。2026 年 12 月 10 日的文档也划定了边界：所发布的数据只是训练材料的子集，图像发布包含的是注释和指向源图像的链接，而非图像本身。',
+    'Black Forest Labs releases Flung 8B, its first language model built with its Flux image-generation technique': '黑森林实验室发布了其首个语言模型 Flung 8B。它不像传统模型那样一次写一个词，而是像图像生成器一样从噪声中「塑造」文本。这家位于弗莱堡的公司称，该模型每次生成可产出多达 6.5 个 token，质量损失低于同类扩散模型。长期目标：打造一个同时处理文本与图像的单一模型。',
+    'Google’s new Gemini transcription models are built right into the app': '谷歌表示，正推出两款用于音频转录的新 AI 模型，并可在 Gemini 应用内直接使用。据谷歌介绍，这两款模型——Gemini Transcribe Live 1 与 Gemini Transcribe 1——「准确率更高」，允许用户添加多达 1,000 个自定义术语。谷歌对新转录模型的描述如下：Gemini Transcribe Live 1 面向实时流式级联语音智能体和实时电话通话（8kHz 电话），并能更强地识别简短、嘈杂的口头回答和字母数字。',
+    'Getty Images Loses UK Copyright Appeal Over Model Weights': '英格兰及威尔士上诉法院于 2026 年 12 月 10 日上午 10 点 30 分远程作出判决，一致驳回盖蒂图片社针对 Stability AI 的上诉。法院裁定，以电子方式传输的 Stable Diffusion 模型权重不属于英国禁止进口或交易侵权复制品规则下的「物品」，且只有当某一物品由受保护作品的全部或实质部分构成或包含其复制件时，才符合这些规则。',
+    'AWS Brings SageMaker AI Assets and Lineage to Glue Data Catalog': 'AWS 客户现在可以在 AWS Glue Data Catalog 中编目 SageMaker AI 模型、特征组、评估器与数据集，随后在 SageMaker AI Studio 中与现有 Glue 表一起搜索和复用。AWS 于 2026 年 12 月 10 日宣布这项集成，编目功能由管理员启用，而非默认开启。',
+    'Perplexity Adds Chromium Browser Control to Its Agent API': 'Perplexity 于 2026 年 12 月 10 日为其智能体 API 加入 Chromium 浏览器，让开发者能够构建可操作那些需要先点击、填写表单或执行其他动作才能呈现信息的网页的智能体。该浏览器主要以结构化文本形式呈现页面，无需每一步决策都截图，最新的 high、xhigh 和 ultra 推理档位默认包含该功能。沙盒定价已涵盖浏览器使用，不另行收费。',
+    'US Air Force Limits Platform One Access After Chinese Code Findings': '路透社 2026 年 12 月 10 日报道，据两名知情人士透露，美国空军已限制对其旗舰软件交付平台 Platform One 的访问。此前美国情报部门披露部分程序中出现中国公司代码，但路透社无法证实这一发现是否导致了该限制。',
+    "UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation": '盖蒂图片社针对 Stability AI 的英国版权上诉败诉。上诉法院一致裁定，模型权重中不含训练材料的复制件——既然没有复制件，就不存在侵权复制件。不过，这一裁决远非 AI 与版权之争的定论。',
 }

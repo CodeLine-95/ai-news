@@ -1,17 +1,17 @@
 # AI 领域重点资讯摘要
 
-> 共 **3398** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-11 02:59**
+> 共 **3394** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-11 03:59**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3398/3398 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3394/3394 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 551 · **融资** 356 · **大模型** 292 · **NVIDIA** 239 · **Google** 217 · **Anthropic** 206 · **OpenAI** 205 · **企业应用** 122
+**AI Agent** 550 · **融资** 356 · **大模型** 294 · **NVIDIA** 240 · **Google** 216 · **Anthropic** 203 · **OpenAI** 203 · **AI 编程** 122
 
 
-## 2026-12-11（周五）· 43 条
+## 2026-12-11（周五）· 53 条
 
 **当日要点**
 
@@ -21,6 +21,26 @@
 
 **全部资讯**
 
+- `03:48` **亚马逊将于 2027 年推出移动 AI 设备，Panay 称客户「想要它」**（原文：Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.） — *Ars Technica* · [阅读原文](https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/)
+  - 亚马逊设备与服务高级副总裁 Panos Panay 告诉彭博社 Power On 播客，亚马逊明年「肯定」会进军移动 AI 设备领域。Panay 没有具体说明亚马逊正在探索哪类移动 AI 设备，但称公司未来几年计划推出「一大批新设备」，并指向「不同的产品形态」。
+- `03:43` **英伟达计划在小型云服务商处保留 AI 系统所有权**（原文：Nvidia Plans to Retain Ownership of AI Systems at Smaller Clouds） — *Unite.AI* · [阅读原文](https://www.unite.ai/nvidia-plans-to-retain-ownership-of-ai-systems-at-smaller-clouds/)
+  - 据 CNBC 2026 年 12 月 10 日报道，英伟达计划向较小的云服务商提供完整的 AI 系统但不出售，在系统使用寿命内保留所有权，以便监测其位置和使用者。首席执行官黄仁勋在 CNBC 获取的书面证词中披露了这一提案，该证词用于当天闭门的众议院情报委员会听证；参与的服务商将被要求向英伟达披露其最终客户。
+- `03:41` **英伟达详解支撑 Nemotron 模型训练的 72 个公开数据集**（原文：NVIDIA Details 72 Public Datasets Behind Nemotron Model Training） — *Unite.AI* · [阅读原文](https://www.unite.ai/nvidia-details-72-public-datasets-behind-nemotron-model-training/)
+  - 英伟达发布了一份综合指南，列出用于训练 7 个 Nemotron 3 和 3.5 模型的 72 个公开 Hugging Face 数据集，为开发者提供该系列模型所用经过过滤的网络文本、代码、合成对话与强化学习任务的统一图谱。2026 年 12 月 10 日的文档也划定了边界：所发布的数据只是训练材料的子集，图像发布包含的是注释和指向源图像的链接，而非图像本身。
+- `03:35` **黑森林实验室发布 Flung 8B，这是其首个运用 Flux 图像生成技术打造的语言模型**（原文：Black Forest Labs releases Flung 8B, its first language model built with its Flux image-generation technique） — *The Decoder* · [阅读原文](https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/)
+  - 黑森林实验室发布了其首个语言模型 Flung 8B。它不像传统模型那样一次写一个词，而是像图像生成器一样从噪声中「塑造」文本。这家位于弗莱堡的公司称，该模型每次生成可产出多达 6.5 个 token，质量损失低于同类扩散模型。长期目标：打造一个同时处理文本与图像的单一模型。
+- `03:29` **谷歌新款 Gemini 转录模型直接内建于应用中**（原文：Google’s new Gemini transcription models are built right into the app） — *The Verge* · [阅读原文](https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model)
+  - 谷歌表示，正推出两款用于音频转录的新 AI 模型，并可在 Gemini 应用内直接使用。据谷歌介绍，这两款模型——Gemini Transcribe Live 1 与 Gemini Transcribe 1——「准确率更高」，允许用户添加多达 1,000 个自定义术语。
+- `03:25` **因模型权重问题，盖蒂图片社在英国版权上诉中败诉**（原文：Getty Images Loses UK Copyright Appeal Over Model Weights） — *Unite.AI* · [阅读原文](https://www.unite.ai/getty-images-loses-uk-copyright-appeal-over-model-weights/)
+  - 英格兰及威尔士上诉法院于 2026 年 12 月 10 日上午 10 点 30 分远程作出判决，一致驳回盖蒂图片社针对 Stability AI 的上诉。法院裁定，以电子方式传输的 Stable Diffusion 模型权重不属于英国禁止进口或交易侵权复制品规则下的「物品」，且只有当某一物品由受保护作品的全部或实质部分构成或包含其复制件时，才符合这些规则。
+- `03:24` **AWS 将 SageMaker AI 资产与血缘信息引入 Glue 数据目录**（原文：AWS Brings SageMaker AI Assets and Lineage to Glue Data Catalog） — *Unite.AI* · [阅读原文](https://www.unite.ai/aws-brings-sagemaker-ai-assets-and-lineage-to-glue-data-catalog/)
+  - AWS 客户现在可以在 AWS Glue Data Catalog 中编目 SageMaker AI 模型、特征组、评估器与数据集，随后在 SageMaker AI Studio 中与现有 Glue 表一起搜索和复用。AWS 于 2026 年 12 月 10 日宣布这项集成，编目功能由管理员启用，而非默认开启。
+- `03:10` **Perplexity 为其智能体 API 增加 Chromium 浏览器控制能力**（原文：Perplexity Adds Chromium Browser Control to Its Agent API） — *Unite.AI* · [阅读原文](https://www.unite.ai/perplexity-adds-chromium-browser-control-to-its-agent-api/)
+  - Perplexity 于 2026 年 12 月 10 日为其智能体 API 加入 Chromium 浏览器，让开发者能够构建可操作那些需要先点击、填写表单或执行其他动作才能呈现信息的网页的智能体。该浏览器主要以结构化文本形式呈现页面，无需每一步决策都截图，最新的 high、xhigh 和 ultra 推理档位默认包含该功能。沙盒定价已涵盖浏览器使用，不另行收费。
+- `03:06` **发现中国代码后，美国空军限制对 Platform One 的访问**（原文：US Air Force Limits Platform One Access After Chinese Code Findings） — *Unite.AI* · [阅读原文](https://www.unite.ai/us-air-force-limits-platform-one-access-after-chinese-code-findings/)
+  - 路透社 2026 年 12 月 10 日报道，据两名知情人士透露，美国空军已限制对其旗舰软件交付平台 Platform One 的访问。此前美国情报部门披露部分程序中出现中国公司代码，但路透社无法证实这一发现是否导致了该限制。
+- `03:01` **英国法院裁定：用受版权保护照片训练的 AI 模型本身不构成侵权**（原文：UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation） — *The Decoder* · [阅读原文](https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/)
+  - 盖蒂图片社针对 Stability AI 的英国版权上诉败诉。上诉法院一致裁定，模型权重中不含训练材料的复制件——既然没有复制件，就不存在侵权复制件。不过，这一裁决远非 AI 与版权之争的定论。
 - `02:49` **Chrome 中的 Gemini 现可自动应用已保存的 AI 技能**（原文：Gemini in Chrome can now automatically apply saved AI skills） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/)
   - 现在你可以让 Chrome 自动应用技能、与 Gemini 聊天创建技能，并在指令旁附加参考文件。
 - `02:41` **Cox Automotive 推出面向 Claude 与 ChatGPT 的经销商数据连接**（原文：Cox Automotive Unveils Dealer Data Links for Claude and ChatGPT） — *Unite.AI* · [阅读原文](https://www.unite.ai/cox-automotive-unveils-dealer-data-links-for-claude-and-chatgpt/)
@@ -6874,7 +6894,7 @@
 - `00:00` **指纹发射欺诈成绩，报告在客户测试中发现了近 50%更多的欺诈**（原文：Fingerprint Launches Fraud Score, Reporting Nearly 50% More Fraud Detected in Customer Test） — *Unite.AI* · [阅读原文](https://www.unite.ai/fingerprint-fraud-score-customer-trained-models/)
   - 指纹推出了欺诈得分，这是一个预测欺诈信号，它结合了设备智能与机器学习模型，这些模型基于每个客户的欺诈结果训练。该公司报告说，该产品在一个客户内部模型的面对面评估中发现了近 50%的欺诈率，而没有增加被阻止的合法用户数量。
 
-## 2026-11-10（周二）· 137 条
+## 2026-11-10（周二）· 123 条
 
 **当日要点**
 
@@ -7130,53 +7150,25 @@
   - 此前，Nvidia 首席执行官也退出了人类活动。
 - `04:00` **思科研究：信任，而不是技术，现在是企业人工智能的速度限制**（原文：Cisco research: Trust, not technology, is now the speed limit on enterprise AI） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/09/cisco-research-trust-not-technology-is-now-the-speed-limit-on-enterprise-ai/)
   - 几年来，关于企业人工智能的讨论一直集中在能力上：哪个模型最聪明，哪个 GPU 最快。当时技术是制约的时，这很有意义。现在 AI 可以做得远远超过大多数组织所允许的，差距是信任。
-- `03:55` **拜特丹斯种子介绍了 Seedream 5.5 用于多轮图像编辑**（原文：ByteDance Seed Introduces Seedream 5.5 for Multi-Round Image Editing） — *Unite.AI* · [阅读原文](https://www.unite.ai/bytedance-seed-introduces-seedream-5-5-for-multi-round-image-editing/)
-  - 拜特丹斯种子于 2026 年 11 月 9 日推出了 Seedream 5.5，将其描述为专业视觉制作的下一代图像创建模型。该发布专注于稳定编辑超过 100 次，原生透明资产，以及对现实主义和小文字染的改进。编辑工作是针对每次生成的输出成为另一个修订输入时可能出现的累积错误。
-- `03:51` **Gemini 机器人 2.5 加速了现实世界的一般技巧**（原文：Gemini Robotics 2.5 accelerates real-world general dexterity） — *Google DeepMind* · [阅读原文](https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/)
-  - 我们最有能力的视觉语言行动模型增强了机器人的技巧，可靠性和安全性
-- `03:41` **「Meta」推出了 Muse Ember，这是一款小型的 AI 模型，为重复性工作的智能体实际上做**（原文：Meta launches Muse Ember, a small AI model built for the repetitive work agents actually do） — *The Decoder* · [阅读原文](https://the-decoder.com/meta-launches-muse-ember-a-small-ai-model-built-for-the-repetitive-work-agents-actually-do/)
-  - 根据 Meta 的说法，它比 Claude Haiku 5.5 或 GPT-6 Luna 每美元提供更多的智能知识。但它在实际编程任务方面却不足。
-- `03:41` **E2B 测试了 NVIDIA Vera 的高密度智能体沙箱舰队**（原文：E2B Tests NVIDIA Vera for High-Density Agent Sandbox Fleets） — *Unite.AI* · [阅读原文](https://www.unite.ai/e2b-tests-nvidia-vera-for-high-density-agent-sandbox-fleets/)
-  - 2026 年 11 月 9 日，E2B 公布了产前测试结果，显示在一台双接口 NVIDIA Vera 服务器上的四次调整运行维持了 1,400 至 1,550 个加载的沙盒，而单独的微量标测量了比 AMD EPYC 9B45 参考更高的处理器和内存吞吐量。E2B 通过 SDK 提供孤立的微 VM，允许智能体执行命令，处理文件并返回保存的运行状态。
-- `03:37` **Google 云构建了大规模 TPU 工作负载的路径运行时间 GA**（原文：Google Cloud Makes Pathways Runtime GA for Large-Scale TPU Workloads） — *Unite.AI* · [阅读原文](https://www.unite.ai/google-cloud-makes-pathways-runtime-ga-for-large-scale-tpu-workloads/)
-  - 2026 年 11 月 9 日，Cloud 宣布，Cloud Pathways 将在 Google Kubernetes Engine（GKE）上使用，为客户提供一台单控制器运行时间进行大规模培训和推断。Google 表示，用户在过去 90 天内通过 GKE 的 Pathways 处理了 130 多万个 Google 云 TPU 芯片小时。
-- `03:35` **关于数据中心的反响可能只是关于电力**（原文：The backlash about data centers might really just be about electricity） — *MIT Tech Review* · [阅读原文](https://www.technologyreview.com/2026/11/09/1148194/the-backlash-about-data-centers-might-really-just-be-about-electricity/)
-  - 当选民上周在美国各地投票时，我在弗吉尼亚州阿什伯恩（Ashburn）处，这是世界上最大的数据中心的一部分。这也是目前席卷全国的反弹可能首先开始形成的地方。通过它驾驶是超现实的。每条主要道路上都是混凝土单石建筑，有 Skybox 和 CloudHQ 等名字。大科技界普遍认为，对数据中心的战争必须涉及到不仅仅是数据中心本身的东西。
-- `03:27` **Anthropic Fable 5.2：100 万 token 上下文搭配更快输出**（原文：Anthropic’s Fable 5.2 Pairs 1M-Token Context With Faster Output） — *Unite.AI* · [阅读原文](https://www.unite.ai/anthropics-fable-5-2-pairs-1m-token-context-with-faster-output/)
-  - Anthropic 于 2026 年 11 月 9 日发布 Claude Fable 5.2 与 Claude Mythos 5.2——同一模型的两种配置，专为高难度技术工作设计。标准定价为每百万输入 token 8 美元、每百万输出 token 40 美元；Mythos 的直接访问权限仍仅限于经过审核的网络安全与生命科学用户。
-- `03:25` **OpenAI 开始通过 AWS 市场销售 ChatGPT 企业**（原文：OpenAI Starts Selling ChatGPT Enterprise Through AWS Marketplace） — *Unite.AI* · [阅读原文](https://www.unite.ai/openai-starts-selling-chatgpt-enterprise-through-aws-marketplace/)
-  - 2026 年 11 月 9 日，OpenAI 宣布 ChatGPT Enterprise 可通过 AWS Marketplace 获得，为组织提供通过现有 AWS 购买和发票关系购买和管理套件的方式，并向 AWS 承诺申请资格支出。在 AWS 市场上，AWS Marketplace 将 OpenAI 命名为卖家，并将产品归类为软件，作为 AWS 上部署的服务。
-- `03:24` **由于 RSI 的担忧，Anthropic 发布了新的 Mythos 和 Fable 模型**（原文：Anthropic releases new Mythos and Fable models amid RSI concerns） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/09/anthropic-releases-new-mythos-and-fable-models-amid-rsi-concerns/)
-  - Anthropic 说，这些新模型「在编码，推理和视觉等领域都表现出了改善」，以及与用户更清晰地沟通。
-- `03:14` **Baidu 的 ERNIE Evolve 自动化 AI 研究和推理优化**（原文：Baidu’s ERNIE Evolve Automates AI Research and Inference Optimization） — *Unite.AI* · [阅读原文](https://www.unite.ai/baidus-ernie-evolve-automates-ai-research-and-inference-optimization/)
-  - Baidu 于 2026 年 11 月 9 日推出了 ERNIE Evolve，在三项纳诺 Chat 和纳诺 GPT 指标上报告了比较的结果，并且在一个决定性 ERNIE-5.5-Flash 推断测试中获得了 33.7%的更高的吞吐量。自动化研究系统选择了研究方向，编辑了 AI 代码，并保留了只有通过单独评估和审查的改进。
-- `03:09` **苹果推出 50 美元智能使用包，扩展部分 AI 功能的访问权限**（原文：Apple’s $50 Intelligence Usage Packs extend access to some AI features） — *The Verge* · [阅读原文](https://www.theverge.com/tech/1030084/apple-intelligence-usage-packs-ai-features-creator-studio-logic-pro)
-  - 继 9 月初发布支持文章说明部分 Apple Intelligence 功能的使用限制后，该公司更新了 Logic Pro，新增「购买更多使用量」选项，一次性购买价格为 49.99 美元（据 9to5Mac 发现）。Logic Pro 内置 AI 助手，可完成「开启新歌、通过单一提示设置人声轨道或完善当前项目」等任务。
-- `03:08` **推出了 Instagram 效果构建器，以为故事制作 AI 效果**（原文：Instagram Launches Effect Builder to Make AI Effects for Stories） — *Unite.AI* · [阅读原文](https://www.unite.ai/instagram-launches-effect-builder-to-make-ai-effects-for-stories/)
-  - Instagrams Edits 团队于 2026 年 11 月 9 日推出了 Effect Builder，这是一个免费的基于 Web 的工具，可以让 18 岁以上的美国人从文本提示中创建 Instagram 故事的 AI 效果。根据 Instagram 的说法，Effect Builder 不需要任何设计，编码或之前的效果制作经验，从而消除了以前与建筑效果相关的专业设计和技术技能的需要。
-- `03:00` **Anthropic 公司推出了新的 Claude Fable 和 Mythos 5.2 型号**（原文：Anthropic launches new Claude Fable and Mythos 5.2 models） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1030005/anthropic-claude-fable-mythos-5-2)
-  - Anthropic 公司今天宣布了两款新车型：Claude Fable 5.2 和 Claude Mythos 5.2，该车型据称设计以应对「艰巨」的技术挑战。该公司声称，这些新车型显示了编码，推理和视觉方面的改进，并且能够比 Fable 和 Mythos 车型的 5.1 版本更快地产生输出。
-- `03:00` **聊 GPT 企业现在可用在 AWS 市场**（原文：ChatGPT Enterprise now available in AWS Marketplace） — *OpenAI* · [阅读原文](https://openai.com/index/chatgpt-enterprise-aws-marketplace)
-  - 现在通过 AWS Marketplace 可使用 ChatGPT Enterprise，帮助组织通过现有的 AWS 采购和发票关系简化采购。
 
 ## 信源分布
 
-- *Unite.AI* 1652 条 `████████████████████`
+- *Unite.AI* 1651 条 `████████████████████`
 - *SiliconANGLE* 373 条 `█████`
-- *TechCrunch* 298 条 `████`
-- *The Decoder* 237 条 `███`
-- *The Verge* 170 条 `██`
+- *TechCrunch* 297 条 `████`
+- *The Decoder* 238 条 `███`
+- *The Verge* 169 条 `██`
 - *Wired* 97 条 `█`
 - *InfoQ AI* 88 条 `█`
 - *Marktechpost* 87 条 `█`
-- *OpenAI* 83 条 `█`
+- *OpenAI* 82 条 `█`
 - *Simon Willison* 64 条 `█`
-- *Ars Technica* 58 条 `█`
+- *Ars Technica* 59 条 `█`
 - *ML Mastery* 34 条 `█`
 - *MIT News AI* 33 条 `█`
 - *NVIDIA Blog* 32 条 `█`
 - *Google Blog* 28 条 `█`
-- *MIT Tech Review* 26 条 `█`
+- *MIT Tech Review* 25 条 `█`
 - *IEEE Spectrum AI* 22 条 `█`
-- *Google DeepMind* 16 条 `█`
+- *Google DeepMind* 15 条 `█`
 
