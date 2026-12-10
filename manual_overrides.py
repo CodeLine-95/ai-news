@@ -4184,6 +4184,10 @@ TITLE_OVERRIDES = {
     'Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)': '在 Datasette 中运行 Qwen 等本地大模型分析数据、构建定制应用（Advent 第 9 天）',
     'datasette-llama-server-mac 1.1.1a0': 'datasette-llama-server-mac 1.1.1a0 发布',
     'datasette-llama-server 0.1a0': 'datasette-llama-server 0.1a0 发布',
+    'Magic Shifts From Frontier Models to AI Alignment Research': 'Magic 从前沿模型转向 AI 对齐研究',
+    'Nothing plans to be more than a challenger in AI wearables, says Carl Pei': 'Carl Pei：Nothing 不甘只做 AI 可穿戴领域的挑战者',
+    'Nscale Ramps Down Monarch AI Campus Construction as Financing Lags': '融资进展滞后，Nscale 缩减 Monarch AI 园区建设规模',
+    'Inside Production AI Agents: State, Control Loops, and Runtime Architecture': '深入生产环境 AI 智能体：状态、控制循环与运行时架构',
 }
 
 SUMMARY_OVERRIDES = {
@@ -8364,4 +8368,8 @@ SUMMARY_OVERRIDES = {
     'Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)': 'datasette-llama-server 是 Datasette 的全新插件，它利用 llama.cpp 的 llama-server 子进程提供本地模型服务，随后可通过 Datasette Agent 进行提示调用。视频中，作者演示了该插件同时运行 Qwen 3.5 4B（2.7 GB）与 Qwen 4 35B-A3B（58.8 GB），在 Datasette 中探索数据、回答问题，甚至借助 Datasette Apps 构建定制仪表板。由于这些均为本地模型，只要模型文件已安装，整个流程完全可以离线运行。',
     'datasette-llama-server-mac 1.1.1a0': '发布：datasette-llama-server-mac 1.1.1a0。这个小巧的插件打包了 llama.cpp 项目最新编译的 macOS 版 llama-server 二进制文件——作者制作它是为了在演示视频中加入一条 uvx 单行命令（uvx --with datasette-llama-server-mac --with datasette-apps --with datasette-agent datasette --root --internal internal.db），只需一条命令即可启动可用的 Datasette + Datasette Agent + llama-server 组合。在 Mac 上运行该命令，将启动一个使用内置 llama-server 二进制文件的 Datasette 服务，并提供安装与运行本地模型的界面。',
     'datasette-llama-server 0.1a0': '发布：datasette-llama-server 0.1a0。来自 llama.cpp 项目的 llama-server 二进制文件堪称瑰宝——它可以通过与 OpenAI 兼容的 API（包括 chat completion 与 responses 两种接口）提供 Hugging Face 上任意 GGUF 模型的服务，还附带简洁的 JavaScript 界面。该服务器还提供用于加载新模型和检查服务器状态的 HTTP API 端点，这促成了这款新的 Datasette 插件。安装 datasette-llama-server 后，Datasette 会新增一个页面，用于管理 llama-server 子进程，包括选择要加载的模型，甚至直接从 Hugging Face 安装新模型。最新一期 Datasette Advent 日历视频中提供了该插件的完整演示。',
+    'Magic Shifts From Frontier Models to AI Alignment Research': 'Magic 正结束对前沿 AI 模型的追逐，转而投入名为 Longrun 的新计划，聚焦 AI 对齐研究，而不是接受估值 100 亿美元的风险投资报价。联合创始人 Eric Steinberger 在 2026 年 12 月 9 日的公告中表示，接受这笔资金会让 Magic 被此前的发展路径束缚。公司计划通过将为大规模 GPU 工作负载打造的基础设施工具商业化，为新方向提供资金。',
+    'Nothing plans to be more than a challenger in AI wearables, says Carl Pei': 'Carl Pei 表示，Nothing 在流程上还不是一家 AI 原生公司，他希望公司加快转型步伐。',
+    'Nscale Ramps Down Monarch AI Campus Construction as Financing Lags': '据路透社 2026 年 12 月 9 日报道，Nscale 正开始逐步缩减其位于西弗吉尼亚州 Monarch Compute Campus 的建设，同时仍在争取项目全额融资。工程预计分阶段暂停，而非立即全面停工。Nscale 表示，当前市场状况导致融资流程耗时更久；公司预计在 2027 年第一季度完成融资，随后恢复建设。',
+    'Inside Production AI Agents: State, Control Loops, and Runtime Architecture': '从简单的浏览器扩展到企业工作流，AI 智能体无处不在，正在改变我们与语言模型交互的方式。但 AI 智能体不只是带工具的大型语言模型（LLM）。它是一种架构层面的运行时，专门用于在持有持久状态、并能动态决策下一步行动的情况下，执行自主执行循环以达成目标。',
 }

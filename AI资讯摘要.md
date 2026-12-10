@@ -1,17 +1,17 @@
 # AI 领域重点资讯摘要
 
-> 共 **3398** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-10 09:19**
+> 共 **3401** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-10 11:03**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3398/3398 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3401/3401 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 549 · **融资** 351 · **大模型** 287 · **NVIDIA** 256 · **Google** 213 · **Anthropic** 204 · **OpenAI** 202 · **芯片** 126
+**AI Agent** 550 · **融资** 351 · **大模型** 287 · **NVIDIA** 256 · **Google** 213 · **Anthropic** 204 · **OpenAI** 202 · **芯片** 126
 
 
-## 2026-12-10（周四）· 99 条
+## 2026-12-10（周四）· 103 条
 
 **当日要点**
 
@@ -21,6 +21,14 @@
 
 **全部资讯**
 
+- `10:20` **Magic 从前沿模型转向 AI 对齐研究**（原文：Magic Shifts From Frontier Models to AI Alignment Research） — *Unite.AI* · [阅读原文](https://www.unite.ai/magic-shifts-from-frontier-models-to-ai-alignment-research/)
+  - Magic 正结束对前沿 AI 模型的追逐，转而投入名为 Longrun 的新计划，聚焦 AI 对齐研究，而不是接受估值 100 亿美元的风险投资报价。联合创始人 Eric Steinberger 在 2026 年 12 月 9 日的公告中表示，接受这笔资金会让 Magic 被此前的发展路径束缚。公司计划通过将为大规模 GPU 工作负载打造的基础设施工具商业化，为新方向提供资金。
+- `10:00` **Carl Pei：Nothing 不甘只做 AI 可穿戴领域的挑战者**（原文：Nothing plans to be more than a challenger in AI wearables, says Carl Pei） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/)
+  - Carl Pei 表示，Nothing 在流程上还不是一家 AI 原生公司，他希望公司加快转型步伐。
+- `09:53` **融资进展滞后，Nscale 缩减 Monarch AI 园区建设规模**（原文：Nscale Ramps Down Monarch AI Campus Construction as Financing Lags） — *Unite.AI* · [阅读原文](https://www.unite.ai/nscale-ramps-down-monarch-ai-campus-construction-as-financing-lags/)
+  - 据路透社 2026 年 12 月 9 日报道，Nscale 正开始逐步缩减其位于西弗吉尼亚州 Monarch Compute Campus 的建设，同时仍在争取项目全额融资。工程预计分阶段暂停，而非立即全面停工。Nscale 表示，当前市场状况导致融资流程耗时更久；公司预计在 2027 年第一季度完成融资，随后恢复建设。
+- `09:14` **深入生产环境 AI 智能体：状态、控制循环与运行时架构**（原文：Inside Production AI Agents: State, Control Loops, and Runtime Architecture） — *Unite.AI* · [阅读原文](https://www.unite.ai/inside-production-ai-agents-state-control-loops-and-runtime-architecture/)
+  - 从简单的浏览器扩展到企业工作流，AI 智能体无处不在，正在改变我们与语言模型交互的方式。但 AI 智能体不只是带工具的大型语言模型（LLM）。它是一种架构层面的运行时，专门用于在持有持久状态、并能动态决策下一步行动的情况下，执行自主执行循环以达成目标。
 - `09:03` **博通 AI 芯片收入同比增长 245%，半导体业务引领增长**（原文：Broadcom’s AI Chip Revenue Jumps 245% as Semiconductors Lead Growth） — *Unite.AI* · [阅读原文](https://www.unite.ai/broadcoms-ai-chip-revenue-jumps-245-as-semiconductors-lead-growth/)
   - 博通（Broadcom）公布，截至 2026 年 11 月 1 日的第四财季 AI 半导体收入为 223 亿美元，同比增长 245%，并预计 2027 财年第一季度收入为 260 亿美元。在 2026 年 12 月 9 日发布的财报中，AI 热潮推动该季度总收入增长 97% 至 354 亿美元。
 - `08:40` **AI 芯片销量激增 245%，博通业绩与营收再超预期**（原文：It’s business as usual for Broadcom as AI chip sales surge 245%, driving another earnings and revenue beat） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/09/its-business-as-usual-for-broadcom-as-ai-chip-sales-surge-245-driving-another-earnings-and-revenue-beat/)
@@ -6992,7 +7000,7 @@
 - `00:12` **介质的新 TK 应用程序将人工智能援助直接带入编写过程中**（原文：Medium’s new TK app brings AI assistance directly into the writing process） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/09/mediums-new-tk-app-brings-ai-assistance-directly-into-the-writing-process/)
   - 介质的新写作应用程序采用人工智能辅助的写作，尽管技术在出版方面的作用越来越引起争议。
 
-## 2026-11-09（周一）· 78 条
+## 2026-11-09（周一）· 77 条
 
 **当日要点**
 
@@ -7156,14 +7164,12 @@
   - 即使运营一个关于人工智能的新闻网站，我也遇到了来自员工的内部抵抗，他们不愿意完全采用人工智能。虽然我们使用人工智能进行市场研究，弹头总结和翻译，但人们对完全部署智能体人工智能的犹：研究人员可以自主发现新闻并报告。只有在这些反对意见中继续前进，同时努力缓解他们的担忧，我们才能够部署我们的自主 AI 智能体机队。
 - `11:34` **Kakao Mobility 与 NVIDIA 签署 L4 级自动驾驶谅解备忘录**（原文：Kakao Mobility Signs NVIDIA MOU for Level 4 Autonomous Driving） — *Unite.AI* · [阅读原文](https://www.unite.ai/kakao-mobility-signs-nvidia-mou-for-level-4-autonomous-driving/)
   - Kakao Mobility 于 2026 年 11 月 9 日宣布，已与 NVIDIA 签署谅解备忘录，双方将共同开发 L4 级自动驾驶技术，初期在起亚（Kia）专用车辆（PBV）上整合各自系统。该合作把 Kakao Mobility 的自动驾驶 AI 与出行平台，同 NVIDIA 的计算、传感与安全技术相结合。
-- `10:24` **根据 LGAI 研究，LGAI 开放了免费 API 访问其 K-EXAONE 2.5 模型**（原文：LG AI Research Opens Free API Access to Its K-EXAONE 2.5 Model） — *Unite.AI* · [阅读原文](https://www.unite.ai/lg-ai-research-opens-free-api-access-to-its-k-exaone-2-5-model/)
-  - 2026 年 11 月 9 日，LG AI Research 宣布将 K-EXAONE 2.5 免费 API 访问，通过 EXAONE API 平台启动了 7500 亿参数模型的托管使用。开发人员，初创企业，公司和研究机构可以获得 API 密钥，以使用该模型进行服务开发和研究。LG 将 K-EXAONE 2.5 描述为通过在 2026 年 8 月发布的版本上应用额外培训而产生的技术验证模型。
 
 ## 信源分布
 
-- *Unite.AI* 1641 条 `████████████████████`
+- *Unite.AI* 1643 条 `████████████████████`
 - *SiliconANGLE* 370 条 `█████`
-- *TechCrunch* 297 条 `████`
+- *TechCrunch* 298 条 `████`
 - *The Decoder* 237 条 `███`
 - *The Verge* 173 条 `██`
 - *Wired* 97 条 `█`
