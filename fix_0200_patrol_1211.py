@@ -89,6 +89,16 @@ FINAL = {
         "title": "面向真实世界音频的精准、稳健转录",
         "summary": "",  # 源本身未提供摘要，留空由报告标注「该来源未提供摘要」
     },
+    # 服务重启后首轮抓取再新增 2 条（01:57/01:59），同为 NLLB 机翻硬伤：
+    # Anthropic→「人类化」、Deepfakes→「深度」、harnesses→「套件/管道」。
+    "Anthropic Urges Developers to Strip Outdated Structure from Agent Harnesses": {
+        "title": "Anthropic 敦促开发者从智能体套件中移除过时结构",
+        "summary": "Anthropic 发布《Unhobbling Agent Harnesses》（为智能体套件松绑），主张智能体套件应移除旧版 Claude 模型所需的结构，因为前沿模型如今已能自检工作并处理更长的任务。这篇文章点出了只增成本、不提准确率的反模式，并附上配套的 prompt-audit 与 harness-audit 命令，供 Claude Code 使用。",
+    },
+    "Beyond Deepfakes: The Lesser-Known Security Risks of AI Photo Apps": {
+        "title": "不止深度伪造：AI 照片应用鲜为人知的安全风险",
+        "summary": "谈到 AI 生成图像的安全风险，人们往往首先想到深度伪造。从政治虚假信息到复杂的社会工程攻击，担忧多聚焦于生成式 AI 能产出什么，而非它使用了哪些数据。相比之下，消费级 AI 照片应用背后不断扩大的攻击面却鲜受关注。",
+    },
 }
 
 

@@ -4264,5 +4264,7 @@
   "Miovision Radar Helps Traffic Signals Time Green Lights at High-Speed Intersections": "Miovision 新款路侧雷达可追踪驶近车辆，帮助信号灯判断何时延长绿灯。该公司提出的「减少碰撞」基准并非这款新产品的实测结果。",
   "Peter Harris, CEO of Onclusive – Interview Series": "Peter Harris 是 Onclusive 的 CEO，曾任职于 Pipedrive、Intuit 和德勤，拥有跨领域的领导经验。他此前担任 Pipedrive 总裁及 Intuit 全球业务拓展负责人，深耕 SaaS 增长、合作伙伴关系与国际业务运营。Onclusive 为公关、传播和营销团队提供媒体情报工具与服务，将媒体监测、社交聆听、数据分析与传播工作流整合于一体。",
   "Grafana Labs Releases Open-Weight Models for Observability and Agent Evaluation": "其中一款模型帮助查询和调查遥测数据；另一款为智能体是否完成任务打分，并提供团队可自行运行的更小版本。",
-  "Accurate, robust transcription for real-world audio": ""
+  "Accurate, robust transcription for real-world audio": "",
+  "Anthropic Urges Developers to Strip Outdated Structure from Agent Harnesses": "Anthropic 发布《Unhobbling Agent Harnesses》（为智能体套件松绑），主张智能体套件应移除旧版 Claude 模型所需的结构，因为前沿模型如今已能自检工作并处理更长的任务。这篇文章点出了只增成本、不提准确率的反模式，并附上配套的 prompt-audit 与 harness-audit 命令，供 Claude Code 使用。",
+  "Beyond Deepfakes: The Lesser-Known Security Risks of AI Photo Apps": "谈到 AI 生成图像的安全风险，人们往往首先想到深度伪造。从政治虚假信息到复杂的社会工程攻击，担忧多聚焦于生成式 AI 能产出什么，而非它使用了哪些数据。相比之下，消费级 AI 照片应用背后不断扩大的攻击面却鲜受关注。"
 }
