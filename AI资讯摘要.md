@@ -1,17 +1,17 @@
 # AI 领域重点资讯摘要
 
-> 共 **3392** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-10 08:07**
+> 共 **3398** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-10 09:19**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3392/3392 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3398/3398 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 549 · **融资** 351 · **大模型** 286 · **NVIDIA** 255 · **Google** 213 · **Anthropic** 204 · **OpenAI** 202 · **芯片** 124
+**AI Agent** 549 · **融资** 351 · **大模型** 287 · **NVIDIA** 256 · **Google** 213 · **Anthropic** 204 · **OpenAI** 202 · **芯片** 126
 
 
-## 2026-12-10（周四）· 93 条
+## 2026-12-10（周四）· 99 条
 
 **当日要点**
 
@@ -21,6 +21,14 @@
 
 **全部资讯**
 
+- `09:03` **博通 AI 芯片收入同比增长 245%，半导体业务引领增长**（原文：Broadcom’s AI Chip Revenue Jumps 245% as Semiconductors Lead Growth） — *Unite.AI* · [阅读原文](https://www.unite.ai/broadcoms-ai-chip-revenue-jumps-245-as-semiconductors-lead-growth/)
+  - 博通（Broadcom）公布，截至 2026 年 11 月 1 日的第四财季 AI 半导体收入为 223 亿美元，同比增长 245%，并预计 2027 财年第一季度收入为 260 亿美元。在 2026 年 12 月 9 日发布的财报中，AI 热潮推动该季度总收入增长 97% 至 354 亿美元。
+- `08:40` **AI 芯片销量激增 245%，博通业绩与营收再超预期**（原文：It’s business as usual for Broadcom as AI chip sales surge 245%, driving another earnings and revenue beat） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/09/its-business-as-usual-for-broadcom-as-ai-chip-sales-surge-245-driving-another-earnings-and-revenue-beat/)
+  - 芯片制造商博通（Broadcom Inc.）第四季度业绩与营收均超预期，并对当期给出强劲指引，盘后股价走高。公司报告，剔除股权激励等部分成本前的每股收益为 3.91 美元，轻松超过华尔街 3 美元的预期。
+- `08:38` **英伟达发布一系列关于自身业务问题的新警告**（原文：Nvidia just issued a slew of new warnings about problems with its business） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/)
+  - 英伟达（Nvidia）最新的 10-Q 季度报告充斥着对自身业务问题的警示与承认，问题涵盖出口合规、中国销售以及「新云」（neocloud）算力服务商的困境。
+- `07:56` **在 Datasette 中运行 Qwen 等本地大模型分析数据、构建定制应用（Advent 第 9 天）**（原文：Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)） — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Dec/9/running-local-llms/)
+  - datasette-llama-server 是 Datasette 的全新插件，它利用 llama.cpp 的 llama-server 子进程提供本地模型服务，随后可通过 Datasette Agent 进行提示调用。
 - `07:50` **OpenAI 在小规模测试中试行 Dots 智能体主动拨打电话**（原文：OpenAI Tests Outbound Phone Calls by Dots Agents in Small-Group Trial） — *Unite.AI* · [阅读原文](https://www.unite.ai/openai-tests-outbound-phone-calls-by-dots-agents-in-small-group-trial/)
   - OpenAI 开始进行小规模测试，允许 Dots 智能体主动拨打电话：用户的 dot 可代表用户发起通话，将该产品从用户通过 ChatGPT 中的 dot 主动发起的语音对话进一步延伸。在 OpenAI 从事 Dots 与 ChatGPT 工作的 Samir 于 2026 年 12 月 9 日表示，该智能体始终会表明自己是 AI 助手。
 - `07:43` **Cohere 发布 Transcribe 2.0 与 4.5 亿参数 Nano 语音识别模型**（原文：Cohere Releases Transcribe 2.0 and a 450M Nano Speech Recognition Model） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/12/09/cohere-transcribe-2-0-open-speech-recognition-model/)
@@ -33,6 +41,10 @@
   - 据 Google 2026 年 12 月 9 日的公告，Google AI 订阅用户现可在 Gemini Notebook 中使用 Gemini 4 推理模型，汇总大型研究资料库、计算电子表格结果并获得更快的响应。面向所有用户开放的新网页搜索控制功能，还允许把对话限定在已上传的来源范围内。
 - `07:00` **Amca 完成 9.6 亿美元 C 轮融资，将 AI 设计与物理测试结合**（原文：Amca Lands $960M Series C to Join AI Design With Physical Testing） — *Unite.AI* · [阅读原文](https://www.unite.ai/amca-lands-960m-series-c-to-join-ai-design-with-physical-testing/)
   - Amca 已完成 9.6 亿美元 C 轮融资，用于打造一套结合 AI 与物理测试的工程系统，以重新设计那些难以采购的零部件。其在 2026 年 12 月 9 日发布的公告还披露了与 Tobyhanna 陆军仓库的合作协议，双方将在该仓库重新设计并联合生产关键部件。
+- `06:58` **datasette-llama-server-mac 1.1.1a0 发布**（原文：datasette-llama-server-mac 1.1.1a0） — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/)
+  - 发布：datasette-llama-server-mac 1.1.1a0。这个小巧的插件打包了 llama.cpp 项目最新编译的 macOS 版 llama-server 二进制文件——作者制作它是为了在演示视频中加入一条 uvx 单行命令（uvx --with datasette-llama-server-mac --with datasette-apps --with…
+- `06:49` **datasette-llama-server 0.1a0 发布**（原文：datasette-llama-server 0.1a0） — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Dec/9/datasette-llama-server/)
+  - 发布：datasette-llama-server 0.1a0。来自 llama.cpp 项目的 llama-server 二进制文件堪称瑰宝——它可以通过与 OpenAI 兼容的 API（包括 chat completion 与 responses 两种接口）提供 Hugging Face 上任意 GGUF 模型的服务，还附带简洁的 JavaScript 界面。
 - `06:49` **NVIDIA 将首席执行官薪酬降至 1 美元，并向四名高管授予留任限制性股票**（原文：NVIDIA Cuts CEO Salary and Grants Four Executives Retention RSUs） — *Unite.AI* · [阅读原文](https://www.unite.ai/nvidia-cuts-ceo-salary-and-grants-four-executives-retention-rsus/)
   - 在 11 月领导层变动之后，NVIDIA 将恢复职务的首席执行官黄仁勋（Jen-Hsun Huang）截至 2028 财年的年度基本工资降至 1 美元，同时向四名高级高管授予留任股权。Colette Kress 也因 2026 年 11 月代理首席执行官一职获得单独报酬。
 - `06:45` **NVIDIA 警告投资者：黄仁勋丑闻或带来潜在财务影响**（原文：Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal） — *Wired* · [阅读原文](https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/)
@@ -7149,16 +7161,16 @@
 
 ## 信源分布
 
-- *Unite.AI* 1640 条 `████████████████████`
-- *SiliconANGLE* 369 条 `████`
-- *TechCrunch* 296 条 `████`
+- *Unite.AI* 1641 条 `████████████████████`
+- *SiliconANGLE* 370 条 `█████`
+- *TechCrunch* 297 条 `████`
 - *The Decoder* 237 条 `███`
 - *The Verge* 173 条 `██`
 - *Wired* 97 条 `█`
 - *InfoQ AI* 91 条 `█`
 - *Marktechpost* 88 条 `█`
 - *OpenAI* 85 条 `█`
-- *Simon Willison* 62 条 `█`
+- *Simon Willison* 65 条 `█`
 - *Ars Technica* 59 条 `█`
 - *NVIDIA Blog* 38 条 `█`
 - *ML Mastery* 35 条 `█`

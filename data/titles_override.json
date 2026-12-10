@@ -4165,5 +4165,11 @@
  "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others": "OpenAI 称 ChatGPT 针对涉及「伤害他人风险」的对话推出新干预措施",
  "Anthropic Finds Data Filtering Reduces Rare Model Misalignment": "Anthropic 发现数据过滤可减少模型罕见的失准行为",
  "Google Adds Gemini 4 and Source Controls to Gemini Notebook": "Google 为 Gemini Notebook 加入 Gemini 4 与来源控制功能",
- "Amca Lands $960M Series C to Join AI Design With Physical Testing": "Amca 完成 9.6 亿美元 C 轮融资，将 AI 设计与物理测试结合"
+ "Amca Lands $960M Series C to Join AI Design With Physical Testing": "Amca 完成 9.6 亿美元 C 轮融资，将 AI 设计与物理测试结合",
+ "Broadcom’s AI Chip Revenue Jumps 245% as Semiconductors Lead Growth": "博通 AI 芯片收入同比增长 245%，半导体业务引领增长",
+ "It’s business as usual for Broadcom as AI chip sales surge 245%, driving another earnings and revenue beat": "AI 芯片销量激增 245%，博通业绩与营收再超预期",
+ "Nvidia just issued a slew of new warnings about problems with its business": "英伟达发布一系列关于自身业务问题的新警告",
+ "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)": "在 Datasette 中运行 Qwen 等本地大模型分析数据、构建定制应用（Advent 第 9 天）",
+ "datasette-llama-server-mac 1.1.1a0": "datasette-llama-server-mac 1.1.1a0 发布",
+ "datasette-llama-server 0.1a0": "datasette-llama-server 0.1a0 发布"
 }
