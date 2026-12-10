@@ -4286,5 +4286,16 @@
   "AWS Brings SageMaker AI Assets and Lineage to Glue Data Catalog": "AWS 客户现在可以在 AWS Glue Data Catalog 中编目 SageMaker AI 模型、特征组、评估器与数据集，随后在 SageMaker AI Studio 中与现有 Glue 表一起搜索和复用。AWS 于 2026 年 12 月 10 日宣布这项集成，编目功能由管理员启用，而非默认开启。",
   "Perplexity Adds Chromium Browser Control to Its Agent API": "Perplexity 于 2026 年 12 月 10 日为其智能体 API 加入 Chromium 浏览器，让开发者能够构建可操作那些需要先点击、填写表单或执行其他动作才能呈现信息的网页的智能体。该浏览器主要以结构化文本形式呈现页面，无需每一步决策都截图，最新的 high、xhigh 和 ultra 推理档位默认包含该功能。沙盒定价已涵盖浏览器使用，不另行收费。",
   "US Air Force Limits Platform One Access After Chinese Code Findings": "路透社 2026 年 12 月 10 日报道，据两名知情人士透露，美国空军已限制对其旗舰软件交付平台 Platform One 的访问。此前美国情报部门披露部分程序中出现中国公司代码，但路透社无法证实这一发现是否导致了该限制。",
-  "UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation": "盖蒂图片社针对 Stability AI 的英国版权上诉败诉。上诉法院一致裁定，模型权重中不含训练材料的复制件——既然没有复制件，就不存在侵权复制件。不过，这一裁决远非 AI 与版权之争的定论。"
+  "UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation": "盖蒂图片社针对 Stability AI 的英国版权上诉败诉。上诉法院一致裁定，模型权重中不含训练材料的复制件——既然没有复制件，就不存在侵权复制件。不过，这一裁决远非 AI 与版权之争的定论。",
+  "Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors": "Google 发布 Gemini Transcribe 1 和 Gemini Transcribe Live 1 两款语音识别模型，比前代更快、更准确，价格最高降低 36%。其中实时版在 Artificial Analysis 的流式语音基准中排名第三，词错误率降至 2.58%。",
+  "TollBit Lets AI Agents Complete Tasks on 10,000+ Agent Sites": "TollBit 升级了其智能体网站（Agent Sites），使 AI 智能体能在超过 10,000 个网站的独立版本上替客户完成任务，而人类用户看到的页面保持不变。2026 年 12 月 10 日的公告将该网络从「可供机器人读取的内容」扩展到操作与交易环节，由各网站所有者决定智能体可以使用哪些功能以及是否收费。该网络覆盖出版商、汽车制造商和航空公司。",
+  "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model": "黄仁勋告诉美国立法者，英伟达将停止向部分客户直接出售先进 AI 系统，此举让英伟达得以对这些客户的运营获得前所未有的监督权。",
+  "Amazon Plans Mobile AI Devices with a More Proactive Alexa": "据彭博社 2026 年 12 月 10 日报道（由 Ars Technica 转载），亚马逊计划于 2027 年进军移动 AI 设备，消息援引亚马逊设备主管 Panos Panay 在其 Power On 播客上的言论。该计划将把 Alexa 的推理与任务执行能力延伸到用户的口袋中，但 Panay 未说明涉及哪些具体硬件。",
+  "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist": "Anthropic 取消其主动式 AI 工作智能体 Claude Duet 的等待名单，并在 150 多个国家推出。该应用运行在 Claude Opus 5.5 上，内置云浏览器，可连接超过 15,000 项集成。目前欧洲经济区、英国和瑞士的用户暂时仍无法使用。",
+  "Anthropic Ends Claude Duet Research Preview and Removes Waitlist": "Claude Duet 已结束研究预览并取消等待名单，符合条件的 Pro、Max、Ultra 和 Team 订阅者现可使用这款 Anthropic 智能体——它能检查已连接的应用并主动开始工作，无需用户下达指令。Anthropic 于 2026 年 12 月 10 日宣布，这款独立应用已登陆 iOS、Android、Mac 和网页端。",
+  "Gastro Health Deploys OpenEvidence Across 150 US Locations": "Gastro Health 通过企业部署，向其在美国 150 个地点的所有医疗服务提供者开放 OpenEvidence，让临床医生可以用自然语言提出复杂临床问题，并获得有同行评审文献与临床指南引用支撑的答案。OpenEvidence 与 Gastro Health 于 2026 年 12 月 10 日宣布合作，更深入地融入 Gastro Health 临床系统仍在探索之中。",
+  "Gojiberry Raises $4 Million to Expand Its AI Sales Agent in the U.S.": "Gojiberry 构建了一款帮助销售团队寻找下一个客户的 AI 智能体，随后又让这款智能体去为自己寻找客户。这家总部位于巴黎的初创公司现已完成 400 万美元种子轮融资，用于在美国扩张——其 4,000 多家客户中约 55% 位于美国。Gojiberry 称，公司在最初 12 个月内实现了 500 万美元的年度经常性收入（ARR）。Y Combinator、Rebel Fund、Amino Capital、TRAC 和 MA7 Ventures 参与了本轮融资。",
+  "AWS Adds Persistent Failure Tracking to Amazon Bedrock AgentCore": "使用 Amazon Bedrock AgentCore 的团队现在可以按稳定的名称和 ID 追踪反复出现的智能体故障，而无需手动匹配由各评估批次独立生成的类别。AWS 于 2026 年 12 月 10 日宣布推出持续性洞察功能，上线时该功能不额外收费；生成这些洞察的故障分析评估按 AgentCore Evaluations 用量计费。该功能位于 AgentCore 的优化工具中，会消耗评估输出。",
+  "Additional privacy information for Australian users": "了解 OpenAI 的计算机程序可能会使用哪些个人信息，以便为澳大利亚用户管理账户并提供个性化服务。",
+  "Reconstructing molecular structures with AI": "OpenAI 与 Ligo Biosciences 构建了 CryoAnalysisBench，用 100 项冷冻电镜（cryo-EM）任务测试 AI。GPT-6.2 Astra 在部分较简单的分子结构上取得了与专家相当的结果。"
 }
