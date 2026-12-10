@@ -1,23 +1,23 @@
 # AI 领域重点资讯摘要
 
-> 共 **3391** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-11 00:59**
+> 共 **3408** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-11 00:59**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3391/3391 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3408/3408 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 552 · **融资** 354 · **大模型** 291 · **NVIDIA** 240 · **Google** 212 · **Anthropic** 207 · **OpenAI** 204 · **企业应用** 122
+**AI Agent** 554 · **融资** 357 · **大模型** 294 · **NVIDIA** 240 · **Google** 215 · **Anthropic** 207 · **OpenAI** 204 · **企业应用** 122
 
 
-## 2026-12-11（周五）· 15 条
+## 2026-12-11（周五）· 31 条
 
 **当日要点**
 
 - `00:22` **Runlayer 完成 9000 万美元 B 轮融资，扩展企业 AI 智能体治理工具** — *Unite.AI*
+- `01:51` **Rogo 以 37.5 亿美元估值完成 4 亿美元 E 轮融资，拓展金融 AI** — *Unite.AI*
 - `00:52` **ZaiNar 以 35 亿美元估值完成 1.9 亿美元 A2 轮融资，扩大运营商部署** — *Unite.AI*
-- `00:46` **MINML 获 900 万美元种子轮融资，用于公司自有关键矿产项目** — *Unite.AI*
 
 **全部资讯**
 
@@ -51,8 +51,40 @@
   - Muse 此前已可对接 Shopify、Slack 等数十款热门商业应用，如今还将连接 Adobe、Airtable、Gusto、Hootsuite、HubSpot、Xero 和 Zendesk。
 - `00:00` **Quo 报告：家庭服务行业在 AI 接线员采用率上领先**（原文：Home Services Lead in AI Receptionist Adoption, Quo Report Finds） — *Unite.AI* · [阅读原文](https://www.unite.ai/home-services-lead-in-ai-receptionist-adoption-quo-report/)
   - Quo 分析了 3.13 亿通电话，发现家庭服务企业在 AI 接线员（AI receptionist）的采用上走在前列，而其规模最小的客户对 AI 依赖最深。
+- `01:00` **SynthID 检测器迎来新更新**（原文：New updates to SynthID Detector） — *Google Blog* · [阅读原文](https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/)
+  - Google 更新 SynthID 检测器，新增对 C2PA 内容凭证的核验，并推出 Verify AI API。了解本次更新要点。
+- `01:00` **Google Playground 扩展至更多国家和语言**（原文：Playground is expanding to more countries and languages around the world.） — *Google Blog* · [阅读原文](https://blog.google/innovation-and-ai/technology/ai/playground-expansion/)
+  - Google Playground 新增覆盖 30 多个国家和 40 多种语言，无需编写代码即可制作并分享浏览器游戏。了解最新变化。
+- `01:00` **Search Live 为语音对话新增视觉回应**（原文：Search Live adds new visual responses for your voice conversations.） — *Google Blog* · [阅读原文](https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/)
+  - Google Search Live 现可提供视觉回应，以配合语音对话。了解详情。
+- `01:37` **给普通人的密码学入门**（原文：Cryptography for normies） — *The Verge* · [阅读原文](https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai)
+  - 上周，美国联邦政府称 AI 公司发现了保护互联网的部分加密算法中的弱点，但细节寥寥。面对接连不断的政府公告、新闻稿、报道以及社交媒体上的传言与猜测，人们难免担心 AI 会攻破加密；而不掌握一些基本术语，又很难听懂那些研究这些问题多年甚至数十年的密码学家在谈什么。这是一篇面向普通读者的速成课：从对称加密讲起。
+- `01:25` **Gemini Notebook 升级，号称幻觉减少 93%**（原文：Gemini Notebook upgrade promises 93% fewer hallucinations） — *Ars Technica* · [阅读原文](https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/)
+  - Gemini Notebook（原名 NotebookLM）是 Google 最早的生成式 AI 产品之一。如今 Gemini 已融入几乎每一款 Google 产品与服务，但这款 AI 研究工具仍备受关注。Google 现已将 Gemini Notebook 迁移到最新的 Gemini 4 模型，称将使对话更实用、更准确。
+- `01:41` **Oracle 希望由数据库、而非模型成为智能体 AI 的信任层**（原文：Oracle wants the database, not the model, to be the trust layer for agentic AI） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/10/ai-agents-trust-oracle-puts-governance-database-oracleaiworld/)
+  - 随着企业将人工智能推向生产环境，AI 智能体正通过自然语言查询和工具连接直接访问业务数据。这一转变使数据库成为信任与治理的前线——这正是 Oracle 一直向客户强调的主张。
+- `01:51` **Rogo 以 37.5 亿美元估值完成 4 亿美元 E 轮融资，拓展金融 AI**（原文：Rogo Raises $400M Series E at $3.75B Valuation to Expand Financial AI） — *Unite.AI* · [阅读原文](https://www.unite.ai/rogo-raises-400m-series-e-at-3-75b-valuation-to-expand-financial-ai/)
+  - Rogo 完成 4 亿美元 E 轮融资，估值达 37.5 亿美元，用于扩展其 AI 平台及在金融机构部署该平台的团队。在 2026 年 12 月 10 日的公告中，该公司还披露年化经常性收入（ARR）已超过 1 亿美元，约为 2026 年初的六倍。本轮由 Bessemer Venture Partners 与 General Catalyst 联合领投。
+- `01:41` **Databricks 宣布 Genie Code CLI 正式可用**（原文：Databricks Brings Genie Code CLI to General Availability） — *Unite.AI* · [阅读原文](https://www.unite.ai/databricks-brings-genie-code-cli-to-general-availability/)
+  - Databricks 于 2026 年 12 月 10 日宣布 Genie Code CLI 正式可用，为客户提供一款用于数据和 AI 工作的本地终端智能体，无需另行订阅模型。它可在一次对话中编辑本地文件、运行命令和多步骤任务、查询 Databricks 数据并部署工作区资源。
+- `01:36` **Backblaze 联合创始人兼 CEO Gleb Budman 访谈**（原文：Gleb Budman, Co-Founder and CEO of Backblaze – Interview Series） — *Unite.AI* · [阅读原文](https://www.unite.ai/gleb-budman-co-founder-and-ceo-of-backblaze-interview-series/)
+  - Gleb Budman 是 Backblaze 的联合创始人兼 CEO，并担任董事会主席。自 2007 年公司创立以来，他一直领导这家企业。创办 Backblaze 之前，他曾在 SonicWall 和 MailFrontier 担任产品领导职务，积累了构建技术业务与云基础设施的经验。Backblaze 提供云存储与数据保护服务。
+- `01:35` **Kits AI 评测：我的声音克隆唱出了我从未唱过的歌词**（原文：Kits AI Review: My Voice Clone Sang Lyrics I Never Sang） — *Unite.AI* · [阅读原文](https://www.unite.ai/kits-ai-review/)
+  - 如果你写歌，一定懂这种感觉：脑海里有一段旋律，手机里写着歌词，但 Demo 总不像你听到的那样。也许这首歌需要换个声音，又或者你的「录音棚」只是开着电视的房间里的一支笔记本麦克风。为每个念头请一位录音歌手并不现实。这正是 Kits AI 想解决的问题。
+- `01:35` **Google 为 SynthID 增加 C2PA 校验，推出面向图像的 Verify AI**（原文：Google Adds C2PA Checks to SynthID and Launches Verify AI for Images） — *Unite.AI* · [阅读原文](https://www.unite.ai/google-adds-c2pa-checks-to-synthid-and-launches-verify-ai-for-images/)
+  - SynthID 检测器现可检查上传的图像、视频和音频，既核验记录其来源与编辑历史的签名信息（即 C2PA 内容凭证），也检测肉眼不可见的 SynthID 水印，在一处提供两类不同的证据。Google 于 2026 年 12 月 10 日宣布这项更新，同时宣布 Google Cloud 的 Verify AI API 面向图像正式可用，不过 API 访问仍限于获批的白名单用户。
+- `01:27` **Google 推出 Gemini Transcribe 实时与批量音频转录模型**（原文：Google Launches Gemini Transcribe Models for Live and Batch Audio） — *Unite.AI* · [阅读原文](https://www.unite.ai/google-launches-gemini-transcribe-models-for-live-and-batch-audio/)
+  - 开发者与企业可使用 Google 的 Gemini Transcribe Live 1 将实时通话转为流式文本，用 Gemini Transcribe 1 处理最长 8 小时的预录录音。Google 于 2026 年 12 月 10 日发布这两款模型，均可通过 Google AI Studio 和 Gemini API 使用，企业用户可通过 Gemini for Business 正式获取。
+- `01:24` **Miovision 雷达帮助交通信号灯在高速路口优化绿灯时长**（原文：Miovision Radar Helps Traffic Signals Time Green Lights at High-Speed Intersections） — *Unite.AI* · [阅读原文](https://www.unite.ai/miovision-radar-high-speed-intersections/)
+  - Miovision 新款路侧雷达可追踪驶近车辆，帮助信号灯判断何时延长绿灯。该公司提出的「减少碰撞」基准并非这款新产品的实测结果。
+- `01:00` **Onclusive CEO Peter Harris 访谈**（原文：Peter Harris, CEO of Onclusive – Interview Series） — *Unite.AI* · [阅读原文](https://www.unite.ai/peter-harris-ceo-of-onclusive-interview-series/)
+  - Peter Harris 是 Onclusive 的 CEO，曾任职于 Pipedrive、Intuit 和德勤，拥有跨领域的领导经验。他此前担任 Pipedrive 总裁及 Intuit 全球业务拓展负责人，深耕 SaaS 增长、合作伙伴关系与国际业务运营。Onclusive 为公关、传播和营销团队提供媒体情报工具与服务，将媒体监测、社交聆听、数据分析与传播工作流整合于一体。
+- `01:00` **Grafana Labs 发布开放权重模型，用于可观测性与智能体评估**（原文：Grafana Labs Releases Open-Weight Models for Observability and Agent Evaluation） — *Unite.AI* · [阅读原文](https://www.unite.ai/grafana-open-weight-observability-agent-evaluation-models/)
+  - 其中一款模型帮助查询和调查遥测数据；另一款为智能体是否完成任务打分，并提供团队可自行运行的更小版本。
+- `01:06` **面向真实世界音频的精准、稳健转录**（原文：Accurate, robust transcription for real-world audio） — *Google DeepMind* · [阅读原文](https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/)
+  - *（该来源未提供摘要，点击「阅读原文」查看全文）*
 
-## 2026-12-10（周四）· 167 条
+## 2026-12-10（周四）· 168 条
 
 **当日要点**
 
@@ -396,6 +428,8 @@
   - AgentPhone 的种子轮融资押注这样一个判断：AI 智能体需要的是一个与经过验证的发送方绑定的持久电话号码，而不只是拨打电话的能力。
 - `00:00` **马自达与 OpenAI 如何借助 Astra 重新思考汽车设计**（原文：How Mazda and OpenAI are rethinking automotive design with Astra） — *OpenAI* · [阅读原文](https://openai.com/index/mazda-openai-automotive-design-astra)
   - 马自达与 OpenAI 探索将 AI 智能体用于汽车设计，通过仿真测试碰撞部件、改进空气动力学，并为未来研究提供依据。
+- `14:05` **沃达丰将即将淘汰的数据库迁上云**（原文：Vodafone takes end-of-life databases to the cloud） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/10/vodafone-end-of-life-oracle-databases-cloud-oracleaiworld/)
+  - 对大型电信运营商而言，数据库现代化如今面临双重压力：多云架构，以及一波由 AI 发现的安全漏洞。但运营商不能每次数据库升级就让关键服务下线。正是这一限制，促使沃达丰集团与 Oracle 展开合作。
 
 ## 2026-12-09（周三）· 167 条
 
@@ -7147,22 +7181,22 @@
 
 ## 信源分布
 
-- *Unite.AI* 1646 条 `████████████████████`
-- *SiliconANGLE* 372 条 `█████`
+- *Unite.AI* 1655 条 `████████████████████`
+- *SiliconANGLE* 374 条 `█████`
 - *TechCrunch* 299 条 `████`
 - *The Decoder* 238 条 `███`
-- *The Verge* 171 条 `██`
+- *The Verge* 172 条 `██`
 - *Wired* 96 条 `█`
 - *Marktechpost* 88 条 `█`
 - *InfoQ AI* 87 条 `█`
 - *OpenAI* 83 条 `█`
 - *Simon Willison* 64 条 `█`
-- *Ars Technica* 58 条 `█`
+- *Ars Technica* 59 条 `█`
 - *ML Mastery* 35 条 `█`
 - *MIT News AI* 33 条 `█`
 - *NVIDIA Blog* 32 条 `█`
+- *Google Blog* 28 条 `█`
 - *MIT Tech Review* 27 条 `█`
-- *Google Blog* 25 条 `█`
 - *IEEE Spectrum AI* 22 条 `█`
-- *Google DeepMind* 15 条 `█`
+- *Google DeepMind* 16 条 `█`
 

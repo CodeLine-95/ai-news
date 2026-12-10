@@ -4247,5 +4247,22 @@
   "Physical AI perception startup Lyte launches reality-to-simulation solution to assist robotic training": "机器人感知初创公司 Lyte AI Inc. 宣布推出一套「现实转仿真」解决方案，可捕捉物理空间、在三维空间中重建，并将其转化为可直接用于仿真的环境。",
   "MINML Secures $9M Seed Capital For Company-Owned Critical-Mineral Projects": "MINML 正从出售 AI 勘探服务转向收购并推进自有关键矿产项目。这家总部位于伦敦的公司于 2026 年 12 月 10 日宣布完成 900 万美元种子轮融资。资金将用于识别和收购潜在矿产资产，通过实地工作和初步钻探验证目标。",
   "What to expect during the GSA Awards Celebration: Join theCUBE Dec. 15 for post-event coverage": "随着计算需求上升重塑芯片制造商的竞争格局，半导体行业创新正迈入新阶段。AI 基础设施的快速扩张为成熟企业和新兴技术供应商创造了机会。与此同时，这一增长也让全球半导体生态系统面临更大压力，需要交付可扩展、经济上可行的解决方案。",
-  "ZaiNar Raises $190M Series A2 at $3.5B to Scale Carrier Deployments": "ZaiNar 已完成 1.9 亿美元 A2 轮融资，投后估值达 35 亿美元。该公司致力于让现有无线网络成为物理 AI 的共享定位层——即在现实世界中自主移动和工作的智能机器。这家位于加州贝尔蒙特的公司于 2026 年 12 月 10 日宣布该融资，计划扩大运营商部署、扩充工程团队并加速其物理 AI 平台的开发。"
+  "ZaiNar Raises $190M Series A2 at $3.5B to Scale Carrier Deployments": "ZaiNar 已完成 1.9 亿美元 A2 轮融资，投后估值达 35 亿美元。该公司致力于让现有无线网络成为物理 AI 的共享定位层——即在现实世界中自主移动和工作的智能机器。这家位于加州贝尔蒙特的公司于 2026 年 12 月 10 日宣布该融资，计划扩大运营商部署、扩充工程团队并加速其物理 AI 平台的开发。",
+  "New updates to SynthID Detector": "Google 更新 SynthID 检测器，新增对 C2PA 内容凭证的核验，并推出 Verify AI API。了解本次更新要点。",
+  "Playground is expanding to more countries and languages around the world.": "Google Playground 新增覆盖 30 多个国家和 40 多种语言，无需编写代码即可制作并分享浏览器游戏。了解最新变化。",
+  "Search Live adds new visual responses for your voice conversations.": "Google Search Live 现可提供视觉回应，以配合语音对话。了解详情。",
+  "Cryptography for normies": "上周，美国联邦政府称 AI 公司发现了保护互联网的部分加密算法中的弱点，但细节寥寥。面对接连不断的政府公告、新闻稿、报道以及社交媒体上的传言与猜测，人们难免担心 AI 会攻破加密；而不掌握一些基本术语，又很难听懂那些研究这些问题多年甚至数十年的密码学家在谈什么。这是一篇面向普通读者的速成课：从对称加密讲起。",
+  "Gemini Notebook upgrade promises 93% fewer hallucinations": "Gemini Notebook（原名 NotebookLM）是 Google 最早的生成式 AI 产品之一。如今 Gemini 已融入几乎每一款 Google 产品与服务，但这款 AI 研究工具仍备受关注。Google 现已将 Gemini Notebook 迁移到最新的 Gemini 4 模型，称将使对话更实用、更准确。Google 从今秋开始发布 Gemini 4 系列模型，重新使其 AI 产品具备与其他顶尖实验室竞争的实力。虽然 Gemini 应用中更新的模型已提供基础笔记本功能，但把 Gemini 4 引入核心的 Gemini Notebook 产品可解锁更多能力。据 Google 称，Gemini Notebook 的输出将更贴合现实。",
+  "Oracle wants the database, not the model, to be the trust layer for agentic AI": "随着企业将人工智能推向生产环境，AI 智能体正通过自然语言查询和工具连接直接访问业务数据。这一转变使数据库成为信任与治理的前线——这正是 Oracle 一直向客户强调的主张。",
+  "Vodafone takes end-of-life databases to the cloud": "对大型电信运营商而言，数据库现代化如今面临双重压力：多云架构，以及一波由 AI 发现的安全漏洞。但运营商不能每次数据库升级就让关键服务下线。正是这一限制，促使沃达丰集团与 Oracle 展开合作。",
+  "Rogo Raises $400M Series E at $3.75B Valuation to Expand Financial AI": "Rogo 完成 4 亿美元 E 轮融资，估值达 37.5 亿美元，用于扩展其 AI 平台及在金融机构部署该平台的团队。在 2026 年 12 月 10 日的公告中，该公司还披露年化经常性收入（ARR）已超过 1 亿美元，约为 2026 年初的六倍。本轮由 Bessemer Venture Partners 与 General Catalyst 联合领投。",
+  "Databricks Brings Genie Code CLI to General Availability": "Databricks 于 2026 年 12 月 10 日宣布 Genie Code CLI 正式可用，为客户提供一款用于数据和 AI 工作的本地终端智能体，无需另行订阅模型。它可在一次对话中编辑本地文件、运行命令和多步骤任务、查询 Databricks 数据并部署工作区资源。该智能体支持 macOS、Linux 和 Windows，并内置 Databricks 官方技能，可处理作业、流水线、模型和应用等资源。",
+  "Gleb Budman, Co-Founder and CEO of Backblaze – Interview Series": "Gleb Budman 是 Backblaze 的联合创始人兼 CEO，并担任董事会主席。自 2007 年公司创立以来，他一直领导这家企业。创办 Backblaze 之前，他曾在 SonicWall 和 MailFrontier 担任产品领导职务，积累了构建技术业务与云基础设施的经验。Backblaze 提供云存储与数据保护服务。",
+  "Kits AI Review: My Voice Clone Sang Lyrics I Never Sang": "如果你写歌，一定懂这种感觉：脑海里有一段旋律，手机里写着歌词，但 Demo 总不像你听到的那样。也许这首歌需要换个声音，又或者你的「录音棚」只是开着电视的房间里的一支笔记本麦克风。为每个念头请一位录音歌手并不现实。这正是 Kits AI 想解决的问题。",
+  "Google Adds C2PA Checks to SynthID and Launches Verify AI for Images": "SynthID 检测器现可检查上传的图像、视频和音频，既核验记录其来源与编辑历史的签名信息（即 C2PA 内容凭证），也检测肉眼不可见的 SynthID 水印，在一处提供两类不同的证据。Google 于 2026 年 12 月 10 日宣布这项更新，同时宣布 Google Cloud 的 Verify AI API 面向图像正式可用，不过 API 访问仍限于获批的白名单用户。",
+  "Google Launches Gemini Transcribe Models for Live and Batch Audio": "开发者与企业可使用 Google 的 Gemini Transcribe Live 1 将实时通话转为流式文本，用 Gemini Transcribe 1 处理最长 8 小时的预录录音。Google 于 2026 年 12 月 10 日发布这两款模型，均可通过 Google AI Studio 和 Gemini API 使用，企业用户可通过 Gemini for Business 正式获取。",
+  "Miovision Radar Helps Traffic Signals Time Green Lights at High-Speed Intersections": "Miovision 新款路侧雷达可追踪驶近车辆，帮助信号灯判断何时延长绿灯。该公司提出的「减少碰撞」基准并非这款新产品的实测结果。",
+  "Peter Harris, CEO of Onclusive – Interview Series": "Peter Harris 是 Onclusive 的 CEO，曾任职于 Pipedrive、Intuit 和德勤，拥有跨领域的领导经验。他此前担任 Pipedrive 总裁及 Intuit 全球业务拓展负责人，深耕 SaaS 增长、合作伙伴关系与国际业务运营。Onclusive 为公关、传播和营销团队提供媒体情报工具与服务，将媒体监测、社交聆听、数据分析与传播工作流整合于一体。",
+  "Grafana Labs Releases Open-Weight Models for Observability and Agent Evaluation": "其中一款模型帮助查询和调查遥测数据；另一款为智能体是否完成任务打分，并提供团队可自行运行的更小版本。",
+  "Accurate, robust transcription for real-world audio": ""
 }
