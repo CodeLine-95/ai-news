@@ -4191,6 +4191,7 @@ TITLE_OVERRIDES = {
     'Startup Magic pivots from frontier model development to AI safety research after laying off a third of its staff': '裁员三分之一后，初创公司 Magic 从前沿模型研发转向 AI 安全研究',
     'AP Found Nine State Unemployment Sites Offline; Attack Ties Were Unclear': '美联社发现九个州失业网站离线；是否与攻击有关尚不明确',
     'MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed': 'MiniMax 开源 MFlashKV：以 HBM 速度运行的 SSD KV 缓存引擎',
+    'Q4 Adds AI That Traces Analyst Estimates Back to Their Sources': 'Q4 新增 AI 功能，可将分析师预估追溯至其信息来源',
 }
 
 SUMMARY_OVERRIDES = {
@@ -8378,4 +8379,5 @@ SUMMARY_OVERRIDES = {
     'Startup Magic pivots from frontier model development to AI safety research after laying off a third of its staff': '人工智能初创公司 Magic AI Inc. 曾专注于训练专用编程模型，与 Cursor、Anthropic PBC 的 Claude Code 等产品竞争。在裁员约三分之一后，该公司宣布重大战略转向。',
     'AP Found Nine State Unemployment Sites Offline; Attack Ties Were Unclear': '据美联社 2026 年 12 月 9 日报道，援引某个受影响州的政府官员消息，自 2026 年 12 月 4 日以来，至少 17 个州的失业系统遭到 AI 驱动的攻击，至少七个州关闭了在线门户。对于门户离线的州，申领者最直接的影响是无法在线访问，一些州指引民众在网站不可用期间改用电话服务。',
     'MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed': 'MiniMax 开源了 MFlashKV——支撑其 MiniMax-M4 服务栈的 SSD KV 缓存引擎。MFlashKV 采用模型与存储协同设计，通过 GPU HBM 加 NVMe SSD 提供稀疏注意力服务，无需为主机 DRAM 中的 KV 缓存单独设置分层。此次开源的代码是采用 MIT 许可证的 GPU 驱动 NVMe 读写引擎。要点速览——内容：为 3 万亿参数级的 MiniMax-M4（68 层）提供服务基础设施，在平均 11.44 万 token 的提示词上测试。运行环境：Hopper 或更新 GPU，配 RoCEv2 网卡（DOCA GPUNetIO 3.4），或华为昇腾 950 AIV；需要专用 NVMe SSD。论文测试环境：4 个节点共 32 块 SSD。性能：KV 可容纳于 HBM 时达到与全 HBM 相当的吞吐量，随后继续在 SSD 上扩展。最佳表现：在 25 毫秒中位 TPOT 目标下达到每秒 5.38 万 token，是全 HBM 的 1.39 倍。不足：需要重新训练模型；未经训练的 2 层前瞻机制会使 RULER-32K 多键准确率从 81.8% 降至 70.2%。',
+    'Q4 Adds AI That Traces Analyst Estimates Back to Their Sources': 'Q4 的投资者关系助理可将分析师预测的解读关联到原始研究资料，并在适用情况下关联到电子表格中的单个单元格。',
 }

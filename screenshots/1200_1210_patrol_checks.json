@@ -1,0 +1,46 @@
+{
+  "local": {
+    "entryBeforeRules": 0,
+    "entryBeforeContent": "none",
+    "metricsPadding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "entries": 3401,
+    "syncButtons": 0,
+    "themeModes": [
+      "dark",
+      "light",
+      "auto"
+    ],
+    "enViewSwitch": true,
+    "autoFollow": {
+      "dark": "rgb(7, 12, 22)",
+      "light": "rgb(244, 247, 251)"
+    }
+  },
+  "online": {
+    "entryBeforeRules": 0,
+    "entryBeforeContent": "none",
+    "metricsPadding": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "entries": 3401,
+    "syncButtons": 0,
+    "themeModes": [
+      "dark",
+      "light",
+      "auto"
+    ],
+    "enViewSwitch": true,
+    "autoFollow": {
+      "dark": "rgb(7, 12, 22)",
+      "light": "rgb(244, 247, 251)"
+    }
+  }
+}

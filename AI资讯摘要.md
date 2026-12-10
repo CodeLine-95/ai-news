@@ -1,17 +1,17 @@
 # AI 领域重点资讯摘要
 
-> 共 **3395** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-10 13:00**
+> 共 **3389** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-10 15:00**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3395/3395 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3389/3389 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 550 · **融资** 351 · **大模型** 286 · **NVIDIA** 253 · **Google** 213 · **Anthropic** 204 · **OpenAI** 202 · **芯片** 125
+**AI Agent** 549 · **融资** 351 · **大模型** 286 · **NVIDIA** 248 · **Google** 213 · **Anthropic** 204 · **OpenAI** 202 · **芯片** 124
 
 
-## 2026-12-10（周四）· 106 条
+## 2026-12-10（周四）· 107 条
 
 **当日要点**
 
@@ -21,6 +21,8 @@
 
 **全部资讯**
 
+- `13:01` **Q4 新增 AI 功能，可将分析师预估追溯至其信息来源**（原文：Q4 Adds AI That Traces Analyst Estimates Back to Their Sources） — *Unite.AI* · [阅读原文](https://www.unite.ai/q4-ai-traces-analyst-estimates-source-models/)
+  - Q4 的投资者关系助理可将分析师预测的解读关联到原始研究资料，并在适用情况下关联到电子表格中的单个单元格。
 - `12:21` **MiniMax 开源 MFlashKV：以 HBM 速度运行的 SSD KV 缓存引擎**（原文：MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/12/09/minimax-mflashkv-ssd-kv-cache-engine/)
   - MiniMax 开源了 MFlashKV——支撑其 MiniMax-M4 服务栈的 SSD KV 缓存引擎。MFlashKV 采用模型与存储协同设计，通过 GPU HBM 加 NVMe SSD 提供稀疏注意力服务，无需为主机 DRAM 中的 KV 缓存单独设置分层。此次开源的代码是采用 MIT 许可证的 GPU 驱动 NVMe 读写引擎。
 - `11:42` **裁员三分之一后，初创公司 Magic 从前沿模型研发转向 AI 安全研究**（原文：Startup Magic pivots from frontier model development to AI safety research after laying off a third of its staff） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/09/startup-magic-pivots-from-frontier-model-development-to-ai-safety-research-after-laying-off-a-third-of-its-staff/)
@@ -7006,7 +7008,7 @@
 - `00:12` **介质的新 TK 应用程序将人工智能援助直接带入编写过程中**（原文：Medium’s new TK app brings AI assistance directly into the writing process） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/09/mediums-new-tk-app-brings-ai-assistance-directly-into-the-writing-process/)
   - 介质的新写作应用程序采用人工智能辅助的写作，尽管技术在出版方面的作用越来越引起争议。
 
-## 2026-11-09（周一）· 68 条
+## 2026-11-09（周一）· 61 条
 
 **当日要点**
 
@@ -7138,26 +7140,12 @@
   - 总部位于苏黎世的 0sec Labs 发布了 0，一个开源人工智能安全带。它运行漏洞调查，代码审查，测试，逆转工程和修复生成。开发人员从本地浏览器控制台，无头的 CLI 或 MCP 服务器驱动它。0sec Labs 的开源人工智能安全带有 MIT 或 Apache-2.0 许可，并作为研究预览。TL;DR Wrapper：它是一款软件包装。从 14 家上市供应商那里带来您自己的 LLM。
 - `15:25` **皮特里斯特用 4B Qwen 3 LLM 取代了旅程聚合，报告了增强的参与**（原文：Pinterest Replaces Journey Clustering with 4B Qwen3 LLM, Reports Improved Engagement） — *InfoQ AI* · [阅读原文](https://www.infoq.com/news/2026/11/pinterest-journey/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering)
   - Pinterest 已经将其用户行程推断系统从一个多阶段的集群管道转移到一个精细调整的 40 亿参数语言模型，报告了电子邮件点击率 1.1%的改善和 1.3%的更高的推开率。
-- `13:54` **耶鲁斯索恩菲尔德给黄留在 NVIDIA 首席执行官的率高不小**（原文：Yale’s Sonnenfeld Gives Huang Roughly Even Odds of Staying NVIDIA CEO） — *Unite.AI* · [阅读原文](https://www.unite.ai/yales-sonnenfeld-gives-huang-roughly-even-odds-of-staying-nvidia-ceo/)
-  - 2026 年 11 月 8 日，TechCrunch 报道说，耶鲁领导学家杰弗里·索南菲尔德将黄仁勋（Jensen Huang）作为 NVIDIA 首席执行官的机会设置在 50-50 左右。索南菲尔德称他的职业生涯是可挽救的，同时警告说，正在审查的行为仍然可能导致不可逆转的失去信心。2026 年 11 月 8 日，NVIDIA 宣布独立调查，报告 Huang 被外国情报机构准。
-- `13:44` **「FLEX」教导机器人从人类纠正中进行总体化**（原文：FLEX Teaches Robots to Generalize From Human Corrections） — *Unite.AI* · [阅读原文](https://www.unite.ai/flex-teaches-robots-to-generalize-from-human-corrections/)
-  - 麻省理工学院和纽约大学的研究人员已经开发出了 FLEX，该系统使用对话纠正来修改指导机器人运动的环境特征。麻省理工学院于 2026 年 11 月 9 日宣布了这项工作，然后在 2026 年 11 月举行的机器人学习会议上发布。在语言引导的机器人中，FLEX 解决了一个失败模式：告诉咖啡携带机器人不要在笔记本电脑上倾倒，可以将该对象添加到其障碍列表中，而没有捕获为什么它重要。
-- `13:26` **黄仁勋的工作是否在危险中？耶鲁大学的杰弗里·索恩菲尔德估计，它约为 50-50**（原文：Is Jensen Huang’s job on the line? Yale’s Jeffrey Sonnenfeld estimates it’s “about a 50-50”） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/08/is-jensen-huangs-job-on-the-line-yales-jeffrey-sonnenfeld-estimates-its-about-a-50-50/)
-  - Nvidia 董事会正在调查 Jensen Huang 与一名涉嫌中国间的关系，耶鲁的 Jeffrey Sonnenfeld 认为，Huang 是否继续担任首席执行官，这大概是一个问题。
-- `13:25` **NVIDIA 深化韩国主权 AI 布局，聚焦芯片与机架系统**（原文：NVIDIA Deepens Korean Sovereign AI Work on Chips and Rack Systems） — *Unite.AI* · [阅读原文](https://www.unite.ai/nvidia-deepens-korean-sovereign-ai-work-on-chips-and-rack-systems/)
-  - 2026 年 11 月 9 日，NVIDIA 宣布扩大与韩国科学技术信息通信部的合作，涵盖 AI 芯片、数据中心、模型、技能与智能体安全。该硬件项目以 Rebellions 的 R200 处理器和基于 NVLink 的机架系统为核心，预计 2028 年具备部署条件。
-- `13:22` **Rebellions 采用 NVIDIA NVLink Fusion 构建韩国主权 AI**（原文：Rebellions to Use NVIDIA NVLink Fusion for Korean Sovereign AI） — *Unite.AI* · [阅读原文](https://www.unite.ai/rebellions-to-use-nvidia-nvlink-fusion-for-korean-sovereign-ai/)
-  - 2026 年 11 月 8 日，NVIDIA 宣布与 Rebellions 及 SK Telecom 合作，将 Rebellions 下一代 R200 处理器接入 NVLink Fusion，用于韩国主权 AI 基础设施，由此构建的系统预计 2028 年具备部署条件。
-- `13:00` **韩国通过 NVIDIA 跨行业推进了物理 AI**（原文：Korea Advances Physical AI Across Industries With NVIDIA） — *NVIDIA Blog* · [阅读原文](https://blogs.nvidia.com/blog/korea-physical-ai-ecosystem/)
-  - 通过利用该国制造和工程方面的优势，NVIDIA 正在帮助朝鲜推进物理人工智能生态系统。该国行业的领导者正在将加速计算，人工智能和模拟应用到从半导体制造到机器人和自动驾驶汽车的一切。这些努力正在帮助将物理人工智能从开发中引入现实生产。Samsung 推进半导体工程与加速计算和 AI 物理。Samsung 正在扩大与 NVIDIA 的合作，通过加速计算和 AI 物理来推进半导体创新。
-- `13:00` **韩国的 AI 生态系统通过 NVIDIA 来提升和保护智能体 AI**（原文：Korea’s AI Ecosystem Advances and Secures Agentic AI With NVIDIA） — *NVIDIA Blog* · [阅读原文](https://blogs.nvidia.com/blog/korea-secure-agentic-ai/)
-  - 随着 AI 智能体承担更多的工作，他们需要有能力的开放模型和与他们一起进步的安全。现代汽车集团正在探索 NVIDIA NemoClaw 蓝图和 NVIDIA OpenShell 运行时间，而 AIM Intelligence 正在将其 Starfort 平台与 NVIDIA OpenShell 整合起来，以支持员工生产力和企业工作流程的安全 AI 智能体。
 
 ## 信源分布
 
-- *Unite.AI* 1641 条 `████████████████████`
+- *Unite.AI* 1638 条 `████████████████████`
 - *SiliconANGLE* 371 条 `█████`
-- *TechCrunch* 298 条 `████`
+- *TechCrunch* 297 条 `████`
 - *The Decoder* 237 条 `███`
 - *The Verge* 173 条 `██`
 - *Wired* 97 条 `█`
@@ -7166,8 +7154,8 @@
 - *OpenAI* 85 条 `█`
 - *Simon Willison* 63 条 `█`
 - *Ars Technica* 59 条 `█`
-- *NVIDIA Blog* 36 条 `█`
 - *ML Mastery* 35 条 `█`
+- *NVIDIA Blog* 34 条 `█`
 - *MIT News AI* 32 条 `█`
 - *MIT Tech Review* 28 条 `█`
 - *Google Blog* 24 条 `█`
