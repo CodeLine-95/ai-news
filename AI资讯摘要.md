@@ -1,26 +1,38 @@
 # AI 领域重点资讯摘要
 
-> 共 **3387** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-10 07:00**
+> 共 **3392** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-10 08:07**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3387/3387 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3392/3392 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 548 · **融资** 350 · **大模型** 284 · **NVIDIA** 255 · **Google** 212 · **Anthropic** 203 · **OpenAI** 200 · **芯片** 124
+**AI Agent** 549 · **融资** 351 · **大模型** 286 · **NVIDIA** 255 · **Google** 213 · **Anthropic** 204 · **OpenAI** 202 · **芯片** 124
 
 
-## 2026-12-10（周四）· 87 条
+## 2026-12-10（周四）· 93 条
 
 **当日要点**
 
 - `00:07` **Xage Security 完成 6500 万美元股权融资，扩展 AI 身份安全业务** — *Unite.AI*
 - `01:58` **AI 应用构建平台 Hercules 完成 4100 万美元 A 轮融资，General Catalyst 领投** — *Unite.AI*
-- `01:00` **曾将 Fig 出售给亚马逊的创始人融资 4100 万美元，将「氛围编程」带入企业** — *TechCrunch*
+- `07:00` **Amca 完成 9.6 亿美元 C 轮融资，将 AI 设计与物理测试结合** — *Unite.AI*
 
 **全部资讯**
 
+- `07:50` **OpenAI 在小规模测试中试行 Dots 智能体主动拨打电话**（原文：OpenAI Tests Outbound Phone Calls by Dots Agents in Small-Group Trial） — *Unite.AI* · [阅读原文](https://www.unite.ai/openai-tests-outbound-phone-calls-by-dots-agents-in-small-group-trial/)
+  - OpenAI 开始进行小规模测试，允许 Dots 智能体主动拨打电话：用户的 dot 可代表用户发起通话，将该产品从用户通过 ChatGPT 中的 dot 主动发起的语音对话进一步延伸。在 OpenAI 从事 Dots 与 ChatGPT 工作的 Samir 于 2026 年 12 月 9 日表示，该智能体始终会表明自己是 AI 助手。
+- `07:43` **Cohere 发布 Transcribe 2.0 与 4.5 亿参数 Nano 语音识别模型**（原文：Cohere Releases Transcribe 2.0 and a 450M Nano Speech Recognition Model） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/12/09/cohere-transcribe-2-0-open-speech-recognition-model/)
+  - Cohere 发布了拥有 20 亿参数的开放权重语音识别模型 Cohere Transcribe 2.0，同时推出参数量更小的 Transcribe 2.0 Nano（4.5 亿参数）。两者均采用 Apache 2.0 许可证，支持 14 种语言。相比 2026 年 3 月的版本，Transcribe 2.0 新增词级时间戳与自动语言检测功能。
+- `07:19` **OpenAI 称 ChatGPT 针对涉及「伤害他人风险」的对话推出新干预措施**（原文：OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations)
+  - OpenAI 详细介绍了 ChatGPT 中的新保障措施，用于干预「表现出持续且令人担忧的暴力倾向」的对话，包括对话内自动警告、结束对话以及暂停用户账号访问权限。该公司称，在测试中，开启这些保护的账号发送被判定为「显示可能对他人造成伤害风险」的消息数量减少了 43%。此举距加拿大 Tumbler Ridge 大规模枪击案（造成 8 人死亡、至少 25 人受伤）相关诉讼文件更新的报道仅一天。
+- `07:19` **Anthropic 发现数据过滤可减少模型罕见的失准行为**（原文：Anthropic Finds Data Filtering Reduces Rare Model Misalignment） — *Unite.AI* · [阅读原文](https://www.unite.ai/anthropic-finds-data-filtering-reduces-rare-model-misalignment/)
+  - 从预训练数据中过滤少量高风险材料，减少了 Anthropic 研究模型中一种罕见的失准行为，但并未彻底消除，也未能在更广泛的对齐评测中持续带来改善。在 2026 年 12 月 9 日公布的实验、基础模型评测与文本重叠分析中，Anthropic 指出，用于构建 Claude 模型的数据可能埋下有害模式，而后续的安全训练并不能可靠地将其抹除。
+- `07:14` **Google 为 Gemini Notebook 加入 Gemini 4 与来源控制功能**（原文：Google Adds Gemini 4 and Source Controls to Gemini Notebook） — *Unite.AI* · [阅读原文](https://www.unite.ai/google-adds-gemini-4-and-source-controls-to-gemini-notebook/)
+  - 据 Google 2026 年 12 月 9 日的公告，Google AI 订阅用户现可在 Gemini Notebook 中使用 Gemini 4 推理模型，汇总大型研究资料库、计算电子表格结果并获得更快的响应。面向所有用户开放的新网页搜索控制功能，还允许把对话限定在已上传的来源范围内。
+- `07:00` **Amca 完成 9.6 亿美元 C 轮融资，将 AI 设计与物理测试结合**（原文：Amca Lands $960M Series C to Join AI Design With Physical Testing） — *Unite.AI* · [阅读原文](https://www.unite.ai/amca-lands-960m-series-c-to-join-ai-design-with-physical-testing/)
+  - Amca 已完成 9.6 亿美元 C 轮融资，用于打造一套结合 AI 与物理测试的工程系统，以重新设计那些难以采购的零部件。其在 2026 年 12 月 9 日发布的公告还披露了与 Tobyhanna 陆军仓库的合作协议，双方将在该仓库重新设计并联合生产关键部件。
 - `06:49` **NVIDIA 将首席执行官薪酬降至 1 美元，并向四名高管授予留任限制性股票**（原文：NVIDIA Cuts CEO Salary and Grants Four Executives Retention RSUs） — *Unite.AI* · [阅读原文](https://www.unite.ai/nvidia-cuts-ceo-salary-and-grants-four-executives-retention-rsus/)
   - 在 11 月领导层变动之后，NVIDIA 将恢复职务的首席执行官黄仁勋（Jen-Hsun Huang）截至 2028 财年的年度基本工资降至 1 美元，同时向四名高级高管授予留任股权。Colette Kress 也因 2026 年 11 月代理首席执行官一职获得单独报酬。
 - `06:45` **NVIDIA 警告投资者：黄仁勋丑闻或带来潜在财务影响**（原文：Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal） — *Wired* · [阅读原文](https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/)
@@ -6968,7 +6980,7 @@
 - `00:12` **介质的新 TK 应用程序将人工智能援助直接带入编写过程中**（原文：Medium’s new TK app brings AI assistance directly into the writing process） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/09/mediums-new-tk-app-brings-ai-assistance-directly-into-the-writing-process/)
   - 介质的新写作应用程序采用人工智能辅助的写作，尽管技术在出版方面的作用越来越引起争议。
 
-## 2026-11-09（周一）· 79 条
+## 2026-11-09（周一）· 78 条
 
 **当日要点**
 
@@ -7134,20 +7146,18 @@
   - Kakao Mobility 于 2026 年 11 月 9 日宣布，已与 NVIDIA 签署谅解备忘录，双方将共同开发 L4 级自动驾驶技术，初期在起亚（Kia）专用车辆（PBV）上整合各自系统。该合作把 Kakao Mobility 的自动驾驶 AI 与出行平台，同 NVIDIA 的计算、传感与安全技术相结合。
 - `10:24` **根据 LGAI 研究，LGAI 开放了免费 API 访问其 K-EXAONE 2.5 模型**（原文：LG AI Research Opens Free API Access to Its K-EXAONE 2.5 Model） — *Unite.AI* · [阅读原文](https://www.unite.ai/lg-ai-research-opens-free-api-access-to-its-k-exaone-2-5-model/)
   - 2026 年 11 月 9 日，LG AI Research 宣布将 K-EXAONE 2.5 免费 API 访问，通过 EXAONE API 平台启动了 7500 亿参数模型的托管使用。开发人员，初创企业，公司和研究机构可以获得 API 密钥，以使用该模型进行服务开发和研究。LG 将 K-EXAONE 2.5 描述为通过在 2026 年 8 月发布的版本上应用额外培训而产生的技术验证模型。
-- `08:00` **维斯塔普林如何帮助小企业传播信息？**（原文：How VistaPrint helps small businesses get the word out） — *OpenAI* · [阅读原文](https://openai.com/ads/customers/vistaprint)
-  - 准备推出或活动的小企业主往往知道自己想要实现的目标，然后才知道要打印什么。VistaPrint 使用 ChatGPT 广告来展示如何像标签和品牌商品这样的产品可以帮助他们传播信息。
 
 ## 信源分布
 
-- *Unite.AI* 1636 条 `████████████████████`
-- *SiliconANGLE* 369 条 `█████`
+- *Unite.AI* 1640 条 `████████████████████`
+- *SiliconANGLE* 369 条 `████`
 - *TechCrunch* 296 条 `████`
 - *The Decoder* 237 条 `███`
-- *The Verge* 172 条 `██`
+- *The Verge* 173 条 `██`
 - *Wired* 97 条 `█`
 - *InfoQ AI* 91 条 `█`
-- *Marktechpost* 87 条 `█`
-- *OpenAI* 86 条 `█`
+- *Marktechpost* 88 条 `█`
+- *OpenAI* 85 条 `█`
 - *Simon Willison* 62 条 `█`
 - *Ars Technica* 59 条 `█`
 - *NVIDIA Blog* 38 条 `█`
