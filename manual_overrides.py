@@ -4188,6 +4188,8 @@ TITLE_OVERRIDES = {
     'Nothing plans to be more than a challenger in AI wearables, says Carl Pei': 'Carl Pei：Nothing 不甘只做 AI 可穿戴领域的挑战者',
     'Nscale Ramps Down Monarch AI Campus Construction as Financing Lags': '融资进展滞后，Nscale 缩减 Monarch AI 园区建设规模',
     'Inside Production AI Agents: State, Control Loops, and Runtime Architecture': '深入生产环境 AI 智能体：状态、控制循环与运行时架构',
+    'Startup Magic pivots from frontier model development to AI safety research after laying off a third of its staff': '裁员三分之一后，初创公司 Magic 从前沿模型研发转向 AI 安全研究',
+    'AP Found Nine State Unemployment Sites Offline; Attack Ties Were Unclear': '美联社发现九个州失业网站离线；是否与攻击有关尚不明确',
 }
 
 SUMMARY_OVERRIDES = {
@@ -8372,4 +8374,6 @@ SUMMARY_OVERRIDES = {
     'Nothing plans to be more than a challenger in AI wearables, says Carl Pei': 'Carl Pei 表示，Nothing 在流程上还不是一家 AI 原生公司，他希望公司加快转型步伐。',
     'Nscale Ramps Down Monarch AI Campus Construction as Financing Lags': '据路透社 2026 年 12 月 9 日报道，Nscale 正开始逐步缩减其位于西弗吉尼亚州 Monarch Compute Campus 的建设，同时仍在争取项目全额融资。工程预计分阶段暂停，而非立即全面停工。Nscale 表示，当前市场状况导致融资流程耗时更久；公司预计在 2027 年第一季度完成融资，随后恢复建设。',
     'Inside Production AI Agents: State, Control Loops, and Runtime Architecture': '从简单的浏览器扩展到企业工作流，AI 智能体无处不在，正在改变我们与语言模型交互的方式。但 AI 智能体不只是带工具的大型语言模型（LLM）。它是一种架构层面的运行时，专门用于在持有持久状态、并能动态决策下一步行动的情况下，执行自主执行循环以达成目标。',
+    'Startup Magic pivots from frontier model development to AI safety research after laying off a third of its staff': '人工智能初创公司 Magic AI Inc. 曾专注于训练专用编程模型，与 Cursor、Anthropic PBC 的 Claude Code 等产品竞争。在裁员约三分之一后，该公司宣布重大战略转向。',
+    'AP Found Nine State Unemployment Sites Offline; Attack Ties Were Unclear': '据美联社 2026 年 12 月 9 日报道，援引某个受影响州的政府官员消息，自 2026 年 12 月 4 日以来，至少 17 个州的失业系统遭到 AI 驱动的攻击，至少七个州关闭了在线门户。对于门户离线的州，申领者最直接的影响是无法在线访问，一些州指引民众在网站不可用期间改用电话服务。',
 }
