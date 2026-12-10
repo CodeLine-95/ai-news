@@ -1,17 +1,17 @@
 # AI 领域重点资讯摘要
 
-> 共 **3400** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-11 02:06**
+> 共 **3398** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-11 02:59**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3400/3400 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3398/3398 条英文，另有 0 条中文原文，其中 4 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 554 · **融资** 356 · **大模型** 292 · **NVIDIA** 240 · **Google** 213 · **Anthropic** 207 · **OpenAI** 204 · **企业应用** 122
+**AI Agent** 551 · **融资** 356 · **大模型** 292 · **NVIDIA** 239 · **Google** 217 · **Anthropic** 206 · **OpenAI** 205 · **企业应用** 122
 
 
-## 2026-12-11（周五）· 33 条
+## 2026-12-11（周五）· 43 条
 
 **当日要点**
 
@@ -21,6 +21,26 @@
 
 **全部资讯**
 
+- `02:49` **Chrome 中的 Gemini 现可自动应用已保存的 AI 技能**（原文：Gemini in Chrome can now automatically apply saved AI skills） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/)
+  - 现在你可以让 Chrome 自动应用技能、与 Gemini 聊天创建技能，并在指令旁附加参考文件。
+- `02:41` **Cox Automotive 推出面向 Claude 与 ChatGPT 的经销商数据连接**（原文：Cox Automotive Unveils Dealer Data Links for Claude and ChatGPT） — *Unite.AI* · [阅读原文](https://www.unite.ai/cox-automotive-unveils-dealer-data-links-for-claude-and-chatgpt/)
+  - Cox Automotive 正通过新的模型上下文协议（MCP）连接器，把经销商数据接入 Claude 和 ChatGPT，让符合条件的经销商用户能在自己的 AI 助手中提问并批准操作。据 Cox Automotive 2026 年 12 月 10 日公告，Fullpath MCP 已向符合条件的用户开放，vAuto 处于邀请制测试阶段，Autotrader 的邀请制测试计划于 12…
+- `02:38` **只有 AI 能懂「神经语」，这对人类是个问题**（原文：Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans） — *Wired* · [阅读原文](https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/)
+  - 随着 AI 模型变得越来越智能，只有机器才能理解的隐秘语言所带来的风险只会越来越大。
+- `02:30` **Google 为 Gemini 连接应用目录新增七项集成**（原文：Google Expands Gemini’s Connected App Catalog with Seven Integrations） — *Unite.AI* · [阅读原文](https://www.unite.ai/google-expands-geminis-connected-app-catalog-with-seven-integrations/)
+  - Google 于 2026 年 12 月 10 日开始为 Gemini 推出七款新的连接应用（Connected Apps），让用户使用个人 Google 账户即可管理工作、搜索房源和比对处方药价格，而无需在多个服务间切换。Google 表示其连接应用目录现已超过 70 项集成。每项新应用均要求用户年满 18 岁，国家、语言和界面支持情况因应用而异，详见 Google 的可用性与要求表格。
+- `02:21` **Chrome 中的 Gemini 推出聊天创建与自动技能选择功能**（原文：Gemini in Chrome Rolls Out Chat Creation and Automatic Skill Selection） — *Unite.AI* · [阅读原文](https://www.unite.ai/gemini-in-chrome-rolls-out-chat-creation-and-automatic-skill-selection/)
+  - Google 正在推出三项 Chrome 版 Gemini 更新，让桌面用户能够通过聊天创建技能、附加参考文件，并让 Gemini 自动应用相关的已保存技能。2026 年 12 月 10 日的公告称，此次推送覆盖 Gemini in Chrome 支持的所有地区和语言。这些更新扩展了 2026 年 4 月 14 日推出的 Chrome「技能」功能——用于保存实用的 AI 提示词并一键重新运行。
+- `02:16` **落地美国：AI 创始人为何青睐美国，以及首先该做什么**（原文：Landing in America: Why AI Founders Want the US, and What to Set Up First） — *Unite.AI* · [阅读原文](https://www.unite.ai/us-incorporation-foreign-ai-startups/)
+  - 外国 AI 创始人通常问我如何在美国注册公司，但更好的首要问题是：公司需要美国做什么？因为这个答案决定了公司架构的搭建方式。流向 AI 的资金绝大多数集中在美国。据 Crunchbase 数据，2026 年第一季度美国公司筹集了约 2500 亿美元风险投资，而全球 3000 亿美元投资中，AI 占了约 2420 亿美元。
+- `02:13` **杰克逊研究发现，AI 辅助课堂练习带来阅读能力提升**（原文：Jackson Study Finds Reading Gains With AI-Assisted Classroom Practice） — *Unite.AI* · [阅读原文](https://www.unite.ai/coursemojo-jackson-public-schools-ai-literacy-study/)
+  - 一项覆盖杰克逊 28 所学校的配对研究发现，使用 Coursemojo 的学生整体阅读能力有小幅提升，而拥有个性化教育计划（IEP）的学生进步更为明显。
+- `02:09` **AI 编程已走出工程部门，但安全管控滞后**（原文：AI Coding Has Spread Beyond Engineering, but Security Controls Lag） — *Unite.AI* · [阅读原文](https://www.unite.ai/cycode-ai-coding-outside-engineering-security-controls/)
+  - Cycode 对 400 名美国安全负责人开展的调查发现，AI 编程工具在工程部门之外已被广泛使用，但只有不到一半的受访者表示对每一位员工的工作站都设有管控措施。
+- `02:07` **Ciena 上调 2027 财年业绩预期，云业务收入增长 74%**（原文：Ciena Lifts Fiscal 2027 Forecast as Cloud Revenue Climbs 74%） — *Unite.AI* · [阅读原文](https://www.unite.ai/ciena-lifts-fiscal-2027-forecast-as-cloud-revenue-climbs-74/)
+  - Ciena 在 2026 年 12 月 10 日公布的业绩中，将 2027 财年营收预期上调至 86 亿美元，上下浮动 2 亿美元；此前第四财季营收同比增长 33% 至 18 亿美元。首席执行官 Gary Smith 将客户需求归因于支撑 AI 投资所需的广域光连接，而高于预期的库存费用拖累了当季毛利率。
+- `02:02` **Google Cloud 将受治理的 Looker 工作流引入 Antigravity**（原文：Google Cloud Brings Governed Looker Workflows to Antigravity） — *Unite.AI* · [阅读原文](https://www.unite.ai/google-cloud-brings-governed-looker-workflows-to-antigravity/)
+  - Google Cloud 的 Looker 插件现已在 Antigravity Marketplace 正式可用，让授权用户能够在 Antigravity 中查询受治理的业务数据、构建仪表板并维护 LookML 项目。
 - `01:59` **Anthropic 敦促开发者从智能体套件中移除过时结构**（原文：Anthropic Urges Developers to Strip Outdated Structure from Agent Harnesses） — *InfoQ AI* · [阅读原文](https://www.infoq.com/news/2026/12/anthropic-agent-harnesses/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering)
   - Anthropic 发布《Unhobbling Agent Harnesses》（为智能体套件松绑），主张智能体套件应移除旧版 Claude 模型所需的结构，因为前沿模型如今已能自检工作并处理更长的任务。这篇文章点出了只增成本、不提准确率的反模式，并附上配套的 prompt-audit 与 harness-audit 命令，供 Claude Code 使用。
 - `01:57` **不止深度伪造：AI 照片应用鲜为人知的安全风险**（原文：Beyond Deepfakes: The Lesser-Known Security Risks of AI Photo Apps） — *Unite.AI* · [阅读原文](https://www.unite.ai/ai-photo-apps-security-privacy-risks/)
@@ -46,7 +66,7 @@
 - `01:24` **Miovision 雷达帮助交通信号灯在高速路口优化绿灯时长**（原文：Miovision Radar Helps Traffic Signals Time Green Lights at High-Speed Intersections） — *Unite.AI* · [阅读原文](https://www.unite.ai/miovision-radar-high-speed-intersections/)
   - Miovision 新款路侧雷达可追踪驶近车辆，帮助信号灯判断何时延长绿灯。该公司提出的「减少碰撞」基准并非这款新产品的实测结果。
 - `01:06` **面向真实世界音频的精准、稳健转录**（原文：Accurate, robust transcription for real-world audio） — *Google DeepMind* · [阅读原文](https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/)
-  - Google releases Gemini Transcribe 1 and Live 1, offering high-accuracy streaming, 8-hour batch audio, and custom biasing. Get the details.
+  - Google 发布 Gemini Transcribe 1 与 Live 1，提供高精度流式转录、最长 8 小时的批量音频处理以及自定义偏置功能。
 - `01:00` **Onclusive CEO Peter Harris 访谈**（原文：Peter Harris, CEO of Onclusive – Interview Series） — *Unite.AI* · [阅读原文](https://www.unite.ai/peter-harris-ceo-of-onclusive-interview-series/)
   - Peter Harris 是 Onclusive 的 CEO，曾任职于 Pipedrive、Intuit 和德勤，拥有跨领域的领导经验。他此前担任 Pipedrive 总裁及 Intuit 全球业务拓展负责人，深耕 SaaS 增长、合作伙伴关系与国际业务运营。Onclusive 为公关、传播和营销团队提供媒体情报工具与服务，将媒体监测、社交聆听、数据分析与传播工作流整合于一体。
 - `01:00` **SynthID 检测器迎来新更新**（原文：New updates to SynthID Detector） — *Google Blog* · [阅读原文](https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/)
@@ -6854,7 +6874,7 @@
 - `00:00` **指纹发射欺诈成绩，报告在客户测试中发现了近 50%更多的欺诈**（原文：Fingerprint Launches Fraud Score, Reporting Nearly 50% More Fraud Detected in Customer Test） — *Unite.AI* · [阅读原文](https://www.unite.ai/fingerprint-fraud-score-customer-trained-models/)
   - 指纹推出了欺诈得分，这是一个预测欺诈信号，它结合了设备智能与机器学习模型，这些模型基于每个客户的欺诈结果训练。该公司报告说，该产品在一个客户内部模型的面对面评估中发现了近 50%的欺诈率，而没有增加被阻止的合法用户数量。
 
-## 2026-11-10（周二）· 149 条
+## 2026-11-10（周二）· 137 条
 
 **当日要点**
 
@@ -7138,45 +7158,21 @@
   - Anthropic 公司今天宣布了两款新车型：Claude Fable 5.2 和 Claude Mythos 5.2，该车型据称设计以应对「艰巨」的技术挑战。该公司声称，这些新车型显示了编码，推理和视觉方面的改进，并且能够比 Fable 和 Mythos 车型的 5.1 版本更快地产生输出。
 - `03:00` **聊 GPT 企业现在可用在 AWS 市场**（原文：ChatGPT Enterprise now available in AWS Marketplace） — *OpenAI* · [阅读原文](https://openai.com/index/chatgpt-enterprise-aws-marketplace)
   - 现在通过 AWS Marketplace 可使用 ChatGPT Enterprise，帮助组织通过现有的 AWS 采购和发票关系简化采购。
-- `02:57` **注意力变体和记忆效率**（原文：Attention Variants and Memory Efficiency） — *ML Mastery* · [阅读原文](https://machinelearningmastery.com/attention-variants-for-efficient-inference/)
-  - 这篇文章分为八部分；它们是：• 检查点修复注意力架构 • 更仔细地看看注意力内存 • 多头注意力 • 多问题和集成问题注意力 • 滑动窗口和混合注意力 • 多头隐形注意力 • 输入运行时间可以改变 • 从缓存尺寸到服务容量奥德尔配置；推断引擎不会改变它。
-- `02:55` **OpenEvidence 将 ACP 与《Annals》内容接入临床 AI 平台**（原文：OpenEvidence to Add ACP and Annals Content to Clinical AI Platform） — *Unite.AI* · [阅读原文](https://www.unite.ai/openevidence-to-add-acp-and-annals-content-to-clinical-ai-platform/)
-  - 美国医师学会（ACP）与 OpenEvidence 于 2026 年 11 月 9 日宣布，OpenEvidence 将授权 ACP 的循证临床指南及《内科学年鉴》（Annals of Internal Medicine）内容，用于其临床决策支持 AI 平台。根据协议，OpenEvidence 将整合可在诊疗现场访问的材料。
-- `02:54` **推扩大与建筑人工智能和智能体计划连接的扩展**（原文：Trimble Expands Connect with Construction AI and Agentic Scheduling） — *Unite.AI* · [阅读原文](https://www.unite.ai/trimble-expands-connect-with-construction-ai-and-agentic-scheduling/)
-  - 2026 年 11 月 9 日，在拉斯维加斯举行的 Dimensions 会议上，Trimble 宣布其 Trimble Connect 建设平台的新 AI 功能，即时提供六种工具，包括建模，现场捕获，检查，采购和安排。这种扩展将一个 AI 层添加到一个连接设计，估计，领域和财务信息的平台，同时结合精密的领域硬件，机器控制遥测和工作场所数据。
-- `02:50` **比特丹斯的 Seedream 5.5 承诺在 100 次中实现像素稳定的图像编辑，而不会产生颜色漂移**（原文：Bytedance's Seedream 5.5 promises pixel-stable image editing across 100 rounds without color drift） — *The Decoder* · [阅读原文](https://the-decoder.com/bytedances-seedream-5-5-promises-pixel-stable-image-editing-across-100-rounds-without-color-drift/)
-  - 比特丹斯种子推出了专业生产工作流的图像模型 Seedream 5.5，它支持稳定的多通行编辑，多达 100 次代，生成原生 RGBA 图像，透明背景，根据比特丹斯，在现实主义方面超过 GPT-Image-2.5Sunburst。计划的是 Pro 版本。文章是比特丹斯的 Seedream 5。
-- `02:42` **Meta 发布了 Muse Ember 为低成本智能体和编码工作**（原文：Meta Releases Muse Ember for Lower-Cost Agent and Coding Work） — *Unite.AI* · [阅读原文](https://www.unite.ai/meta-releases-muse-ember-for-lower-cost-agent-and-coding-work/)
-  - 2026 年 11 月 9 日，Meta AI Research 推出了 Muse Ember，将其描述为公司最小的模型，也是重复智能体和编码工作的最有效的选择。它在同一天通过 Muse Code 和 Meta Model API 提供，价格为每百万输入 token 0.10 美元，输出 token 0.50 美元。目标工作负载是智能体活动的重复层：工具调用，编码子任务，路由，提取和长文档解析。
-- `02:39` **IBM 计划将 Claude Mythos 扫描添加到保护音乐会**（原文：IBM Plans to Add Claude Mythos Scanning to Concert Protect） — *Unite.AI* · [阅读原文](https://www.unite.ai/ibm-plans-to-add-claude-mythos-scanning-to-concert-protect/)
-  - 2026 年 11 月 9 日，IBM 宣布，计划在 Concert Protect 中添加 Anthropic 的 Claude Mythos 网络推理，以发现以前未知的漏洞，验证它们是否可被利用，并加速修复。一般可用性预计在 2027 年初。计划的功能将结合基于 Mythos 的 AI 代码扫描与 Concert Protect 的曝光管理工具。
-- `02:33` **合成观众和不可预测性的重要性**（原文：Synthetic Audiences and the Importance of Being Unpredictable） — *Unite.AI* · [阅读原文](https://www.unite.ai/synthetic-audiences-ai-marketing-creative-unpredictability/)
-  - 惊喜！世界正在加速。营销部门被要求做其他人做的事情：生产更多，花费少，并以某种方式改善工作。人工智能现在几乎完全占据了时代精神，当它提供一种更快的方法来测试想法，以传统研究成本的一小部分时，营销人员有理由倾听。
-- `02:28` **智能体人工智能将在撞击智能墙之前撞击基础设施墙**（原文：Agentic AI Will Hit an Infrastructure Wall Before It Hits an Intelligence Wall） — *Unite.AI* · [阅读原文](https://www.unite.ai/ai-agent-infrastructure-gpu-memory-serving-costs/)
-  - 模型比我们的能力更快地提高了服务他们被要求做的事情。大多数关于 AI 智能体的争论都是关于能力的争论。模型计划是否可靠？它是否能从自己的错误中恢复？它是否可以信任有后果的行动？这些是真正的问题。他们也不会决定在未来几年内是否部署智能体，因为有一个更接近的限制，而且它正在更快地到达。
-- `02:16` **AI 电力获取趋紧，据报道 Anthropic 购买燃气轮机**（原文：Anthropic Reported to Buy Gas Turbines as AI Power Access Tightens） — *Unite.AI* · [阅读原文](https://www.unite.ai/anthropic-reported-to-buy-gas-turbines-as-ai-power-access-tightens/)
-  - TechCrunch 于 2026 年 11 月 9 日报道称，Anthropic 正在购买价值 34 亿美元的卡特彼勒（Caterpillar）天然气发电机，总发电能力最高可达 1.7 吉瓦。这些设备最初由电力设备供应商 OnePWR Solutions 订购。OnePWR 约两年前下单，但未能获得融资完成采购。
-- `02:10` **美国国家统计局暂停数据中心网格预订，等待新技术规则**（原文：Statnett Pauses Data Center Grid Reservations Pending New Technical Rules） — *Unite.AI* · [阅读原文](https://www.unite.ai/statnett-pauses-data-center-grid-reservations-pending-new-technical-rules/)
-  - 挪威的输送系统运营商 Statnett 于 2026 年 11 月 9 日宣布，它暂时停止对数据中心的新网容量预订，并暂停部分设施审批过程。随着提交的另一个 18,000 兆瓦连接的请求，Statnett 预计，一旦建立安全系统运行的技术规则，暂停时间将不迟于 2027 年 8 月 1 日结束。
-- `02:09` **黄仁勋与据称是中国间的关系让 Nvidia 对中国的野心进行了审查**（原文：Jensen Huang’s affair with alleged Chinese spy puts Nvidia’s China ambitions under scrutiny） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/09/jensen-huangs-affair-with-alleged-chinese-spy-puts-nvidias-china-ambitions-under-scrutiny/)
-  - 黄仁勋的涉嫌与一名涉嫌中国间的关系可能会使 Nvidia 的游说努力变得复杂，以缓解美国芯片出口限制，并保持进入中国利的人工智能市场。
-- `02:07` **Instagram 的效果构建器从 AI 提示中创建了新的过器**（原文：Instagram’s Effect Builder makes new filters from AI prompts） — *The Verge* · [阅读原文](https://www.theverge.com/tech/1030061/instagram-ai-effect-builder-filters)
-  - 在上周将其编辑应用程序扩展到 macOS 之后，Instagram 的下一步是推出这个效果构建器，它可以使用 AI 来生成您的故事帖子的自定义过器。现在可供 18 岁以上的美国居民使用，它有一个提示框来将您的过想法描述给聊天机器人，并有选择添加风格参考图像。然后你可以上传自己的照片来预览人工智能生成的效果，并要求对后续提示进行更改。
 
 ## 信源分布
 
 - *Unite.AI* 1652 条 `████████████████████`
 - *SiliconANGLE* 373 条 `█████`
 - *TechCrunch* 298 条 `████`
-- *The Decoder* 238 条 `███`
-- *The Verge* 171 条 `██`
-- *Wired* 96 条 `█`
+- *The Decoder* 237 条 `███`
+- *The Verge* 170 条 `██`
+- *Wired* 97 条 `█`
 - *InfoQ AI* 88 条 `█`
 - *Marktechpost* 87 条 `█`
 - *OpenAI* 83 条 `█`
 - *Simon Willison* 64 条 `█`
 - *Ars Technica* 58 条 `█`
-- *ML Mastery* 35 条 `█`
+- *ML Mastery* 34 条 `█`
 - *MIT News AI* 33 条 `█`
 - *NVIDIA Blog* 32 条 `█`
 - *Google Blog* 28 条 `█`
