@@ -1,14 +1,14 @@
 # AI 领域重点资讯摘要
 
-> 共 **3390** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-11 14:00**
+> 共 **3386** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-11 15:01**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3390/3390 条英文，另有 0 条中文原文，其中 3 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3386/3386 条英文，另有 0 条中文原文，其中 3 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 554 · **融资** 357 · **大模型** 294 · **NVIDIA** 240 · **Google** 217 · **OpenAI** 204 · **Anthropic** 200 · **芯片** 124
+**AI Agent** 553 · **融资** 357 · **大模型** 293 · **NVIDIA** 240 · **Google** 217 · **OpenAI** 204 · **Anthropic** 200 · **芯片** 124
 
 
 ## 2026-12-11（周五）· 87 条
@@ -6966,7 +6966,7 @@
 - `00:00` **指纹发射欺诈成绩，报告在客户测试中发现了近 50%更多的欺诈**（原文：Fingerprint Launches Fraud Score, Reporting Nearly 50% More Fraud Detected in Customer Test） — *Unite.AI* · [阅读原文](https://www.unite.ai/fingerprint-fraud-score-customer-trained-models/)
   - 指纹推出了欺诈得分，这是一个预测欺诈信号，它结合了设备智能与机器学习模型，这些模型基于每个客户的欺诈结果训练。该公司报告说，该产品在一个客户内部模型的面对面评估中发现了近 50%的欺诈率，而没有增加被阻止的合法用户数量。
 
-## 2026-11-10（周二）· 83 条
+## 2026-11-10（周二）· 79 条
 
 **当日要点**
 
@@ -7134,26 +7134,18 @@
   - 介绍我们的最小，最有效的模型：Muse Ember Meta AI 刚刚推出了他们在 Claude Haiku/GPT Luna 类别中的入口：Muse Ember，他们描述为：[...]我们的最小，最有效的模型，旨在执行复杂的推理，工作智能体整天重复：工具调用，编码子任务，路由，提取和长文档解析。
 - `15:24` **Cloudsmith 将 AI 智能体技能纳入制品仓库管控**（原文：Cloudsmith Puts AI Agent Skills Under Artifact Registry Controls） — *Unite.AI* · [阅读原文](https://www.unite.ai/cloudsmith-puts-ai-agent-skills-under-artifact-registry-controls/)
   - 2026 年 11 月 9 日，Cloudsmith 在 KubeCon 上宣布推出 AI 智能体技能注册表，将其制品管理平台扩展到 AI 编码智能体使用的指令文件与脚本。该版本在现有软件包基础上增加了技能来源、版本与访问控制。技能与 Claude 插件现存放于 Cloudsmith 的多格式仓库中，该公司称其支持超过 30 种制品格式。
-- `15:00` **在英国政府网站上发现的安全缺陷是 God-Tier 信息**（原文：Security Flaws Across UK Government Sites Exposed ‘God-Tier’ Information） — *Wired* · [阅读原文](https://www.wired.com/story/security-flaws-across-uk-government-sites-exposed-god-tier-information/)
-  - 一位研究人员通过公开可用的代码搜索，发现多个部门的私人信息处于危险之中。
-- `15:00` **鼠 AI 现在可以追踪 30 多种语言的对话**（原文：Otter AI can now follow conversations across 30+ languages） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/09/otter-ai-can-now-follow-conversations-across-30-languages/)
-  - 特人工智能刚刚增加了 27 种语言的支持，并揭示了一个即将推出的功能，如果扬声器在语言之间切换，它可以随之而来。
-- `15:00` **在边境工作：AI 对自由职业工作的影响**（原文：Work at the Frontier: AI’s effect on freelance work） — *OpenAI* · [阅读原文](https://openai.com/index/ai-effect-on-freelance-work)
-  - 来自 OpenAI 和 Upwork 的新研究发现，自由职业工作，新技能组合以及更大的预算和更多与人工智能相关项目的小时需求不断变化。
-- `14:36` **Meta 释放了 Muse Ember，一个为高体积智能体工作提供 1M 文本模型**（原文：Meta Releases Muse Ember, a 1M-Context Model for High-Volume Agent Work） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/11/09/meta-muse-ember-small-agent-model/)
-  - 超级情报实验室发布了 Muse Ember，其最小和最高效的模型。Meta Muse Ember 是一个为智能体内部重复步骤构建的多模态推理模型。Meta 列出工具调用，编码子任务，路由，提取和长文档解析作为目标。它在人工分析智能指数上获得了 36 分，与 Claude Haiku 5.5 的最高努力水平。Meta 将其成本定在每项指数任务约为 0.14 美元。
 
 ## 信源分布
 
 - *Unite.AI* 1651 条 `████████████████████`
 - *SiliconANGLE* 374 条 `█████`
-- *TechCrunch* 295 条 `████`
+- *TechCrunch* 294 条 `████`
 - *The Decoder* 239 条 `███`
 - *The Verge* 166 条 `██`
-- *Wired* 98 条 `█`
-- *Marktechpost* 88 条 `█`
+- *Wired* 97 条 `█`
 - *InfoQ AI* 88 条 `█`
-- *OpenAI* 83 条 `█`
+- *Marktechpost* 87 条 `█`
+- *OpenAI* 82 条 `█`
 - *Simon Willison* 60 条 `█`
 - *Ars Technica* 59 条 `█`
 - *ML Mastery* 35 条 `█`
