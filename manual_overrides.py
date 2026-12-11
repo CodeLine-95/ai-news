@@ -4388,6 +4388,7 @@ TITLE_OVERRIDES = {
     'OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode': 'OpenAI 发布 GPT-6.3 Astra：支持直接音视频处理与长达一天的持续模式',
     'Tom Brown Pledges Anthropic Shares to Nearly 20 Million Children': '汤姆·布朗承诺向近 2000 万儿童捐赠 Anthropic 股份',
     'Enterprise AI spend pushes FinOps beyond cloud bills toward automated guardrails': '企业 AI 支出推动 FinOps 从云账单走向自动化护栏',
+    'Senate Advances Bill to Let President Appoint Copyright Chief': '参议院推进法案：版权局局长改由总统任命',
 }
 
 SUMMARY_OVERRIDES = {
@@ -8772,4 +8773,5 @@ SUMMARY_OVERRIDES = {
     'OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode': 'OpenAI 距上一代产品推出不到一个月便发布 GPT-6.3 Astra。它无需转录即可直接处理音频与视频，全新的持续模式还能让它自主工作超过一天。据 Artificial Analysis 评测，Astra 在单任务成本上占优，但整体表现仍小幅落后于 Anthropic 的 Claude Fable 5.2。（英文原文在此处截断）',
     'Tom Brown Pledges Anthropic Shares to Nearly 20 Million Children': 'Anthropic 联合创始人兼首席算力官汤姆·布朗与妻子米歇尔计划从个人持股中拿出 Anthropic 股份，捐赠给近 2000 万美国儿童。布朗于 2026 年 12 月 11 日宣布了这一消息。2022 年至 2026 年出生的每个孩子都将通过「特朗普账户」获得一份股份赠与；股份来自这对夫妇未来分配的个人持股，而非 Anthropic 新发行的股票。',
     'Enterprise AI spend pushes FinOps beyond cloud bills toward automated guardrails': '企业人工智能支出已悄然超出传统云账单模式的覆盖范围，使财务运营（FinOps）团队在模型供应商、网关与自主智能体等环节出现盲区。随着组织从孤立的 AI 试点转向生产部署，仅靠月度云厂商账单追踪支出，已无法反映全貌。',
+    'Senate Advances Bill to Let President Appoint Copyright Chief': '美国参议院于 2026 年 12 月 11 日推进一项政府拨款方案，拟将版权局局长（Register of Copyrights）改为总统任命、须经参议院确认的职位，并让版权局脱离国会图书馆的管辖。表决以 85 票赞成、14 票反对、1 票未投票通过终结辩论动议，限制进一步辩论，推动参议院就众议院版本作出决定；但拨款方案与版权改革条款尚未正式立法。',
 }

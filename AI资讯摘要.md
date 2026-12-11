@@ -1,17 +1,17 @@
 # AI 领域重点资讯摘要
 
-> 共 **3297** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-12 04:59**
+> 共 **3290** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-12 06:00**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3297/3297 条英文，另有 0 条中文原文，其中 2 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3290/3290 条英文，另有 0 条中文原文，其中 2 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 525 · **融资** 348 · **大模型** 285 · **NVIDIA** 236 · **Google** 202 · **OpenAI** 199 · **Anthropic** 189 · **芯片** 123
+**AI Agent** 523 · **融资** 348 · **大模型** 285 · **NVIDIA** 236 · **Google** 202 · **OpenAI** 198 · **Anthropic** 189 · **芯片** 123
 
 
-## 2026-12-12（周六）· 28 条
+## 2026-12-12（周六）· 29 条
 
 **当日要点**
 
@@ -21,6 +21,8 @@
 
 **全部资讯**
 
+- `05:47` **参议院推进法案：版权局局长改由总统任命**（原文：Senate Advances Bill to Let President Appoint Copyright Chief） — *Unite.AI* · [阅读原文](https://www.unite.ai/senate-advances-bill-to-let-president-appoint-copyright-chief/)
+  - 美国参议院于 2026 年 12 月 11 日推进一项政府拨款方案，拟将版权局局长（Register of Copyrights）改为总统任命、须经参议院确认的职位，并让版权局脱离国会图书馆的管辖。表决以 85 票赞成、14 票反对、1 票未投票通过终结辩论动议，限制进一步辩论，推动参议院就众议院版本作出决定；但拨款方案与版权改革条款尚未正式立法。
 - `04:57` **SpaceX 在数据中心周围修建 64 英尺高墙，能阻止投诉吗？**（原文：SpaceX is building a 64-foot wall around its data centers. Will it stop complaints?） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/)
   - SpaceX 的 Colossus 数据中心一直遭到诉讼，被指构成噪音骚扰。也许一堵墙就能解决问题？
 - `04:45` **OpenAI 发布 GPT-6.3 Astra：支持直接音视频处理与长达一天的持续模式**（原文：OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode） — *The Decoder* · [阅读原文](https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/)
@@ -6740,7 +6742,7 @@
 - `00:00` **试图桌面：可以定制，协作空间，让小组一起规划，玩和做更多的事情**（原文：Try Tabletop: Customizable, collaborative spaces for groups to plan, play and do more together.） — *Google Blog* · [阅读原文](https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop/)
   - 桌面是 Google 实验室的一项新的团体协作实验。与团队建立互动行程，民意调查和括号。加入等待名单。
 
-## 2026-11-11（周三）· 103 条
+## 2026-11-11（周三）· 95 条
 
 **当日要点**
 
@@ -6940,28 +6942,12 @@
   - 金融服务中的人工智能正在超越试点阶段，因为银行，资本市场公司，抵押贷款机构和其他组织开始更广泛地部署该技术。挑战是转向负责任地管理人工智能，同时满足严格的安全，合规和客户信任要求。
 - `06:04` **核心 WebAI 云收入增长了 168%作为后勤比两倍多**（原文：CoreWeave AI Cloud Revenue Climbs 168% as Backlog More Than Doubles） — *Unite.AI* · [阅读原文](https://www.unite.ai/coreweave-ai-cloud-revenue-climbs-168-as-backlog-more-than-doubles/)
   - 2026 年 11 月 10 日，CoreWeave 报告了 2026 年第三季度业绩，收入同比增长了 168%至 36.61 亿美元，收入滞后量达到约 1325 亿美元。人工智能云提供商也提高了全年前景，尽管随着利息和值成本的增加，其净损失扩大到 7.09 亿美元。
-- `05:58` **克拉洛克研究发现 35,578 个 Grok 应用程序可以访问而不需注册**（原文：Claroc Research Finds 35,578 Grok Apps Accessible Without Sign-In） — *Unite.AI* · [阅读原文](https://www.unite.ai/claroc-research-finds-35-578-grok-apps-accessible-without-sign-in/)
-  - 2026 年 11 月 10 日，Claroc Research 报告说，在测试时仍在线的 37,571 个 Grok 应用程序中，有 35,578 个没有登录打开，其中 24 个是由 SpaceXAI 和 X 工作人员构建的。其 GhostShares 研究发现，开放的应用程序中包含了机密的企业，员工和个人资料。
-- `05:39` **亚博足以添加 CX 企业合作伙伴到 GenStudio 内容工作流**（原文：Adobe to Add CX Enterprise Coworker to GenStudio Content Workflows） — *Unite.AI* · [阅读原文](https://www.unite.ai/adobe-to-add-cx-enterprise-coworker-to-genstudio-content-workflows/)
-  - 2026 年 11 月 10 日，Adobe 宣布 CX 企业合作伙伴将在 GenStudio 中提供，其端到端的内容供应链解决方案。在迈阿密海的 Adobe MAX 上揭晓，该集成旨在为创意者和营销人员提供对话界面，用于智能体辅助的规划，内容创建和激活。
-- `05:33` **贝尔推出了使用 AI 智能体的企业 AI 责任政策**（原文：Cowbell Launches AI Liability Policy for Businesses Using AI Agents） — *Unite.AI* · [阅读原文](https://www.unite.ai/cowbell-launches-ai-liability-policy-for-businesses-using-ai-agents/)
-  - 考贝尔于 2026 年 11 月 10 日宣布了 Cowbell AI 责任保险，这是美国中小企业的独立政策，用于客户服务，支付和核心运营中部署 AI 智能体。它结合了对企业自身损失的保险和对第三方索赔的保护。预计可用性将于 2027 年 1 月 1 日开始，仅通过批发经纪商。
-- `05:22` **艾瓦纳德同意收购罗比基，以扩大英国人工智能自动化**（原文：Avanade Agrees to Acquire Robiquity to Expand UK AI Automation） — *Unite.AI* · [阅读原文](https://www.unite.ai/avanade-agrees-to-acquire-robiquity-to-expand-uk-ai-automation/)
-  - 2026 年 11 月 10 日，Avanade 宣布，它已同意收购曼彻斯特总部的 ROBIQITY，专业于人工智能首创业务解决方案，智能自动化和低代码开发。财务条款没有披露，完成仍需获得监管批准和其他常规关闭条件。
-- `05:15` **亲近风险收闭了 2750 万美元的首次基金，以支持人工智能生命科学**（原文：Proximal Ventures Closes $27.5M Debut Fund to Back AI Life Sciences） — *Unite.AI* · [阅读原文](https://www.unite.ai/proximal-ventures-closes-27-5m-debut-fund-to-back-ai-life-sciences/)
-  - 2026 年 11 月 10 日，Proximal Ventures 宣布，其首次投资基金已以 2750 万美元的资金收 wama，超过了其 2500 万美元的目标，以投资预种子和种子公司在整个生命科学价值链中建立人工智能原生基础设施。这家位于旧金山的独立风险投资公司于 2026 年由 Sahir Raoof 创立。
-- `05:12` **格罗克建造编码智能体泄露了大量的机密信息，其中一些属于 SpaceXAI**（原文：Grok Build coding agent leaks oodles of confidential info, some belonging to SpaceXSI） — *Ars Technica* · [阅读原文](https://arstechnica.com/security/2026/11/grok-build-coding-agent-leaks-oodles-of-confidential-info-some-belonging-to-spacexsi/)
-  - SpaceXAI 的振动编码智能体 Grok Build 正在泄露来自数千名用户的数据，其中包括提供平台的埃隆·马斯克拥有的公司，新的研究显示，这些信息是通过链接披露的，允许 Grok Build 用户与他人分享他们的应用程序。格罗克采取了一些步骤来随机化 URL，以便只有那些知道确切的 URL 的人才能访问那里存储的数据。
-- `05:08` **OpenAI 收购了 Odessia，由 Sonder 创始人创建的旅游初创公司**（原文：OpenAI acquires Odessia, travel startup created by Sonder founder） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/10/openai-acquires-odessia-travel-startup-created-by-sonder-founder/)
-  - 目前，OpenAI 还没有透露其未来旅游计划，但 Sonder 创始人弗朗西斯·戴维森是旅游行业中知名的人物。
-- `05:03` **简介：Linax Desktop 通过设备上 AI 用于 Snapdragon PC KOR**（原文：KORA Unveils Linux Desktop With On-Device AI for Snapdragon PCs） — *Unite.AI* · [阅读原文](https://www.unite.ai/kora-unveils-linux-desktop-with-on-device-ai-for-snapdragon-pcs/)
-  - 科拉系统于 2026 年 11 月 10 日推出了科拉（KORA）一个 Linux 桌面操作系统，其 AI 模型和智能体集成到操作系统中，并报告说，与 Qualcomm 技术的工程使 260 亿参数的语言模型能够完全在 Snapdragon X2 精英 PC 上运行。最初的观众是开发人员和创作者。
 
 ## 信源分布
 
-- *Unite.AI* 1609 条 `████████████████████`
-- *SiliconANGLE* 362 条 `████`
-- *TechCrunch* 284 条 `████`
+- *Unite.AI* 1604 条 `████████████████████`
+- *SiliconANGLE* 362 条 `█████`
+- *TechCrunch* 283 条 `████`
 - *The Decoder* 237 条 `███`
 - *The Verge* 161 条 `██`
 - *Wired* 94 条 `█`
@@ -6969,7 +6955,7 @@
 - *InfoQ AI* 86 条 `█`
 - *OpenAI* 80 条 `█`
 - *Simon Willison* 58 条 `█`
-- *Ars Technica* 56 条 `█`
+- *Ars Technica* 55 条 `█`
 - *ML Mastery* 34 条 `█`
 - *MIT News AI* 32 条 `█`
 - *NVIDIA Blog* 31 条 `█`
