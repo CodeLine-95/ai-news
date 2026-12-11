@@ -4369,5 +4369,11 @@
   "US Officials Discuss AI ‘Soft Nationalization’ Amid Clearance Hurdles": "据 Axios 2026 年 12 月 11 日援引业界与政府消息人士报道，美国国家安全官员与头部 AI 公司正私下讨论加强联邦政府对前沿 AI 的管控，可能包括将研究列为机密、加强监管或提高安全要求。这一被称为「软性国有化」的方案仍在讨论中，尚未出台最终政策，也未作出将 AI 研究列为机密的决定。",
   "Allegheny Health Network Adds 24 Da Vinci 5 Surgical Robots": "Allegheny Health Network（AHN）将向其机器人手术项目投入 8000 万美元，在宾夕法尼亚州西部的 8 家医院新增 24 台 Intuitive 达芬奇 5 手术机器人。该扩建计划于 2026 年 12 月 11 日宣布，将使 AHN 的达芬奇机器人机队扩充至 28 台；新系统于 2026 年 11 月交付后，预计在 2026 年 12 月前投入手术室使用。AHN 表示，此次扩建将保持其在该地区最大的达芬奇手术机器人机队规模。",
   "Why dim software factories are the way forward": "20 世纪 80 年代，大多数汽车的制造质量都不如今日。零部件往往契合不佳，下线时仍需返工。制造商追求产量，抱持「最后再修」的心态。1992 年，雷克萨斯（丰田的豪华品牌）投放了一则广告：一颗滚珠轴承滚过车身接缝却毫无卡顿。这则广告预示了一场转变：丰田并非只是在生产线末端加强检测，而是彻底改造了整个工厂体系——从追求产量、坏了再修，转向第一次就做对、无需返工。质量并非对速度的税负，而是速度的来源。如今，软件在编码智能体方面也面临类似挑战。",
-  "What to expect during ‘The AI Cloud Built for Human Discovery’ event: Join theCUBE Dec. 17": "随着企业走出试验阶段、直面生产级工作负载的需求，AI 云基础设施正承担起更广泛的角色。能否交付可靠、可扩展的应用，越来越取决于组织能否有效打通计算资源、数据与开发环境。这一转型被证明颇具挑战。"
+  "What to expect during ‘The AI Cloud Built for Human Discovery’ event: Join theCUBE Dec. 17": "随着企业走出试验阶段、直面生产级工作负载的需求，AI 云基础设施正承担起更广泛的角色。能否交付可靠、可扩展的应用，越来越取决于组织能否有效打通计算资源、数据与开发环境。这一转型被证明颇具挑战。",
+  "Midjourney is back with a major V9 update to its AI image generator": "Midjourney 正将全部用户迁移至 V9。这一图像模型可处理更长的提示词、生成排版文字与图表，并为复杂任务提供「思考模式」。此次更新还包括全新的 4K 放大器，以及能让面部保持一致性的编辑模型。伴随 V9 一同上线的还有重新设计、带实时预览的网页界面。",
+  "OpenAI Launches GPT-6.3 Astra With Native Audio and Video Perception": "OpenAI 于 2026 年 12 月 11 日推出 GPT-6.3 Astra。随着该模型在 ChatGPT 与 Codex 中逐步推送，原生音频与视频感知能力将面向 Plus、Pro、Business、Edu 和企业用户开放。Astra 将声音直接转为模型处理的数据单元——token，并对视频帧进行联合压缩，而非逐帧单独处理。OpenAI 表示，由此减少的 token 用量让长视频分析变得更快、更经济。",
+  "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029": "Anthropic 的经济学家与一位斯坦福大学教授用经济模型研究了近期 AI 进展的加速态势。他们发现，若不采取有针对性的减速措施，AI 模型最早可能在 2028 年底就大幅超越人类专家。即便冻结算力，一旦 AI 开始自我强化，也几乎无法阻止其发展。",
+  "Introducing GPT‑6.3 Astra": "我们正式推出 GPT‑6.3 Astra，这是面向你最棘手工作的全新旗舰模型。",
+  "OpenAI says GPT-6.3 Astra now natively understands video and audio": "OpenAI 正在推出 GPT-6.3 Astra，这是其全新、更高效的旗舰 AI 模型，据该公司称，它首次能够原生感知音频与视频。此前需要先用工具把动作与声音拆解为静态图像和文本转录，现在 GPT-6.3 Astra 可以直接处理这些信息。其结果是创意任务性能大幅提升——它能察觉说话人语调的变化，同时更好地理解声音与动作的配合。在 OpenAI 分享的一段视频中，该公司展示了 GPT-6 Astra 的这一能力。（英文原文在此处截断）",
+  "Oura Closes Counsel Health Deal to Connect AI Guidance with Physicians": "Oura 于 2026 年 12 月 11 日宣布完成对 Counsel Health 的收购，这家可穿戴设备制造商由此获得一家初级保健公司的所有权，该公司的服务将医疗 AI 与持证医生相结合。Oura 应用现有的集成已允许会员先从 AI 辅助指导入手，并在需要时加入经过委员会认证的医生；因此本次交割改变的是这条护理路径的所有权，而非新引入该服务。"
 }
