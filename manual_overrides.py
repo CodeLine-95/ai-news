@@ -4384,6 +4384,10 @@ TITLE_OVERRIDES = {
     'Introducing GPT‑6.3 Astra': '推出 GPT‑6.3 Astra',
     'OpenAI says GPT-6.3 Astra now natively understands video and audio': 'OpenAI 称 GPT-6.3 Astra 现在可原生理解视频与音频',
     'Oura Closes Counsel Health Deal to Connect AI Guidance with Physicians': 'Oura 完成对 Counsel Health 的收购，将 AI 指导与医生相连',
+    'SpaceX is building a 64-foot wall around its data centers. Will it stop complaints?': 'SpaceX 在数据中心周围修建 64 英尺高墙，能阻止投诉吗？',
+    'OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode': 'OpenAI 发布 GPT-6.3 Astra：支持直接音视频处理与长达一天的持续模式',
+    'Tom Brown Pledges Anthropic Shares to Nearly 20 Million Children': '汤姆·布朗承诺向近 2000 万儿童捐赠 Anthropic 股份',
+    'Enterprise AI spend pushes FinOps beyond cloud bills toward automated guardrails': '企业 AI 支出推动 FinOps 从云账单走向自动化护栏',
 }
 
 SUMMARY_OVERRIDES = {
@@ -8764,4 +8768,8 @@ SUMMARY_OVERRIDES = {
     'Introducing GPT‑6.3 Astra': '我们正式推出 GPT‑6.3 Astra，这是面向你最棘手工作的全新旗舰模型。',
     'OpenAI says GPT-6.3 Astra now natively understands video and audio': 'OpenAI 正在推出 GPT-6.3 Astra，这是其全新、更高效的旗舰 AI 模型，据该公司称，它首次能够原生感知音频与视频。此前需要先用工具把动作与声音拆解为静态图像和文本转录，现在 GPT-6.3 Astra 可以直接处理这些信息。其结果是创意任务性能大幅提升——它能察觉说话人语调的变化，同时更好地理解声音与动作的配合。在 OpenAI 分享的一段视频中，该公司展示了 GPT-6 Astra 的这一能力。（英文原文在此处截断）',
     'Oura Closes Counsel Health Deal to Connect AI Guidance with Physicians': 'Oura 于 2026 年 12 月 11 日宣布完成对 Counsel Health 的收购，这家可穿戴设备制造商由此获得一家初级保健公司的所有权，该公司的服务将医疗 AI 与持证医生相结合。Oura 应用现有的集成已允许会员先从 AI 辅助指导入手，并在需要时加入经过委员会认证的医生；因此本次交割改变的是这条护理路径的所有权，而非新引入该服务。',
+    'SpaceX is building a 64-foot wall around its data centers. Will it stop complaints?': 'SpaceX 的 Colossus 数据中心一直遭到诉讼，被指构成噪音骚扰。也许一堵墙就能解决问题？',
+    'OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode': 'OpenAI 距上一代产品推出不到一个月便发布 GPT-6.3 Astra。它无需转录即可直接处理音频与视频，全新的持续模式还能让它自主工作超过一天。据 Artificial Analysis 评测，Astra 在单任务成本上占优，但整体表现仍小幅落后于 Anthropic 的 Claude Fable 5.2。（英文原文在此处截断）',
+    'Tom Brown Pledges Anthropic Shares to Nearly 20 Million Children': 'Anthropic 联合创始人兼首席算力官汤姆·布朗与妻子米歇尔计划从个人持股中拿出 Anthropic 股份，捐赠给近 2000 万美国儿童。布朗于 2026 年 12 月 11 日宣布了这一消息。2022 年至 2026 年出生的每个孩子都将通过「特朗普账户」获得一份股份赠与；股份来自这对夫妇未来分配的个人持股，而非 Anthropic 新发行的股票。',
+    'Enterprise AI spend pushes FinOps beyond cloud bills toward automated guardrails': '企业人工智能支出已悄然超出传统云账单模式的覆盖范围，使财务运营（FinOps）团队在模型供应商、网关与自主智能体等环节出现盲区。随着组织从孤立的 AI 试点转向生产部署，仅靠月度云厂商账单追踪支出，已无法反映全貌。',
 }
