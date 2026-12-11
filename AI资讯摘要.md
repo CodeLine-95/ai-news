@@ -1,17 +1,17 @@
 # AI 领域重点资讯摘要
 
-> 共 **3396** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-11 08:07**
+> 共 **3397** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-11 09:20**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3396/3396 条英文，另有 0 条中文原文，其中 3 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3397/3397 条英文，另有 0 条中文原文，其中 3 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 554 · **融资** 358 · **大模型** 292 · **NVIDIA** 239 · **Google** 217 · **OpenAI** 204 · **Anthropic** 203 · **芯片** 124
+**AI Agent** 554 · **融资** 358 · **大模型** 293 · **NVIDIA** 240 · **Google** 217 · **OpenAI** 204 · **Anthropic** 203 · **芯片** 124
 
 
-## 2026-12-11（周五）· 78 条
+## 2026-12-11（周五）· 82 条
 
 **当日要点**
 
@@ -21,12 +21,20 @@
 
 **全部资讯**
 
+- `09:05` **加拿大发布情报战略：扩大海外间谍活动并建设主权 AI**（原文：Canada Unveils Intelligence Strategy to Expand Overseas Spying and Build Sovereign AI） — *Unite.AI* · [阅读原文](https://www.unite.ai/canada-intelligence-strategy-foreign-spying-sovereign-ai/)
+  - 加拿大披露了一项海外人力情报能力，总理马克·卡尼（Mark Carney）称其已运行数月。12 月 10 日，卡尼在渥太华加拿大安全情报局（CSIS）总部发表讲话，提出下一步计划：他的政府希望议会授权 CSIS 在海外收集贸易、外交与地缘政治方面的情报，超出该机构目前可在海外调查的安全威胁范围。
+- `08:55` **英伟达股价完全回吐「黄仁勋行情」涨幅**（原文：Nvidia’s stock gives back its Huang bump entirely） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/)
+  - 黄仁勋 11 月 23 日受到英雄般的欢迎。不到三周后，英伟达股价已几乎回吐由此带来的全部涨幅。
+- `08:50` **Anthropic 将 Model 7 的自动化研发风险重新归类为「不确定」**（原文：Anthropic Reclassifies Model 7’S Automated R&D Risk as Uncertain） — *Unite.AI* · [阅读原文](https://www.unite.ai/anthropic-reclassifies-model-7s-automated-r-and-d-risk-as-uncertain/)
+  - Anthropic 判定其内部部署的 Model 7 是首个跨越《负责任扩展政策》中自动化研发门槛的单一模型——该政策将能力里程碑与安全保障措施挂钩。在 2026 年 12 月 10 日发布的风险更新中，公司将 AI 加速研发的灾难性风险等级从 2026 年 8 月的「低」上调为「不确定」。灾难性风险涵盖 Anthropic 框架中最严重的潜在危害。
 - `08:00` **英伟达丑闻正在干扰美国对华芯片管制的讨论**（原文：The Nvidia Scandal Is Derailing the Debate Over US Chip Controls on China） — *Wired* · [阅读原文](https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/)
   - 华盛顿对先进 AI 芯片被走私进中国感到愤怒，但关于为何必须阻止这些芯片流入的讨论却少得多。
 - `07:21` **黄仁勋的机密证词激怒众议院情报委员会成员**（原文：Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee） — *Wired* · [阅读原文](https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/)
   - 在英伟达首席执行官闭门作证后，共和党议员帕特·法隆说：「干这份工作，有些日子真让人恶心反胃。」
 - `07:13` **Quest Diagnostics 在 ChatGPT 上线自选化验数据与预约链接**（原文：Quest Diagnostics Rolls Out Opt-In Lab Data and Scheduling Links in ChatGPT） — *Unite.AI* · [阅读原文](https://www.unite.ai/quest-diagnostics-rolls-out-opt-in-lab-data-and-scheduling-links-in-chatgpt/)
   - 根据 Quest 宣布与 OpenAI 达成的合作，美国用户可选择将自己在 Quest Diagnostics 的化验结果接入 ChatGPT 的「健康」功能，以查看已关联的健康信息。这项由用户主动选择开启的连接正逐步向 ChatGPT Free、Go、Plus 和 Pro 用户开放，方便用户查看化验结果随时间的变化，并提前准备要向医生咨询的问题。
+- `07:07` **推理的平行论**（原文：Parallelism for Inference） — *ML Mastery* · [阅读原文](https://machinelearningmastery.com/parallelism-for-inference/)
+  - 这篇文章的概述分为六部分；它们是：• 选择平行维度 • 电压平行线性层 • 管道平行 • 通信成本 • 语境平行和注意力状态 • 专家平行选择平行维度数据平行对每个工作者都会提供一个完整的模型复制。
 - `07:02` **戴维斯在参议院提名听证会上阐述 AI 时代网络安全议程**（原文：Davies Outlines AI-Era Cyber Agenda at Senate Nomination Hearing） — *Unite.AI* · [阅读原文](https://www.unite.ai/davies-outlines-ai-era-cyber-agenda-at-senate-nomination-hearing/)
   - 克里斯汀·戴维斯在 2026 年 12 月 10 日的参议院提名听证会上表示，随着威胁行为者利用先进工具攻击美国利益、关键服务日益依赖互联互通的基础设施，超级智能已让网络安全成为每个家庭都要面对的问题。这位获特朗普总统提名的国家网络总监人选提出了一套应对方案，包括基础设施现代化、更广泛的协调，以及减少重复或相互矛盾的合规规则。
 - `06:55` **Latent Labs 推出 Latent-X3，实现零样本抗体设计**（原文：Latent Labs Introduces Latent-X3 for Zero-Shot Antibody Design） — *Unite.AI* · [阅读原文](https://www.unite.ai/latent-labs-introduces-latent-x3-for-zero-shot-antibody-design/)
@@ -6948,7 +6956,7 @@
 - `00:00` **指纹发射欺诈成绩，报告在客户测试中发现了近 50%更多的欺诈**（原文：Fingerprint Launches Fraud Score, Reporting Nearly 50% More Fraud Detected in Customer Test） — *Unite.AI* · [阅读原文](https://www.unite.ai/fingerprint-fraud-score-customer-trained-models/)
   - 指纹推出了欺诈得分，这是一个预测欺诈信号，它结合了设备智能与机器学习模型，这些模型基于每个客户的欺诈结果训练。该公司报告说，该产品在一个客户内部模型的面对面评估中发现了近 50%的欺诈率，而没有增加被阻止的合法用户数量。
 
-## 2026-11-10（周二）· 98 条
+## 2026-11-10（周二）· 95 条
 
 **当日要点**
 
@@ -7148,27 +7156,21 @@
   - 今天，Meta Platforms Inc. 推出了 Muse Ember，这是一个比竞争对手低廉的人工智能模型，它是该公司使用 Muse Wonder 训练的第一个人工智能。后者算法是 Facebook 家长旗舰大型语言模型。Meta 没有指定它使用 Muse Wonder 自动化工作流程的哪个部分。
 - `09:27` **据报道，Anthropic 计划推进 IPO 计划**（原文：Anthropic reportedly plans to move forward with IPO plans） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/09/anthropic-reportedly-plans-to-move-forward-with-ipo-plans/)
   - 据「华尔街日报」报道，预计 AI 公司本周将设定其估值范围。
-- `08:28` **戴维·埃利森说，人工智能可能是现代历史上最大的创意解锁**（原文：David Ellison says AI could be the ‘biggest creative unlock in modern history’） — *The Verge* · [阅读原文](https://www.theverge.com/entertainment/1030510/paramount-skydance-david-ellison-ai)
-  - 在 Paramount Skydance 最新的收益调用中，首席执行官 David Ellison 表示「难以想象」人工智能不会对电影行业产生比 CGI 更大的影响。在回答公司对人工智能的前景的问题时，Ellison 说：「我认为当你放大并看看制作时，人工智能真的有潜力成为现代历史上最大的创意解锁。」我们最后一次看到类似的东西是 90 年代初，CGI 和数字复合材料的出现。
-- `08:18` **黄仁勋的麻烦让 AI 行业反弹**（原文：Jensen Huang’s Troubles Leave the AI Industry Reeling） — *Wired* · [阅读原文](https://www.wired.com/story/jensen-huangs-troubles-leaves-the-ai-industry-reeling/)
-  - 凭借一本庞大的支票簿和备受欢迎的芯片，Nvidia CEO 已经掌握了人工智能的世界。与一个被怀疑为中国间的外婚关系可能会使所有这些处置处于危险之中。
-- `08:08` **Anthropic 推出了 Fable 5.2 和 Mythos 5.2 的科学，编码升级**（原文：Anthropic launches Fable 5.2 and Mythos 5.2 with science, coding upgrades） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/09/anthropic-launches-fable-5-2-and-mythos-5-2-with-science-coding-upgrades/)
-  - 人类 PBC 今天拉下了 Claude 传奇 5.2 和 Claude 神话 5.2 的窗，这是迄今为止两种最具能力的大型语言模型。在核心能力方面，LLM 是相同的。区别在于 Fable 5.2 阻止了某些生物学和网络安全使用案例，而 Mythos 5。
 
 ## 信源分布
 
-- *Unite.AI* 1653 条 `████████████████████`
-- *SiliconANGLE* 374 条 `█████`
-- *TechCrunch* 295 条 `████`
+- *Unite.AI* 1655 条 `████████████████████`
+- *SiliconANGLE* 373 条 `█████`
+- *TechCrunch* 296 条 `████`
 - *The Decoder* 239 条 `███`
-- *The Verge* 167 条 `██`
-- *Wired* 100 条 `█`
+- *The Verge* 166 条 `██`
+- *Wired* 99 条 `█`
 - *InfoQ AI* 88 条 `█`
 - *Marktechpost* 87 条 `█`
 - *OpenAI* 83 条 `█`
 - *Simon Willison* 62 条 `█`
 - *Ars Technica* 59 条 `█`
-- *ML Mastery* 34 条 `█`
+- *ML Mastery* 35 条 `█`
 - *MIT News AI* 33 条 `█`
 - *NVIDIA Blog* 32 条 `█`
 - *Google Blog* 28 条 `█`

@@ -4319,6 +4319,9 @@ TITLE_OVERRIDES = {
     'Quest Diagnostics Rolls Out Opt-In Lab Data and Scheduling Links in ChatGPT': 'Quest Diagnostics 在 ChatGPT 上线自选化验数据与预约链接',
     'Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee': '黄仁勋的机密证词激怒众议院情报委员会成员',
     'The Nvidia Scandal Is Derailing the Debate Over US Chip Controls on China': '英伟达丑闻正在干扰美国对华芯片管制的讨论',
+    'Canada Unveils Intelligence Strategy to Expand Overseas Spying and Build Sovereign AI': '加拿大发布情报战略：扩大海外间谍活动并建设主权 AI',
+    'Nvidia’s stock gives back its Huang bump entirely': '英伟达股价完全回吐「黄仁勋行情」涨幅',
+    'Anthropic Reclassifies Model 7’S Automated R&D Risk as Uncertain': 'Anthropic 将 Model 7 的自动化研发风险重新归类为「不确定」',
 }
 
 SUMMARY_OVERRIDES = {
@@ -8634,4 +8637,7 @@ SUMMARY_OVERRIDES = {
     'People in the United States can choose to connect their Quest Diagnostics lab results to Health in ChatGPT, a feature for reviewing connected health information, through an OpenAI collaboration announced by Quest. The opt-in connection is rolling out to ChatGPT Free, Go, Plus and Pro users, offering a way to review changes in results over time and prepare questions for a doctor.': '根据 Quest 宣布与 OpenAI 达成的合作，美国用户可选择将自己在 Quest Diagnostics 的化验结果接入 ChatGPT 的「健康」功能，以查看已关联的健康信息。这项由用户主动选择开启的连接正逐步向 ChatGPT Free、Go、Plus 和 Pro 用户开放，方便用户查看化验结果随时间的变化，并提前准备要向医生咨询的问题。',
     '“There are days in this job where you get sick to your stomach,” said Republican Pat Fallon following the Nvidia CEO’s closed-door testimony.': '在英伟达首席执行官闭门作证后，共和党议员帕特·法隆说：「干这份工作，有些日子真让人恶心反胃。」',
     'Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.': '华盛顿对先进 AI 芯片被走私进中国感到愤怒，但关于为何必须阻止这些芯片流入的讨论却少得多。',
+    'Canada has disclosed an overseas human intelligence capability that Prime Minister Mark Carney says has been operating for months. On December 10, speaking at Canadian Security Intelligence Service (CSIS) headquarters in Ottawa, Carney laid out the next step. His government wants Parliament to let CSIS collect intelligence abroad on trade, diplomacy and geopolitics, reaching beyond the security threats the agency can already investigate overseas.': '加拿大披露了一项海外人力情报能力，总理马克·卡尼（Mark Carney）称其已运行数月。12 月 10 日，卡尼在渥太华加拿大安全情报局（CSIS）总部发表讲话，提出下一步计划：他的政府希望议会授权 CSIS 在海外收集贸易、外交与地缘政治方面的情报，超出该机构目前可在海外调查的安全威胁范围。',
+    "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.": '黄仁勋 11 月 23 日受到英雄般的欢迎。不到三周后，英伟达股价已几乎回吐由此带来的全部涨幅。',
+    'Anthropic has determined that its internally deployed Model 7 is the first individual model to cross the automated-R&D threshold in its Responsible Scaling Policy, which links capability milestones to safeguards. In risk updates published on December 10, 2026, the company moved the catastrophic-risk designation for AI-accelerated R&D from “low” in August 2026 to “uncertain.” Catastrophic risk covers the most severe potential harms in Anthropic’s framework.': 'Anthropic 判定其内部部署的 Model 7 是首个跨越《负责任扩展政策》中自动化研发门槛的单一模型——该政策将能力里程碑与安全保障措施挂钩。在 2026 年 12 月 10 日发布的风险更新中，公司将 AI 加速研发的灾难性风险等级从 2026 年 8 月的「低」上调为「不确定」。灾难性风险涵盖 Anthropic 框架中最严重的潜在危害。',
 }
