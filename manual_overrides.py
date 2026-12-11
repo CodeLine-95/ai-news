@@ -4327,6 +4327,7 @@ TITLE_OVERRIDES = {
     'OpenAI Names Georgie Jeffreys CMO to Lead Global Marketing': 'OpenAI 任命 Georgie Jeffreys 为首席营销官，统管全球营销',
     'Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code': 'Sakana AI 推出 AutoSim：将物理数据转化为可执行模拟代码',
     'Google’s newest speech transcription models are faster and make less mistakes': 'Google 最新语音转录模型更快、错误更少',
+    'The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude': 'HomeView 首次重大更新：可与你像 ChatGPT 和 Claude 这样的 AI 助理聊天',
 }
 
 SUMMARY_OVERRIDES = {
@@ -8650,4 +8651,5 @@ SUMMARY_OVERRIDES = {
     'OpenAI Names Georgie Jeffreys CMO to Lead Global Marketing': 'OpenAI 已任命优步（Uber）营销负责人 Georgie Jeffreys 出任首席营销官，她将领导公司全球营销团队。联合创始人兼总裁 Greg Brockman 于 2026 年 12 月 10 日宣布这项任命；Jeffreys 将与首席企业事务官 Jill Hazelbaker 密切协作，后者的职责范围现涵盖营销与传播。',
     'Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code': 'Sakana AI 发布了开源系统 AutoSim：编码智能体根据观测数据编写物理模拟器。AutoSim 返回的是可执行的模拟代码而非神经网络，方程、参数与假设均清晰可见。对构建科学模型的开发者而言，其产出是一个可运行、可审计、可编辑的模拟器。论文报告称，在 20 个物理数据集中的 9 个上取得了最低的末步误差。每个论文检索的预算为 30 次迭代，中位消耗约 9000 万供应商计量的 token；可在 CPU 上运行，8 核 CPU 上一次检索中位耗时约 10 小时，命令行工具需要 macOS 或 Linux、Node.js 22.13+ 及 Python 3.10–3.14。',
     'Google’s newest speech transcription models are faster and make less mistakes': 'Google 又推出了一批新的人工智能模型，这次聚焦语音转录这一重要任务。新模型名为 Gemini Transcribe Live 1 与 Gemini Transcribe 1，但尽管名称看似全新，它们实际上只是对 Google 现有转录模型的更新。',
+    'The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude': '据 9to5Mac 报道，苹果（Apple）今日推出 HomeView 软件版本 27.3，这是这款新近发布的智能显示屏的首个重大软件更新。借助该更新，苹果现在允许 HomeView 用户与 ChatGPT、Gemini 和 Claude 等第三方 AI 聊天机器人对话。作为更新的一部分，苹果表示：「当连接到运行 iOS 27.3 或更高版本的 iPhone 时，受支持的第三方语音对话应用会自动出现在 HomeView 上。」你可以点进某个应用展开对话，但这些应用必须先安装在你的手机上才会显示在 HomeView 上。',
 }

@@ -1,14 +1,14 @@
 # AI 领域重点资讯摘要
 
-> 共 **3394** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-11 13:00**
+> 共 **3390** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-11 14:00**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3394/3394 条英文，另有 0 条中文原文，其中 3 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3390/3390 条英文，另有 0 条中文原文，其中 3 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 554 · **融资** 357 · **大模型** 294 · **NVIDIA** 240 · **Google** 218 · **OpenAI** 204 · **Anthropic** 201 · **芯片** 124
+**AI Agent** 554 · **融资** 357 · **大模型** 294 · **NVIDIA** 240 · **Google** 217 · **OpenAI** 204 · **Anthropic** 200 · **芯片** 124
 
 
 ## 2026-12-11（周五）· 87 条
@@ -53,8 +53,8 @@
   - 人工智能模型开发商 Anthropic PBC 今日宣布，其主动式职场 AI 智能体 Claude Duet 已结束研究预览，自 10 月发布以来一直用于管控访问的等待名单也已取消。该智能体最初仅面向美国的 Pro 与 Max 订阅用户推出。
 - `06:19` **Databricks 推出 Genie for Financial Services，让 AI 智能体对接企业自有数据**（原文：Databricks launches Genie for Financial Services to tie AI agents to a firm’s own data） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/10/databricks-launches-genie-for-financial-services-to-tie-ai-agents-to-a-firms-own-data/)
   - 数据与人工智能公司 Databricks Inc. 今日推出 Genie for Financial Services，这是一项面向银行、保险公司和资本市场公司的新产品，让 AI 智能体能够基于企业自身的数据与定义给出答案。
-- `05:59` **The HomeView 的首个大更新让你与像 ChatGPT 和 Claude 这样的 AI 助理聊天**（原文：The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude） — *The Verge* · [阅读原文](https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants)
-  - 果现在允许 HomeView 用户与 ChatGPT，Gemini 和 Claude 等第三方人工智能聊天机器人交谈，因为 HomeView 软件版本 27.3，这是 9to5Mac 发布的最新智能显示器的首个重大软件更新。作为更新的一部分，果说：「支持的第三方基于语音的对话应用程序在连接到运行 iOS 27.3 或以后的 iPhone 时会自动显示在 HomeView 上。
+- `05:59` **HomeView 首次重大更新：可与你像 ChatGPT 和 Claude 这样的 AI 助理聊天**（原文：The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude） — *The Verge* · [阅读原文](https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants)
+  - 据 9to5Mac 报道，苹果（Apple）今日推出 HomeView 软件版本 27.3，这是这款新近发布的智能显示屏的首个重大软件更新。借助该更新，苹果现在允许 HomeView 用户与 ChatGPT、Gemini 和 Claude 等第三方 AI 聊天机器人对话。
 - `05:47` **REMATIQ 完成 2300 万美元 A 轮融资，扩展美国 AI 产品合规业务**（原文：REMATIQ Raises $23M Series A to Expand AI Product Compliance in the US） — *Unite.AI* · [阅读原文](https://www.unite.ai/rematiq-raises-23m-series-a-to-expand-ai-product-compliance-in-the-us/)
   - REMATIQ 完成 2300 万美元 A 轮融资，用于在美国扩张，并将其 AI 智能体从监管文档拓展到制造、质量管理和上市后环节。该公司在 2026 年 12 月 10 日的公告中称，Acton Capital 与 Karma Ventures 联合领投，现有投资方 Project A、Amino Collective 和 HelloWorld 参与跟投。
 - `05:40` **Adobe 将创意与文档工具引入 Meta 的 Muse AI 智能体**（原文：Adobe Brings Creative and Document Tools to Meta’s Muse AI Agent） — *Unite.AI* · [阅读原文](https://www.unite.ai/adobe-brings-creative-and-document-tools-to-metas-muse-ai-agent/)
@@ -6966,7 +6966,7 @@
 - `00:00` **指纹发射欺诈成绩，报告在客户测试中发现了近 50%更多的欺诈**（原文：Fingerprint Launches Fraud Score, Reporting Nearly 50% More Fraud Detected in Customer Test） — *Unite.AI* · [阅读原文](https://www.unite.ai/fingerprint-fraud-score-customer-trained-models/)
   - 指纹推出了欺诈得分，这是一个预测欺诈信号，它结合了设备智能与机器学习模型，这些模型基于每个客户的欺诈结果训练。该公司报告说，该产品在一个客户内部模型的面对面评估中发现了近 50%的欺诈率，而没有增加被阻止的合法用户数量。
 
-## 2026-11-10（周二）· 87 条
+## 2026-11-10（周二）· 83 条
 
 **当日要点**
 
@@ -7142,27 +7142,19 @@
   - 来自 OpenAI 和 Upwork 的新研究发现，自由职业工作，新技能组合以及更大的预算和更多与人工智能相关项目的小时需求不断变化。
 - `14:36` **Meta 释放了 Muse Ember，一个为高体积智能体工作提供 1M 文本模型**（原文：Meta Releases Muse Ember, a 1M-Context Model for High-Volume Agent Work） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/11/09/meta-muse-ember-small-agent-model/)
   - 超级情报实验室发布了 Muse Ember，其最小和最高效的模型。Meta Muse Ember 是一个为智能体内部重复步骤构建的多模态推理模型。Meta 列出工具调用，编码子任务，路由，提取和长文档解析作为目标。它在人工分析智能指数上获得了 36 分，与 Claude Haiku 5.5 的最高努力水平。Meta 将其成本定在每项指数任务约为 0.14 美元。
-- `13:57` **上海电力在天然气轮机生产和维护中使用 AI**（原文：Shanghai Electric Uses AI in Gas Turbine Production and Maintenance） — *Unite.AI* · [阅读原文](https://www.unite.ai/shanghai-electric-uses-ai-in-gas-turbine-production-and-maintenance/)
-  - 上海电气公司于 2026 年 11 月 10 日宣布，工业人工智能正在支持其重型燃气轮业务的刀片制造，接检查和生命周期维护，其 SIMPLE 平台基于 60 多台轮机的数据和超过 100 万个累计运营时间。该公告将设备工程专业知识与生产和运营数据结合在一起，将 AI 从组件制造到运营工厂的服务扩展到运营工厂。
-- `13:34` **引用促销 Claude 传奇 5.2**（原文：Quoting Prompting Claude Fable 5.2） — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Nov/10/prompting-claude-fable-52/)
-  - Claude 5.2 寓言非常响应提示器对它运行的代码的所有者表示的意见。在 Anthropic 对小型编码任务的测试中，当提示器没有说任何关于所有权的内容或将代码库作为别人的内容时，模型往往会添加到现有结构中，即使是重复现有代码时。如果您希望模型在运作过程中改进结构，那么请说代码是自己的：这个代码基础是您的：它是为了什么和是如何构建的，这是您的要求，您将继续建立在它上。
-- `13:15` **麻省理工学院从 ARPA-H 获得最高 5290 万美元的安全保护，用于生成人工智能除草剂设计**（原文：MIT Secures Up to $52.9M From ARPA-H for Generative AI Herbicide Design） — *Unite.AI* · [阅读原文](https://www.unite.ai/mit-secures-up-to-52-9m-from-arpa-h-for-generative-ai-herbicide-design/)
-  - 2026 年 11 月 10 日，麻省理工学院宣布，它将领导由美国先进研究项目卫生局 ARPA-H 提供 5290 万美元的项目，以使用生成人工智能设计更安全的除草剂，并开发破坏农业化学品的生物系统。这项项目被称为对目标杂草控制（PLOW）的精确学习，属于 ARPA-Hs 系统对有效农业输入管理（STREAM）的追踪和弹性系统计划。
-- `13:01` **Google DeepMind 的新 AI 工具证明 Signal 协议是安全的**（原文：A New AI Tool From Google DeepMind Proved the Signal Protocol Is Secure） — *Wired* · [阅读原文](https://www.wired.com/story/a-new-ai-tool-from-google-deepmind-formally-verified-the-signal-protocol/)
-  - DeepMind 研究人员能够形式化验证广泛使用的加密协议是否按预期运行。他们的延伸目标？对全世界所有软件做同样的事。
 
 ## 信源分布
 
-- *Unite.AI* 1653 条 `████████████████████`
+- *Unite.AI* 1651 条 `████████████████████`
 - *SiliconANGLE* 374 条 `█████`
 - *TechCrunch* 295 条 `████`
 - *The Decoder* 239 条 `███`
 - *The Verge* 166 条 `██`
-- *Wired* 99 条 `█`
+- *Wired* 98 条 `█`
 - *Marktechpost* 88 条 `█`
 - *InfoQ AI* 88 条 `█`
 - *OpenAI* 83 条 `█`
-- *Simon Willison* 61 条 `█`
+- *Simon Willison* 60 条 `█`
 - *Ars Technica* 59 条 `█`
 - *ML Mastery* 35 条 `█`
 - *MIT News AI* 32 条 `█`
