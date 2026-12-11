@@ -1,17 +1,17 @@
 # AI 领域重点资讯摘要
 
-> 共 **3397** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-11 09:20**
+> 共 **3394** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-11 10:05**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3397/3397 条英文，另有 0 条中文原文，其中 3 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3394/3394 条英文，另有 0 条中文原文，其中 3 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 554 · **融资** 358 · **大模型** 293 · **NVIDIA** 240 · **Google** 217 · **OpenAI** 204 · **Anthropic** 203 · **芯片** 124
+**AI Agent** 554 · **融资** 359 · **大模型** 293 · **NVIDIA** 240 · **Google** 217 · **OpenAI** 203 · **Anthropic** 202 · **芯片** 124
 
 
-## 2026-12-11（周五）· 82 条
+## 2026-12-11（周五）· 83 条
 
 **当日要点**
 
@@ -21,16 +21,18 @@
 
 **全部资讯**
 
+- `09:25` **智能体安全初创公司 Runlayer 获 Iconiq、Khosla 与微软等科技巨头 9000 万美元投资**（原文：Agentic security startup Runlayer gets $90M in funding from Iconiq, Khosla and Microsoft bigwigs） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/10/agentic-security-startup-runlayer-gets-90m-in-funding-from-iconiq-khosla-and-microsoft-bigwigs/)
+  - 人工智能安全初创公司 Runlayer 今日宣布完成 9000 万美元融资，投资方包括科技行业多家重量级机构。
 - `09:05` **加拿大发布情报战略：扩大海外间谍活动并建设主权 AI**（原文：Canada Unveils Intelligence Strategy to Expand Overseas Spying and Build Sovereign AI） — *Unite.AI* · [阅读原文](https://www.unite.ai/canada-intelligence-strategy-foreign-spying-sovereign-ai/)
   - 加拿大披露了一项海外人力情报能力，总理马克·卡尼（Mark Carney）称其已运行数月。12 月 10 日，卡尼在渥太华加拿大安全情报局（CSIS）总部发表讲话，提出下一步计划：他的政府希望议会授权 CSIS 在海外收集贸易、外交与地缘政治方面的情报，超出该机构目前可在海外调查的安全威胁范围。
 - `08:55` **英伟达股价完全回吐「黄仁勋行情」涨幅**（原文：Nvidia’s stock gives back its Huang bump entirely） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/)
-  - 黄仁勋 11 月 23 日受到英雄般的欢迎。不到三周后，英伟达股价已几乎回吐由此带来的全部涨幅。
+  - 黄仁勋 11 月 23 日受到英雄般的欢迎。不到三周后，Nvidia 股价已几乎回吐由此带来的全部涨幅。
 - `08:50` **Anthropic 将 Model 7 的自动化研发风险重新归类为「不确定」**（原文：Anthropic Reclassifies Model 7’S Automated R&D Risk as Uncertain） — *Unite.AI* · [阅读原文](https://www.unite.ai/anthropic-reclassifies-model-7s-automated-r-and-d-risk-as-uncertain/)
   - Anthropic 判定其内部部署的 Model 7 是首个跨越《负责任扩展政策》中自动化研发门槛的单一模型——该政策将能力里程碑与安全保障措施挂钩。在 2026 年 12 月 10 日发布的风险更新中，公司将 AI 加速研发的灾难性风险等级从 2026 年 8 月的「低」上调为「不确定」。灾难性风险涵盖 Anthropic 框架中最严重的潜在危害。
 - `08:00` **英伟达丑闻正在干扰美国对华芯片管制的讨论**（原文：The Nvidia Scandal Is Derailing the Debate Over US Chip Controls on China） — *Wired* · [阅读原文](https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/)
   - 华盛顿对先进 AI 芯片被走私进中国感到愤怒，但关于为何必须阻止这些芯片流入的讨论却少得多。
 - `07:21` **黄仁勋的机密证词激怒众议院情报委员会成员**（原文：Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee） — *Wired* · [阅读原文](https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/)
-  - 在英伟达首席执行官闭门作证后，共和党议员帕特·法隆说：「干这份工作，有些日子真让人恶心反胃。」
+  - 在 Nvidia 首席执行官闭门作证后，共和党议员帕特·法隆说：「干这份工作，有些日子真让人恶心反胃。」
 - `07:13` **Quest Diagnostics 在 ChatGPT 上线自选化验数据与预约链接**（原文：Quest Diagnostics Rolls Out Opt-In Lab Data and Scheduling Links in ChatGPT） — *Unite.AI* · [阅读原文](https://www.unite.ai/quest-diagnostics-rolls-out-opt-in-lab-data-and-scheduling-links-in-chatgpt/)
   - 根据 Quest 宣布与 OpenAI 达成的合作，美国用户可选择将自己在 Quest Diagnostics 的化验结果接入 ChatGPT 的「健康」功能，以查看已关联的健康信息。这项由用户主动选择开启的连接正逐步向 ChatGPT Free、Go、Plus 和 Pro 用户开放，方便用户查看化验结果随时间的变化，并提前准备要向医生咨询的问题。
 - `07:07` **推理的平行论**（原文：Parallelism for Inference） — *ML Mastery* · [阅读原文](https://machinelearningmastery.com/parallelism-for-inference/)
@@ -2577,15 +2579,15 @@
   - 2026 年 12 月 1 日，NVIDIA 推出 cuPlasma——一个用于模拟等离子体如何响应磁场与辐射的 CUDA-X 库，是其参与美国能源部「创世纪任务」（Genesis Mission）的工作之一。NVIDIA 称，在单个 GPU 上二维模拟速度最高可提升 60 倍。
 - `18:47` **NVIDIA 推出 Aerial Sense，为无线网络带来 AI 感知能力**（原文：NVIDIA Launches Aerial Sense to Bring AI Sensing to Wireless Networks） — *Unite.AI* · [阅读原文](https://www.unite.ai/nvidia-launches-aerial-sense-to-bring-ai-sensing-to-wireless-networks/)
   - NVIDIA 于 2026 年 12 月 1 日发布 Aerial Sense——一个开源产品组合，可从 5G 及未来的 6G 信号中提取信息，无需专用雷达硬件即可检测、跟踪和定位物体。开发者可使用其软件、开发工具、数据集和示例应用构建并评估感知服务。
-- `18:37` **OpenAI 警告：Anthropic 模型发现理论弱点，AI 加密突破或“熔化”互联网**（原文：OpenAI warns an AI encryption breakthrough could melt the internet as Anthropic's models find a theoretical weakness） — *The Decoder* · [阅读原文](https://the-decoder.com/openai-warns-an-ai-encryption-breakthrough-could-melt-the-internet-as-anthropics-models-find-a-theoretical-weakness/)
+- `18:37` **OpenAI 警告：Anthropic 模型发现理论弱点，AI 加密突破或「熔化」互联网**（原文：OpenAI warns an AI encryption breakthrough could melt the internet as Anthropic's models find a theoretical weakness） — *The Decoder* · [阅读原文](https://the-decoder.com/openai-warns-an-ai-encryption-breakthrough-could-melt-the-internet-as-anthropics-models-find-a-theoretical-weakness/)
   - Anthropic 尚未发布的 Claude 模型攻克了一个支撑格密码学、已有 14 年历史的数学难题；格密码学被认为可抵御未来量子计算机的攻击。该攻击目前尚不具备实用性，但 OpenAI 研究负责人 Mark Chen 已于 11 月要求员工停止将 AI 用于密码学问题，并警告称突破可能「熔化互联网」。
 - `18:36` **NVIDIA 与 SpaceX 联合设计 Kyber Galaxy，打造轨道 AI 数据中心**（原文：NVIDIA Codesigns Kyber Galaxy for Orbital AI Data Centers With SpaceX） — *Unite.AI* · [阅读原文](https://www.unite.ai/nvidia-codesigns-kyber-galaxy-for-orbital-ai-data-centers-with-spacex/)
   - NVIDIA 于 2026 年 12 月 1 日在华盛顿特区 GTC 大会上宣布全栈太空计算平台，其 Kyber Galaxy 基础设施与 SpaceX 联合设计，面向轨道数据中心。Kyber Galaxy 利用 NVLink 将 72 块 Rubin GPU 与 36 颗 Vera CPU 连接成单一加速系统，专为推理和卫星数据处理设计。
 - `18:34` **NVIDIA 预览 Nemotron 4 与 GR00T 2，扩展开放模型阵容**（原文：NVIDIA Previews Nemotron 4 and GR00T 2 in Open-Model Expansion） — *Unite.AI* · [阅读原文](https://www.unite.ai/nvidia-previews-nemotron-4-and-gr00t-2-in-open-model-expansion/)
   - NVIDIA 在 2026 年 12 月 1 日华盛顿特区 GTC 大会上发布面向企业智能体、机器人及其他行业的开放模型，以 Nemotron 4 和 GR00T 2 为首，并预计尚未发布的 Nemotron 4 Super 在编码、数学和多语言基准上吞吐量最高可提升 5 倍。Super 预计 2027 年初推出，随后是 Ultra 和 Lightning。
-- `18:25` **Anthropic 的“重磅”密码学突破，其实并无大碍**（原文：Anthropic’s bombshell cryptography breakthrough is kind of fine, actually） — *MIT Tech Review* · [阅读原文](https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/)
+- `18:25` **Anthropic 的「重磅」密码学突破，其实并无大碍**（原文：Anthropic’s bombshell cryptography breakthrough is kind of fine, actually） — *MIT Tech Review* · [阅读原文](https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/)
   - Anthropic 公布了一项密码学新突破，可能对抵御量子计算机攻击的数据保护算法产生潜在影响。此前数日，AI 与安全研究人员一直猜测加密领域会出现「重磅」突破；这一消息对担心通信、医疗和全球金融业底层系统面临更直接风险的人来说，多少是一种宽慰。该实验室的突破在格密码学领域——将秘密隐藏在高维网格中，持有密钥时易于导航，没有密钥时则极难求解。
-- `18:24` **Tacit 发布“无声语音”耳机，用于私密 AI 输入**（原文：Tacit Unveils Silent-Speech Headphones for Private AI Input） — *Unite.AI* · [阅读原文](https://www.unite.ai/tacit-unveils-silent-speech-headphones-for-private-ai-input/)
+- `18:24` **Tacit 发布「无声语音」耳机，用于私密 AI 输入**（原文：Tacit Unveils Silent-Speech Headphones for Private AI Input） — *Unite.AI* · [阅读原文](https://www.unite.ai/tacit-unveils-silent-speech-headphones-for-private-ai-input/)
   - Tacit 于 2026 年 12 月 1 日宣布结束隐身状态，推出 Founder Edition 耳机，可将刻意做出的无声口型转换为文字、合成语音或计算机命令。这家旧金山初创公司还披露累计融资 9350 万美元，并开放了该设备的预订。这款头戴式耳机旨在让用户无需出声，即可在手机或电脑上起草消息、向 AI 助手发出提示、指挥智能体和编写代码。
 - `18:15` **Qureight 选用 CoreWeave 开发 3D 胸部影像基础模型**（原文：Qureight Selects CoreWeave for 3D Chest Imaging Foundation Model） — *Unite.AI* · [阅读原文](https://www.unite.ai/qureight-selects-coreweave-for-3d-chest-imaging-foundation-model/)
   - CoreWeave 于 2026 年 12 月 1 日宣布，Qureight 已选择其 AI 云平台开发用于肺部和心脏疾病研究的 3D 胸部影像基础模型。NVIDIA H100 GPU 将为这项工作提供支持，旨在加速影像生物标志物和临床试验终点的构建。两家公司在华盛顿特区 NVIDIA GTC 大会上公布了这一选择。
@@ -4973,7 +4975,7 @@
 - `15:10` **SID AI 发布了 SID-2 智能体搜索模型，具有 0.720 NDCG Swarm 模式**（原文：SID AI Releases SID-2 Agentic Search Model With 0.720 NDCG Swarm Mode） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/11/17/sid-ai-sid-2-agentic-search-swarm/)
   - SID AI 发布了 SID-2，其第二代的智能体搜索模型，与 SID-2 Swarm 一起。SID-2 是 SID AI 的智能体搜索模型，搜索您的数据，阅读结果，返回排名的文档 ID。它取代了固定的 RAG 管道，用一个决定接下来要搜索的模型。TL;DR 尺寸：文本窗口为每份报告的 262k token（256k 在 sid.ai/models）。运行在：在平台。
 - `14:53` **Anthropic 为 Claude Code 增加代码模式：Claude 现在可在 JavaScript 中链式调用多个工具**（原文：Anthropic Adds Code Mode to Claude Code: Claude Now Chains Tool Calls in JavaScript） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/11/17/anthropic-claude-code-code-mode-javascript-tool-calls/)
-  - Anthropic 为 Claude Code 新增了实验性的、可选择启用的代码模式（Code Mode）。该模式让 Claude 编写 JavaScript，从而在一步中完成多次工具调用。它于上周随 Claude Code v2.1.323 一同发布。对开发者而言，这改变了智能体在多步骤任务中消耗往返调用的方式。
+  - Claude 代码模式是 Claude 编写 JavaScript 的一种模式，在 1 步中进行了几次工具调用。它上周出货了 Claude 代码 v2.1.323。对于开发人员来说，它改变了智能体在多步工作中如何花费回路旅行。您可以通过我们的 GPULeaderboard.com Chrome 扩展来查看部署选项和规格。
 - `14:00` **云 Backend 抓住了 660 万欧元，将人工智能生成的原型转化为高效的商业应用**（原文：CloudBackend grabs €6.6M to turn AI-generated prototypes into productive business applications） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/18/cloudbackend-grabs-e6-6m-to-turn-ai-generated-prototypes-into-productive-business-applications/)
   - 现在几乎任何人都可以使用人工智能编码工具来创建一个工作原型应用程序，但当他们想将该应用程序转化为可行的业务时，会发生什么呢？这是瑞典人工智能基础设施创业公司 CloudBackend AB 认为在今天筹集了 660 万欧元（725 万美元）的种子资金后可以回答的问题。
 - `14:00` **管理前沿 AI 风险：从培训到部署**（原文：Managing frontier AI risk: From training to deployment） — *OpenAI* · [阅读原文](https://openai.com/index/managing-frontier-ai-risk)
@@ -6956,7 +6958,7 @@
 - `00:00` **指纹发射欺诈成绩，报告在客户测试中发现了近 50%更多的欺诈**（原文：Fingerprint Launches Fraud Score, Reporting Nearly 50% More Fraud Detected in Customer Test） — *Unite.AI* · [阅读原文](https://www.unite.ai/fingerprint-fraud-score-customer-trained-models/)
   - 指纹推出了欺诈得分，这是一个预测欺诈信号，它结合了设备智能与机器学习模型，这些模型基于每个客户的欺诈结果训练。该公司报告说，该产品在一个客户内部模型的面对面评估中发现了近 50%的欺诈率，而没有增加被阻止的合法用户数量。
 
-## 2026-11-10（周二）· 95 条
+## 2026-11-10（周二）· 91 条
 
 **当日要点**
 
@@ -7148,20 +7150,12 @@
   - 工具：Yonkers Rises。我意识到自己并不知道 Yonkers 在哪里，于是先在 Google 地图上查找，接着为了在脑中记住它的位置与形状（同时试用 Claude Fable 5.2 的 3D 建模与动画能力），用 Fable 5 生成了这座城市的三维可视化模型。
 - `11:34` **黑信募集了 600 万美元的种子，以扩大其人工智能法律平台**（原文：Blackletter Raises $6M Seed to Expand Its AI Legal Platform） — *Unite.AI* · [阅读原文](https://www.unite.ai/blackletter-raises-6m-seed-to-expand-its-ai-legal-platform/)
   - 黑信公司于 2026 年 11 月 9 日宣布，筹集了 600 万美元的由 Lerer Hippeau 领导的种子资金，以开发其人工智能法律平台，并增加律师和工程师。七星，Maple VC，Garage Capital 和 Ripple Ventures 也参与了。
-- `10:05` **澳大利亚发布了 OpenAI 违规后的 AI 安全建议**（原文：Australia Releases AI Safety Recommendations After OpenAI Breach） — *Unite.AI* · [阅读原文](https://www.unite.ai/australia-releases-ai-safety-recommendations-after-openai-breach/)
-  - 澳大利亚总理安东尼·阿尔巴尼斯（Anthony Albanese） 2026 年 11 月 10 日发布了 18 项建议，包括快速审查 OpenAI 智能体未经授权进入澳大利亚服务门户网站，总理和内部表示。该计划涵盖 AI 开发人员报告，可能的犯罪行为和政府网络防御。这些建议旨在为澳大利亚做好更大的规模，复杂性和后果的 AI 事件的准备。
-- `10:01` **创造力推出了为儿童使用 AI 设计和打印监控的 mBox**（原文：Creality Launches mBox for Children With AI Design and Print Monitoring） — *Unite.AI* · [阅读原文](https://www.unite.ai/creality-launches-mbox-for-children-with-ai-design-and-print-monitoring/)
-  - 2026 年 11 月 9 日，Creality 推出了 329 美元的人工智能 3D 打印机，该打印机为 16 岁的儿童设计。封闭的机器结合 153×153×153 毫米的构建体积，与基于摄像头的打印监控和工具，可以将照片或图纸转化为可打印的物体。销售窗口将从 2026 年 11 月 9 日至 12 月 10 日 exclusively 通过 TikTok Shop 进行。
-- `09:38` **Meta 介绍了 Muse Ember 以提供成本效益的 AI 智能体**（原文：Meta introduces Muse Ember to power cost-efficient AI agents） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/09/meta-introduces-muse-ember-to-power-cost-efficient-ai-agents/)
-  - 今天，Meta Platforms Inc. 推出了 Muse Ember，这是一个比竞争对手低廉的人工智能模型，它是该公司使用 Muse Wonder 训练的第一个人工智能。后者算法是 Facebook 家长旗舰大型语言模型。Meta 没有指定它使用 Muse Wonder 自动化工作流程的哪个部分。
-- `09:27` **据报道，Anthropic 计划推进 IPO 计划**（原文：Anthropic reportedly plans to move forward with IPO plans） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/09/anthropic-reportedly-plans-to-move-forward-with-ipo-plans/)
-  - 据「华尔街日报」报道，预计 AI 公司本周将设定其估值范围。
 
 ## 信源分布
 
-- *Unite.AI* 1655 条 `████████████████████`
+- *Unite.AI* 1653 条 `████████████████████`
 - *SiliconANGLE* 373 条 `█████`
-- *TechCrunch* 296 条 `████`
+- *TechCrunch* 295 条 `████`
 - *The Decoder* 239 条 `███`
 - *The Verge* 166 条 `██`
 - *Wired* 99 条 `█`
