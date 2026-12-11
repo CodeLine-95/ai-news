@@ -1,6 +1,6 @@
 # AI 领域重点资讯摘要
 
-> 共 **3394** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-11 10:05**
+> 共 **3394** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-11 13:00**
 
 > 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3394/3394 条英文，另有 0 条中文原文，其中 3 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
@@ -8,10 +8,10 @@
 
 ## 热点议题
 
-**AI Agent** 554 · **融资** 359 · **大模型** 293 · **NVIDIA** 240 · **Google** 217 · **OpenAI** 203 · **Anthropic** 202 · **芯片** 124
+**AI Agent** 554 · **融资** 357 · **大模型** 294 · **NVIDIA** 240 · **Google** 218 · **OpenAI** 204 · **Anthropic** 201 · **芯片** 124
 
 
-## 2026-12-11（周五）· 83 条
+## 2026-12-11（周五）· 87 条
 
 **当日要点**
 
@@ -21,6 +21,14 @@
 
 **全部资讯**
 
+- `11:32` **Sakana AI 推出 AutoSim：将物理数据转化为可执行模拟代码**（原文：Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/12/10/sakana-ai-autosim-agents-write-simulators-from-data/)
+  - Sakana AI 发布了开源系统 AutoSim：编码智能体根据观测数据编写物理模拟器。AutoSim 返回的是可执行的模拟代码而非神经网络，方程、参数与假设均清晰可见。对构建科学模型的开发者而言，其产出是一个可运行、可审计、可编辑的模拟器。论文报告称，在 20 个物理数据集中的 9 个上取得了最低的末步误差。
+- `11:11` **OpenAI 任命 Georgie Jeffreys 为首席营销官，统管全球营销**（原文：OpenAI Names Georgie Jeffreys CMO to Lead Global Marketing） — *Unite.AI* · [阅读原文](https://www.unite.ai/openai-names-georgie-jeffreys-cmo-to-lead-global-marketing/)
+  - OpenAI 已任命优步（Uber）营销负责人 Georgie Jeffreys 出任首席营销官，她将领导公司全球营销团队。联合创始人兼总裁 Greg Brockman 于 2026 年 12 月 10 日宣布这项任命；Jeffreys 将与首席企业事务官 Jill Hazelbaker 密切协作，后者的职责范围现涵盖营销与传播。
+- `10:25` **美光出货面向 AI 汽车平台的车规级 LPDDR6 样本**（原文：Micron Ships Automotive LPDDR6 Samples for AI Vehicle Platforms） — *Unite.AI* · [阅读原文](https://www.unite.ai/micron-ships-automotive-lpddr6-samples-for-ai-vehicle-platforms/)
+  - 美光（Micron）已开始向部分生态合作伙伴出货车规级 LPDDR6 内存的合格样本，并在 2026 年 12 月 10 日的公告中称自己是首家出货此类内存的公司。这些样本让合作伙伴得以提前评估和验证面向未来汽车平台的内存；这是开发阶段的送样，并非已量产装车。
+- `10:16` **Google 最新语音转录模型更快、错误更少**（原文：Google’s newest speech transcription models are faster and make less mistakes） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/10/googles-newest-speech-transcription-models-are-faster-and-make-less-mistakes/)
+  - Google 又推出了一批新的人工智能模型，这次聚焦语音转录这一重要任务。新模型名为 Gemini Transcribe Live 1 与 Gemini Transcribe 1，但尽管名称看似全新，它们实际上只是对 Google 现有转录模型的更新。
 - `09:25` **智能体安全初创公司 Runlayer 获 Iconiq、Khosla 与微软等科技巨头 9000 万美元投资**（原文：Agentic security startup Runlayer gets $90M in funding from Iconiq, Khosla and Microsoft bigwigs） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/10/agentic-security-startup-runlayer-gets-90m-in-funding-from-iconiq-khosla-and-microsoft-bigwigs/)
   - 人工智能安全初创公司 Runlayer 今日宣布完成 9000 万美元融资，投资方包括科技行业多家重量级机构。
 - `09:05` **加拿大发布情报战略：扩大海外间谍活动并建设主权 AI**（原文：Canada Unveils Intelligence Strategy to Expand Overseas Spying and Build Sovereign AI） — *Unite.AI* · [阅读原文](https://www.unite.ai/canada-intelligence-strategy-foreign-spying-sovereign-ai/)
@@ -6958,7 +6966,7 @@
 - `00:00` **指纹发射欺诈成绩，报告在客户测试中发现了近 50%更多的欺诈**（原文：Fingerprint Launches Fraud Score, Reporting Nearly 50% More Fraud Detected in Customer Test） — *Unite.AI* · [阅读原文](https://www.unite.ai/fingerprint-fraud-score-customer-trained-models/)
   - 指纹推出了欺诈得分，这是一个预测欺诈信号，它结合了设备智能与机器学习模型，这些模型基于每个客户的欺诈结果训练。该公司报告说，该产品在一个客户内部模型的面对面评估中发现了近 50%的欺诈率，而没有增加被阻止的合法用户数量。
 
-## 2026-11-10（周二）· 91 条
+## 2026-11-10（周二）· 87 条
 
 **当日要点**
 
@@ -7142,30 +7150,22 @@
   - 2026 年 11 月 10 日，麻省理工学院宣布，它将领导由美国先进研究项目卫生局 ARPA-H 提供 5290 万美元的项目，以使用生成人工智能设计更安全的除草剂，并开发破坏农业化学品的生物系统。这项项目被称为对目标杂草控制（PLOW）的精确学习，属于 ARPA-Hs 系统对有效农业输入管理（STREAM）的追踪和弹性系统计划。
 - `13:01` **Google DeepMind 的新 AI 工具证明 Signal 协议是安全的**（原文：A New AI Tool From Google DeepMind Proved the Signal Protocol Is Secure） — *Wired* · [阅读原文](https://www.wired.com/story/a-new-ai-tool-from-google-deepmind-formally-verified-the-signal-protocol/)
   - DeepMind 研究人员能够形式化验证广泛使用的加密协议是否按预期运行。他们的延伸目标？对全世界所有软件做同样的事。
-- `13:00` **麻省理工学院团队获资助，研发现代除草剂的下一代替代品**（原文：MIT-led team receives funding to develop next-generation alternatives to modern weed killers） — *MIT News AI* · [阅读原文](https://news.mit.edu/2026/mit-led-team-receives-funding-next-generation-alternatives-modern-weed-killers-1110)
-  - 麻省理工学院的研究人员将在 STREAM（Systems 对于有效农业输入管理的追踪和弹性）计划的一部分中，获得美国高级研究项目卫生署（ARPA-H）的 5300 万美元的资金，以开发下一代帮助农民和保护人类健康的杀虫剂。美国每年使用超过 10 亿磅的除草剂。除草剂帮助农民通过防止因杂草造成的重大作物损失，并使再生农业实践能够保护土壤，但一些杂草正在成为最常见的除草剂的耐药性。
-- `12:54` **Anthropic 撤回 IPO 价格草案后的概述，高达 693 亿美元的上**（原文：Anthropic Withdraws IPO Pricing After Draft Outlines Up to $69.3B Raise） — *Unite.AI* · [阅读原文](https://www.unite.ai/anthropic-withdraws-ipo-pricing-after-draft-outlines-up-to-69-3b-raise/)
-  - 2026 年 11 月 10 日，路透社报道说，Anthropic 向银行发送了一份提交于 2026 年 11 月 9 日晚些时候的证券草案，概述了一项 IPO，可以筹集高达 693 亿美元，然后在后续电子邮件中表示定价细节是不准确的。后来，Anthropic 代表表示，该公司将更新该文件。后续调查没有确定哪些细节是错误的，路透社无法确定哪些是错误的，人类报拒绝发表评论。
-- `11:53` **Yonkers 崛起**（原文：Yonkers Rises） — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Nov/10/yonkers-rises/)
-  - 工具：Yonkers Rises。我意识到自己并不知道 Yonkers 在哪里，于是先在 Google 地图上查找，接着为了在脑中记住它的位置与形状（同时试用 Claude Fable 5.2 的 3D 建模与动画能力），用 Fable 5 生成了这座城市的三维可视化模型。
-- `11:34` **黑信募集了 600 万美元的种子，以扩大其人工智能法律平台**（原文：Blackletter Raises $6M Seed to Expand Its AI Legal Platform） — *Unite.AI* · [阅读原文](https://www.unite.ai/blackletter-raises-6m-seed-to-expand-its-ai-legal-platform/)
-  - 黑信公司于 2026 年 11 月 9 日宣布，筹集了 600 万美元的由 Lerer Hippeau 领导的种子资金，以开发其人工智能法律平台，并增加律师和工程师。七星，Maple VC，Garage Capital 和 Ripple Ventures 也参与了。
 
 ## 信源分布
 
 - *Unite.AI* 1653 条 `████████████████████`
-- *SiliconANGLE* 373 条 `█████`
+- *SiliconANGLE* 374 条 `█████`
 - *TechCrunch* 295 条 `████`
 - *The Decoder* 239 条 `███`
 - *The Verge* 166 条 `██`
 - *Wired* 99 条 `█`
+- *Marktechpost* 88 条 `█`
 - *InfoQ AI* 88 条 `█`
-- *Marktechpost* 87 条 `█`
 - *OpenAI* 83 条 `█`
-- *Simon Willison* 62 条 `█`
+- *Simon Willison* 61 条 `█`
 - *Ars Technica* 59 条 `█`
 - *ML Mastery* 35 条 `█`
-- *MIT News AI* 33 条 `█`
+- *MIT News AI* 32 条 `█`
 - *NVIDIA Blog* 32 条 `█`
 - *Google Blog* 28 条 `█`
 - *MIT Tech Review* 25 条 `█`
