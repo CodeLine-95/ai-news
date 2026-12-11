@@ -1,26 +1,36 @@
 # AI 领域重点资讯摘要
 
-> 共 **3337** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-12 00:59**
+> 共 **3322** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-12 01:59**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3337/3337 条英文，另有 0 条中文原文，其中 3 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3322/3322 条英文，另有 0 条中文原文，其中 3 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 536 · **融资** 354 · **大模型** 287 · **NVIDIA** 239 · **Google** 208 · **OpenAI** 202 · **Anthropic** 196 · **芯片** 123
+**AI Agent** 532 · **融资** 352 · **大模型** 288 · **NVIDIA** 237 · **Google** 207 · **OpenAI** 201 · **Anthropic** 193 · **芯片** 123
 
 
-## 2026-12-12（周六）· 9 条
+## 2026-12-12（周六）· 14 条
 
 **当日要点**
 
 - `00:10` **受 SpaceX 启发的热泵初创公司融资 3.2 亿美元，为数据中心降温** — *TechCrunch*
-- `00:34` **Rocket Software 应用现代化总裁 Puneet Kohli 访谈** — *Unite.AI*
-- `00:05` **性、毒品与安全许可：AI「国有化」的麻烦** — *TechCrunch*
+- `01:07` **Delightful AI 完成 1250 万美元种子轮融资，将私人记录转化为 AI 训练数据** — *Unite.AI*
+- `01:47` **阿里 Qwen 团队推出 Qwen-SVG：可用代码生成图像、动画、文字与声音的 AI 模型** — *The Decoder*
 
 **全部资讯**
 
+- `01:47` **阿里 Qwen 团队推出 Qwen-SVG：可用代码生成图像、动画、文字与声音的 AI 模型**（原文：Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code） — *The Decoder* · [阅读原文](https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/)
+  - 阿里 Qwen 团队推出 Qwen-SVG——一款完全以代码生成卡通场景的 AI 模型，可一并产出画面、动画、字幕与声音。它不依赖内部数值表征，而是采用 SVG 和名为 CodeAudio 的自定义音频格式，每个元素都保持可编辑。团队尚未公布该模型的基准测试或技术细节。
+- `01:25` **Cerebras 为 Inkling 2 Small 开启限量云端预览**（原文：Cerebras Starts Limited Cloud Preview for Inkling 2 Small） — *Unite.AI* · [阅读原文](https://www.unite.ai/cerebras-starts-limited-cloud-preview-for-inkling-2-small/)
+  - 开发者迎来新的托管选项：Cerebras Cloud 通过兼容 OpenAI 的 API 提供 Thinking Machines Lab 的 Inkling 2 Small 多模态推理模型，供处理文本与图像的智能体使用。
+- `01:15` **North.cloud 联合创始人兼 CEO Matt Biringer 访谈**（原文：Matt Biringer, Co-Founder and CEO of North.cloud – Interview Series） — *Unite.AI* · [阅读原文](https://www.unite.ai/matt-biringer-co-founder-and-ceo-of-north-cloud-interview-series/)
+  - Matt Biringer 是 North.cloud 的联合创始人兼 CEO。他在企业技术销售领域打拼 13 年（含在 SHI、CDI 与 Pure Storage 的任职经历）后，于 2023 年在车库里创办了这家公司。他帮助客户采购基础设施的经验，塑造了他聚焦简化云支出、并自动化把成本洞察转化为节省的工作方向。
+- `01:07` **Delightful AI 完成 1250 万美元种子轮融资，将私人记录转化为 AI 训练数据**（原文：Delightful AI Raises $12.5M Seed to Turn Private Records Into AI Training） — *Unite.AI* · [阅读原文](https://www.unite.ai/delightful-ai-raises-12-5m-seed-to-turn-private-records-into-ai-training/)
+  - Delightful AI 于 2026 年 12 月 11 日结束隐身状态，完成由 Nava Ventures 领投的 1250 万美元种子轮融资，用于把未发表的科学与临床记录转化为训练 AI 的模拟环境。这家初创公司瞄准公开数据集所遗漏的失败实验、罕见患者病例及其他工作记录，并由专家提供为 AI 成果打分所需的专业判断。
+- `01:03` **人工智能与会计：AI（尚）能做什么、不能做什么来革新行业**（原文：Artificial Intelligence & Accounting: What AI Can and Cannot Do (Yet) to Transform the Industry） — *Unite.AI* · [阅读原文](https://www.unite.ai/agentic-ai-tax-payments/)
+  - 在低风险的场景与工作流程中，我们很快就会采用 AI，但风险越高就越犹豫。让 AI 自动回复一封邮件？当然可以，只要能让收件箱清爽。让 AI 在你去开会前快速做张图发到 LinkedIn？没理由不这么做，只需几秒钟。但让 AI 为最新产品发布策划整场邮件营销活动，配上图片群发给全部客户联系人名单？也许还不行。
 - `00:51` **Hexnode 创始人兼 CEO Apu Pavithran 访谈**（原文：Apu Pavithran, Founder and CEO of Hexnode – Interview Series） — *Unite.AI* · [阅读原文](https://www.unite.ai/apu-pavithran-founder-and-ceo-of-hexnode-interview-series/)
   - Apu Pavithran 是 Hexnode 的创始人兼 CEO。他有超过 15 年的企业软件与网络安全经验，带领公司从初创企业成长为服务 130 多个国家机构的企业。他还撰写关于领导力、企业 IT 与不断演进的未来的文章。Hexnode 开发用于管理设备、保护端点与控制员工访问的企业软件。
 - `00:44` **日立与 Sakana AI 结成物理 AI 网络防御联盟**（原文：Hitachi Forms Physical AI Cyber Defense Alliance with Sakana AI） — *Unite.AI* · [阅读原文](https://www.unite.ai/hitachi-forms-physical-ai-cyber-defense-alliance-with-sakana-ai/)
@@ -40,7 +50,7 @@
 - `00:05` **性、毒品与安全许可：AI「国有化」的麻烦**（原文：Sex, drugs, and security clearances: The trouble with nationalizing AI） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/)
   - 美国官员正在探讨对 AI 实施「软性国有化」，但外国国籍、吸毒史与非传统生活方式，可能让硅谷一些最受追捧的前沿 AI 研究员的安全审查变得复杂。
 
-## 2026-12-11（周五）· 119 条
+## 2026-12-11（周五）· 120 条
 
 **当日要点**
 
@@ -132,6 +142,8 @@
   - Anthropic 判定其内部部署的 Model 7 是首个跨越《负责任扩展政策》中自动化研发门槛的单一模型——该政策将能力里程碑与安全保障措施挂钩。在 2026 年 12 月 10 日发布的风险更新中，公司将 AI 加速研发的灾难性风险等级从 2026 年 8 月的「低」上调为「不确定」。灾难性风险涵盖 Anthropic 框架中最严重的潜在危害。
 - `08:00` **英伟达丑闻正在干扰美国对华芯片管制的讨论**（原文：The Nvidia Scandal Is Derailing the Debate Over US Chip Controls on China） — *Wired* · [阅读原文](https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/)
   - 华盛顿对先进 AI 芯片被走私进中国感到愤怒，但关于为何必须阻止这些芯片流入的讨论却少得多。
+- `08:00` **莫西拉如何使用 GPT-6 网络来找到 146 个 Firefoxbug**（原文：How Mozilla used GPT-6 Cyber to find 146 Firefox bugs） — *OpenAI* · [阅读原文](https://openai.com/business/customer-stories/mozilla-firefox-security)
+  - 莫西拉在测试 GPT-6 网络的三周内发现了 146 个 Firefox 漏洞。其浏览器工程师在访问用户之前评估发现和审查修复。
 - `07:21` **黄仁勋的机密证词激怒众议院情报委员会成员**（原文：Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee） — *Wired* · [阅读原文](https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/)
   - 在 Nvidia 首席执行官闭门作证后，共和党议员帕特·法隆说：「干这份工作，有些日子真让人恶心反胃。」
 - `07:13` **Quest Diagnostics 在 ChatGPT 上线自选化验数据与预约链接**（原文：Quest Diagnostics Rolls Out Opt-In Lab Data and Scheduling Links in ChatGPT） — *Unite.AI* · [阅读原文](https://www.unite.ai/quest-diagnostics-rolls-out-opt-in-lab-data-and-scheduling-links-in-chatgpt/)
@@ -6700,13 +6712,13 @@
 - `00:00` **试图桌面：可以定制，协作空间，让小组一起规划，玩和做更多的事情**（原文：Try Tabletop: Customizable, collaborative spaces for groups to plan, play and do more together.） — *Google Blog* · [阅读原文](https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop/)
   - 桌面是 Google 实验室的一项新的团体协作实验。与团队建立互动行程，民意调查和括号。加入等待名单。
 
-## 2026-11-11（周三）· 163 条
+## 2026-11-11（周三）· 142 条
 
 **当日要点**
 
-- `23:11` **Anthropic 的 IPO 路由秀视频** — *Simon Willison*
 - `23:59` **StitchStudio 融资 800 万美元，扩展保险 AI 产品与客户支持** — *Unite.AI*
-- `03:57` **所有 7 位 Anthropic 创始人将获得约 2.5 亿美元的 IPO** — *TechCrunch*
+- `05:08` **OpenAI 收购了 Odessia，由 Sonder 创始人创建的旅游初创公司** — *TechCrunch*
+- `03:28` **OpenAI 收购了 AI 旅游创业公司 Odessia 作为创始人加入** — *Unite.AI*
 
 **全部资讯**
 
@@ -6994,60 +7006,18 @@
   - 在最近的一篇文章中，Google 高级工作人员软件工程师 Sam Saccone 和高级工作人员数据科学家 Madhuri Garikapati 突出了智能体分散注意力的成本，AI 编码智能体因老旧的技术债务，如老 TODO 评论，过时的错误引用和过时的规格而被拖延，导致他们开始未需的「侧查询」。
 - `02:00` **ChatGPT 正在获得验证的 AI 商业智能体**（原文：ChatGPT is getting verified AI ‘Business Agents’） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1030552/openai-chatgpt-business-agents-hub)
   - ChatGPT 将让你与一个品牌代表的验证的「商业智能体」聊天，以帮助你做比较购物等事情。该功能，首先可用于美国「合格」的电子商务和在线服务企业，是 ChatGPT 的一套商业化功能的一部分，今天在 beta 中宣布。如果创建一个商业智能体的企业在 ChatGPT 的回复中出现，你可以开始与商业智能体交谈。
-- `01:58` **Claude 白板和表格在 Beta 中启动了 Anthropic**（原文：Anthropic Launches Claude Whiteboards and Sheets in Beta） — *Unite.AI* · [阅读原文](https://www.unite.ai/anthropic-launches-claude-whiteboards-and-sheets-in-beta/)
-  - Anthropic 于 2026 年 11 月 10 日推出了 Claude Whiteboards 和 Claude Sheets 的 beta 版，并将 Claude Dashboards 以 Claude Data 的新名为标签。所有三个产品都可在网上，桌面和移动的付费计划中使用，增加了共享工作空间，团队可以继续与 Claude 编辑。推出改变了 Claude 的工作方式。
-- `01:56` **斯坦福 AI100 报告发现了规模限制作为 AIs 影响幅度**（原文：Stanford AI100 Report Finds Scaling Limits as AI’s Impact Widens） — *Unite.AI* · [阅读原文](https://www.unite.ai/stanford-ai100-report-finds-scaling-limits-as-ais-impact-widens/)
-  - 2026 年 11 月 10 日，HAI 宣布了斯坦福第三届人工智能百年研究报告。该报告得出结论，生成人工智能背后的扩展策略正面临数据和成本限制，因为人工智能的影响通过科学，安全和公共机构传播。这项研究题为「人工智能走向主流：规模化时代和生成人工智能的起」，该研究以 2016 年和 2021 年的报告为基础。AI100 于 2014 年推出，每五年召开一次研究小组。
-- `01:52` **终极国家筹集了 2700 万美元的 C 系列，以扩大人工智能驱动设备安全**（原文：Finite State Raises $27 Million Series C to Expand AI-Powered Device Security） — *Unite.AI* · [阅读原文](https://www.unite.ai/finite-state-27-million-series-c-ai-device-security/)
-  - 终极国家已经筹集了 2700 万美元的 C 系列资金，以扩大其人工智能驱动的产品安全平台和国际运营。该轮由由 CIBC 创新银行，能源影响合作伙伴，Energize Capital 和国家电网合作伙伴参与，由 O.H.I.O。基金管理的私人基金领导。
-- `01:43` **阿波罗 2 人机在奔排序证明概念中达到了 96%的成功**（原文：Apollo 2 Humanoids Hit 96% in Mercedes-Benz Sorting Proof of Concept） — *Unite.AI* · [阅读原文](https://www.unite.ai/apollo-2-humanoids-hit-96-in-mercedes-benz-sorting-proof-of-concept/)
-  - Google DeepMind 于 2026 年 11 月 10 日推出了 Gemini Robotics 2.5，当 ApptroniksApollo 2 的人类机器人在积极的奔生产线上进行概念验证时，报告了 96%的成功率。Gemini Robotics 2.5 是一个视觉语言行动（VLA）模型，将视觉和语言理解与机器人的行动联系在一起。DeepMind 正在向机器人合作伙伴推出它。
-- `01:42` **维恩·夏玛，维吉尔公司的联合创始人和首席执行官访谈系列**（原文：Vin Sharma, Co-Founder and CEO of Vijil – Interview Series） — *Unite.AI* · [阅读原文](https://www.unite.ai/vin-sharma-co-founder-and-ceo-of-vijil-interview-series/)
-  - 温夏玛是维吉尔的联合创始人和首席执行官，在网络安全，开源，云计算和人工智能基础设施方面带来了 30 多年的经验。在创立该公司之前，他在 Amazon SageMaker 和 Amazon 贝德罗克的 AWS 中领导了深度学习工程工作，在 Intel 开发了数据中心基础设施，并在休利特-帕卡德担任了产品和工程职位。
-- `01:38` **维多利亚 Metrics 推出了维多利亚 Stack，用于测量，日志，跟踪和 AI 辅助解决问题**（原文：VictoriaMetrics Launches VictoriaStack for Metrics, Logs, Traces and AI-Assisted Troubleshooting） — *Unite.AI* · [阅读原文](https://www.unite.ai/victoriametrics-victoriastack-metrics-logs-traces-ai-troubleshooting/)
-  - VictoriaMetrics 推出了 VictoriaStack，这是一个开源的可观察性堆，将其计量，日志和分布式跟踪产品集成到一个协调的运营模式中。该推出旨在为工程团队提供扩大远程测量覆盖的方法，而不需要取代整个监测环境或强迫每个信号进入同一数据库。维多利亚 Stack 结合了维多利亚 Metrics 的测量，维多利亚 Logs 的日志，维多利亚 Traces 的痕迹。
-- `01:36` **标签盒和 Wipro 合作伙伴在 AI 智能体从工作中学习**（原文：Labelbox and Wipro Partner on AI Agents That Learn From Work） — *Unite.AI* · [阅读原文](https://www.unite.ai/labelbox-and-wipro-partner-on-ai-agents-that-learn-from-work/)
-  - 2026 年 11 月 10 日，Lebelbox 表示，与 Wipro Limited 的新合作将支持企业 AI 智能体的生产部署，旨在从组织经验中学习。标签盒首席执行官 Manu Sharma 表示，目标是将每个客户的知识，工作流程和标准转化为可严格评估，不断改进和负责任部署的人工智能系统。
-- `01:32` **独立游戏界对人工智能和大步行感到困惑**（原文：The indie game community is in disarray over AI and Big Walk） — *The Verge* · [阅读原文](https://www.theverge.com/games/1030994/big-walk-independent-games-festival-igf-ai)
-  - 一些独立游戏节（IGF）的陪审员昨天发表声明说，他们不会投票支持使用生成人工智能「任何能力。」不久之后，独立热门游戏「Big Walk」的开发者发表声明说，它「节省性地」在游戏开发的「最后阶段」使用人工智能来「帮助解决困难的技术挑战和错误」。
-- `01:32` **奥比迪安安全部署了运行时间政策引擎来控制 AI 智能体行动**（原文：Obsidian Security Launches Runtime Policy Engine to Control AI Agent Actions） — *Unite.AI* · [阅读原文](https://www.unite.ai/obsidian-security-runtime-policy-engine-ai-agent-actions/)
-  - 奥布西迪安安全公司推出了一个运行时间政策决策引擎，旨在让企业在执行行动之前控制 AI 智能体在商业应用程序内做什么。该公告扩大了该公司的智能体安全平台，提供了 MCP 安全智能体，政策决策 API 以及用于嵌入第三方软件中的编码工具和智能体的额外覆盖。
-- `01:30` **Anthropic 推出了 Claude 会议，将工作场所讨论转化为计划和任务**（原文：Anthropic launches Claude Meetings to turn workplace discussions into plans and tasks） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/10/anthropic-launches-claude-meetings-to-turn-workplace-discussions-into-plans-and-tasks/)
-  - 当参与者聊天时，Claude 可以起草正在讨论的计划，在白板上绘制时间表，在会议聊天中回答问题，并访问连接的工作应用程序来获取信息，例如去年的数据。
-- `01:30` **Anthropic 现在也有了自家 AI 驱动的办公套件**（原文：Anthropic has its own AI-powered office suite now） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1030709/anthropic-has-its-own-ai-powered-office-suite-now)
-  - 多年来，Anthropic 一直以专注企业和编码工具著称，吸引高端企业客户，并促使 OpenAI、SpaceXAI 和 Meta 等竞争对手的前沿实验室效仿其策略。今年早些时候，Claude Code 经历了一轮独有的热度周期。如今，Anthropic 正试图通过一套 AI 驱动的办公工具，将业务拓展到更多知识工作者群体。
-- `01:24` **格里特和马斯泰克合作，将物理人工智能带到太阳能建筑**（原文：Gritt and MasTec Partner to Bring Physical AI to Solar Construction） — *Unite.AI* · [阅读原文](https://www.unite.ai/gritt-mastec-physical-ai-solar-construction-partnership/)
-  - 格里特和马斯泰克正在扩大使用物理人工智能在可再生能源建设场所，从多个美国州的公用事业规模太阳能项目开始。该合作伙伴关系将格里特的机器人系统与马斯泰克的可再生能源建设团队结合起来，将人工智能从规划软件中引入材料的移动和安装中。根据公告，马斯泰克对活跃的项目进行了评价，其中系统帮助安装太阳能电池板的兆瓦。
-- `01:24` **你的 AI 智能体需要工作描述，而不是更好的提示**（原文：Your AI Agents Need Job Descriptions, Not Better Prompts） — *Unite.AI* · [阅读原文](https://www.unite.ai/ai-agent-governance-authority-limits/)
-  - 问一家公司一个新账户分析师可以做什么，你会得到一个精确的答案。她在这些系统中工作，和这些供应商，任何超过批准限额的，例如，10,000 美元，都会给她的经理签名。她在试刑的第一几个月。所有这些通常都位于内部审计每年检查的权威授权表中。问同一个公司其新发票智能体被允许做什么，你会经常得到提示的截图。
-- `01:16` **OpenAI 研究发现 AI 自由职业项目承担更大的预算**（原文：OpenAI Study Finds AI Freelance Projects Carry Larger Budgets） — *Unite.AI* · [阅读原文](https://www.unite.ai/openai-study-finds-ai-freelance-projects-carry-larger-budgets/)
-  - 2026 年 11 月 10 日，OpenAI 与 Upwork 发表了联合研究，显示与人工智能相关的固定价格自由职业帖子的预算比比比较的非人工智能帖子高 52.4%，而广告的小时利率的调整差距只有 1.5%。完整报告「人工智能时代自由职业工作的重组」将这种对比视为证明项目范围和购买劳动力的数量不仅仅是小时费用。
-- `01:14` **格拉实验室筹集了 3500 万美元的 A 轮，以扩展持续的 AI 内存**（原文：Graphon Labs Raises $35M Series A to Scale Persistent AI Memory） — *Unite.AI* · [阅读原文](https://www.unite.ai/graphon-labs-raises-35m-series-a-to-scale-persistent-ai-memory/)
-  - 格拉实验室于 2026 年 11 月 10 日宣布了一项 3500 万美元的 A 轮，以扩展 AI 智能体的持久内存基础设施，包括企业，开发人员和设备上的产品。RRE Ventures 领导了这一轮，其中 HP，能源影响合作伙伴，Hitachi Ventures 和 Gaia VC 参与了；GraphonsA 系列发布总资金为 4330 万美元。
-- `01:11` **Google DeepMind 的 Gemini Robotics 2.5 在奔汽车组装试点中排序了 96%的金属零件**（原文：Google DeepMind's Gemini Robotics 2.5 scores 96 percent sorting metal parts in a Mercedes-Benz assembly pilot） — *The Decoder* · [阅读原文](https://the-decoder.com/google-deepminds-gemini-robotics-2-5-scores-96-percent-sorting-metal-parts-in-a-mercedes-benz-assembly-pilot/)
-  - Google Deepmind 推出了 Gemini Robotics 2.5，这是机器人的新控制模型，并用 Apptronik 在匈牙利和德国的奔生产线上测试了它。人类型机器人 Apollo 2 在那里分类了金属零件，报告成功率为 96%。
-- `01:10` **作为 GWDG 部署 EMMY P4,AMD 和 Cornelis 扩大了 HPC 合作伙伴关系**（原文：AMD and Cornelis Expand HPC Partnership as GWDG Deploys EMMY P4） — *Unite.AI* · [阅读原文](https://www.unite.ai/amd-cornelis-hpc-partnership-gwdg-emmy-p4/)
-  - AMD 和康奈利斯正在扩大其高性能计算合作伙伴关系，将 AMD 处理器和加速器与康奈利斯网络结合起来，以帮助研究组织将更大的科学工作负载带入生产中。在德国的 GWDG 部署提供了一个具体的例子：EMMY P4 超级计算机将大约 300 个双插座 AMD EPYC 9745 节点与 Cornelis CN5000 Omni-Path 网络结合在一起。这项合作不仅仅是销售兼容的组件。
-- `01:04` **Nvidia 首席执行官黄仁勋（Jensen Huang）与据称是中国间的关系：时间表**（原文：Nvidia CEO Jensen Huang’s affair with alleged Chinese spy: a timeline） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/10/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/)
-  - 这起事件可能会对国家安全产生影响，因为美国和中国正在竞争开发最先进的人工智能基础设施。
-- `01:04` **NVIDIA 向 CNCF 捐赠了 OpenShell，并添加了开源 AI 工厂工具**（原文：NVIDIA Donates OpenShell to CNCF and Adds Open-Source AI Factory Tools） — *Unite.AI* · [阅读原文](https://www.unite.ai/nvidia-donates-openshell-to-cncf-and-adds-open-source-ai-factory-tools/)
-  - 2026 年 11 月 10 日，NVIDIA 在 KubeCon + CloudNativeCon 上宣布，它将其 OpenShell 智能体安全运行时间贡献给 Cloud Native Computing Foundation（CNCF）沙箱，并为其 DSX AI 工厂平台发布三个开源组件。这些公告将智能体治理与有效运行智能体所需的基础设施联系起来。
-- `01:03` **托马斯·Ioele，天赋桥首席执行官面试系列**（原文：Thomas Ioele, CEO of TalentBridge – Interview Series） — *Unite.AI* · [阅读原文](https://www.unite.ai/thomas-ioele-ceo-of-talentbridge-interview-series/)
-  - 托马斯·Ioele 是 TalentBridge 的首席执行官，他带来了 40 多年的员工，招聘和劳动力服务经验。他在大学毕业后不久，1985 年与父亲共同创立这家企业，并引导了公司从人才运营发展到更广泛的人才解决方案公司。
-- `01:01` **该基金会发起了 Linux 智能体名称服务，用于 AI 智能体身份**（原文：Linux Foundation Launches Agent Name Service for AI Agent Identity） — *Unite.AI* · [阅读原文](https://www.unite.ai/linux-foundation-launches-agent-name-service-for-ai-agent-identity/)
-  - 2026 年 11 月 10 日，Linux 基金会宣布，智能体名称服务（ANS）正式作为一个基础项目启动，通过开放规范和开源工具为 AI 智能体提供域名基身份，发现和身份验证。ANS 的设计是让系统在应用自己的安全政策之前确定它正在处理哪个注册智能体。
 
 ## 信源分布
 
-- *Unite.AI* 1636 条 `████████████████████`
+- *Unite.AI* 1624 条 `████████████████████`
 - *SiliconANGLE* 363 条 `████`
-- *TechCrunch* 290 条 `████`
+- *TechCrunch* 288 条 `████`
 - *The Decoder* 238 条 `███`
-- *The Verge* 164 条 `██`
+- *The Verge* 162 条 `██`
 - *Wired* 94 条 `█`
 - *InfoQ AI* 88 条 `█`
 - *Marktechpost* 86 条 `█`
-- *OpenAI* 78 条 `█`
+- *OpenAI* 79 条 `█`
 - *Simon Willison* 59 条 `█`
 - *Ars Technica* 57 条 `█`
 - *ML Mastery* 34 条 `█`

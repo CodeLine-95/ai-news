@@ -1,0 +1,18 @@
+{
+  "css": {
+    "entryBeforeContent": "none",
+    "entryBeforeRule": 0,
+    "metricsPadding": "0px",
+    "entryCount": 3322
+  },
+  "light": "light",
+  "dark": "dark",
+  "auto_light": "light",
+  "auto_dark": "dark",
+  "en_view": {
+    "active": true,
+    "sample": "Alibaba's Qwen team unveils Qwen-SVG, an AI model "
+  },
+  "sync_button": false,
+  "mobile_metrics_padding": "0px"
+}

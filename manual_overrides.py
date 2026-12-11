@@ -4369,6 +4369,11 @@ TITLE_OVERRIDES = {
     'Databricks Unifies Enterprise Search With Instructed-Retriever-2': 'Databricks 用 Instructed-Retriever-2 统一企业搜索',
     'Hitachi Forms Physical AI Cyber Defense Alliance with Sakana AI': '日立与 Sakana AI 结成物理 AI 网络防御联盟',
     'Apu Pavithran, Founder and CEO of Hexnode – Interview Series': 'Hexnode 创始人兼 CEO Apu Pavithran 访谈',
+    "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code": '阿里 Qwen 团队推出 Qwen-SVG：可用代码生成图像、动画、文字与声音的 AI 模型',
+    'Cerebras Starts Limited Cloud Preview for Inkling 2 Small': 'Cerebras 为 Inkling 2 Small 开启限量云端预览',
+    'Matt Biringer, Co-Founder and CEO of North.cloud – Interview Series': 'North.cloud 联合创始人兼 CEO Matt Biringer 访谈',
+    'Delightful AI Raises $12.5M Seed to Turn Private Records Into AI Training': 'Delightful AI 完成 1250 万美元种子轮融资，将私人记录转化为 AI 训练数据',
+    'Artificial Intelligence & Accounting: What AI Can and Cannot Do (Yet) to Transform the Industry': '人工智能与会计：AI（尚）能做什么、不能做什么来革新行业',
 }
 
 SUMMARY_OVERRIDES = {
@@ -8734,4 +8739,9 @@ SUMMARY_OVERRIDES = {
     'Databricks Unifies Enterprise Search With Instructed-Retriever-2': 'Databricks 上的企业 AI 智能体现在可以用一个专用模型，在工作区资产、文档与相连的商业应用中查找证据。Databricks 于 2026 年 12 月 11 日推出 Instructed-Retriever-2，该模型已为其 Genie Agents 与 Genie One（面向企业数据的自然语言界面）中的多个搜索场景提供支撑。',
     'Hitachi Forms Physical AI Cyber Defense Alliance with Sakana AI': '日立与 Sakana AI 结成战略联盟，为应用于社会基础设施与工业场景的物理 AI 开发 AI 驱动的网络防御与主权 AI 平台。该合作于 2026 年 12 月 11 日宣布，将探索由 AI 智能体调查漏洞并生成修复方案，但要求人工专家在修复应用于运营系统前予以批准。',
     'Apu Pavithran, Founder and CEO of Hexnode – Interview Series': 'Apu Pavithran 是 Hexnode 的创始人兼 CEO。他有超过 15 年的企业软件与网络安全经验，带领公司从初创企业成长为服务 130 多个国家机构的企业。他还撰写关于领导力、企业 IT 与不断演进的未来的文章。Hexnode 开发用于管理设备、保护端点与控制员工访问的企业软件。',
+    "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code": '阿里 Qwen 团队推出 Qwen-SVG——一款完全以代码生成卡通场景的 AI 模型，可一并产出画面、动画、字幕与声音。它不依赖内部数值表征，而是采用 SVG 和名为 CodeAudio 的自定义音频格式，每个元素都保持可编辑。团队尚未公布该模型的基准测试或技术细节。',
+    'Cerebras Starts Limited Cloud Preview for Inkling 2 Small': '开发者迎来新的托管选项：Cerebras Cloud 通过兼容 OpenAI 的 API 提供 Thinking Machines Lab 的 Inkling 2 Small 多模态推理模型，供处理文本与图像的智能体使用。Cerebras Systems 于 2026 年 12 月 11 日表示，限量预览含免费试用，持续到 2027 年 1 月 13 日，据称输出速度最高达每秒 2000 个 token。该 API 使用的模型 ID 为 inkling-2-small。',
+    'Matt Biringer, Co-Founder and CEO of North.cloud – Interview Series': 'Matt Biringer 是 North.cloud 的联合创始人兼 CEO。他在企业技术销售领域打拼 13 年（含在 SHI、CDI 与 Pure Storage 的任职经历）后，于 2023 年在车库里创办了这家公司。他帮助客户采购基础设施的经验，塑造了他聚焦简化云支出、并自动化把成本洞察转化为节省的工作方向。North.cloud 为管理云、AI 与数据基础设施支出的工程与财务团队提供 FinOps 平台。',
+    'Delightful AI Raises $12.5M Seed to Turn Private Records Into AI Training': 'Delightful AI 于 2026 年 12 月 11 日结束隐身状态，完成由 Nava Ventures 领投的 1250 万美元种子轮融资，用于把未发表的科学与临床记录转化为训练 AI 的模拟环境。这家初创公司瞄准公开数据集所遗漏的失败实验、罕见患者病例及其他工作记录，并由专家提供为 AI 成果打分所需的专业判断。',
+    'Artificial Intelligence & Accounting: What AI Can and Cannot Do (Yet) to Transform the Industry': '在低风险的场景与工作流程中，我们很快就会采用 AI，但风险越高就越犹豫。让 AI 自动回复一封邮件？当然可以，只要能让收件箱清爽。让 AI 在你去开会前快速做张图发到 LinkedIn？没理由不这么做，只需几秒钟。但让 AI 为最新产品发布策划整场邮件营销活动，配上图片群发给全部客户联系人名单？也许还不行。',
 }
