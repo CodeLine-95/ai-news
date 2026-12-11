@@ -4374,6 +4374,10 @@ TITLE_OVERRIDES = {
     'Matt Biringer, Co-Founder and CEO of North.cloud – Interview Series': 'North.cloud 联合创始人兼 CEO Matt Biringer 访谈',
     'Delightful AI Raises $12.5M Seed to Turn Private Records Into AI Training': 'Delightful AI 完成 1250 万美元种子轮融资，将私人记录转化为 AI 训练数据',
     'Artificial Intelligence & Accounting: What AI Can and Cannot Do (Yet) to Transform the Industry': '人工智能与会计：AI（尚）能做什么、不能做什么来革新行业',
+    'US Officials Discuss AI ‘Soft Nationalization’ Amid Clearance Hurdles': '美国官员探讨 AI「软性国有化」，安全审查成障碍',
+    'Allegheny Health Network Adds 24 Da Vinci 5 Surgical Robots': 'Allegheny Health Network 斥资 8000 万美元增设 24 台达芬奇 5 手术机器人',
+    'Why dim software factories are the way forward': '为何「暗淡」的软件工厂才是未来方向',
+    'What to expect during ‘The AI Cloud Built for Human Discovery’ event: Join theCUBE Dec. 17': '「为人类发现而建的 AI 云」活动看点预告：12 月 17 日加入 theCUBE',
 }
 
 SUMMARY_OVERRIDES = {
@@ -8744,4 +8748,8 @@ SUMMARY_OVERRIDES = {
     'Matt Biringer, Co-Founder and CEO of North.cloud – Interview Series': 'Matt Biringer 是 North.cloud 的联合创始人兼 CEO。他在企业技术销售领域打拼 13 年（含在 SHI、CDI 与 Pure Storage 的任职经历）后，于 2023 年在车库里创办了这家公司。他帮助客户采购基础设施的经验，塑造了他聚焦简化云支出、并自动化把成本洞察转化为节省的工作方向。North.cloud 为管理云、AI 与数据基础设施支出的工程与财务团队提供 FinOps 平台。',
     'Delightful AI Raises $12.5M Seed to Turn Private Records Into AI Training': 'Delightful AI 于 2026 年 12 月 11 日结束隐身状态，完成由 Nava Ventures 领投的 1250 万美元种子轮融资，用于把未发表的科学与临床记录转化为训练 AI 的模拟环境。这家初创公司瞄准公开数据集所遗漏的失败实验、罕见患者病例及其他工作记录，并由专家提供为 AI 成果打分所需的专业判断。',
     'Artificial Intelligence & Accounting: What AI Can and Cannot Do (Yet) to Transform the Industry': '在低风险的场景与工作流程中，我们很快就会采用 AI，但风险越高就越犹豫。让 AI 自动回复一封邮件？当然可以，只要能让收件箱清爽。让 AI 在你去开会前快速做张图发到 LinkedIn？没理由不这么做，只需几秒钟。但让 AI 为最新产品发布策划整场邮件营销活动，配上图片群发给全部客户联系人名单？也许还不行。',
+    'US Officials Discuss AI ‘Soft Nationalization’ Amid Clearance Hurdles': '据 Axios 2026 年 12 月 11 日援引业界与政府消息人士报道，美国国家安全官员与头部 AI 公司正私下讨论加强联邦政府对前沿 AI 的管控，可能包括将研究列为机密、加强监管或提高安全要求。这一被称为「软性国有化」的方案仍在讨论中，尚未出台最终政策，也未作出将 AI 研究列为机密的决定。',
+    'Allegheny Health Network Adds 24 Da Vinci 5 Surgical Robots': 'Allegheny Health Network（AHN）将向其机器人手术项目投入 8000 万美元，在宾夕法尼亚州西部的 8 家医院新增 24 台 Intuitive 达芬奇 5 手术机器人。该扩建计划于 2026 年 12 月 11 日宣布，将使 AHN 的达芬奇机器人机队扩充至 28 台；新系统于 2026 年 11 月交付后，预计在 2026 年 12 月前投入手术室使用。AHN 表示，此次扩建将保持其在该地区最大的达芬奇手术机器人机队规模。',
+    'Why dim software factories are the way forward': '20 世纪 80 年代，大多数汽车的制造质量都不如今日。零部件往往契合不佳，下线时仍需返工。制造商追求产量，抱持「最后再修」的心态。1992 年，雷克萨斯（丰田的豪华品牌）投放了一则广告：一颗滚珠轴承滚过车身接缝却毫无卡顿。这则广告预示了一场转变：丰田并非只是在生产线末端加强检测，而是彻底改造了整个工厂体系——从追求产量、坏了再修，转向第一次就做对、无需返工。质量并非对速度的税负，而是速度的来源。如今，软件在编码智能体方面也面临类似挑战。',
+    'What to expect during ‘The AI Cloud Built for Human Discovery’ event: Join theCUBE Dec. 17': '随着企业走出试验阶段、直面生产级工作负载的需求，AI 云基础设施正承担起更广泛的角色。能否交付可靠、可扩展的应用，越来越取决于组织能否有效打通计算资源、数据与开发环境。这一转型被证明颇具挑战。',
 }
