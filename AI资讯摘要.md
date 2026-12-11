@@ -1,17 +1,17 @@
 # AI 领域重点资讯摘要
 
-> 共 **3386** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-11 15:01**
+> 共 **3382** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-11 16:00**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3386/3386 条英文，另有 0 条中文原文，其中 3 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3382/3382 条英文，另有 0 条中文原文，其中 3 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 553 · **融资** 357 · **大模型** 293 · **NVIDIA** 240 · **Google** 217 · **OpenAI** 204 · **Anthropic** 200 · **芯片** 124
+**AI Agent** 553 · **融资** 357 · **大模型** 292 · **NVIDIA** 240 · **Google** 217 · **OpenAI** 203 · **Anthropic** 200 · **芯片** 124
 
 
-## 2026-12-11（周五）· 87 条
+## 2026-12-11（周五）· 88 条
 
 **当日要点**
 
@@ -21,6 +21,8 @@
 
 **全部资讯**
 
+- `15:41` **在 Meta 将竞品 AI 智能体移出 WhatsApp 之前，Instinct 抢先推出自有应用**（原文：AI agent Instinct rolls out its own app ahead of WhatsApp removal） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/)
+  - Instinct 并非唯一一个被 WhatsApp 移除的 AI 智能体；Twin 等初创公司同样面临这一处境。
 - `11:32` **Sakana AI 推出 AutoSim：将物理数据转化为可执行模拟代码**（原文：Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/12/10/sakana-ai-autosim-agents-write-simulators-from-data/)
   - Sakana AI 发布了开源系统 AutoSim：编码智能体根据观测数据编写物理模拟器。AutoSim 返回的是可执行的模拟代码而非神经网络，方程、参数与假设均清晰可见。对构建科学模型的开发者而言，其产出是一个可运行、可审计、可编辑的模拟器。论文报告称，在 20 个物理数据集中的 9 个上取得了最低的末步误差。
 - `11:11` **OpenAI 任命 Georgie Jeffreys 为首席营销官，统管全球营销**（原文：OpenAI Names Georgie Jeffreys CMO to Lead Global Marketing） — *Unite.AI* · [阅读原文](https://www.unite.ai/openai-names-georgie-jeffreys-cmo-to-lead-global-marketing/)
@@ -6966,7 +6968,7 @@
 - `00:00` **指纹发射欺诈成绩，报告在客户测试中发现了近 50%更多的欺诈**（原文：Fingerprint Launches Fraud Score, Reporting Nearly 50% More Fraud Detected in Customer Test） — *Unite.AI* · [阅读原文](https://www.unite.ai/fingerprint-fraud-score-customer-trained-models/)
   - 指纹推出了欺诈得分，这是一个预测欺诈信号，它结合了设备智能与机器学习模型，这些模型基于每个客户的欺诈结果训练。该公司报告说，该产品在一个客户内部模型的面对面评估中发现了近 50%的欺诈率，而没有增加被阻止的合法用户数量。
 
-## 2026-11-10（周二）· 79 条
+## 2026-11-10（周二）· 74 条
 
 **当日要点**
 
@@ -7124,30 +7126,20 @@
   - 来自 OpenAI 的 EMEA 教育合作伙伴关系和新的 ThinkYoung 研究。支持教师，人工智能素养和独立学习。
 - `17:00` **文章：LLLM 可靠性层次正在测试中：准确性，收益率和验证的限制**（原文：Article: LLM Reliability Layers Under Test: Accuracy, Yield, and the Limits of Verification） — *InfoQ AI* · [阅读原文](https://www.infoq.com/articles/llm-reliability-layers-limits-accuracy/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering)
   - 在六个可靠性层的基准中，投票和自我纠正未能恢复准确性——他们只保留了可疑的记录。生产系统通过用确定性搜索取代生成，追踪原始精度的产量，并在堆检查之前解决提取瓶来获得更大的可靠性。
-- `16:00` **新加坡航空公司提升了使用 OpenAI 技术的旅行和工作**（原文：Singapore Airlines elevates travel & work with OpenAI technology） — *OpenAI* · [阅读原文](https://openai.com/index/singapore-airlines-travel-work)
-  - 了解新加坡航空如何使用 OpenAI 模型和 API 来增强客户支持，旅游发现和员工生产力，这使其 Kris 聊天机器人的 CSAT 翻了一番。
-- `15:52` **Otter.ai 新增 13 种语言并预览自动语言切换**（原文：Otter.ai Adds 13 Languages and Previews Automatic Language Switching） — *Unite.AI* · [阅读原文](https://www.unite.ai/otter-ai-adds-13-languages-and-previews-automatic-language-switching/)
-  - Otter.ai 于 2026 年 11 月 10 日宣布将其会议转录服务扩展至 27 种语言，其中新增 13 种即刻可用，另有 14 种即将上线。公司还预览了一种多语言模式，可在同一场会议中随参与者切换受支持语言自动转录，无需手动更改设置。
-- `15:31` **雷梅和布朗兹进行了量子升级，RIKEN 的量子人工智能伙伴关系**（原文：Quantinuum Upgrades Reimei and Broadens RIKEN Quantum-AI Partnership） — *Unite.AI* · [阅读原文](https://www.unite.ai/quantinuum-upgrades-reimei-and-broadens-riken-quantum-ai-partnership/)
-  - 2026 年 11 月 10 日，Quantinuum 和 RIKEN 宣布了扩大合作伙伴关系，完成了 Reimeis 升级到 56 量子位系统模型 H2。计划包括共同努力实现一个耐缺陷的与日本制造的量子计算机和一个独立的软银协议，以探索将量子-AI 混合服务带到日本 AI 数据中心。瑞肯在 Wako 校园举行了一场仪式，标志着扩张。
-- `15:28` **介绍我们的最小，最有效的模型：Muse Ember**（原文：Introducing Our Smallest, Most Efficient Model: Muse Ember） — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Nov/10/muse-ember/)
-  - 介绍我们的最小，最有效的模型：Muse Ember Meta AI 刚刚推出了他们在 Claude Haiku/GPT Luna 类别中的入口：Muse Ember，他们描述为：[...]我们的最小，最有效的模型，旨在执行复杂的推理，工作智能体整天重复：工具调用，编码子任务，路由，提取和长文档解析。
-- `15:24` **Cloudsmith 将 AI 智能体技能纳入制品仓库管控**（原文：Cloudsmith Puts AI Agent Skills Under Artifact Registry Controls） — *Unite.AI* · [阅读原文](https://www.unite.ai/cloudsmith-puts-ai-agent-skills-under-artifact-registry-controls/)
-  - 2026 年 11 月 9 日，Cloudsmith 在 KubeCon 上宣布推出 AI 智能体技能注册表，将其制品管理平台扩展到 AI 编码智能体使用的指令文件与脚本。该版本在现有软件包基础上增加了技能来源、版本与访问控制。技能与 Claude 插件现存放于 Cloudsmith 的多格式仓库中，该公司称其支持超过 30 种制品格式。
 
 ## 信源分布
 
-- *Unite.AI* 1651 条 `████████████████████`
+- *Unite.AI* 1648 条 `████████████████████`
 - *SiliconANGLE* 374 条 `█████`
-- *TechCrunch* 294 条 `████`
+- *TechCrunch* 295 条 `████`
 - *The Decoder* 239 条 `███`
 - *The Verge* 166 条 `██`
 - *Wired* 97 条 `█`
 - *InfoQ AI* 88 条 `█`
 - *Marktechpost* 87 条 `█`
-- *OpenAI* 82 条 `█`
-- *Simon Willison* 60 条 `█`
+- *OpenAI* 81 条 `█`
 - *Ars Technica* 59 条 `█`
+- *Simon Willison* 59 条 `█`
 - *ML Mastery* 35 条 `█`
 - *MIT News AI* 32 条 `█`
 - *NVIDIA Blog* 32 条 `█`

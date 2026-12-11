@@ -1,0 +1,35 @@
+{
+  "patrol_time": "2026-12-11 15:00",
+  "service": "在线（沙箱休眠后15:01重启，首轮抓取15:01:15完成）",
+  "local_total": 3386,
+  "local_translated": 3386,
+  "online_total": 3386,
+  "online_translated": 3386,
+  "translation_coverage": "100% (3386/3386)",
+  "new_items_this_cycle": 0,
+  "latest_item": "2026-12-11 11:32 Sakana AI AutoSim（Marktechpost）",
+  "note": "32天窗口滚出4条，净结果3386条（上轮3390）；高质量译文升级3条+术语确定性重清洗，无新增硬伤",
+  "untranslated": 0,
+  "empty_summary_zh": 1,
+  "empty_summary_note": "源站本身无摘要（iFood），标题已译，非漏译",
+  "date_format": "YYYY-MM-DD (32组, 0错误)",
+  "timestamp_precision": "HH:MM",
+  "css_assertions": {
+    "entry_before_rules": 0,
+    "entry_before_content": "none",
+    "metrics_padding": "0px (四向)",
+    "sync_buttons": 0
+  },
+  "theme": {
+    "modes": ["dark", "light", "auto"],
+    "auto_follows_system": true,
+    "en_view": "可用 (view=en, 显示英文原题)"
+  },
+  "online_local_in_sync": true,
+  "retranslate_run": false,
+  "retranslate_reason": "无未翻译条目；全量重译会覆盖存量人工定稿",
+  "republish": false,
+  "republish_reason": "无前后端代码变更，线上持久卷后台调度器已自动同步至3386条且报告一致",
+  "git_commit": "5a0da91 已推送 main",
+  "domain": "https://a7888a7e046ffc95b.app.workbuddy.host/?sharecode=YM64NRHD37"
+}
