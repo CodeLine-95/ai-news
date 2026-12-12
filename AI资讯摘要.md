@@ -1,8 +1,8 @@
 # AI 领域重点资讯摘要
 
-> 共 **3254** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-12 21:05**
+> 共 **3253** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-12 21:12**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3254/3254 条英文，另有 0 条中文原文，其中 2 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3253/3253 条英文，另有 0 条中文原文，其中 2 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
@@ -6780,7 +6780,7 @@
 - `00:00` **试图桌面：可以定制，协作空间，让小组一起规划，玩和做更多的事情**（原文：Try Tabletop: Customizable, collaborative spaces for groups to plan, play and do more together.） — *Google Blog* · [阅读原文](https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop/)
   - 桌面是 Google 实验室的一项新的团体协作实验。与团队建立互动行程，民意调查和括号。加入等待名单。
 
-## 2026-11-11（周三）· 40 条
+## 2026-11-11（周三）· 39 条
 
 **当日要点**
 
@@ -6868,12 +6868,10 @@
   - 2026 年 11 月 11 日，Oracle 宣布，北美公用事业公司已经利用其人工智能驱动的 Opower 计划，在 2026 年从目前为止的最高电力需求中削减 1 兆瓦（GW）。这些计划吸引了 430 万客户参加 73 个冬季和夏季活动，使用行为提示和折扣，扩大参与虚拟电站的参与，帮助管理电网需求。
 - `21:21` **金属 enz 购买了 PxE 图像以添加颜色和深度到边缘 AI**（原文：Metalenz Buys PxE Imaging to Add Color and Depth to Edge AI） — *Unite.AI* · [阅读原文](https://www.unite.ai/metalenz-buys-pxe-imaging-to-add-color-and-depth-to-edge-ai/)
   - 2026 年 11 月 11 日，Metalenz 宣布收购了 PxE Imaging，一个位于以色列的初创公司，其 Holocoder 技术旨在用单个摄像头捕获颜色和深度信息。交易的条款没有披露。交易扩大了 Metalenz 从近红外传感业务到可见图像，同时建立了其建立的供应链。
-- `21:12` **特斯计划在美国发电机企业和意大利冷却器扩建**（原文：Munters Plans US Coil Venture and Italian Chiller Expansion） — *Unite.AI* · [阅读原文](https://www.unite.ai/munters-plans-us-coil-venture-and-italian-chiller-expansion/)
-  - 蒙特斯集团于 2026 年 11 月 11 日宣布，与热交换器制造商洛丹（Lordan）共同投资 950 万美元，并在意大利北部扩建其冷却器生产设施的估计 2500 万欧元。这些项目涉及蒙特斯数据中心冷却供应链的不同阶段。美国的协议集中在确保组件，而意大利的项目随着欧洲需求的增长，增加了制造，开发和试验资源。
 
 ## 信源分布
 
-- *Unite.AI* 1576 条 `████████████████████`
+- *Unite.AI* 1575 条 `████████████████████`
 - *SiliconANGLE* 357 条 `█████`
 - *TechCrunch* 283 条 `████`
 - *The Decoder* 238 条 `███`
