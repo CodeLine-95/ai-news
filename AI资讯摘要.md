@@ -1,14 +1,14 @@
 # AI 领域重点资讯摘要
 
-> 共 **3171** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-13 06:05**
+> 共 **3169** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-13 07:00**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3171/3171 条英文，另有 0 条中文原文，其中 1 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3169/3169 条英文，另有 0 条中文原文，其中 1 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 496 · **融资** 328 · **大模型** 280 · **NVIDIA** 233 · **OpenAI** 200 · **Google** 192 · **Anthropic** 188 · **芯片** 118
+**AI Agent** 495 · **融资** 328 · **大模型** 280 · **NVIDIA** 232 · **OpenAI** 200 · **Google** 191 · **Anthropic** 188 · **芯片** 118
 
 
 ## 2026-12-13（周日）· 9 条
@@ -6496,7 +6496,7 @@
 - `00:00` **范塔推出了人工智能治理，风险定量和整个工作的范塔智能体**（原文：Vanta launches AI Governance, Risk Quantification and a Vanta Agent for entire jobs） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/12/vanta-launches-ai-governance-risk-quantification-and-a-vanta-agent-for-entire-jobs/)
   - 符合性自动化公司 Vanta Inc. 今天推出了 AI Governance 瓦塔 by 瓦塔，该产品在其 Agentic Trust Platform 上表示为安全团队提供了公司每一个人工智能系统的单一视图。
 
-## 2026-11-12（周四）· 99 条
+## 2026-11-12（周四）· 97 条
 
 **当日要点**
 
@@ -6700,18 +6700,14 @@
   - 开发人员 Edelbyte Ltd. 为 AI 智能体优化的数据分析平台，今天推出了 7000 万美元的资金。该初创公司在两轮上筹集了资本。这笔投资由 Sequoia 和 Quiet Capital 领导，并由 Greenoaks 和 Swish Ventures 贡献。根据 CTech 的数据，Edelbyte 估值为 5 亿美元。
 - `07:17` **黄仁勋被指控与 Nvidia 公司的一名高管发生了另一段情侣关系**（原文：Jensen Huang accused of having another affair — with an Nvidia exec） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/11/jensen-huang-accused-of-having-another-affair-with-a-nvidia-exec/)
   - 黄仁勋因承认与一名被指控是中国情报人员的女性发生了情侣关系而受到攻击，被指控与 Nvidia 的下属公司发生了单独的情侣关系。
-- `06:44` **据报道，Nvidia 正在准备解雇 Jensen Huang**（原文：Nvidia is reportedly preparing to fire Jensen Huang） — *The Verge* · [阅读原文](https://www.theverge.com/tech/1031652/jensen-huang-rumor)
-  - 据「华尔街日报」报道，Nvidia 董事会正准备解雇首席执行官黄仁勋（Jensen Huang）在「纽约时报」报道称他与一名据称是中国间的女性发生了另一次外婚关系后几天就准备解雇了。据「时报」报道，Nvidia 的医疗保健副总裁 Kimberly Powell 与一名向他报告的高管发生了第二次涉案。据「日报」报道，Nvidia 董事会将在今天早些时候举行会议，以决定黄在该公司的未来。
-- `06:37` **Google 测试了 Tabletop，让小组使用 AI 智能体构建规划工具**（原文：Google tests Tabletop, letting groups build planning tools with an AI agent） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/11/google-tests-tabletop-letting-groups-build-planning-tools-with-an-ai-agent/)
-  - 今天，Google 公司开始测试 Tabletop，这是一项 Google 实验室实验，小组共享在线空间，并要求 AI 智能体构建所需的规划工具。
 
 ## 信源分布
 
 - *Unite.AI* 1537 条 `████████████████████`
-- *SiliconANGLE* 346 条 `█████`
+- *SiliconANGLE* 345 条 `████`
 - *TechCrunch* 276 条 `████`
 - *The Decoder* 233 条 `███`
-- *The Verge* 161 条 `██`
+- *The Verge* 160 条 `██`
 - *Wired* 91 条 `█`
 - *InfoQ AI* 84 条 `█`
 - *Marktechpost* 81 条 `█`
