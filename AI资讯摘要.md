@@ -1,8 +1,8 @@
 # AI 领域重点资讯摘要
 
-> 共 **3253** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-12 21:00**
+> 共 **3254** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-12 21:05**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3253/3253 条英文，另有 0 条中文原文，其中 2 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3254/3254 条英文，另有 0 条中文原文，其中 2 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
@@ -11,7 +11,7 @@
 **AI Agent** 513 · **融资** 338 · **大模型** 284 · **NVIDIA** 235 · **Google** 203 · **OpenAI** 199 · **Anthropic** 189 · **芯片** 122
 
 
-## 2026-12-12（周六）· 47 条
+## 2026-12-12（周六）· 48 条
 
 **当日要点**
 
@@ -21,6 +21,8 @@
 
 **全部资讯**
 
+- `21:00` **AI 安全风险造就了一个正在收拢的「危险窗口」**（原文：AI Security Risks Have Created a ‘Closing Window of Peril’） — *Wired* · [阅读原文](https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/)
+  - 前美国网络安全和基础设施安全局（CISA）局长 Jen Easterly 接受《WIRED》专访，畅谈她如何看待当前这个由黑客攻击、系统中断与不安情绪交织而成的时刻，以及 AI 带来的新型安全风险。
 - `20:41` **Molmo 3 将开源 3D 空间理解能力带入紧凑型视觉模型**（原文：Molmo 3 brings open-source 3D spatial understanding to compact vision models） — *The Decoder* · [阅读原文](https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/)
   - 艾伦人工智能研究所（AI2）发布了 Molmo 3——一个开源的视觉模型，能够估算距离、判断物体表面的朝向，并在三维空间中检测物体。其 40 亿参数与 80 亿参数版本在深度估计任务上胜过 Gemini 4 Argon、GPT-6 Astra 等规模大得多的 API 模型。此外，它作为机器人控制器的基础也展现出明显优势。
 - `20:20` **研究发现：OpenAI、Google 与 Anthropic 依赖同一小群数据供应商**（原文：OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds） — *The Decoder* · [阅读原文](https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/)
@@ -6876,7 +6878,7 @@
 - *TechCrunch* 283 条 `████`
 - *The Decoder* 238 条 `███`
 - *The Verge* 163 条 `██`
-- *Wired* 94 条 `█`
+- *Wired* 95 条 `█`
 - *InfoQ AI* 85 条 `█`
 - *Marktechpost* 84 条 `█`
 - *OpenAI* 78 条 `█`
