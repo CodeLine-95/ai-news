@@ -1,14 +1,14 @@
 # AI 领域重点资讯摘要
 
-> 共 **3231** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-12 23:03**
+> 共 **3201** 条 · 覆盖 **31** 天 · 最后更新 **2026-12-13 00:59**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3231/3231 条英文，另有 0 条中文原文，其中 2 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3201/3201 条英文，另有 0 条中文原文，其中 2 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 508 · **融资** 335 · **大模型** 284 · **NVIDIA** 235 · **Google** 201 · **OpenAI** 198 · **Anthropic** 188 · **芯片** 122
+**AI Agent** 500 · **融资** 331 · **大模型** 282 · **NVIDIA** 234 · **OpenAI** 197 · **Google** 197 · **Anthropic** 188 · **芯片** 121
 
 
 ## 2026-12-12（周六）· 50 条
@@ -913,7 +913,7 @@
 - `06:51` **Google 研究报告：地方水文站数据提升全球 AI 洪水预报能力**（原文：Google Research Reports Local Gauges Improve Global AI Flood Forecasts） — *Unite.AI* · [阅读原文](https://www.unite.ai/google-research-reports-local-gauges-improve-global-ai-flood-forecasts/)
   - Google Research 于 2026 年 12 月 8 日报告称，在与世界气象组织以及捷克、尼日利亚、乌拉圭和越南等国机构开展的三年运营试点中，将国家河流水文站记录纳入其全球机器学习模型，提升了实测洪水预报水平。这些发现支持全球模型的补充定位：把预报扩展到缺乏监测的河流，而地方观测与国家机构仍是运营预警的核心。
 - `06:38` **Earshot：完全在本地设备运行的语音转文字**（原文：Earshot: speech to text that stays on your device） — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Dec/8/earshot/)
-  - 作者昨天写过 Cohere Transcript 2 Nano，以及如何在 Mac 上实现实时转录，但该模型仍有 933MB，体积太大，难以在浏览器中流畅运行 WebAssembly——至少作者原本这么认为。
+  - 作者昨天写过 Cohere Transcript 2 Nano，以及如何在 Mac 上实现实时转录，但该模型仍有 933 MB，体积太大，难以在浏览器中流畅运行 WebAssembly——至少作者原本这么认为。
 - `06:30` **安全初创公司 Formal 融资 3500 万美元，为网络层 AI 智能体实施最小权限安全**（原文：Formal raises $35M to enforce least-privilege security for AI agents at the network layer） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/08/formal-raises-35m-to-enforce-least-privilege-security-for-ai-agents-at-the-network-layer/)
   - 安全初创公司 Formal 提供旨在保护 AI 智能体访问企业数据的平台，该公司今日宣布获得 3500 万美元新融资。
 - `05:50` **MIT 举办首届莱因贝尔物理学博士后年度聚会，探讨物理学的未来**（原文：MIT hosts first annual gathering of Leinweber Physics Postdoctoral Fellows to discuss the future of physics） — *MIT News AI* · [阅读原文](https://news.mit.edu/2026/mit-hosts-first-annual-gathering-leinweber-physics-postdoctoral-fellows-1208)
@@ -937,7 +937,7 @@
 - `04:36` **Claude 帮助天文学家在档案中识别矮行星候选天体**（原文：Claude Helps Astronomer Identify Dwarf-Planet Candidate in Archives） — *Unite.AI* · [阅读原文](https://www.unite.ai/claude-helps-astronomer-identify-dwarf-planet-candidate-in-archives/)
   - 2026 年 12 月 8 日，Anthropic 发布了一篇报道：多伦多大学天体物理学博士生诺兰·科布利斯克（Nolan Koblischke）使用 Claude Fable 5.2，在不到五个小时内于公共望远镜档案中识别出一个初步的矮行星候选天体。该天体目前仍是候选对象，而非获得官方认定的矮行星；由 MIT 领导的团队也独立发现了同一天体，后续的档案核查与联合精化的轨道数据成为这一发现的关键。
 - `04:32` **Concept 融资 1800 万美元，教 AI 智能体如何成为好同事**（原文：Concept raises $18M to teach AI agents how to be good coworkers） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/)
-  - “当你想象一名员工加入公司或企业时，他们会理解公司的使命、目标，以及自己在企业中的职责范围与角色，”Kong 告诉 TechCrunch，“我们认为，这正是当今智能体所缺失的重要一环。”
+  - 「当你想象一名员工加入公司或企业时，他们会理解公司的使命、目标，以及自己在企业中的职责范围与角色，」Kong 告诉 TechCrunch，「我们认为，这正是当今智能体所缺失的重要一环。」
 - `04:08` **有趣的事实：英伟达取代安然占据标普 500 指数一席**（原文：Interesting fact: Nvidia took Enron’s place on the S&P 500） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/)
   - 对于那些忍不住把英伟达的丑闻与当年的安然丑闻相提并论的人来说，两家公司之间有一处有趣的交集。
 - `03:58` **卫星研究量化 SpaceXAI Colossus 2 天然气发电厂的排放**（原文：Satellite Study Quantifies Emissions From SpaceXAI’s Colossus 2 Gas Plant） — *Unite.AI* · [阅读原文](https://www.unite.ai/satellite-study-quantifies-emissions-from-spacexais-colossus-2-gas-plant/)
@@ -1019,7 +1019,7 @@
 - `01:03` **SOCi 推出面向 AI 智能体与团队的本地营销工作流**（原文：SOCi Launches Local Marketing Workflows for AI Agents and Teams） — *Unite.AI* · [阅读原文](https://www.unite.ai/soci-launches-local-marketing-workflows-for-ai-agents-and-teams/)
   - SOCi 于 2026 年 12 月 8 日推出 LVI Studio 和客户之声（Voice of Customer），将门店级可见度评分与客户反馈分析打通，供 AI 智能体和营销团队使用。这些产品解决了多门店品牌的实际痛点：仪表盘可以识别哪些门店表现不佳，但仍需有人在各门店完成后续工作。这既是规模问题，也是衡量问题。
 - `01:03` **解封起诉书将邵书伟列入英伟达服务器转运案**（原文：Unsealed Indictment Adds Shuwei Shao to Nvidia Server Diversion Case） — *Unite.AI* · [阅读原文](https://www.unite.ai/unsealed-indictment-adds-shuwei-shao-to-nvidia-server-diversion-case/)
-  - 据美联社报道，2026 年 12 月 8 日解封的一份更新版联邦起诉书，新增中国一家电子公司首席执行官兼所有者邵书伟（Shuwei “Sam” Shao）为被告。检方指控以 Megaspeed 名义将搭载英伟达芯片的超微（Super Micro）服务器转运至中国。新指控称他负责为服务器采购提供资金并协调运往中国；据信他目前在中国，未被美国羁押。
+  - 据美联社报道，2026 年 12 月 8 日解封的一份更新版联邦起诉书，新增中国一家电子公司首席执行官兼所有者邵书伟（Shuwei 「Sam」 Shao）为被告。检方指控以 Megaspeed 名义将搭载英伟达芯片的超微（Super Micro）服务器转运至中国。新指控称他负责为服务器采购提供资金并协调运往中国；据信他目前在中国，未被美国羁押。
 - `01:00` **美国指控三名男子挪用英伟达 GPU 转售给 Megaspeed**（原文：US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/)
   - 三名男子被指控违反《出口管制改革法案》、共谋走私货物以及共谋欺骗美国。
 - `01:00` **《宝可梦 GO》缔造者打造出映射真实世界的 AI 模型**（原文：The creator of Pokémon Go has built an AI model that mirrors the real world） — *MIT Tech Review* · [阅读原文](https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/)
@@ -1037,7 +1037,7 @@
 - `00:46` **Meta 发布 Muse Ember 1.1：价格更低、智能体评分更高**（原文：Meta Releases Muse Ember 1.1 With Lower Prices and Higher Agent Scores） — *Unite.AI* · [阅读原文](https://www.unite.ai/meta-releases-muse-ember-1-1-with-lower-prices-and-higher-agent-scores/)
   - 2026 年 12 月 8 日，Meta AI Research 发布 Muse Ember 1.1，在降低 token 价格的同时，据公司称在智能体、编程和多模态任务上均有提升。该模型已在 Muse Code 和 Meta Model API 上架，模型名为 muse-ember-1.1，2026 年 12 月 15 日前免费；此后输入每百万 token 0.07 美元、输出每百万 token…
 - `00:37` **旅行 AI 应该从一次糟糕的夜晚学到什么**（原文：What Travel AI Should Learn From a Bad Night Out） — *Unite.AI* · [阅读原文](https://www.unite.ai/ai-travel-assistants-traveler-preferences/)
-  - “太吵了。”假设我在酒吧和朋友叙旧后留下这样一条备注。我们隔着桌子几乎听不见对方说话。我的旅行助手却把这理解成我不喜欢吵闹的地方。下次旅行时，我明明想去跳舞，它却把一家我可能会喜欢的俱乐部排除在外。我只是在告诉它那晚哪里出了问题，它却把这当成了关于我的一条长期规则。11 月，OpenAI 收购了 AI 旅行服务 Odessia——该服务可以规划并预订行程，但随后已停止运营。
+  - 「太吵了。」假设我在酒吧和朋友叙旧后留下这样一条备注。我们隔着桌子几乎听不见对方说话。我的旅行助手却把这理解成我不喜欢吵闹的地方。下次旅行时，我明明想去跳舞，它却把一家我可能会喜欢的俱乐部排除在外。我只是在告诉它那晚哪里出了问题，它却把这当成了关于我的一条长期规则。11 月，OpenAI 收购了 AI 旅行服务 Odessia——该服务可以规划并预订行程，但随后已停止运营。
 - `00:36` **Netwrix 1Secure 测试版梳理企业 AI 智能体的访问权限**（原文：Netwrix 1Secure Beta Maps What Enterprise AI Agents Can Access） — *Unite.AI* · [阅读原文](https://www.unite.ai/netwrix-1secure-ai-agent-access-inventory/)
   - Netwrix 正在测试一项只读清单功能，可跨 30 多个平台将 AI 智能体与其负责人、凭证和数据权限关联起来。
 - `00:35` **NVIDIA 向全球员工推出 Perplexity Computer**（原文：NVIDIA Rolls Out Perplexity Computer to Employees Worldwide） — *Unite.AI* · [阅读原文](https://www.unite.ai/nvidia-rolls-out-perplexity-computer-to-employees-worldwide/)
@@ -1049,7 +1049,7 @@
 - `00:26` **Templafy 首席销售官兼美洲区总经理 Jean-Marc Chanoine 访谈**（原文：Jean-Marc Chanoine, Chief Sales Officer and GM of Americas at Templafy – Interview Series） — *Unite.AI* · [阅读原文](https://www.unite.ai/jean-marc-chanoine-chief-sales-officer-and-gm-of-americas-at-templafy-interview-series/)
   - Jean-Marc Chanoine 现任 Templafy 首席销售官兼美洲区总经理。他曾是美国海军军法署（JAG）律师和埃森哲战略顾问，凭借法律、商业与企业转型经验，应对 AI 融入日常业务工作流的挑战。他的工作重点是帮助各类组织把 AI 生成的内容转化为可靠、可用的商业文档。
 - `00:20` **Furl 新增分阶段 Windows 补丁推送与安装验证**（原文：Furl Adds Staged Windows Patching With Install Verification） — *Unite.AI* · [阅读原文](https://www.unite.ai/furl-windows-patching-staged-rollouts-verification/)
-  - Furl 在其终端修复平台中加入了 Windows 操作系统补丁管理，让 IT 与安全团队可以在同一处规划、推送并验证常规 Windows 更新，就像管理其他修复项一样。该公司于 12 月 8 日宣布这一功能，恰逢微软每月的“补丁星期二”。Furl 表示，Windows 是其首个直接提供补丁的操作系统。关键并不是软件能替你点击一次 Windows 更新里的“安装”。
+  - Furl 在其终端修复平台中加入了 Windows 操作系统补丁管理，让 IT 与安全团队可以在同一处规划、推送并验证常规 Windows 更新，就像管理其他修复项一样。该公司于 12 月 8 日宣布这一功能，恰逢微软每月的「补丁星期二」。Furl 表示，Windows 是其首个直接提供补丁的操作系统。关键并不是软件能替你点击一次 Windows 更新里的「安装」。
 - `00:17` **Formal 完成 3500 万美元 A 轮融资，扩展 AI 智能体访问控制**（原文：Formal Raises $35M Series A to Expand AI Agent Access Controls） — *Unite.AI* · [阅读原文](https://www.unite.ai/formal-raises-35m-series-a-to-expand-ai-agent-access-controls/)
   - Formal 于 2026 年 12 月 8 日宣布完成由 Andreessen Horowitz 领投的 3500 万美元 A 轮融资，用于扩展其网络安全平台——该平台管理 AI 智能体与员工在企业系统中可以访问和操作的内容。Thrive Capital、Y Combinator 和 Definition Capital 也参与本轮。
 - `00:15` **LeapXpert 推出面向客户沟通的受管控 AI 智能体**（原文：LeapXpert Announces Governed AI Agents for Client Messaging） — *Unite.AI* · [阅读原文](https://www.unite.ai/leapxpert-announces-governed-ai-agents-for-client-messaging/)
@@ -1276,7 +1276,7 @@
 - `06:09` **NVIDIA 开放模型邀请研究者在各领域开疆拓土**（原文：NVIDIA Open Models Invite Researchers to Break Ground Across Fields） — *NVIDIA Blog* · [阅读原文](https://blogs.nvidia.com/blog/neurips-open-models-research/)
   - 研究者最有能力解决长期困扰各自领域的问题。在顶级机器学习会议之一 NeurIPS 上，NVIDIA 为研究者提供可自主掌控与改造的开放模型，帮助他们应对这些挑战。会议将持续至 12 月 12 日（周六），在悉尼举行，并在亚特兰大与巴黎设有卫星活动。
 - `05:46` **用 Cohere Transcribe 2 实现实时转录的网页应用**（原文：A web app for running live transcription through Cohere Transcribe 2） — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Dec/7/transcribe-2/)
-  - Cohere 今晨发布新一代 Transcribe 2 语音转文字模型：全量版与「nano」版两款，均采用 Apache 2.0 许可。作者借助 Claude Opus 5.5 搭建了一个网页应用，把模型升级为支持实时转录；新模型在 Hugging Face OpenASR 排行榜上表现优异，全量模型 4.32GB，nano 版仅 933MB。
+  - Cohere 今晨发布新一代 Transcribe 2 语音转文字模型：全量版与「nano」版两款，均采用 Apache 2.0 许可。作者借助 Claude Opus 5.5 搭建了一个网页应用，把模型升级为支持实时转录；新模型在 Hugging Face OpenASR 排行榜上表现优异，全量模型 4.32 GB，nano 版仅 933 MB。
 - `05:46` **AMD 收购 Robotec.ai，将机器人仿真与自身硬件打通**（原文：AMD Acquires Robotec.ai to Link Robotics Simulation with Its Hardware） — *Unite.AI* · [阅读原文](https://www.unite.ai/amd-acquires-robotec-ai-to-link-robotics-simulation-with-its-hardware/)
   - AMD 于 2026 年 12 月 7 日宣布收购总部位于华沙的机器人仿真公司 Robotec.ai。此次收购通过引入仿真技术，扩展了 AMD 的具身智能（物理 AI）布局，旨在加速在 AMD 硬件上开发和部署机器人与自主系统，并让测试环节更贴近硬件设计。
 - `05:43` **NVIDIA 收购 Mellanox 的保密条款引发出口管制审视**（原文：Nvidia’s Confidential Mellanox Terms Draw Export-Control Scrutiny） — *Unite.AI* · [阅读原文](https://www.unite.ai/nvidias-confidential-mellanox-terms-draw-export-control-scrutiny/)
@@ -1302,7 +1302,7 @@
 - `04:00` **Suno 推出新标签，重新界定「AI 生成音乐」的边界**（原文：Suno wants to redefine what counts as AI-generated music with new label） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/)
   - 新标签并不表示创作过程中完全没有使用 AI 或仅少量使用。
 - `03:02` **伊朗称缴获了在霍尔木兹海峡附近救起 F-16 飞行员的美军无人艇**（原文：Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz） — *Ars Technica* · [阅读原文](https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/)
-  - 在 F-16 战机被美军另一架战机误击落后，一艘美军无人艇成功从霍尔木兹海峡附近海域救起了飞行员。不过，伊朗如今声称缴获了参与救援的无人艇。据美军中央司令部（CENTCOM）在社交媒体上的帖文，这起事件发生于 12 月 4 日，当时美军正在应对伊朗“针对商业航运及霍尔木兹海峡内外美军出动的多架无人机与导弹威胁”。美方将飞行员被迫弹射逃生归因于“另一架美国飞机的错误瞄准”，飞行员获救后“状况良好”。
+  - 在 F-16 战机被美军另一架战机误击落后，一艘美军无人艇成功从霍尔木兹海峡附近海域救起了飞行员。不过，伊朗如今声称缴获了参与救援的无人艇。据美军中央司令部（CENTCOM）在社交媒体上的帖文，这起事件发生于 12 月 4 日，当时美军正在应对伊朗「针对商业航运及霍尔木兹海峡内外美军出动的多架无人机与导弹威胁」。美方将飞行员被迫弹射逃生归因于「另一架美国飞机的错误瞄准」，飞行员获救后「状况良好」。
 - `02:44` **OpenAI 承诺支持 AI 智能体互操作上下文标准**（原文：OpenAI Commits to Interoperable Context Standards for AI Agents） — *Unite.AI* · [阅读原文](https://www.unite.ai/openai-commits-to-interoperable-context-standards-for-ai-agents/)
   - OpenAI、Notion、微软与 NVIDIA 于 2026 年 12 月 7 日发表联合信，承诺制定标准，让客户能够在不同 AI 智能体之间携带信息与指令。「互操作上下文」（Interoperable Context）倡议既是一项标准承诺，也邀请各方加入工作组，同时明确将该提案限定为特定形式的信息，而非所有类型的智能体数据。
 - `02:36` **更多美国企业将裁员归咎于 AI，尽管经济状况仍是首要原因**（原文：More US companies are blaming AI for layoffs, though economic conditions remain the top driver） — *The Decoder* · [阅读原文](https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/)
@@ -1597,7 +1597,7 @@
 - `18:50` **OpenAI 否认马丁·施克里利对 P=BQP 证据的无证指控，这可能威胁到 RSA 和比特币加密**（原文：OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption） — *The Decoder* · [阅读原文](https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/)
   - 马丁·施克里利声称，OpenAI 向美国情报机构报告了 P=BQP 的证据，这可能会质疑加密市场的安全性。OpenAI 研究人员丹·罗伯茨和马克·陈立即否认了这一说法。仅仅这些无证据的谣言，可能会进一步压力已经被击败的比特币市场和科技股票。
 - `18:30` **Anthropic 拒绝后，利亚姆·伯恩寻求保密的 METR 报告**（原文：Liam Byrne Seeks Confidential METR Report After Anthropic Refusal） — *Unite.AI* · [阅读原文](https://www.unite.ai/liam-byrne-seeks-confidential-metr-report-after-anthropic-refusal/)
-  - 英国下议院商业、创新、科学与贸易委员会主席利亚姆·伯恩（Liam Byrne）于 2026 年12 月 4 日要求 Anthropic 在 12 月 11 日前以保密方式提供独立评估机构 METR 的未删节评估报告；此前该公司拒绝向议员提供该报告或其被遗漏的材料。
+  - 英国下议院商业、创新、科学与贸易委员会主席利亚姆·伯恩（Liam Byrne）于 2026 年 12 月 4 日要求 Anthropic 在 12 月 11 日前以保密方式提供独立评估机构 METR 的未删节评估报告；此前该公司拒绝向议员提供该报告或其被遗漏的材料。
 - `18:29` **现在 OpenAI 最新的 AI 模型可以在没有人帮助的情况下突破一个复杂的模拟网络**（原文：OpenAI's latest AI models can now break into a complex simulated network without any human help） — *The Decoder* · [阅读原文](https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/)
   - 英国人工智能安全研究所花了五个月的时间构建了迄今为止最艰难的模拟网络。OpenAI 的 GPT-6 Astra 和 GPT-6.2 Astra 都在第一次尝试上没有人帮助的情况下破解了它。GPT-6.2 Astra 在所有 12 个运行中都取得了成功。其最快的运行时间仅仅花了五个小时，成本约为 50 美元。GPT-5.6 Sol 每次都失败了。
 - `18:12` **Anthropic 拒绝向英国议会提交未经编辑的 METR 安全报告**（原文：Anthropic refuses to give the UK Parliament an unredacted METR safety report） — *The Decoder* · [阅读原文](https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/)
@@ -1738,7 +1738,7 @@
 - `19:24` **GA-Alliance 计划在 80 个国家逐步推广 Harvey 法律 AI**（原文：GA-Alliance Plans Gradual Rollout of Harvey’s Legal AI in 80 Countries） — *Unite.AI* · [阅读原文](https://www.unite.ai/ga-alliance-plans-gradual-rollout-of-harveys-legal-ai-in-80-countries/)
   - GA-Alliance 于 2026 年 12 月 4 日宣布，已选择 Harvey 的法律 AI 平台，在其国际法律与税务网络中逐步推广。该部署将服务于覆盖六大洲 80 个国家、逾 2,600 名专业人员的网络。两家公司称，这项分阶段推广计划可能是同类法律 AI 中地理覆盖范围最广的部署之一；GA-Alliance 的网络正朝着 100 个国家的规模扩张。
 - `19:23` **报道称：潜在 IPO 前，OpenAI 营收较自身预测低近 20%**（原文：OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says） — *The Decoder* · [阅读原文](https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/)
-  - OpenAI 的营收比内部预测低了近 20%。由于 GPT-6.2 发布表现疲软，其年化收入停滞在500 亿美元。与此同时，竞争对手 Anthropic 在 IPO 中融资 810 亿美元。
+  - OpenAI 的营收比内部预测低了近 20%。由于 GPT-6.2 发布表现疲软，其年化收入停滞在 500 亿美元。与此同时，竞争对手 Anthropic 在 IPO 中融资 810 亿美元。
 - `19:00` **这个圣诞节，人工智能儿童玩具将接近灭绝**（原文：AI Kids Toys Are Close to Extinction This Christmas） — *Wired* · [阅读原文](https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/)
   - 在 Amazon 上删除，在纽约和加利福尼亚很快被禁止，并转向老年人，人工智能玩具制造商没有太多的节日欢乐。
 - `19:00` **AI 智能体的模型路由：用 Python 将每一步交给合适的大模型**（原文：Model Routing for AI Agents: Send Each Step to the Right LLM in Python） — *ML Mastery* · [阅读原文](https://machinelearningmastery.com/model-routing-for-ai-agents-send-each-step-to-the-right-llm-in-python/)
@@ -2023,7 +2023,7 @@
 - `21:41` **Salesforce 为企业推出智能体身份与智能体记忆**（原文：Salesforce Introduces Agent Identity and Agent Memory for Enterprises） — *Unite.AI* · [阅读原文](https://www.unite.ai/salesforce-introduces-agent-identity-and-agent-memory-for-enterprises/)
   - Salesforce 于 2026 年 12 月 3 日推出智能体身份（Agent Identity）与智能体记忆（Agent Memory）基础设施，为企业 AI 智能体提供独立身份、限定权限与共享业务上下文。公司称已有超过 100 家早期采用客户使用这些能力，可支持 Salesforce 及第三方 AI 体验中的智能体。此次发布旨在解决企业智能体部署中基础设施重复建设的问题。
 - `21:40` **Salesforce 向 AI 原生应用开发者开放 AIforce 生态**（原文：Salesforce Opens AIforce Ecosystem to AI-Native App Builders） — *Unite.AI* · [阅读原文](https://www.unite.ai/salesforce-opens-aiforce-ecosystem-to-ai-native-app-builders/)
-  - Salesforce 于 2026 年 12 月 3 日宣布扩展其 AIforce 生态，允许 Legora、Lovable、Gamma、Replit、Vercel 等合作伙伴将 Salesforce 的客户智能、业务流程与受治理的操作带入自己的AI 应用。
+  - Salesforce 于 2026 年 12 月 3 日宣布扩展其 AIforce 生态，允许 Legora、Lovable、Gamma、Replit、Vercel 等合作伙伴将 Salesforce 的客户智能、业务流程与受治理的操作带入自己的 AI 应用。
 - `21:30` **Cato 研究发现 Microsoft 365 Copilot 中三个已修复的数据暴露漏洞**（原文：Cato Research Finds Three Patched Data Exposure Flaws in Microsoft 365 Copilot） — *Unite.AI* · [阅读原文](https://www.unite.ai/cato-microsoft-365-copilot-data-exposure-research/)
   - Cato 表示，Microsoft 已修复其报告的 Microsoft 365 Copilot 三个漏洞。该研究指出，对 AI 助手而言，权限与审计控制仍然至关重要。
 - `21:28` **Anthropic 计划在印度设立前沿 AI 实验室，服务公共部门**（原文：Anthropic Plans Frontier AI Lab in India for Public-Sector Work） — *Unite.AI* · [阅读原文](https://www.unite.ai/anthropic-plans-frontier-ai-lab-in-india-for-public-sector-work/)
@@ -2041,7 +2041,7 @@
 - `21:00` **DigitalOcean MicroVMs 以隔离、可恢复的虚拟机简化智能体工作流**（原文：DigitalOcean MicroVMs Simplify Agentic Workflows with Isolated, Resumable Virtual Machines） — *InfoQ AI* · [阅读原文](https://www.infoq.com/news/2026/12/digitalocean-microvms/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering)
   - DigitalOcean MicroVMs 现已正式可用，提供快速、隔离、按需的虚拟机，专为 AI 智能体、编码平台及其他需要安全计算环境的工作负载设计，可暂停与恢复，且无需为空闲算力付费。
 - `20:40` **Cloudflare 将全面后量子迁移目标提前两年**（原文：Cloudflare Accelerates Full Post-Quantum Migration by Two Years） — *Unite.AI* · [阅读原文](https://www.unite.ai/cloudflare-accelerates-full-post-quantum-migration-by-two-years/)
-  - Cloudflare 于 2026 年 12 月 3 日宣布，将在 2027 年底前让所有产品与内部基础设施全面完成后量子化，较此前设定的 2029 年目标提前两年。关键供应商也将被要求采用后量子密码保护 Cloudflare 的数据。公司将此次加速归因于自身风险评估及政府 2026 年12 月 2 日的声明。
+  - Cloudflare 于 2026 年 12 月 3 日宣布，将在 2027 年底前让所有产品与内部基础设施全面完成后量子化，较此前设定的 2029 年目标提前两年。关键供应商也将被要求采用后量子密码保护 Cloudflare 的数据。公司将此次加速归因于自身风险评估及政府 2026 年 12 月 2 日的声明。
 - `20:29` **Scale AI 为 Simpson Thacher 律所定制私募基金附函工具**（原文：Scale AI Develops Custom Side-Letter Tool for Simpson Thacher） — *Unite.AI* · [阅读原文](https://www.unite.ai/scale-ai-develops-custom-side-letter-tool-for-simpson-thacher/)
   - Scale AI 于 2026 年 12 月 3 日宣布与律师事务所 Simpson Thacher & Bartlett 合作，为其打造定制 AI 产品，首款是私募基金设立用的附函（side-letter）工具。公司初步估计，该工具可将首稿撰写时间缩短最多 50%。首批产品面向私募股权基金募集过程中文档工作量大的环节。
 - `20:15` **GPTZero：所扫描的 LinkedIn 帖子中 41.6% 被判定为 AI 生成**（原文：GPTZero Flags 41.6% of LinkedIn Posts Scanned as AI-Written） — *Unite.AI* · [阅读原文](https://www.unite.ai/gptzero-flags-41-6-of-linkedin-posts-scanned-as-ai-written/)
@@ -2446,7 +2446,7 @@
 - `06:12` **NVIDIA 的 Ian Buck：美国超级智能基础设施正在本土建设，并走向轨道**（原文：NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit） — *NVIDIA Blog* · [阅读原文](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)
   - NVIDIA 的 Ian Buck 周二在华盛顿特区 GTC 大会上表示，公司明年将把 Vera Rubin 超级计算机送入轨道。Buck 发布了 NVIDIA Kyber Galaxy——与 SpaceX 联合重新设计、面向轨道计算的完整 Vera Rubin NVL72 系统，计划 2027 年发射。
 - `06:00` **儿童、AI 与聊天机器人**（原文：Children, AI, and chatbots） — *MIT News AI* · [阅读原文](https://news.mit.edu/2026/children-ai-and-chatbots-1201)
-  - 近期举办的阿瑟·米勒科学与伦理讲座聚焦具备人工智能能力的儿童玩具的最新进展，及其对童年与社会的影响。题为「人工伙伴：AI 玩具对童年未来意味着什么」的活动于 10 月 26 日周一在 MIT 欢迎中心举行，包含研究报告与小组讨论，由 MIT 科学、技术与社会（STS）项目教授兼负责人Eden Medina 主持。活动汇聚了来自产业界与学术界的领袖，共同探讨人工智能、AI 安全以及该技术的有效使用。
+  - 近期举办的阿瑟·米勒科学与伦理讲座聚焦具备人工智能能力的儿童玩具的最新进展，及其对童年与社会的影响。题为「人工伙伴：AI 玩具对童年未来意味着什么」的活动于 10 月 26 日周一在 MIT 欢迎中心举行，包含研究报告与小组讨论，由 MIT 科学、技术与社会（STS）项目教授兼负责人 Eden Medina 主持。
 - `05:58` **工作空间模型让机器人拥有轻量级长期记忆**（原文：Workspace Models Give Robots Lightweight Long-Term Memory） — *Unite.AI* · [阅读原文](https://www.unite.ai/workspace-models-give-robots-lightweight-long-term-memory/)
   - 据 MIT News 于 2026 年 12 月 1 日报道，MIT 与卡内基梅隆大学的研究人员开发了「工作空间模型」（Workspace Models），将视觉语言推理从部署阶段前移到训练阶段，使机器人能够回忆先前的观察并快速反应。在仿真与真实世界的机械臂测试中，该系统拾取并收纳方块的成功率约为 92%，解决了内存密集型操作中的一项权衡难题。
 - `05:35` **新型记忆机制帮助机器人学习复杂技能**（原文：A new form of memory helps robots learn complex skills） — *MIT News AI* · [阅读原文](https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201)
@@ -2641,7 +2641,7 @@
 - `23:52` **Exaforce 联合创始人兼工程负责人 Devesh Mittal 访谈**（原文：Devesh Mittal, Co-Founder and Head of Engineering at Exaforce – Interview Series） — *Unite.AI* · [阅读原文](https://www.unite.ai/devesh-mittal-co-founder-and-head-of-engineering-at-exaforce-interview-series/)
   - Devesh Mittal 是 Exaforce 的联合创始人兼工程负责人。他的职业经历涵盖 ASIC 设计、网络、云基础设施与应用安全，曾在爱立信、NVIDIA、Volterra 和 F5 任职。这些经验塑造了他的关注点：围绕经过验证的数据、身份上下文，以及模型推理与生产动作之间的清晰边界，构建可靠的 AI 安全系统。
 - `23:51` **Tempus AI 完成收购 Personalis，扩展 AI 癌症监测能力**（原文：Tempus AI Closes Personalis Deal to Expand AI Cancer Monitoring） — *Unite.AI* · [阅读原文](https://www.unite.ai/tempus-ai-closes-personalis-deal-to-expand-ai-cancer-monitoring/)
-  - Tempus AI 于 2026 年 12 月 1 日宣布完成对 Personalis 的收购，将这家癌症检测公司的「肿瘤知情微小残留病灶」技术纳入其 AI 驱动的精准肿瘤学平台。Tempus 支付约6 亿美元现金，并发行约 9 亿美元的 A 类普通股。Personalis 的 NeXT Personal 检测旨在发现循环肿瘤DNA 的微量痕迹。
+  - Tempus AI 于 2026 年 12 月 1 日宣布完成对 Personalis 的收购，将这家癌症检测公司的「肿瘤知情微小残留病灶」技术纳入其 AI 驱动的精准肿瘤学平台。Tempus 支付约 6 亿美元现金，并发行约 9 亿美元的 A 类普通股。Personalis 的 NeXT Personal 检测旨在发现循环肿瘤 DNA 的微量痕迹。
 - `23:51` **MCG Health 推出 AI 工具，自动起草医疗必要性申诉信**（原文：MCG Health Launches AI Tool to Draft Medical-Necessity Appeals） — *Unite.AI* · [阅读原文](https://www.unite.ai/mcg-health-launches-ai-tool-to-draft-medical-necessity-appeals/)
   - MCG Health 于 2026 年 12 月 1 日推出 MCG Indicia Appeals——一款辅助性 AI 软件，可为医院起草针对「医疗必要性」拒赔的申诉信。MCG 表示，该软件能在五分钟内把电子健康记录（EHR）中的临床与行政信息转化为草稿，最终批准权仍由人工审核者掌握。软件直接从 EHR 提取患者就诊细节，并让每份草稿与 MCG 护理指南中的最新证据保持一致。
 - `23:44` **VEYRA Capital 风险合伙人 Konstantin Katsev 访谈**（原文：Konstantin Katsev, Venture Partner at VEYRA Capital – Interview Series） — *Unite.AI* · [阅读原文](https://www.unite.ai/konstantin-katsev-venture-partner-at-veyra-capital-interview-series/)
@@ -2674,8 +2674,8 @@
   - 癌症中心联盟美国国家综合癌症网络（NCCN）于 2026 年 12 月 1 日宣布，已在 NCCN 指南导航器中新增 AI 聊天功能，推出每年 180 美元的 Navigator Plus AI 订阅，并引入一套将指南内容连接至外部平台的工具。用户可用对话方式提出关于临床问题或特定患者情境的疑问，而不必构建结构化检索。
 - `22:46` **AI 经济需要电工，而你的分析师变不成电工**（原文：The AI Economy Needs Electricians. Your Analysts Can’t Become Them.） — *Unite.AI* · [阅读原文](https://www.unite.ai/ai-data-center-jobs-workforce-skills-gap/)
   - 在关于 AI 取代人类工作的种种讨论中，我们忽略了维持 AI 运转需要多少人力——其中许多人从未写过一行代码。我在 2015 年开设 SPECTRAFORCE 旧金山办事处时，科技圈的人才话题还集中在软件工程师，以及你能以多快速度招到他们。科技巨头在员工福利上竞相加码，甚至提供睡眠舱来吸引顶尖人才，伴随的是在电脑前漫长而艰辛的夜晚。
-- `22:40` **Supermicro 在 1U VAST DBox 中装入 2.95PB 原始存储，面向 AI**（原文：Supermicro Packs 2.95PB of Raw Storage for AI in a 1U VAST DBox） — *Unite.AI* · [阅读原文](https://www.unite.ai/supermicro-packs-2-95pb-of-raw-storage-for-ai-in-a-1u-vast-dbox/)
-  - Supermicro 于 2026 年 12 月 1 日宣布推出一款 1U（单机架单元）全闪存存储服务器，与 VAST Data 共同设计，用于运行 VAST AI 操作系统，为大规模 AI 与企业工作负载提供 2.95PB 原始容量。此次发布延续了两家公司多年的合作，并将 DBox 纳入 Supermicro 的数据中心构件解决方案产品组合。
+- `22:40` **Supermicro 在 1U VAST DBox 中装入 2.95 PB 原始存储，面向 AI**（原文：Supermicro Packs 2.95PB of Raw Storage for AI in a 1U VAST DBox） — *Unite.AI* · [阅读原文](https://www.unite.ai/supermicro-packs-2-95pb-of-raw-storage-for-ai-in-a-1u-vast-dbox/)
+  - Supermicro 于 2026 年 12 月 1 日宣布推出一款 1U（单机架单元）全闪存存储服务器，与 VAST Data 共同设计，用于运行 VAST AI 操作系统，为大规模 AI 与企业工作负载提供 2.95 PB 原始容量。此次发布延续了两家公司多年的合作，并将 DBox 纳入 Supermicro 的数据中心构件解决方案产品组合。
 - `22:24` **AWS 将通过 AI 工厂在客户数据中心提供 Claude**（原文：AWS to Offer Claude in Customer Data Centers Through AI Factories） — *Unite.AI* · [阅读原文](https://www.unite.ai/aws-to-offer-claude-in-customer-data-centers-through-ai-factories/)
   - 据 TechCrunch 于 2026 年 12 月 1 日报道，亚马逊云科技（AWS）与 Anthropic 在 AWS re:Invent 上宣布，企业将首次能够通过 AWS AI 工厂与 Amazon Bedrock 在自己的数据中心运行 Claude。
 - `22:08` **语义探索陷入停滞之际，闭环 LLM 系统仍在不断添加新词**（原文：Closed-Loop LLM Systems Add Words as Semantic Exploration Stalls） — *Unite.AI* · [阅读原文](https://www.unite.ai/closed-loop-llm-systems-add-words-as-semantic-exploration-stalls/)
@@ -2753,7 +2753,7 @@
 - `19:00` **Hunter Schafer 与 Michelle Yeoh 成为科幻片新宠搭档**（原文：Hunter Schafer and Michelle Yeoh Are Sci-Fi’s New Favorite Duo） — *Wired* · [阅读原文](https://www.wired.com/story/hunter-schafer-and-michelle-yeoh-blade-runner-2099/)
   - 在《银翼杀手 2099》（Blade Runner 2099）中，主演 Hunter Schafer 与 Michelle Yeoh 为一部科幻经典注入了全新活力。
 - `19:00` **《银翼杀手 2099》如何重塑科幻最具标志性的世界之一：幕后故事**（原文：The Inside Story of How ‘Blade Runner 2099’ Re-Creates One of Sci-Fi’s Most Iconic Worlds） — *Wired* · [阅读原文](https://www.wired.com/story/blade-runner-2099-behind-the-scenes/)
-  - 雷德利·斯科特（Ridley Scott）与丹尼斯·维伦纽瓦（Denis Villeneuve）拍出了两部视觉风格截然不同的电影。剧集主创 Silka Luisa 希望《银翼杀手 2099》呈现出一种“阳光黑色电影”（sunshine noir）的质感。秘诀是什么？不用 AI。
+  - 雷德利·斯科特（Ridley Scott）与丹尼斯·维伦纽瓦（Denis Villeneuve）拍出了两部视觉风格截然不同的电影。剧集主创 Silka Luisa 希望《银翼杀手 2099》呈现出一种「阳光黑色电影」（sunshine noir）的质感。秘诀是什么？不用 AI。
 - `19:00` **介绍：人工智能首先，质量总是：Agentic SDLC 采用案例研究**（原文：Presentation: AI First, Quality Always: Agentic SDLC Adoption Case Study） — *InfoQ AI* · [阅读原文](https://www.infoq.com/presentations/red-hat-agentic-ai-sdlc/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering)
   - 凯瑟琳·维克斯（Catherine Weeks）讨论了红帽在 SDLC 中扩展智能体 AI 的框架。她分享了工程团队如何在组织，团队和个人层中平衡 Copilot 和自动人工智能工厂——自动化了痛苦的瓶颈，比如超大型 RFEs，同时使用定制的评估带，沙盒和人内/循环控制，以确保速度永远不会损害软件质量。
 - `19:00` **论证工程路线图**（原文：LLM Inference Engineering Roadmap） — *ML Mastery* · [阅读原文](https://machinelearningmastery.com/llm-inference-engineering-roadmap/)
@@ -2761,18 +2761,18 @@
 - `18:57` **NVIDIA 将工业 AI 拓展至全美工厂与供应链**（原文：NVIDIA Expands Industrial AI Across US Factories and Supply Chains） — *Unite.AI* · [阅读原文](https://www.unite.ai/nvidia-expands-industrial-ai-across-us-factories-and-supply-chains/)
   - NVIDIA 于 2026 年 12 月 1 日宣布与软件和制造合作伙伴达成新的工业 AI 部署与制造项目，并公布了在美国生产价值最高达 5000 亿美元先进计算基础设施的计划。该公告涵盖工程软件、工厂规划与生产线检测，以及半导体制造、先进封装、光学组件、计算系统和模块化基础设施等领域。
 - `18:48` **NVIDIA 推出 cuPlasma，加速聚变能源模拟**（原文：NVIDIA Introduces cuPlasma to Speed Fusion Energy Simulations） — *Unite.AI* · [阅读原文](https://www.unite.ai/nvidia-introduces-cuplasma-to-speed-fusion-energy-simulations/)
-  - 2026 年 12 月 1 日，NVIDIA 推出 cuPlasma——一个用于模拟等离子体如何响应磁场与辐射的 CUDA-X 库，是其参与美国能源部“创世纪任务”（Genesis Mission）的工作之一。NVIDIA 称，在单个 GPU 上二维模拟速度最高可提升 60 倍。
+  - 2026 年 12 月 1 日，NVIDIA 推出 cuPlasma——一个用于模拟等离子体如何响应磁场与辐射的 CUDA-X 库，是其参与美国能源部「创世纪任务」（Genesis Mission）的工作之一。NVIDIA 称，在单个 GPU 上二维模拟速度最高可提升 60 倍。
 - `18:47` **NVIDIA 推出 Aerial Sense，为无线网络带来 AI 感知能力**（原文：NVIDIA Launches Aerial Sense to Bring AI Sensing to Wireless Networks） — *Unite.AI* · [阅读原文](https://www.unite.ai/nvidia-launches-aerial-sense-to-bring-ai-sensing-to-wireless-networks/)
   - NVIDIA 于 2026 年 12 月 1 日发布 Aerial Sense——一个开源产品组合，可从 5G 及未来的 6G 信号中提取信息，无需专用雷达硬件即可检测、跟踪和定位物体。开发者可使用其软件、开发工具、数据集和示例应用构建并评估感知服务。
-- `18:37` **OpenAI 警告：Anthropic 模型发现理论弱点，AI 加密突破或“熔化”互联网**（原文：OpenAI warns an AI encryption breakthrough could melt the internet as Anthropic's models find a theoretical weakness） — *The Decoder* · [阅读原文](https://the-decoder.com/openai-warns-an-ai-encryption-breakthrough-could-melt-the-internet-as-anthropics-models-find-a-theoretical-weakness/)
-  - Anthropic 尚未发布的 Claude 模型攻克了一个支撑格密码学、已有 14 年历史的数学难题；格密码学被认为可抵御未来量子计算机的攻击。该攻击目前尚不具备实用性，但 OpenAI 研究负责人 Mark Chen 已于 11 月要求员工停止将 AI 用于密码学问题，并警告称突破可能“熔化互联网”。
+- `18:37` **OpenAI 警告：Anthropic 模型发现理论弱点，AI 加密突破或「熔化」互联网**（原文：OpenAI warns an AI encryption breakthrough could melt the internet as Anthropic's models find a theoretical weakness） — *The Decoder* · [阅读原文](https://the-decoder.com/openai-warns-an-ai-encryption-breakthrough-could-melt-the-internet-as-anthropics-models-find-a-theoretical-weakness/)
+  - Anthropic 尚未发布的 Claude 模型攻克了一个支撑格密码学、已有 14 年历史的数学难题；格密码学被认为可抵御未来量子计算机的攻击。该攻击目前尚不具备实用性，但 OpenAI 研究负责人 Mark Chen 已于 11 月要求员工停止将 AI 用于密码学问题，并警告称突破可能「熔化互联网」。
 - `18:36` **NVIDIA 与 SpaceX 联合设计 Kyber Galaxy，打造轨道 AI 数据中心**（原文：NVIDIA Codesigns Kyber Galaxy for Orbital AI Data Centers With SpaceX） — *Unite.AI* · [阅读原文](https://www.unite.ai/nvidia-codesigns-kyber-galaxy-for-orbital-ai-data-centers-with-spacex/)
   - NVIDIA 于 2026 年 12 月 1 日在华盛顿特区 GTC 大会上宣布全栈太空计算平台，其 Kyber Galaxy 基础设施与 SpaceX 联合设计，面向轨道数据中心。Kyber Galaxy 利用 NVLink 将 72 块 Rubin GPU 与 36 颗 Vera CPU 连接成单一加速系统，专为推理和卫星数据处理设计。
 - `18:34` **NVIDIA 预览 Nemotron 4 与 GR00T 2，扩展开放模型阵容**（原文：NVIDIA Previews Nemotron 4 and GR00T 2 in Open-Model Expansion） — *Unite.AI* · [阅读原文](https://www.unite.ai/nvidia-previews-nemotron-4-and-gr00t-2-in-open-model-expansion/)
   - NVIDIA 在 2026 年 12 月 1 日华盛顿特区 GTC 大会上发布面向企业智能体、机器人及其他行业的开放模型，以 Nemotron 4 和 GR00T 2 为首，并预计尚未发布的 Nemotron 4 Super 在编码、数学和多语言基准上吞吐量最高可提升 5 倍。Super 预计 2027 年初推出，随后是 Ultra 和 Lightning。
-- `18:25` **Anthropic 的“重磅”密码学突破，其实并无大碍**（原文：Anthropic’s bombshell cryptography breakthrough is kind of fine, actually） — *MIT Tech Review* · [阅读原文](https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/)
-  - Anthropic 公布了一项密码学新突破，可能对抵御量子计算机攻击的数据保护算法产生潜在影响。此前数日，AI 与安全研究人员一直猜测加密领域会出现“重磅”突破；这一消息对担心通信、医疗和全球金融业底层系统面临更直接风险的人来说，多少是一种宽慰。该实验室的突破在格密码学领域——将秘密隐藏在高维网格中，持有密钥时易于导航，没有密钥时则极难求解。
-- `18:24` **Tacit 发布“无声语音”耳机，用于私密 AI 输入**（原文：Tacit Unveils Silent-Speech Headphones for Private AI Input） — *Unite.AI* · [阅读原文](https://www.unite.ai/tacit-unveils-silent-speech-headphones-for-private-ai-input/)
+- `18:25` **Anthropic 的「重磅」密码学突破，其实并无大碍**（原文：Anthropic’s bombshell cryptography breakthrough is kind of fine, actually） — *MIT Tech Review* · [阅读原文](https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/)
+  - Anthropic 公布了一项密码学新突破，可能对抵御量子计算机攻击的数据保护算法产生潜在影响。此前数日，AI 与安全研究人员一直猜测加密领域会出现「重磅」突破；这一消息对担心通信、医疗和全球金融业底层系统面临更直接风险的人来说，多少是一种宽慰。该实验室的突破在格密码学领域——将秘密隐藏在高维网格中，持有密钥时易于导航，没有密钥时则极难求解。
+- `18:24` **Tacit 发布「无声语音」耳机，用于私密 AI 输入**（原文：Tacit Unveils Silent-Speech Headphones for Private AI Input） — *Unite.AI* · [阅读原文](https://www.unite.ai/tacit-unveils-silent-speech-headphones-for-private-ai-input/)
   - Tacit 于 2026 年 12 月 1 日宣布结束隐身状态，推出 Founder Edition 耳机，可将刻意做出的无声口型转换为文字、合成语音或计算机命令。这家旧金山初创公司还披露累计融资 9350 万美元，并开放了该设备的预订。这款头戴式耳机旨在让用户无需出声，即可在手机或电脑上起草消息、向 AI 助手发出提示、指挥智能体和编写代码。
 - `18:15` **Qureight 选用 CoreWeave 开发 3D 胸部影像基础模型**（原文：Qureight Selects CoreWeave for 3D Chest Imaging Foundation Model） — *Unite.AI* · [阅读原文](https://www.unite.ai/qureight-selects-coreweave-for-3d-chest-imaging-foundation-model/)
   - CoreWeave 于 2026 年 12 月 1 日宣布，Qureight 已选择其 AI 云平台开发用于肺部和心脏疾病研究的 3D 胸部影像基础模型。NVIDIA H100 GPU 将为这项工作提供支持，旨在加速影像生物标志物和临床试验终点的构建。两家公司在华盛顿特区 NVIDIA GTC 大会上公布了这一选择。
@@ -3169,7 +3169,7 @@
 - `10:54` **阿尔维卡云确保了昆士兰人工智能数据中心 2800 万美元的承诺**（原文：Arvica Cloud Secures US$28M Commitment for Queensland AI Data Centre） — *Unite.AI* · [阅读原文](https://www.unite.ai/arvica-cloud-secures-us-28m-commitment-for-queensland-ai-data-centre/)
   - 南太平洋（新加坡）能源技术集团于 2026 年 11 月 28 日宣布对阿尔维卡云进行了 2800 万美元的战略承诺，旨在为澳大利亚公司拟议的昆士兰人工智能数据中心进行投资，并扩大其企业计算业务。阿尔维卡尚未获得全部现金。
 - `06:06` **长上下文推理**（原文：Long-Context Inference） — *ML Mastery* · [阅读原文](https://machinelearningmastery.com/long-context-inference/)
-  - 概览 本文分为四部分：• 长上下文的成本 • 分块预填充（Chunked Prefill） • 长生命周期 KV 状态的管理 • 筛选有用上下文。「长上下文的成本」一节指出：对于包含 $N$ 个 token 的提示词，若要执行完整的因果注意力，预填充阶段需要计算一个 $N \times N$ 得分矩阵的三角部分。
+  - 概览本文分为四部分：• 长上下文的成本 • 分块预填充（Chunked Prefill） • 长生命周期 KV 状态的管理 • 筛选有用上下文。「长上下文的成本」一节指出：对于包含 $N$ 个 token 的提示词，若要执行完整的因果注意力，预填充阶段需要计算一个 $N \times N$ 得分矩阵的三角部分。
 - `04:45` **Anthropic 否认 Claude 被「训练去破坏工作」**（原文：Anthropic denies that Claude is ‘trained to sabotage work’） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/)
   - Anthropic 一直在回应外界对其聊天机器人 Claude 破坏某些类型工作的指控。
 - `02:54` **三星正在测试一项可改变已拍摄照片拍摄角度的功能**（原文：Samsung is testing a feature that changes the angle of photos you’ve already taken） — *The Verge* · [阅读原文](https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera)
@@ -6467,7 +6467,7 @@
 - `00:00` **范塔推出了人工智能治理，风险定量和整个工作的范塔智能体**（原文：Vanta launches AI Governance, Risk Quantification and a Vanta Agent for entire jobs） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/12/vanta-launches-ai-governance-risk-quantification-and-a-vanta-agent-for-entire-jobs/)
   - 符合性自动化公司 Vanta Inc. 今天推出了 AI Governance 瓦塔 by 瓦塔，该产品在其 Agentic Trust Platform 上表示为安全团队提供了公司每一个人工智能系统的单一视图。
 
-## 2026-11-12（周四）· 153 条
+## 2026-11-12（周四）· 138 条
 
 **当日要点**
 
@@ -6753,96 +6753,25 @@
   - 开发人工智能原生应用程序的企业正在发现，原始 GPU 容量仅占比方程的一半。随着 Kubernetes 用户从云原生转移到人工智能原生堆，问题正在从谁拥有最多的加速器转移到谁可以在全球范围内运行分布式，安全的工作负载。
 - `01:00` **一个初创公司希望用人工智能来打击人工智能生物武器**（原文：A Startup Wants to Fight AI Bioweapons With AI） — *Wired* · [阅读原文](https://www.wired.com/story/startup-fights-ai-bioweapons-with-ai/)
   - 激进数字学开发了一种模型，它称可以在没有互联网连接的情况下识别自然和人工智能发明的病原体。
-- `00:57` **对低代码与高代码智能体开发的网络安全策略**（原文：Cybersecurity Strategies for Low-Code vs. High-Code Agent Development） — *Unite.AI* · [阅读原文](https://www.unite.ai/cybersecurity-strategies-for-low-code-vs-high-code-agent-development/)
-  - 随着组织将 AI 智能体运作在商业系统中，开发速度和安全监督紧密联系在一起。低代码和高代码智能体开发的网络安全策略必须考虑到每个方法如何获得信息并实现行动。针对性保护措施可以解决这些差异，而共享治理使智能体活动与授权任务保持一致，随着部署扩大。
-- `00:55` **Decagon 引入 Alto 控制到控制语音智能体对话**（原文：Decagon Introduces Alto to Control Voice Agent Conversations） — *Unite.AI* · [阅读原文](https://www.unite.ai/decagon-introduces-alto-to-control-voice-agent-conversations/)
-  - 2026 年 11 月 11 日，Decagon 推出了 Alto，一个 Degon Labs 模型，它控制了其双重语音智能体的对话层，决定什么时候说话和什么说。该公司报告说，Alto 在现场客户电话上提高了分辨率超过五个百分点，同时在约 700 毫秒内提供平均响应。德卡贡说，在分辨率比较过程中，其他智能体的逻辑实际上没有改变。
-- `00:53` **人工智能（AI）学习平台的 HUMAN 和 VUZ 合作伙伴**（原文：HUMAIN and VUZ Partner on Immersive AI Learning Platform） — *Unite.AI* · [阅读原文](https://www.unite.ai/humain-and-vuz-partner-on-immersive-ai-learning-platform/)
-  - 人工智能公司 HUMAIN 于 2026 年 11 月 11 日宣布与沉浸式视频公司 VUZ 建立战略合作伙伴关系，以开发 HUMAIN+，一个专注于领导者，专业人士，教师和未来创新者的实际人工智能能力的流媒体和学习平台。这些公司利用合作的公开亮相，展示了他们所谓的第一个 HUMAIN+展览，让参观者对学习模式进行了早期的了解。
-- `00:46` **库伯尼特斯已经进入了安静的成熟，直到人工智能打开了门**（原文：Kubernetes had settled into quiet maturity until AI blew the doors back open） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/11/agent-substrate-how-kubernetes-became-foundation-ai-kubeconna/)
-  - 库伯尼特斯已经从一个成熟的集装箱管弦器成长为企业依赖人工智能运行的智能体基板。这一转变让旧的安全理念，如边界，同时提高了跨云的便携性。基础设施提供商正在竞争，使该基础更简单地部署和更安全地运行。广播公司
-- `00:30` **Google DeepMind 发布了新的先进机器人人工智能模型和下一代基因预测模型**（原文：Google DeepMind releases new advanced robotics AI model and next-generation gene prediction model） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/11/google-deepmind-releases-new-advanced-robotics-ai-model-and-next-generation-gene-prediction-model/)
-  - 阿尔法贝特公司的人工智能研究实验室，Google DeepMind，周二首次推出了下一代的 Gemini Robotics，该公司迄今为止最有能力的视觉语言行动模型，用于创建机器人技术的 AI 脑。
-- `00:27` **Salesforce sSFR-AutoR&D 自动化模型研究和验证**（原文：Salesforce’s SFR-AutoR&D Automates Model Research and Validation） — *Unite.AI* · [阅读原文](https://www.unite.ai/salesforces-sfr-autor-and-d-automates-model-research-and-validation/)
-  - Salesforce 于 2026 年 11 月 11 日推出了 SFR-AutoR&D，称其智能体在 80 小时内生产了 SFR-Embedding v4 而不是人类试验通常需要的几周。该系统旨在自主运行研究周期，既通过改变现有的代码基础，也通过开发和测试 AI 模型的新培训方法。这项工作不仅仅是独立的研究演示。
-- `00:25` **Google 介绍了构建协作 AI 空间的桌面**（原文：Google Introduces Tabletop for Building Collaborative AI Spaces） — *Unite.AI* · [阅读原文](https://www.unite.ai/google-introduces-tabletop-for-building-collaborative-ai-spaces/)
-  - 2026 年 11 月 11 日，Google 推出了 Tabletop，作为 Google 实验室的实验，该实验在共享空间内创建了定制的人工智能工具，用于实时组织规划，播放和协调。最初的部署通过等待列表进行。用户提供链接，文件和想法后，Tabletop 可以将提示到 @Tabletop 转化为互动工具；启动模板提供了另一个入口点。
-- `00:20` **AI 智能体像人类一样携带记忆和存储器，因此他们的数据需要在使用时受到保护**（原文：AI agents carry memory and storage like people, so their data needs guarding while in use） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/11/cloud-engineering-teams-must-protect-ai-agent-data-use-kubeconna/)
-  - 随着 AI 智能体在 Kubernetes 上投入生产，金融公司的云工程团队面临着一个无法解决的安全问题，仅仅是加密。集装箱编排已成为人工智能工作负载的默认基础，这些智能体使用的数据现在是主要目标。
-- `00:16` **黄仁勋的不良行为比看起来更常见吗？**（原文：Is Jensen Huang’s bad behavior more commonplace than it seems?） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/11/is-jensen-huangs-bad-behavior-more-commonplace-than-it-seems/)
-  - 行业中有很多高级人士知道这种情况正在发生，并且实际上正在宽恕它，一个投资情报顾问说。
-- `00:15` **LawVu 让五款 AI 工具在治理框架下接入 LegalOS 工作流**（原文：LawVu Gives Five AI Tools Governed Access to LegalOS Workflows） — *Unite.AI* · [阅读原文](https://www.unite.ai/lawvu-gives-five-ai-tools-governed-access-to-legalos-workflows/)
-  - 法律软件提供商 LawVu 于 2026 年 11 月 11 日宣布，现在五个企业和法律人工智能工具可以连接到其 LegalOS 平台：Anthropic 的 Claude，Microsoft Copilot，OpenAI 的 ChatGPT，Harvey 和 Legora。这些连接可以立即使用，不需要定制开发。
-- `00:14` **据报道，OpenAI 的季度收入首次超过了 100 亿美元**（原文：OpenAI’s quarterly revenue reportedly crosses $10B for the first time） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/11/openais-quarterly-revenue-reportedly-crosses-10b-for-the-first-time/)
-  - 100 亿美元的销售额比公司在第二季度的 67 亿美元收入增长了近 50%。
-- `00:13` **AO3 关闭正在将粉丝阅读者与作者击中**（原文：The AO3 Shutdown Is Pitting Fanfic Readers Against Authors） — *Wired* · [阅读原文](https://www.wired.com/story/the-ao3-shutdown-is-pitting-fanfic-readers-against-authors/)
-  - 它在我的嘴里留下了一种酸味，一位热烈竞争的粉丝作家说，她发现她的作品在未经她的同意的情况下被上传到 AO3 镜像网站。
-- `00:12` **对于跨框架 AI 智能体评估的 AWS 详情 UAEF**（原文：AWS Details UAEF for Cross-Framework AI Agent Evaluation） — *Unite.AI* · [阅读原文](https://www.unite.ai/aws-details-uaef-for-cross-framework-ai-agent-evaluation/)
-  - 2026 年 11 月 11 日，AWS 发布了通用智能体评估框架（UAEF）的技术介绍，这是一个在 Apache-2.0 授权的开源系统，该系统通过七个维度的 36 个内置指标来评估 AI 智能体。UAEF 旨在保持在 LangGraph，LangChain，Strands Agents 和 Amazon Bedrock AgentCore 的评估可比较。
-- `00:00` **Google 的 Tabletop AI 实验让你构建自定义协作应用程序**（原文：Google’s Tabletop AI experiment lets you build custom collaboration apps） — *The Verge* · [阅读原文](https://www.theverge.com/tech/1031526/google-tabletop-ai-experiment-waitlist-availability)
-  - 桌面并没有与 D&D 或板游戏有关，但它确实使与 Freinds 进行协调变得更容易。图片：Google 推出了一个名为 Tabletop 的新实验人工智能工具，该工具生成了定制的协作中心，以帮助您与家人和朋友协调。桌面平台与 Asana 和周一等工作场所管理应用程序有一些视觉相似之处，但具有内置的人工智能功能，允许您通过描述它们来生代个性化互动工具，如储蓄跟踪器，作业图表，活动计划等。
-- `00:00` **试图桌面：可以定制，协作空间，让小组一起规划，玩和做更多的事情**（原文：Try Tabletop: Customizable, collaborative spaces for groups to plan, play and do more together.） — *Google Blog* · [阅读原文](https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop/)
-  - 桌面是 Google 实验室的一项新的团体协作实验。与团队建立互动行程，民意调查和括号。加入等待名单。
-
-## 2026-11-11（周三）· 15 条
-
-**当日要点**
-
-- `23:59` **StitchStudio 融资 800 万美元，扩展保险 AI 产品与客户支持** — *Unite.AI*
-- `23:11` **Anthropic 的 IPO 路由秀视频** — *Simon Willison*
-- `23:02` **罗克斯在 1.3 亿美元的估值上提升了 1 亿美元的 B 系列，以推进人工智能研究** — *Unite.AI*
-
-**全部资讯**
-
-- `23:59` **智能体或很快成为主要工作负载，而大多数时候它们什么也没做**（原文：Agents may soon be the main workload, and most of the time they’re doing nothing） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/11/agent-sandboxing-how-google-s-substrate-isolates-ai-agents-kubeconna/)
-  - 随着 AI 智能体承担越来越多的企业工作，智能体沙箱已从可选的补充措施变成基本要求。每一个编写代码、运行工具或驱动浏览器的智能体都需要坚固的隔离边界；而这些边界又不能带来失控的算力账单。
-- `23:59` **Databricks 为四款 AI 智能体推出原生 Genie 插件**（原文：Databricks Launches Native Genie Plugins for Four AI Agents） — *Unite.AI* · [阅读原文](https://www.unite.ai/databricks-launches-native-genie-plugins-for-four-ai-agents/)
-  - 2026 年 11 月 11 日，Databricks 为 ChatGPT、Claude、Microsoft Copilot Cowork 和 Grok Bot 推出原生 Genie 插件。这些集成让四款智能体都能受控访问 Databricks 中保存的业务上下文，其他兼容智能体仍可通过 Genie One MCP 服务器连接。在此次发布前，Databricks 就已将 Genie 接入外部助手。
-- `23:59` **StitchStudio 融资 800 万美元，扩展保险 AI 产品与客户支持**（原文：StitchStudio Raises $8M to Expand Insurance AI Products and Support） — *Unite.AI* · [阅读原文](https://www.unite.ai/stitchstudio-raises-8m-to-expand-insurance-ai-products-and-support/)
-  - StitchStudio 于 2026 年 11 月 11 日宣布完成 800 万美元融资，由 Voyager Capital 领投，用于扩展其保险 AI 产品、客户成功团队，以及面向运营商和经纪商的自助服务工具。
-- `23:51` **马克科技 post AI 推出了 GPU 领袖板和部署它 Chrome 扩展**（原文：Marktechpost AI Launches GPU Leaderboard and the Deploy It Chrome Extension） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/11/11/marktechpost-gpu-leaderboard-chrome-extension-launch/)
-  - Marktechpost 推出了 GPU 领袖板，这是一款免费的云计算 GPU 价格比较器，用于人工智能推理。它还运送了 GPU 领袖板：部署它，为相同数据的 Chrome 扩展器。该网站从每个提供商自己的定价页上阅读了需求和现场价格。目标很简单：回答我需要什么 GPU，哪里最便宜？在一个地方。什么是 GPU 领袖板？领袖板是一个定价仪表板，根据 GPU-小时的价格排名可收益的云 GPU。
-- `23:45` **普鲁伊筹集了 1300 万美元的种子，并开放了 AI 智能体模拟平台**（原文：Plurai Raises $13M Seed and Opens AI Agent Simulation Platform） — *Unite.AI* · [阅读原文](https://www.unite.ai/plurai-raises-13m-seed-and-opens-ai-agent-simulation-platform/)
-  - 普鲁伊于 2026 年 11 月 11 日宣布了资金和推出，披露了 1300 万美元的种子资金和其 AI 智能体模拟平台的普遍可用性。团队 8 率领了这一轮，因为该公司推出了一个免费级别的产品，此前仅限于选择的合作伙伴和客户。U&I，Velocity 和 Mercer 也参与了这项活动，其中包括 20 多名天使投资者和行业领导人。
-- `23:30` **中国的 Nvidia 蜜蜂不令人惊。黄仁勋·因它不管怎样**（原文：China’s Nvidia Honeypot Isn’t Surprising. Jensen Huang Fell for It Anyway） — *Wired* · [阅读原文](https://www.wired.com/story/chinas-nvidia-honeypot-isnt-surprising-jensen-huang-fell-for-it-anyway/)
-  - 中国使用性间是一个既定的情报策略，包括最近的高调例子。那么，世界上最强大的人工智能高管怎么会陷入这种困境呢？
-- `23:29` **数据轮将 Genie 转化为自主企业人工智能合作伙伴**（原文：Databricks Turns Genie Into an Autonomous Enterprise AI Coworker） — *Unite.AI* · [阅读原文](https://www.unite.ai/databricks-turns-genie-into-an-autonomous-enterprise-ai-coworker/)
-  - 2026 年 11 月 11 日，Databricks 推出了一款新的 Genie，它将其描述为一个自主的人工智能合作伙伴，用于持续的长期企业工作。助理可以运行计划或事件引发的工作，跟踪缺失信息并同时管理多项任务，而用户则可以决定哪些行动需要批准。Databricks 表示，已经有成千上万的客户在生产中使用 Genie。
-- `23:28` **Google DeepMinds AlphaGenome 2 预测细胞状态变体影响**（原文：Google DeepMind’s AlphaGenome 2 Predicts Cell-State Variant Effects） — *Unite.AI* · [阅读原文](https://www.unite.ai/google-deepminds-alphagenome-2-predicts-cell-state-variant-effects/)
-  - Google DeepMind 于 2026 年 11 月 11 日宣布了 AlphaGenome 2 - 一个深度学习模型，预测 DNA 变体如何影响单个细胞类型和状态的基因调节。通过超过 1 亿个单个细胞配置文件训练，它可用于非商业研究和商业研究的私人预览。
-- `23:17` **脆弱保证了超过 5 亿英镑的 C 系列，英国国家支持**（原文：Fractile Secures Over £500M in Series C With UK State Backing） — *Unite.AI* · [阅读原文](https://www.unite.ai/fractile-secures-over-500m-in-series-c-with-uk-state-backing/)
-  - 英国政府于 2026 年 11 月 11 日宣布，其主权人工智能风险基金和英国商业银行正在支持 Fractile 的 C 系列轮流，价值超过 5 亿英镑，估值伦敦和布里斯托尔的人工智能芯片初创公司超过 50 亿英镑。CapitalG，Lightspeed 和 Redpoint 也在投资。
-- `23:15` **没有舌头！人工智能研究人员在面部动画中解决缺失的解剖学问题**（原文：No Tongues! AI Researchers Address Missing Anatomy in Facial Animation） — *Unite.AI* · [阅读原文](https://www.unite.ai/no-tongues-ai-researchers-address-missing-anatomy-in-facial-animation/)
-  - 2026 年错过：研究领域的质量和数量随着 11 月和 12 月的最后几次会议而下降和升，这就是一年的那个时期。为了克服这些散发性饥荒，我们正在看看一些更有趣的论文，这些论文几乎在 2026 年获得了裁员，但在更具竞争力的提交期内被其他作品推翻。
-- `23:12` **赫尔辛建立了一个人工智能系统，它为武器系统准备目标，并说每一个决定都会带着人类的名字**（原文：Helsing built an AI system that prepares targets for weapons systems and says every decision will carry a human name） — *The Decoder* · [阅读原文](https://the-decoder.com/helsing-built-an-ai-system-that-prepares-targets-for-weapons-systems-and-says-every-decision-will-carry-a-human-name/)
-  - 赫尔辛公布了 Clarity，这是一个人工智能平台，该平台使用智能体来将传感器数据化为武器系统的目标建议，所有这些都在人类监督和欧洲控制下。但从伊朗战争，加沙，以及涉及中国的近似错误经验表明，自动化和数据融合的速度创造了难以控制的风险。
-- `23:11` **Anthropic 的 IPO 路由秀视频**（原文：Anthropic's IPO roadshow video） — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Nov/11/anthropic-ipo-roadshow/)
-  - Anthropic 的 IPO 路由秀视频 Anthropic 昨天启动了他们的 IPO 路由秀，他们的路由秀视频包含一些以前未发布的有关他们的业务运作方式的信息。与联合创始人姆·布朗（Tom Brown）的「计算方法」部分特别有趣，描述了人类如何训练和服务 Claude 在 AWS Trainium，Google TPU，NVIDIA GPU 和 AMD GPU 上。
-- `23:07` **服务机器人技术向开发人员和 AI 智能体开放了交付舰队**（原文：Serve Robotics Opens Delivery Fleet to Developers and AI Agents） — *Unite.AI* · [阅读原文](https://www.unite.ai/serve-robotics-opens-delivery-fleet-to-developers-and-ai-agents/)
-  - 服务机器人公司于 2026 年 11 月 11 日推出了其 AV 交付开发者门户网站，为独立开发人员，企业和 AI 助理提供了要求交付的公开 API，从其 2000 台机器人行道机组中，加上一个沙盒进行测试，而无需发送现场机器。该门户改变了通过第三方交付合作伙伴获得的舰队的访问。Serve 报道，在 20 个美国 150 多个社区中完成了数以亿计的交付。
-- `23:02` **罗克斯在 1.3 亿美元的估值上提升了 1 亿美元的 B 系列，以推进人工智能研究**（原文：Rox Raises $100M Series B at $1.3B Valuation to Advance AI Research） — *Unite.AI* · [阅读原文](https://www.unite.ai/rox-raises-100m-series-b-at-1-3b-valuation-to-advance-ai-research/)
-  - 2026 年 11 月 11 日，路透社报道，罗克斯在一轮 B 轮融资中筹集了 1 亿美元，估值了旧金山创业公司的价值为 13 亿美元。通用催化剂和三月资本联合领导了融资，因为罗克斯准备扩大其 AI 研究和企业覆盖范围。现有投资者 Sequoia Capital 和 Factory 与新投资者一起参与了 Databricks Ventures 和 Prosperity7 Ventures。
-- `23:00` **亚尔法基因组 2：解读细胞如何读取 DNA，以更好地理解疾病**（原文：AlphaGenome 2: Deciphering how cells read DNA to better understand disease） — *Google DeepMind* · [阅读原文](https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/)
-  - 预测 DNA 序列及其变化如何影响特定的人类细胞类型和疾病。
 
 ## 信源分布
 
-- *Unite.AI* 1563 条 `████████████████████`
-- *SiliconANGLE* 356 条 `█████`
-- *TechCrunch* 281 条 `████`
-- *The Decoder* 235 条 `███`
-- *The Verge* 161 条 `██`
-- *Wired* 95 条 `█`
-- *Marktechpost* 84 条 `█`
+- *Unite.AI* 1547 条 `████████████████████`
+- *SiliconANGLE* 352 条 `█████`
+- *TechCrunch* 279 条 `████`
+- *The Decoder* 234 条 `███`
+- *The Verge* 160 条 `██`
+- *Wired* 93 条 `█`
 - *InfoQ AI* 84 条 `█`
+- *Marktechpost* 83 条 `█`
 - *OpenAI* 78 条 `█`
-- *Simon Willison* 61 条 `█`
+- *Simon Willison* 60 条 `█`
 - *Ars Technica* 53 条 `█`
 - *ML Mastery* 33 条 `█`
 - *MIT News AI* 32 条 `█`
 - *NVIDIA Blog* 30 条 `█`
 - *MIT Tech Review* 26 条 `█`
-- *Google Blog* 24 条 `█`
+- *Google Blog* 23 条 `█`
 - *IEEE Spectrum AI* 22 条 `█`
-- *Google DeepMind* 13 条 `█`
+- *Google DeepMind* 12 条 `█`
 
