@@ -1,14 +1,14 @@
 # AI 领域重点资讯摘要
 
-> 共 **3274** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-12 12:59**
+> 共 **3273** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-12 14:00**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3274/3274 条英文，另有 0 条中文原文，其中 2 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3273/3273 条英文，另有 0 条中文原文，其中 2 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 516 · **融资** 341 · **大模型** 287 · **NVIDIA** 237 · **Google** 202 · **OpenAI** 198 · **Anthropic** 189 · **芯片** 122
+**AI Agent** 516 · **融资** 341 · **大模型** 286 · **NVIDIA** 237 · **Google** 202 · **OpenAI** 198 · **Anthropic** 189 · **芯片** 122
 
 
 ## 2026-12-12（周六）· 41 条
@@ -6766,7 +6766,7 @@
 - `00:00` **试图桌面：可以定制，协作空间，让小组一起规划，玩和做更多的事情**（原文：Try Tabletop: Customizable, collaborative spaces for groups to plan, play and do more together.） — *Google Blog* · [阅读原文](https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop/)
   - 桌面是 Google 实验室的一项新的团体协作实验。与团队建立互动行程，民意调查和括号。加入等待名单。
 
-## 2026-11-11（周三）· 67 条
+## 2026-11-11（周三）· 66 条
 
 **当日要点**
 
@@ -6908,12 +6908,10 @@
   - 药品质量调查不仅仅是关闭门票，它必须解释发生错误的原因，确定原因，记录反应，并显示是否有史以来发生过相同的问题。Devia，一个来自密的苏黎世的 Visium 衍生公司，正在将 AI 智能体应用于该工作链，同时让质量专业人员负责决策。
 - `14:46` **采购通知详细四张 Nvidia H200 卡在黑名单上 NWPU**（原文：Procurement Notices Detail Four Nvidia H200 Cards at Blacklisted NWPU） — *Unite.AI* · [阅读原文](https://www.unite.ai/procurement-notices-detail-four-nvidia-h200-cards-at-blacklisted-nwpu/)
   - 路透社于 2026 年 11 月 11 日报道，西北理工大学购买了 Nvidia H200 芯片，并租用了访问 Nvidia 驱动的服务器，尽管它在美国出口控制实体名单上。它对 26 个中国采购和企业记录的审查发现，大学通过国内供应商购买美国有限的 Nvidia 芯片或租用 Nvidia 电脑。
-- `13:26` **TIER IV 详细介绍了自动驾驶的五个开源模型**（原文：TIER IV Details Five Open-Source Models for Autonomous Driving） — *Unite.AI* · [阅读原文](https://www.unite.ai/tier-iv-details-five-open-source-models-for-autonomous-driving/)
-  - 2026 年 11 月 11 日，TIER IV 宣布了为 Autoware 开发和开源五种端到端自动驾驶人工智能模型，包括仅为摄像头使用的系统和配置，这些系统添加了 LiDAR，雷达和高清地图。该系列为汽车制造商和技术合作伙伴提供了几个优化模型和将它们集成到车辆系统的选择。
 
 ## 信源分布
 
-- *Unite.AI* 1592 条 `████████████████████`
+- *Unite.AI* 1591 条 `████████████████████`
 - *SiliconANGLE* 357 条 `████`
 - *TechCrunch* 284 条 `████`
 - *The Decoder* 237 条 `███`
