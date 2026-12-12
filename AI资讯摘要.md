@@ -1,26 +1,34 @@
 # AI 领域重点资讯摘要
 
-> 共 **3277** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-12 08:06**
+> 共 **3281** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-12 09:18**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3277/3277 条英文，另有 0 条中文原文，其中 2 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3281/3281 条英文，另有 0 条中文原文，其中 2 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 517 · **融资** 343 · **大模型** 286 · **NVIDIA** 237 · **Google** 202 · **OpenAI** 198 · **Anthropic** 190 · **芯片** 123
+**AI Agent** 517 · **融资** 343 · **大模型** 287 · **NVIDIA** 237 · **Google** 202 · **OpenAI** 198 · **Anthropic** 190 · **芯片** 123
 
 
-## 2026-12-12（周六）· 34 条
+## 2026-12-12（周六）· 40 条
 
 **当日要点**
 
 - `00:10` **受 SpaceX 启发的热泵初创公司融资 3.2 亿美元，为数据中心降温** — *TechCrunch*
 - `01:07` **Delightful AI 完成 1250 万美元种子轮融资，将私人记录转化为 AI 训练数据** — *Unite.AI*
-- `03:43` **OpenAI 推出 GPT-6.3 Astra，具备原生音频与视频感知能力** — *Unite.AI*
+- `06:30` **GPT-6.3 Astra 模型发布：OpenAI 2026 年最后一款旗舰模型？** — *Simon Willison*
 
 **全部资讯**
 
+- `08:56` **Thinking Machines 发布 Inkling 2 Mini Base：260 亿参数开放基座模型**（原文：Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open Base Model） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base/)
+  - Thinking Machines Lab 发布 Inkling 2 Mini Base——其 Inkling 2 Mini 模型背后的预训练检查点。Inkling 2 Mini Base 是一个 260 亿参数的循环式混合专家模型，以 Apache 2.0 许可开放权重，已在 Hugging Face 和 Tinker 上架，支持采样与 LoRA 微调。
+- `08:22` **特朗普下令联邦民用机构使用超级智能（SI）强化网络安全**（原文：Trump Orders Civilian Agencies to Use SI for Cybersecurity） — *Unite.AI* · [阅读原文](https://www.unite.ai/trump-orders-civilian-agencies-to-use-si-for-cybersecurity/)
+  - 美国总统唐纳德·特朗普已指示联邦民用机构使用其政府所称的「超级智能」（Super Intelligence，SI）模型与工具，识别并处置网络漏洞。白宫于 2026 年 12 月 11 日发布的备忘录为资产清点、风险评估和政策审查设定了最后期限，但文件本身并不直接执行其要求的整改或事件响应变更。
+- `08:11` **Zoox 联合创始人的新项目：可变形配送机器人**（原文：Zoox co-founder’s newest project is a shape-shifting delivery robot） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/)
+  - 由 Tim Kentley-Klay 联合创立的 Hyprlabs 公司表示，其致力于一种取消客户配送费的商业模式。（原文在此处截断）
+- `07:52` **为 Datasette 添加 GraphQL 支持，用 Datasette Agent 组装查询（Advent 第 11 天）**（原文：Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)） — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/)
+  - 为 Datasette 添加 GraphQL 支持，并用 Datasette Agent 组装查询（Advent 第 11 天）：datasette-graphql 插件为 Datasette 增加一个 GraphQL 端点，让你对 SQLite 中的数据运行 GraphQL 查询。该插件的最新版本加入了对 Datasette Agent 的支持，可借助 AI 帮助构建 GraphQL 查询。
 - `07:39` **Anthropic 基于内部「Model 7」数据发布 AI 风险更新**（原文：Anthropic shares AI risk update based on data from internal ‘Model 7’） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/11/anthropic-shares-ai-risk-update-based-on-data-from-internal-model-7/)
   - Anthropic PBC 发布了一份最新通报，说明其人工智能模型带来的风险以及公司正采取的应对措施。该更新以周四发布的两篇长篇报告形式呈现。Anthropic 还发布了第三篇 45 页论文，介绍其为预测 AI 进展所做的努力。
 - `07:33` **Thinking Machines Lab 发布「前助手」预训练检查点供研究使用**（原文：Thinking Machines Lab Shares Pre-Assistant Checkpoint for Research） — *Unite.AI* · [阅读原文](https://www.unite.ai/thinking-machines-lab-shares-pre-assistant-checkpoint-for-research/)
@@ -31,8 +39,12 @@
   - Google 的 SynthID 检测器如今也能识别 C2PA 内容凭证，从而标记更多 AI 生成或 AI 编辑的媒体内容，并提供其制作方式的背景信息。SynthID 是 Google 开发的一种水印方法，可表明上传内容是否由 AI 生成或编辑，但目前仅有少数公司支持，包括 OpenAI、NVIDIA、Kakao 和 Apple。
 - `07:10` **马里兰州就归因于 AI 的网络事件动员国民警卫队**（原文：Maryland Mobilizes National Guard for Cyber Incidents It Attributes to AI） — *Unite.AI* · [阅读原文](https://www.unite.ai/maryland-mobilizes-national-guard-for-cyber-incidents-it-attributes-to-ai/)
   - 马里兰州州长韦斯·摩尔（Wes Moore）于 2026 年 12 月 11 日宣布进入紧急状态，在州官员描述多起影响马里兰州及其他州的协同式、AI 驱动事件后，动员国民警卫队提供网络安全支持。在 BEACON 失业保险门户受到一起事件影响后，该州将其下线以保护用户数据和系统安全，暂停新的申领与每周资格认证，且未给出恢复时间预估。
+- `06:30` **GPT-6.3 Astra 模型发布：OpenAI 2026 年最后一款旗舰模型？**（原文：GPT-6.3 Astra） — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Dec/11/gpt-63-astra/)
+  - GPT-6.3 Astra 推测是 OpenAI 2026 年最后一款旗舰模型？看起来它相当出色。OpenAI 自报的基准成绩强劲：在 Terminal-Bench 4.1 上，GPT‑6.3 Astra 得分高于 Gemini 4 Neon 与 Claude Fable 5.2，而每项任务成本仅为 Fable 的十分之一。
 - `05:47` **参议院推进法案：版权局局长改由总统任命**（原文：Senate Advances Bill to Let President Appoint Copyright Chief） — *Unite.AI* · [阅读原文](https://www.unite.ai/senate-advances-bill-to-let-president-appoint-copyright-chief/)
   - 美国参议院于 2026 年 12 月 11 日推进一项政府拨款方案，拟将版权局局长（Register of Copyrights）改为总统任命、须经参议院确认的职位，并让版权局脱离国会图书馆的管辖。表决以 85 票赞成、14 票反对、1 票未投票通过终结辩论动议，限制进一步辩论，推动参议院就众议院版本作出决定；但拨款方案与版权改革条款尚未正式立法。
+- `05:16` **数据集图 ql 3.2a0**（原文：datasette-graphql 3.2a0） — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Dec/11/datasette-graphql/)
+  - 发布：datasette-graphql 3.2a0 与 Datasette Agent 进行可选集成。如果您在 Datasette Agent 旁边安装 datasette-graphql，那么该智能体获得帮助编写和测试 GraphQL 查询的工具。#110 显示在我的最新的视频中。
 - `04:57` **SpaceX 在数据中心周围修建 64 英尺高墙，能阻止投诉吗？**（原文：SpaceX is building a 64-foot wall around its data centers. Will it stop complaints?） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/)
   - SpaceX 的 Colossus 数据中心一直遭到诉讼，被指构成噪音骚扰。也许一堵墙就能解决问题？
 - `04:45` **OpenAI 发布 GPT-6.3 Astra：支持直接音视频处理与长达一天的持续模式**（原文：OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode） — *The Decoder* · [阅读原文](https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/)
@@ -6752,7 +6764,7 @@
 - `00:00` **试图桌面：可以定制，协作空间，让小组一起规划，玩和做更多的事情**（原文：Try Tabletop: Customizable, collaborative spaces for groups to plan, play and do more together.） — *Google Blog* · [阅读原文](https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop/)
   - 桌面是 Google 实验室的一项新的团体协作实验。与团队建立互动行程，民意调查和括号。加入等待名单。
 
-## 2026-11-11（周三）· 77 条
+## 2026-11-11（周三）· 75 条
 
 **当日要点**
 
@@ -6912,23 +6924,19 @@
   - 工业接工作流程自动化的创业公司 Path Robotics Inc. 今天宣布，已经筹集了 3 亿美元的资金。乔治亚领导了系列 E 轮。由一个联盟加入，其中包括 Yamaha Motor Co. 和南韩最大的科技公司之一 Navier Corp. 的风险投资机构。
 - `09:31` **AWS 让 Kimi K3.1 Pro Highspeed 在 Amazon Bedrock 上可用**（原文：AWS Makes Kimi K3.1 Pro Highspeed Available on Amazon Bedrock） — *Unite.AI* · [阅读原文](https://www.unite.ai/aws-makes-kimi-k3-1-pro-highspeed-available-on-amazon-bedrock/)
   - Amazon 网络服务在 2026 年 11 月 10 日在 Amazon 贝德罗克上推出了 Moonshot AIs Kimi K3.1 Pro Highspeed，通过全球，美国和印度的推断配置文件提供了 100 万 token 的文本窗口。Moonshot AI 报告说，Highspeed 变体的输出速度比 K3.1 Pro 快两到三倍。
-- `09:01` **我们从收益季节学到关于超级规模的知识**（原文：What we learned about the hyperscalers from earnings season） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/10/what-we-learned-about-the-hyperscalers-from-earnings-season/)
-  - 最近，Amazon。com Inc.，Google 所有者 Alphabet Inc. 和 Microsoft 在 24 小时内报告了收益，而本季度的收益季节告诉我们更多关于人工智能的长期战略，而不是今年的任何主题或新闻稿。
-- `08:18` **AMD 推出了 Epyc 6 处理器，用于 AI 智能体工作负载**（原文：AMD introduces Epyc 6 processors for AI agent workloads） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/10/amd-introduces-epyc-6-processors-for-ai-agent-workloads/)
-  - 高级微设备公司今天推出了一系列新的服务器中央处理单元。也称为威尼斯的 Epyc 6 系列，由 10 个 CPU 组成，分为两个组。第一组包括大量相对缓慢的芯片。剩下的 CPU 具有较少的更高频芯片。
 
 ## 信源分布
 
-- *Unite.AI* 1596 条 `████████████████████`
-- *SiliconANGLE* 359 条 `████`
-- *TechCrunch* 283 条 `████`
+- *Unite.AI* 1597 条 `████████████████████`
+- *SiliconANGLE* 357 条 `████`
+- *TechCrunch* 284 条 `████`
 - *The Decoder* 237 条 `███`
 - *The Verge* 162 条 `██`
 - *Wired* 94 条 `█`
+- *Marktechpost* 86 条 `█`
 - *InfoQ AI* 86 条 `█`
-- *Marktechpost* 85 条 `█`
 - *OpenAI* 79 条 `█`
-- *Simon Willison* 58 条 `█`
+- *Simon Willison* 61 条 `█`
 - *Ars Technica* 54 条 `█`
 - *ML Mastery* 34 条 `█`
 - *MIT News AI* 32 条 `█`
