@@ -1,17 +1,17 @@
 # AI 领域重点资讯摘要
 
-> 共 **3263** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-12 18:00**
+> 共 **3260** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-12 19:00**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3263/3263 条英文，另有 0 条中文原文，其中 2 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3260/3260 条英文，另有 0 条中文原文，其中 2 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 514 · **融资** 341 · **大模型** 285 · **NVIDIA** 235 · **Google** 202 · **OpenAI** 197 · **Anthropic** 189 · **芯片** 122
+**AI Agent** 513 · **融资** 341 · **大模型** 284 · **NVIDIA** 235 · **Google** 202 · **OpenAI** 197 · **Anthropic** 189 · **芯片** 122
 
 
-## 2026-12-12（周六）· 41 条
+## 2026-12-12（周六）· 42 条
 
 **当日要点**
 
@@ -21,6 +21,8 @@
 
 **全部资讯**
 
+- `18:30` **WhatsApp 推出诈骗预警工具，一文看懂它如何运作**（原文：WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works） — *Wired* · [阅读原文](https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/)
+  - 这项新功能借助设备端本地运行的 AI 检测潜在诈骗行为，可临时中止可疑聊天，并提供替代操作以保护用户安全。
 - `09:31` **OpenAI 推出旗舰 GPT-6.3 模型，效率与视频处理能力提升**（原文：OpenAI launches flagship GPT-6.3 model with efficiency, video processing improvements） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/11/openai-launches-flagship-gpt-6-3-model-with-efficiency-video-processing-improvements/)
   - OpenAI Group PBC 今日开始推送新旗舰大语言模型 GPT-6.3 Astra。公司在编程、数据科学与法律工作等九个基准领域，将这一模型与 Anthropic PBC 的 Fable 5.2 进行对比。OpenAI 表示，GPT-6.3 Astra 在效率与视频处理方面均有提升。（原文在此处截断）
 - `08:56` **Thinking Machines 发布 Inkling 2 Mini Base：260 亿参数开放基座模型**（原文：Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open Base Model） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base/)
@@ -6766,7 +6768,7 @@
 - `00:00` **试图桌面：可以定制，协作空间，让小组一起规划，玩和做更多的事情**（原文：Try Tabletop: Customizable, collaborative spaces for groups to plan, play and do more together.） — *Google Blog* · [阅读原文](https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop/)
   - 桌面是 Google 实验室的一项新的团体协作实验。与团队建立互动行程，民意调查和括号。加入等待名单。
 
-## 2026-11-11（周三）· 56 条
+## 2026-11-11（周三）· 52 条
 
 **当日要点**
 
@@ -6880,24 +6882,16 @@
   - 2026 年 11 月 11 日，XpertDox 宣布了一项价值 2000 万美元的 A 轮，根据 Business Wire 的发布名单。Savant Growth 率先投资，由其投资伙伴 Kennet Partners 资助，以扩大该公司对医疗保健提供商的 AI 医疗编码业务。
 - `19:00` **在 Python 中执行 AI 智能体代码：集装箱，微 VM 和更远的地方**（原文：Sandboxing AI Agent Code Execution in Python: Containers, MicroVMs and Beyond） — *ML Mastery* · [阅读原文](https://machinelearningmastery.com/sandboxing-ai-agent-code-execution-in-python-containers-microvms-and-beyond/)
   - 在本文中，你将学习如何在有限的子过程中运行 AI 智能体编写的代码，加密一个硬化的 Docker 容器和一个火微 VM，并如何比较它们的安全性和延迟。
-- `19:00` **一个 13 岁的女孩在她的学校笔记本电脑上询问了 AI 关于自杀。它几周都没有被标记**（原文：A 13-Year-Old Asked AI About Suicide on Her School Laptop. It Didn’t Get Flagged for Weeks） — *Wired* · [阅读原文](https://www.wired.com/story/teen-girl-asked-gemini-about-suicide-for-months-until-it-was-flagged/)
-  - 这个女孩的父母声称她通过她的学校 Chromebook 使用 Gemini 来计划自杀，但学校的监控系统直到几乎太晚才知道。
-- `19:00` **链接，Netflix 和 DoorDash 如何运行智能体，值和生产中的推理：QConAI 纽约 2026**（原文：How LinkedIn, Netflix & DoorDash Run Agents, Evals & Inference in Production: QCon AI New York 2026） — *InfoQ AI* · [阅读原文](https://www.infoq.com/news/2026/11/qcon-ai-newyork-2026-program/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering)
-  - 来自 LinkedIn，Netflix，DoorDash，Figma，Pinterest，Honeycomb，Harvey，Google DeepMind 和 OpenAI 的工程师们描述了他们在生产中运行的 AI 系统。讨论涉及代理权和护卫，评估循环，推断成本，AI 代码审查和团队采用。
-- `18:56` **学生办公室敦促人工智能免费评估保护学位**（原文：Office for Students Urges AI-Free Assessment to Safeguard Degrees） — *Unite.AI* · [阅读原文](https://www.unite.ai/office-for-students-urges-ai-free-assessment-to-safeguard-degrees/)
-  - 英国学生办公室于 2026 年 11 月 11 日表示，大学必须确保评估测量学生知道和能够做什么，通常使用安全，没有 AI 的格式。它警告说，许多未经监督的任务可以通过 AI 高标准完成，同时需要学生的有限参与。
-- `18:22` **基于物理的世界模型屏幕在执行之前的机器人行动**（原文：NTT’s Physics-Based World Model Screens Robot Actions Before Execution） — *Unite.AI* · [阅读原文](https://www.unite.ai/ntts-physics-based-world-model-screens-robot-actions-before-execution/)
-  - 2026 年 11 月 11 日，NTT, Inc. 宣布了一种基于物理的世界模型，该模型在执行前评估候选机器人的行动，以减少掉落的物体和崩的负载等故障，并表示该技术在小型机器人货架测试中提高了任务成功率从 73.1%至 92.3%。第一个设想的应用程序是机场行李的自动加载和卸载。
 
 ## 信源分布
 
-- *Unite.AI* 1585 条 `████████████████████`
+- *Unite.AI* 1583 条 `████████████████████`
 - *SiliconANGLE* 357 条 `█████`
 - *TechCrunch* 283 条 `████`
 - *The Decoder* 237 条 `███`
 - *The Verge* 162 条 `██`
 - *Wired* 94 条 `█`
-- *InfoQ AI* 86 条 `█`
+- *InfoQ AI* 85 条 `█`
 - *Marktechpost* 84 条 `█`
 - *OpenAI* 78 条 `█`
 - *Simon Willison* 61 条 `█`

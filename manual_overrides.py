@@ -4399,6 +4399,8 @@ TITLE_OVERRIDES = {
     'Zoox co-founder’s newest project is a shape-shifting delivery robot': 'Zoox 联合创始人的新项目：可变形配送机器人',
     'Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)': '为 Datasette 添加 GraphQL 支持，用 Datasette Agent 组装查询（Advent 第 11 天）',
     'GPT-6.3 Astra': 'GPT-6.3 Astra 模型发布：OpenAI 2026 年最后一款旗舰模型？',
+    'OpenAI launches flagship GPT-6.3 model with efficiency, video processing improvements': 'OpenAI 推出旗舰 GPT-6.3 模型，效率与视频处理能力提升',
+    'WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works': 'WhatsApp 推出诈骗预警工具，一文看懂它如何运作',
 }
 
 SUMMARY_OVERRIDES = {
@@ -8794,4 +8796,6 @@ SUMMARY_OVERRIDES = {
     'Zoox co-founder’s newest project is a shape-shifting delivery robot': '由 Tim Kentley-Klay 联合创立的 Hyprlabs 公司表示，其致力于一种取消客户配送费的商业模式。（原文在此处截断）',
     'Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)': '为 Datasette 添加 GraphQL 支持，并用 Datasette Agent 组装查询（Advent 第 11 天）：datasette-graphql 插件为 Datasette 增加一个 GraphQL 端点，让你对 SQLite 中的数据运行 GraphQL 查询。该插件的最新版本加入了对 Datasette Agent 的支持，可借助 AI 帮助构建 GraphQL 查询。演示视频展示了 datasette-graphql 与 Datasette Agent 的实际使用，其中包括新版 GPT-6.3 Astra 为作者误反规范化的鹈鹕数据想出创造性解决办法的片段。',
     'GPT-6.3 Astra': 'GPT-6.3 Astra 推测是 OpenAI 2026 年最后一款旗舰模型？看起来它相当出色。OpenAI 自报的基准成绩强劲：在 Terminal-Bench 4.1 上，GPT‑6.3 Astra 得分高于 Gemini 4 Neon 与 Claude Fable 5.2，而每项任务成本仅为 Fable 的十分之一。Artificial Analysis 仍认为 Fable 5.2 Max 领先 GPT‑6.3 Astra Max 一分，但附注了成本因素：GPT‑6.3 Astra 相较 GPT‑6.2 Astra 提升 2 分，每任务仅多消耗约 4000 个输出 token；Claude Fable 5.2 为取得 1 分领先，每任务比 GPT‑6.3 Astra 多消耗约 23 万个输出 token。对 OpenAI 订阅用户与 API 用户而言，ChatGPT Plus、Pro 和 Business 用户的 GPT‑6.3 Astra 使用额度相比 GPT‑6.2 Astra 提升 3 倍，让更多用户能在更多工作中用上前沿模型。',
+    'OpenAI launches flagship GPT-6.3 model with efficiency, video processing improvements': 'OpenAI Group PBC 今日开始推送新旗舰大语言模型 GPT-6.3 Astra。公司在编程、数据科学与法律工作等九个基准领域，将这一模型与 Anthropic PBC 的 Fable 5.2 进行对比。OpenAI 表示，GPT-6.3 Astra 在效率与视频处理方面均有提升。（原文在此处截断）',
+    'WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works': '这项新功能借助设备端本地运行的 AI 检测潜在诈骗行为，可临时中止可疑聊天，并提供替代操作以保护用户安全。',
 }
