@@ -1,14 +1,14 @@
 # AI 领域重点资讯摘要
 
-> 共 **3275** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-12 12:00**
+> 共 **3274** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-12 12:59**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3275/3275 条英文，另有 0 条中文原文，其中 2 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3274/3274 条英文，另有 0 条中文原文，其中 2 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 516 · **融资** 341 · **大模型** 288 · **NVIDIA** 237 · **Google** 202 · **OpenAI** 198 · **Anthropic** 189 · **芯片** 122
+**AI Agent** 516 · **融资** 341 · **大模型** 287 · **NVIDIA** 237 · **Google** 202 · **OpenAI** 198 · **Anthropic** 189 · **芯片** 122
 
 
 ## 2026-12-12（周六）· 41 条
@@ -6766,7 +6766,7 @@
 - `00:00` **试图桌面：可以定制，协作空间，让小组一起规划，玩和做更多的事情**（原文：Try Tabletop: Customizable, collaborative spaces for groups to plan, play and do more together.） — *Google Blog* · [阅读原文](https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop/)
   - 桌面是 Google 实验室的一项新的团体协作实验。与团队建立互动行程，民意调查和括号。加入等待名单。
 
-## 2026-11-11（周三）· 68 条
+## 2026-11-11（周三）· 67 条
 
 **当日要点**
 
@@ -6910,8 +6910,6 @@
   - 路透社于 2026 年 11 月 11 日报道，西北理工大学购买了 Nvidia H200 芯片，并租用了访问 Nvidia 驱动的服务器，尽管它在美国出口控制实体名单上。它对 26 个中国采购和企业记录的审查发现，大学通过国内供应商购买美国有限的 Nvidia 芯片或租用 Nvidia 电脑。
 - `13:26` **TIER IV 详细介绍了自动驾驶的五个开源模型**（原文：TIER IV Details Five Open-Source Models for Autonomous Driving） — *Unite.AI* · [阅读原文](https://www.unite.ai/tier-iv-details-five-open-source-models-for-autonomous-driving/)
   - 2026 年 11 月 11 日，TIER IV 宣布了为 Autoware 开发和开源五种端到端自动驾驶人工智能模型，包括仅为摄像头使用的系统和配置，这些系统添加了 LiDAR，雷达和高清地图。该系列为汽车制造商和技术合作伙伴提供了几个优化模型和将它们集成到车辆系统的选择。
-- `12:43` **鱼音频发布了 Live 3，一个全双音频语音模型，在 186ms 中反应**（原文：Fish Audio Releases Live 3, a Full-Duplex Voice Model That Reacts in 186 ms） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/11/10/fish-audio-live-3-full-duplex-voice-model/)
-  - 鱼音频发布了 Live 3，一个为实时语音智能体打造的全双重语音模型。鱼音频 Live 3 全双重语音模型在说话时继续倾听。这使得通话者停下来，说 mm-hmm，或改变想法而不会打破通话。对于开发人员来说，音调很简单。转动从手调管道规则转向语音模型。TL;DR 产品：为实时语音智能体构建的全双音调模型运行在：主机鱼智能体平台和鱼音频 API；企业本地。性能：鱼音频显示行为演示，但没有发布基准分数。
 
 ## 信源分布
 
@@ -6921,8 +6919,8 @@
 - *The Decoder* 237 条 `███`
 - *The Verge* 162 条 `██`
 - *Wired* 94 条 `█`
-- *Marktechpost* 86 条 `█`
 - *InfoQ AI* 86 条 `█`
+- *Marktechpost* 85 条 `█`
 - *OpenAI* 79 条 `█`
 - *Simon Willison* 61 条 `█`
 - *Ars Technica* 54 条 `█`
