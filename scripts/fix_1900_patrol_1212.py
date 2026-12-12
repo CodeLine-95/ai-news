@@ -19,6 +19,10 @@ FINAL = {
         "title": "WhatsApp 推出诈骗预警工具，一文看懂它如何运作",
         "summary": "这项新功能借助设备端本地运行的 AI 检测潜在诈骗行为，可临时中止可疑聊天，并提供替代操作以保护用户安全。",
     },
+    "OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO": {
+        "title": "据报道：OpenAI 11 月几乎未达标，但仍瞄准 2027 年 IPO",
+        "summary": "据《华尔街日报》报道，OpenAI 在 11 月几乎未完成全部季度目标，企业业务较目标低 42%，主要原因是 GPT-6.2 Astra 发布表现疲软。尽管如此，公司仍坚持在 2027 年上半年上市的计划——若不想被 Anthropic 甩在身后，它必须这么做。",
+    },
 }
 
 
