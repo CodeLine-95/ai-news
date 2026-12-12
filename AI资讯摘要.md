@@ -1,17 +1,17 @@
 # AI 领域重点资讯摘要
 
-> 共 **3195** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-13 02:07**
+> 共 **3188** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-13 02:59**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3195/3195 条英文，另有 0 条中文原文，其中 2 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3188/3188 条英文，另有 0 条中文原文，其中 2 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 500 · **融资** 330 · **大模型** 281 · **NVIDIA** 234 · **OpenAI** 199 · **Google** 196 · **Anthropic** 189 · **芯片** 120
+**AI Agent** 499 · **融资** 330 · **大模型** 281 · **NVIDIA** 233 · **OpenAI** 199 · **Google** 194 · **Anthropic** 188 · **芯片** 120
 
 
-## 2026-12-13（周日）· 4 条
+## 2026-12-13（周日）· 5 条
 
 **当日要点**
 
@@ -21,6 +21,8 @@
 
 **全部资讯**
 
+- `02:41` **OpenAI 详解 Codex「持久模式」：让 GPT-6.3 Astra 无需重复提示即可持续工作**（原文：OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts） — *The Decoder* · [阅读原文](https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/)
+  - OpenAI 解释了 Codex「持久模式」的设计初衷：让 GPT-6.3 Astra 无需重复提示即可处理多步骤项目。从应用迁移到 3D 场景，Codex 会自行不断打磨工作，在「休息（Resting）」状态下不消耗任何 token。代价是：用户在部分任务上可能更快触及用量上限。
 - `02:00` **OpenAI 与 Anthropic 前安全内部人士转向立法者，要求约束前雇主**（原文：Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/)
   - 前 OpenAI 与 Anthropic 的安全员工正推动立法，以放缓前沿 AI 的发展。他们指出，实验室内部的竞争压力已削弱了确保 AI 安全的努力。
 - `01:27` **据报道，OpenAI 营收大幅放缓**（原文：OpenAI reportedly sees major revenue slowdown） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/)
@@ -6486,13 +6488,13 @@
 - `00:00` **范塔推出了人工智能治理，风险定量和整个工作的范塔智能体**（原文：Vanta launches AI Governance, Risk Quantification and a Vanta Agent for entire jobs） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/12/vanta-launches-ai-governance-risk-quantification-and-a-vanta-agent-for-entire-jobs/)
   - 符合性自动化公司 Vanta Inc. 今天推出了 AI Governance 瓦塔 by 瓦塔，该产品在其 Agentic Trust Platform 上表示为安全团队提供了公司每一个人工智能系统的单一视图。
 
-## 2026-11-12（周四）· 128 条
+## 2026-11-12（周四）· 120 条
 
 **当日要点**
 
-- `02:16` **中国台湾芯片制造巨头台积电将向 Anthropic 与 OpenAI 投资 10 亿美元** — *Ars Technica*
 - `22:50` **Google 推出了隐私角度，因为 Gemini 驱动的智能眼镜首次起售 395 美元** — *Ars Technica*
 - `22:00` **Mount Thor 融资 4500 万美元，将苹果硬件引入智能体 AI 基础设施** — *Unite.AI*
+- `05:21` **Google 推出了 Gemini 决定 API 与 Gemini 决策 1 的 Gemini 决策 API 以 0.10 美元/月的 token** — *Marktechpost*
 
 **全部资讯**
 
@@ -6736,27 +6738,11 @@
   - 诺维迪亚首席执行官黄仁勋（Jensen Huang）在周三下午还有时间回应众议院共和党人对他与据称是中国间的关系进行封闭通讯的电话。
 - `03:01` **美国航空公司的酒吧未经授权的 AI 智能体从预订旅行**（原文：United Airlines Bars Unauthorized AI Agents From Booking Travel） — *Unite.AI* · [阅读原文](https://www.unite.ai/united-airlines-bars-unauthorized-ai-agents-from-booking-travel/)
   - 联合航空于 2026 年 11 月 11 日宣布，它将禁止未经授权的第三方 AI 智能体通过其数字平台和间接分销道预订，服务或购买旅行。该航空公司援引隐私和账户安全风险，意外交易以及与联邦航空管理局（FAA）和美国的潜在冲突。交通部的要求。
-- `02:55` **红帽与 NVIDIA 的 OpenShell 为 AI 智能体套上「默认拒绝」的缰绳**（原文：Red Hat and Nvidia’s OpenShell puts AI agents on a deny-by-default leash） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/11/prompt-injection-attacks-drive-red-hat-nvidia-s-openshell-kubeconna/)
-  - 提示注入攻击与隐蔽的数据外泄，已让 AI 智能体安全从理论上的担忧变成迫在眉睫的企业难题。随着智能体从开发者的笔记本电脑走向数据中心，企业需要既能提供护栏、又不剥夺智能体实用性的方案。Red Hat 与 NVIDIA 两家公司。
-- `02:45` **升级宣布为启动阶段人工智能和深度技术提供 1700 万美元的第三基金**（原文：Ascend Announces $17M Fund III for Inception-Stage AI and Deep Tech） — *Unite.AI* · [阅读原文](https://www.unite.ai/ascend-announces-17m-fund-iii-for-inception-stage-ai-and-deep-tech/)
-  - 西雅图的风险投资公司 Ascend 于 2026 年 11 月 11 日宣布其 1700 万美元的基金 III，旨在为 AI 和深度技术的初步投资提供一个小规模的工具。其支持者包括基金，家庭办公室和创始人。创始人兼总合作伙伴 Kirby Winfield 表示，规模是故意的：Ascend 希望亲自了解创始人，并自行完成早期工作。
-- `02:44` **桑巴诺瓦将 GLM-5.3 带到 SambaCloud，每秒超过 200 个 token**（原文：SambaNova Brings GLM-5.3 to SambaCloud at Over 200 Tokens Per Second） — *Unite.AI* · [阅读原文](https://www.unite.ai/sambanova-brings-glm-5-3-to-sambacloud-at-over-200-tokens-per-second/)
-  - 桑巴诺瓦系统于 2026 年 11 月 11 日表示，Z.ai 的开放权重 GLM-5.3 模型在其 SambaCloud 推断服务上可用以每秒 200 多个 token。开发人员可以通过 SambaCloud 游戏场，API 和编码智能体的集成访问该模型。
-- `02:42` **通过标签浏览工具。simonwillison.net**（原文：Browse tools.simonwillison.net by tag） — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Nov/11/tools-tags/)
-  - 浏览工具。simonwillison.net 标签的我一直在寻找一个更好的方法来浏览我收藏的振动编码工具（244 和数量）一段时间了。我在每周重新设置之前剩下了几个 Fable 5.2 学分，所以我设置了它使用树守护器来分析每个工具使用的 JavaScript API，图书馆和 Web API 主机的代码。
-- `02:30` **Google 推出了 Gemini 决策 API，用于多元化 AI 工作流**（原文：Google Launches Gemini Decisions API for Multimodal AI Workflows） — *Unite.AI* · [阅读原文](https://www.unite.ai/google-launches-gemini-decisions-api-for-multimodal-ai-workflows/)
-  - 2026 年 11 月 11 日，Google 推出了双子决策 API，这是由双子决策 1 驱动的新终端点，可通过 Google AI 工作室的双子 API 获得。它在一个请求中评估了多达 1,000 个独立的文本，图像，音频，视频和 PDF 问题。终点是为工具选择，政策检查，模型路由，文本分类和排名而不是散文或解释等有限的判断而构建的。
-- `02:18` **Google Deepmind 的 AlphaProof Code 验证了信号的加密核心在四周，而不是几年**（原文：Google Deepmind's AlphaProof Code verified Signal's cryptographic core in four weeks instead of years） — *The Decoder* · [阅读原文](https://the-decoder.com/google-deepminds-alphaproof-code-verified-signals-cryptographic-core-in-four-weeks-instead-of-years/)
-  - Google Deepmind 的 AlphaProof Code 在四周内数学上验证了 Signal 的加密核心代码，这通常需要数年时间。由 Gemini Carbon 驱动的 AI 智能体编写了超过 600 万行证据代码，并标记了仅约 1%的人类审查。Deepmind 计划将该方法扩展到关键基础设施，如电网和医疗设备。
-- `02:16` **中国台湾芯片制造巨头台积电将向 Anthropic 与 OpenAI 投资 10 亿美元**（原文：Taiwan’s chipmaking giant TSMC to invest $1B in Anthropic, OpenAI） — *Ars Technica* · [阅读原文](https://arstechnica.com/ai/2026/11/taiwans-chipmaking-giant-tsmc-to-invest-1b-in-anthropic-openai/)
-  - 顶级芯片制造商台积电（TSMC）准备向 Anthropic 与 OpenAI 投资 10 亿美元。这将让这家中国台湾芯片制造商直接持有头部 AI 开发商的股权，尽管其自身代工业务已从 AI 数据中心建设中获利丰厚。据路透社报道，台积电董事会批准的方案包括向面向大型投资者预留的 OpenAI 优先股投资 5 亿美元，以及按预期 IPO 价格购买 Anthropic 普通股的另一笔 5 亿美元投资。
-- `02:11` **随着 Kubernetes 的推断面临着发射日期，CoreWeave 正在加深其开源参与度**（原文：As Kubernetes inference faces launch-day deadlines, CoreWeave deepens its open-source involvement） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/11/kubernetes-inference-takes-more-than-downloading-model-weights-kubeconna/)
-  - 云提供商正在扩大 Kubernetes 的推断，以服务于最前沿的人工智能模型，他们在生产中遇到的问题正在帮助塑造他们依赖的开源项目。CoreWeave Inc. 位于 AI 智能体重新塑造企业基础设施的中心附近。
 
 ## 信源分布
 
-- *Unite.AI* 1544 条 `████████████████████`
-- *SiliconANGLE* 349 条 `█████`
+- *Unite.AI* 1541 条 `████████████████████`
+- *SiliconANGLE* 347 条 `█████`
 - *TechCrunch* 281 条 `████`
 - *The Decoder* 235 条 `███`
 - *The Verge* 161 条 `██`
@@ -6764,8 +6750,8 @@
 - *InfoQ AI* 84 条 `█`
 - *Marktechpost* 83 条 `█`
 - *OpenAI* 78 条 `█`
-- *Simon Willison* 59 条 `█`
-- *Ars Technica* 52 条 `█`
+- *Simon Willison* 58 条 `█`
+- *Ars Technica* 51 条 `█`
 - *ML Mastery* 33 条 `█`
 - *MIT News AI* 32 条 `█`
 - *NVIDIA Blog* 30 条 `█`
