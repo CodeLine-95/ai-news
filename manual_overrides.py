@@ -4389,6 +4389,11 @@ TITLE_OVERRIDES = {
     'Tom Brown Pledges Anthropic Shares to Nearly 20 Million Children': '汤姆·布朗承诺向近 2000 万儿童捐赠 Anthropic 股份',
     'Enterprise AI spend pushes FinOps beyond cloud bills toward automated guardrails': '企业 AI 支出推动 FinOps 从云账单走向自动化护栏',
     'Senate Advances Bill to Let President Appoint Copyright Chief': '参议院推进法案：版权局局长改由总统任命',
+    'Anthropic shares AI risk update based on data from internal ‘Model 7’': 'Anthropic 基于内部「Model 7」数据发布 AI 风险更新',
+    'Thinking Machines Lab Shares Pre-Assistant Checkpoint for Research': 'Thinking Machines Lab 发布「前助手」预训练检查点供研究使用',
+    'Waters Seeks SEC Probe of NVIDIA’s Reinstatement of Jensen Huang': '沃特斯要求 SEC 调查 NVIDIA 恢复黄仁勋职务一事',
+    'Google’s SynthID Detector is checking for C2PA metadata now': 'Google 的 SynthID 检测器现已可核查 C2PA 元数据',
+    'Maryland Mobilizes National Guard for Cyber Incidents It Attributes to AI': '马里兰州就归因于 AI 的网络事件动员国民警卫队',
 }
 
 SUMMARY_OVERRIDES = {
@@ -8774,4 +8779,9 @@ SUMMARY_OVERRIDES = {
     'Tom Brown Pledges Anthropic Shares to Nearly 20 Million Children': 'Anthropic 联合创始人兼首席算力官汤姆·布朗与妻子米歇尔计划从个人持股中拿出 Anthropic 股份，捐赠给近 2000 万美国儿童。布朗于 2026 年 12 月 11 日宣布了这一消息。2022 年至 2026 年出生的每个孩子都将通过「特朗普账户」获得一份股份赠与；股份来自这对夫妇未来分配的个人持股，而非 Anthropic 新发行的股票。',
     'Enterprise AI spend pushes FinOps beyond cloud bills toward automated guardrails': '企业人工智能支出已悄然超出传统云账单模式的覆盖范围，使财务运营（FinOps）团队在模型供应商、网关与自主智能体等环节出现盲区。随着组织从孤立的 AI 试点转向生产部署，仅靠月度云厂商账单追踪支出，已无法反映全貌。',
     'Senate Advances Bill to Let President Appoint Copyright Chief': '美国参议院于 2026 年 12 月 11 日推进一项政府拨款方案，拟将版权局局长（Register of Copyrights）改为总统任命、须经参议院确认的职位，并让版权局脱离国会图书馆的管辖。表决以 85 票赞成、14 票反对、1 票未投票通过终结辩论动议，限制进一步辩论，推动参议院就众议院版本作出决定；但拨款方案与版权改革条款尚未正式立法。',
+    'Anthropic shares AI risk update based on data from internal ‘Model 7’': 'Anthropic PBC 发布了一份最新通报，说明其人工智能模型带来的风险以及公司正采取的应对措施。该更新以周四发布的两篇长篇报告形式呈现。Anthropic 还发布了第三篇 45 页论文，介绍其为预测 AI 进展所做的努力。',
+    'Thinking Machines Lab Shares Pre-Assistant Checkpoint for Research': 'Thinking Machines Lab 于 2026 年 12 月 11 日发布 Inkling 2 Mini Base，将其 Inkling 2 Mini 助手背后的预训练检查点以开放权重形式提供，供研究与微调使用。这一发布让研究人员得以使用一个尚未被训练成助手行为的模型，来研究性格训练、对齐与后训练。该检查点是 Inkling 2 Mini 的基础，后者是该实验室于 2026 年 11 月 20 日发布的本地设备模型。',
+    'Waters Seeks SEC Probe of NVIDIA’s Reinstatement of Jensen Huang': '众议院金融服务委员会资深成员 Maxine Waters 于 2026 年 12 月 11 日致函证券交易委员会（SEC）主席 Paul Atkins，要求立即调查 NVIDIA 于 2026 年 11 月 23 日恢复黄仁勋总裁、首席执行官兼董事职务的决定。她要求调查的范围包括特朗普总统在此次回归中所扮演的角色、潜在的内幕交易、NVIDIA 的证券信息披露，以及白宫是否试图阻挠 SEC 的现有调查。',
+    'Google’s SynthID Detector is checking for C2PA metadata now': 'Google 的 SynthID 检测器如今也能识别 C2PA 内容凭证，从而标记更多 AI 生成或 AI 编辑的媒体内容，并提供其制作方式的背景信息。SynthID 是 Google 开发的一种水印方法，可表明上传内容是否由 AI 生成或编辑，但目前仅有少数公司支持，包括 OpenAI、NVIDIA、Kakao 和 Apple。C2PA 内容凭证则获得更广泛工具支持，包括 Adobe Photoshop，以及佳能、尼康、索尼等公司的相机。',
+    'Maryland Mobilizes National Guard for Cyber Incidents It Attributes to AI': '马里兰州州长韦斯·摩尔（Wes Moore）于 2026 年 12 月 11 日宣布进入紧急状态，在州官员描述多起影响马里兰州及其他州的协同式、AI 驱动事件后，动员国民警卫队提供网络安全支持。在 BEACON 失业保险门户受到一起事件影响后，该州将其下线以保护用户数据和系统安全，暂停新的申领与每周资格认证，且未给出恢复时间预估。',
 }
