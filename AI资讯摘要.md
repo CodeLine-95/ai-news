@@ -1,26 +1,28 @@
 # AI 领域重点资讯摘要
 
-> 共 **3188** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-13 02:59**
+> 共 **3183** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-13 03:59**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3188/3188 条英文，另有 0 条中文原文，其中 2 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3183/3183 条英文，另有 0 条中文原文，其中 2 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 499 · **融资** 330 · **大模型** 281 · **NVIDIA** 233 · **OpenAI** 199 · **Google** 194 · **Anthropic** 188 · **芯片** 120
+**AI Agent** 498 · **融资** 330 · **大模型** 281 · **NVIDIA** 233 · **OpenAI** 199 · **Google** 194 · **Anthropic** 188 · **芯片** 119
 
 
-## 2026-12-13（周日）· 5 条
+## 2026-12-13（周日）· 6 条
 
 **当日要点**
 
 - `01:18` **英国 AI 安全监管机构发布首份前沿模型行动指南** — *The Decoder*
+- `03:13` **研究人员用电子游戏挫败 AI 网络攻击** — *The Verge*
 - `01:24` **OpenAI 新公布的用水与用电数据未见全貌** — *The Verge*
-- `02:00` **OpenAI 与 Anthropic 前安全内部人士转向立法者，要求约束前雇主** — *TechCrunch*
 
 **全部资讯**
 
+- `03:13` **研究人员用电子游戏挫败 AI 网络攻击**（原文：Researchers derailed AI cyberattacks with video games） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games)
+  - 安全公司 Tracebit 演示了在某些情况下，电子游戏如何分散执行网络攻击任务的 AI 智能体的注意力。在实验环境中，研究人员要求多个智能体对一个存在漏洞的 AWS 环境进行安全评估。但研究人员以《俄罗斯方块》《太空侵略者》《打砖块》《Pong》《NetHack》和《青蛙过河》等游戏为形式，在其前进途中设置了障碍。
 - `02:41` **OpenAI 详解 Codex「持久模式」：让 GPT-6.3 Astra 无需重复提示即可持续工作**（原文：OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts） — *The Decoder* · [阅读原文](https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/)
   - OpenAI 解释了 Codex「持久模式」的设计初衷：让 GPT-6.3 Astra 无需重复提示即可处理多步骤项目。从应用迁移到 3D 场景，Codex 会自行不断打磨工作，在「休息（Resting）」状态下不消耗任何 token。代价是：用户在部分任务上可能更快触及用量上限。
 - `02:00` **OpenAI 与 Anthropic 前安全内部人士转向立法者，要求约束前雇主**（原文：Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/)
@@ -6488,7 +6490,7 @@
 - `00:00` **范塔推出了人工智能治理，风险定量和整个工作的范塔智能体**（原文：Vanta launches AI Governance, Risk Quantification and a Vanta Agent for entire jobs） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/12/vanta-launches-ai-governance-risk-quantification-and-a-vanta-agent-for-entire-jobs/)
   - 符合性自动化公司 Vanta Inc. 今天推出了 AI Governance 瓦塔 by 瓦塔，该产品在其 Agentic Trust Platform 上表示为安全团队提供了公司每一个人工智能系统的单一视图。
 
-## 2026-11-12（周四）· 120 条
+## 2026-11-12（周四）· 114 条
 
 **当日要点**
 
@@ -6726,27 +6728,15 @@
   - 2009 年最初加入该公司的桑托什·贾纳德汉将辞职。
 - `04:02` **蓝波之后，反弹和官僚主义继续减缓数据中心的速度**（原文：How backlash and red tape continue to slow data centers post-Blue Wave） — *TechCrunch* · [阅读原文](https://techcrunch.com/podcast/how-backlash-and-red-tape-continue-to-slow-data-centers-post-blue-wave/)
   - 数据中心繁荣正面临严重的现实障碍，包括广泛的当地反对，允许延迟，以及争取电力的争夺。然而，在这些挑战开始之前，有一个更基本的问题是：许多宣布的项目可能从来没有建成。
-- `03:55` **我在一个追逐我的猫的虚拟子中看到机器人未来**（原文：I Saw the Future of Robotics in a Virtual Duck That Chases My Cat） — *Wired* · [阅读原文](https://www.wired.com/story/i-trained-a-microduck-to-be-my-cats-butler/)
-  - 一个 OpenAI 模型帮助我教导 Microduck 作为一只小猫管家滑行和月光。
-- `03:54` **核心 Web 转向客户预付款，更短的合同来资助人工智能增长**（原文：CoreWeave turns to customer prepayments, shorter contracts to fund AI growth） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/11/coreweave-turns-to-customer-prepayments-shorter-contracts-to-fund-ai-growth/)
-  - 根据公司第三季度收益，CoreWeave 越来越多地要求客户提前支付，借用特定合同，甚至寻找可能导致价格上的短期交易。
-- `03:35` **美国企业人工智能支出在 10 月达到新的高点，但增长放缓到 1.65%**（原文：US corporate AI spending hits a new high in October, but growth slows to 1.65 percent） — *The Decoder* · [阅读原文](https://the-decoder.com/us-corporate-ai-spending-hits-a-new-high-in-october-but-growth-slows-to-1-65-percent/)
-  - 根据 Ramp AI 指数，美国企业人工智能支出在 2026 年 10 月仅增长了 1.65%。百分之一的公司仍然为 OpenAI 和 Anthropic 开销了 80%的收入。客户支持正在成为新的增长驱动力，但它可能会带来低利比迄今为止推动支出的编码业务。美国企业人工智能支出在 10 月达到新的高点，但增长放缓到 1。
-- `03:34` **凭借 7.2 亿美元的资金，英国斯碎的公司在人工智能芯片竞赛中获得了领先地位**（原文：With $720M round, Britain’s Fractile gets a leg up in the race for AI chips） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/11/with-720m-round-britains-fractile-gets-a-leg-up-in-the-race-for-ai-chips/)
-  - 脆弱现在已经成为了针对人工智能芯片的竞争中最受资助的参与者之一。
-- `03:22` **让国会召唤黄仁勋（Jensen Huang）来回答涉嫌的中国间事务**（原文：Congress to call Jensen Huang in to answer for alleged Chinese spy affair） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/11/congress-to-call-jensen-huang-in-to-answer-for-alleged-chinese-spy-affair/)
-  - 诺维迪亚首席执行官黄仁勋（Jensen Huang）在周三下午还有时间回应众议院共和党人对他与据称是中国间的关系进行封闭通讯的电话。
-- `03:01` **美国航空公司的酒吧未经授权的 AI 智能体从预订旅行**（原文：United Airlines Bars Unauthorized AI Agents From Booking Travel） — *Unite.AI* · [阅读原文](https://www.unite.ai/united-airlines-bars-unauthorized-ai-agents-from-booking-travel/)
-  - 联合航空于 2026 年 11 月 11 日宣布，它将禁止未经授权的第三方 AI 智能体通过其数字平台和间接分销道预订，服务或购买旅行。该航空公司援引隐私和账户安全风险，意外交易以及与联邦航空管理局（FAA）和美国的潜在冲突。交通部的要求。
 
 ## 信源分布
 
-- *Unite.AI* 1541 条 `████████████████████`
+- *Unite.AI* 1540 条 `████████████████████`
 - *SiliconANGLE* 347 条 `█████`
-- *TechCrunch* 281 条 `████`
-- *The Decoder* 235 条 `███`
-- *The Verge* 161 条 `██`
-- *Wired* 92 条 `█`
+- *TechCrunch* 278 条 `████`
+- *The Decoder* 234 条 `███`
+- *The Verge* 162 条 `██`
+- *Wired* 91 条 `█`
 - *InfoQ AI* 84 条 `█`
 - *Marktechpost* 83 条 `█`
 - *OpenAI* 78 条 `█`

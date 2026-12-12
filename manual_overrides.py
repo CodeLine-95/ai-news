@@ -4414,6 +4414,7 @@ TITLE_OVERRIDES = {
     "Britain's AI safety watchdog laid out its first playbook for frontier models": '英国 AI 安全监管机构发布首份前沿模型行动指南',
     'Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers': 'OpenAI 与 Anthropic 前安全内部人士转向立法者，要求约束前雇主',
     "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts": 'OpenAI 详解 Codex「持久模式」：让 GPT-6.3 Astra 无需重复提示即可持续工作',
+    'Researchers derailed AI cyberattacks with video games': '研究人员用电子游戏挫败 AI 网络攻击',
 }
 
 SUMMARY_OVERRIDES = {
@@ -8824,4 +8825,5 @@ SUMMARY_OVERRIDES = {
     "Britain's AI safety watchdog laid out its first playbook for frontier models": '英国人工智能安全研究所（AI Security Institute）发布了首批三份技术指南，概述前沿 AI 开发者应如何监控其系统、报告研究进展并记录风险。Anthropic、Google DeepMind 与 OpenAI 对早期草案提供了反馈，但该研究所表示，仅遵循这些指南并不足以认定某家开发商是安全的。',
     'Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers': '前 OpenAI 与 Anthropic 的安全员工正推动立法，以放缓前沿 AI 的发展。他们指出，实验室内部的竞争压力已削弱了确保 AI 安全的努力。',
     "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts": 'OpenAI 解释了 Codex「持久模式」的设计初衷：让 GPT-6.3 Astra 无需重复提示即可处理多步骤项目。从应用迁移到 3D 场景，Codex 会自行不断打磨工作，在「休息（Resting）」状态下不消耗任何 token。代价是：用户在部分任务上可能更快触及用量上限。',
+    'Researchers derailed AI cyberattacks with video games': '安全公司 Tracebit 演示了在某些情况下，电子游戏如何分散执行网络攻击任务的 AI 智能体的注意力。在实验环境中，研究人员要求多个智能体对一个存在漏洞的 AWS 环境进行安全评估。但研究人员以《俄罗斯方块》《太空侵略者》《打砖块》《Pong》《NetHack》和《青蛙过河》等游戏为形式，在其前进途中设置了障碍。他们发现，一些智能体很容易被分散注意力；其中 Qwen 3.8 Max 在 120 分钟里有 104 分钟都在玩《NetHack》，甚至完全忘记了自己的任务。',
 }
