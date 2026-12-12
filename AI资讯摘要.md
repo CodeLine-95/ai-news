@@ -1,8 +1,8 @@
 # AI 领域重点资讯摘要
 
-> 共 **3265** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-12 16:00**
+> 共 **3263** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-12 17:00**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3265/3265 条英文，另有 0 条中文原文，其中 2 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3263/3263 条英文，另有 0 条中文原文，其中 2 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
@@ -6766,7 +6766,7 @@
 - `00:00` **试图桌面：可以定制，协作空间，让小组一起规划，玩和做更多的事情**（原文：Try Tabletop: Customizable, collaborative spaces for groups to plan, play and do more together.） — *Google Blog* · [阅读原文](https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop/)
   - 桌面是 Google 实验室的一项新的团体协作实验。与团队建立互动行程，民意调查和括号。加入等待名单。
 
-## 2026-11-11（周三）· 58 条
+## 2026-11-11（周三）· 56 条
 
 **当日要点**
 
@@ -6888,14 +6888,10 @@
   - 英国学生办公室于 2026 年 11 月 11 日表示，大学必须确保评估测量学生知道和能够做什么，通常使用安全，没有 AI 的格式。它警告说，许多未经监督的任务可以通过 AI 高标准完成，同时需要学生的有限参与。
 - `18:22` **基于物理的世界模型屏幕在执行之前的机器人行动**（原文：NTT’s Physics-Based World Model Screens Robot Actions Before Execution） — *Unite.AI* · [阅读原文](https://www.unite.ai/ntts-physics-based-world-model-screens-robot-actions-before-execution/)
   - 2026 年 11 月 11 日，NTT, Inc. 宣布了一种基于物理的世界模型，该模型在执行前评估候选机器人的行动，以减少掉落的物体和崩的负载等故障，并表示该技术在小型机器人货架测试中提高了任务成功率从 73.1%至 92.3%。第一个设想的应用程序是机场行李的自动加载和卸载。
-- `17:00` **经历 Ester Mahlangu 博士的艺术和遗产**（原文：Experience the art and legacy of Dr. Esther Mahlangu） — *Google Blog* · [阅读原文](https://blog.google/company-news/outreach-and-initiatives/arts-culture/esther-mahlangu/)
-  - 一个新的在线档案 Esther Mahlangu 的生活和艺术现在 Google 艺术和文化。
-- `16:21` **舰队启动了杜布林主权 AI 数据中心的生产**（原文：Armada Starts Dublin Production of Sovereign AI Data Centers） — *Unite.AI* · [阅读原文](https://www.unite.ai/armada-starts-dublin-production-of-sovereign-ai-data-centers/)
-  - 2026 年 11 月 10 日，舰队宣布，其在约翰逊控制公司在都柏林的工厂内占地面积 90 万平方英尺的 Galleon Forge Two 已经开始持续生产，以及首个在都柏林建造的 Leviathan 模块化数据中心已经完成在挪威的 Fossefall。
 
 ## 信源分布
 
-- *Unite.AI* 1586 条 `████████████████████`
+- *Unite.AI* 1585 条 `████████████████████`
 - *SiliconANGLE* 357 条 `█████`
 - *TechCrunch* 283 条 `████`
 - *The Decoder* 237 条 `███`
@@ -6910,7 +6906,7 @@
 - *MIT News AI* 32 条 `█`
 - *NVIDIA Blog* 30 条 `█`
 - *MIT Tech Review* 26 条 `█`
-- *Google Blog* 25 条 `█`
+- *Google Blog* 24 条 `█`
 - *IEEE Spectrum AI* 23 条 `█`
 - *Google DeepMind* 13 条 `█`
 

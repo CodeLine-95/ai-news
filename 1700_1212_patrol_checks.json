@@ -1,0 +1,9 @@
+{
+  "light": {"entry_before_rules":0,"entry_before_content":"none","metrics_padding_all_zero":true,"sync_buttons":[],"entries":3263,"theme":"light","bg":"rgb(244, 247, 251)"},
+  "dark": {"entry_before_rules":0,"entry_before_content":"none","metrics_padding_all_zero":true,"sync_buttons":[],"entries":3263,"theme":"dark","bg":"rgb(7, 12, 22)"},
+  "auto_dark": {"entry_before_rules":0,"entry_before_content":"none","metrics_padding_all_zero":true,"sync_buttons":[],"entries":3263,"theme":"dark","bg":"rgb(7, 12, 22)"},
+  "auto_light": {"entry_before_rules":0,"entry_before_content":"none","metrics_padding_all_zero":true,"sync_buttons":[],"entries":3263,"theme":"light","bg":"rgb(244, 247, 251)"},
+  "en": {"entry_before_rules":0,"entry_before_content":"none","metrics_padding_all_zero":true,"sync_buttons":[],"entries":3263,"theme":"light","bg":"rgb(244, 247, 251)"},
+  "mobile": {"entry_before_rules":0,"entry_before_content":"none","metrics_padding_all_zero":true,"sync_buttons":[],"entries":3263,"theme":"light","bg":"rgb(244, 247, 251)"},
+  "online": {"entry_before_rules":0,"entry_before_content":"none","metrics_padding_all_zero":true,"sync_buttons":[],"entries":3263,"theme":"light","bg":"rgb(244, 247, 251)"}
+}
