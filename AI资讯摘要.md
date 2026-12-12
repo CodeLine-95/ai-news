@@ -1,17 +1,17 @@
 # AI 领域重点资讯摘要
 
-> 共 **3281** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-12 09:18**
+> 共 **3277** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-12 11:00**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3281/3281 条英文，另有 0 条中文原文，其中 2 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3277/3277 条英文，另有 0 条中文原文，其中 2 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 517 · **融资** 343 · **大模型** 287 · **NVIDIA** 237 · **Google** 202 · **OpenAI** 198 · **Anthropic** 190 · **芯片** 123
+**AI Agent** 516 · **融资** 342 · **大模型** 288 · **NVIDIA** 237 · **Google** 202 · **OpenAI** 198 · **Anthropic** 189 · **芯片** 122
 
 
-## 2026-12-12（周六）· 40 条
+## 2026-12-12（周六）· 41 条
 
 **当日要点**
 
@@ -21,6 +21,8 @@
 
 **全部资讯**
 
+- `09:31` **OpenAI 推出旗舰 GPT-6.3 模型，效率与视频处理能力提升**（原文：OpenAI launches flagship GPT-6.3 model with efficiency, video processing improvements） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/11/openai-launches-flagship-gpt-6-3-model-with-efficiency-video-processing-improvements/)
+  - OpenAI Group PBC 今日开始推送新旗舰大语言模型 GPT-6.3 Astra。公司在编程、数据科学与法律工作等九个基准领域，将这一模型与 Anthropic PBC 的 Fable 5.2 进行对比。OpenAI 表示，GPT-6.3 Astra 在效率与视频处理方面均有提升。（原文在此处截断）
 - `08:56` **Thinking Machines 发布 Inkling 2 Mini Base：260 亿参数开放基座模型**（原文：Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open Base Model） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base/)
   - Thinking Machines Lab 发布 Inkling 2 Mini Base——其 Inkling 2 Mini 模型背后的预训练检查点。Inkling 2 Mini Base 是一个 260 亿参数的循环式混合专家模型，以 Apache 2.0 许可开放权重，已在 Hugging Face 和 Tinker 上架，支持采样与 LoRA 微调。
 - `08:22` **特朗普下令联邦民用机构使用超级智能（SI）强化网络安全**（原文：Trump Orders Civilian Agencies to Use SI for Cybersecurity） — *Unite.AI* · [阅读原文](https://www.unite.ai/trump-orders-civilian-agencies-to-use-si-for-cybersecurity/)
@@ -6764,13 +6766,13 @@
 - `00:00` **试图桌面：可以定制，协作空间，让小组一起规划，玩和做更多的事情**（原文：Try Tabletop: Customizable, collaborative spaces for groups to plan, play and do more together.） — *Google Blog* · [阅读原文](https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop/)
   - 桌面是 Google 实验室的一项新的团体协作实验。与团队建立互动行程，民意调查和括号。加入等待名单。
 
-## 2026-11-11（周三）· 75 条
+## 2026-11-11（周三）· 70 条
 
 **当日要点**
 
 - `23:59` **StitchStudio 融资 800 万美元，扩展保险 AI 产品与客户支持** — *Unite.AI*
 - `11:05` **埃莱克特拉 AI 筹集了 500 万美元的桥梁融资，以支持商业执行** — *Unite.AI*
-- `10:47` **AMD 发布了 Denser AI 智能体部署的 Zen 6 EPYC 芯片** — *Unite.AI*
+- `22:08` **Google DeepMind 刚刚用数学方法验证了 Signal 加密协议的关键部分** — *Ars Technica*
 
 **全部资讯**
 
@@ -6914,20 +6916,10 @@
   - 埃莱克特拉 AI 和铁马收购 II 公司于 2026 年 11 月 10 日宣布，将大约 500 万美元的桥梁资金用于支持埃莱克特拉的商业执行，以及他们拟合并和计划的纳斯达克上市的修改登记声明。第 1 修正案是美国证券交易委员会（SEC）工作人员的评论。
 - `11:00` **人工智能如何帮助回收者将混合废物转化为可重复使用的材料**（原文：How AI Helps Recyclers Turn Mixed Waste Into Reusable Material） — *NVIDIA Blog* · [阅读原文](https://blogs.nvidia.com/blog/ai-recycling-startups/)
   - 人工智能和机器人选择了值得从二手服装，瓶子和混合回收材料的带带中获取的东西，从垃圾填埋场中转移了数千材料。
-- `10:56` **Anthropic 对其计划的纳斯达克 IPO 开放了澳大利亚零售报价**（原文：Anthropic Opens Australian Retail Offer for Its Planned Nasdaq IPO） — *Unite.AI* · [阅读原文](https://www.unite.ai/anthropic-opens-australian-retail-offer-for-its-planned-nasdaq-ipo/)
-  - 2026 年 11 月 11 日，澳大利亚 Anthropic 零售股票报价在 AEDT 上午 10 点开业，参与经纪人股票设定了最低申请额 500 美元。该报价允许资格的个人投资者在公司计划纳斯达克上市之前申请 A 类股票。有 Wall St 帐户的符合条件的 Stake 客户可以通过 Stake 应用程序或网站的 Anthropic 页面申请。
-- `10:47` **AMD 发布了 Denser AI 智能体部署的 Zen 6 EPYC 芯片**（原文：AMD Releases Zen 6 EPYC Chips for Denser AI Agent Deployments） — *Unite.AI* · [阅读原文](https://www.unite.ai/amd-releases-zen-6-epyc-chips-for-denser-ai-agent-deployments/)
-  - 2026 年 11 月 10 日，AMD 宣布其第六代 EPYC SP7 服务器处理器的通用可用性，系统将从服务器供应商和 Microsoft Azure 和 Oracle 云基础设施实例中很快发送。这款 10 款 Zen 6 系列针对 AI 智能体执行，GPU 主机节点和企业应用。该公告的重点是围绕 AI 模型的 CPU 工作。
-- `10:13` **作为运营损失幅度，OpenAI 季度收入增长了约 50%**（原文：OpenAI Quarterly Revenue Rises About 50% as Operating Loss Widens） — *Unite.AI* · [阅读原文](https://www.unite.ai/openai-quarterly-revenue-rises-about-50-as-operating-loss-widens/)
-  - 路透社于 2026 年 11 月 10 日报道，OpenAI 第三季度收入约为 100 亿美元，增长了大约 50%，援引「华尔街日报」对投资者文件的审查。尽管如此，其运营亏损从 10.1 亿美元扩大到 10.9 亿美元。报告的调整经营利率从前季度的负 150%提高到负 109%
-- `09:51` **工业自动化创业公司 Path Robotics 筹集了 3 亿美元的资金**（原文：Industrial automation startup Path Robotics raises $300M in funding） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/10/industrial-automation-startup-path-robotics-raises-300m-in-funding/)
-  - 工业接工作流程自动化的创业公司 Path Robotics Inc. 今天宣布，已经筹集了 3 亿美元的资金。乔治亚领导了系列 E 轮。由一个联盟加入，其中包括 Yamaha Motor Co. 和南韩最大的科技公司之一 Navier Corp. 的风险投资机构。
-- `09:31` **AWS 让 Kimi K3.1 Pro Highspeed 在 Amazon Bedrock 上可用**（原文：AWS Makes Kimi K3.1 Pro Highspeed Available on Amazon Bedrock） — *Unite.AI* · [阅读原文](https://www.unite.ai/aws-makes-kimi-k3-1-pro-highspeed-available-on-amazon-bedrock/)
-  - Amazon 网络服务在 2026 年 11 月 10 日在 Amazon 贝德罗克上推出了 Moonshot AIs Kimi K3.1 Pro Highspeed，通过全球，美国和印度的推断配置文件提供了 100 万 token 的文本窗口。Moonshot AI 报告说，Highspeed 变体的输出速度比 K3.1 Pro 快两到三倍。
 
 ## 信源分布
 
-- *Unite.AI* 1597 条 `████████████████████`
+- *Unite.AI* 1593 条 `████████████████████`
 - *SiliconANGLE* 357 条 `████`
 - *TechCrunch* 284 条 `████`
 - *The Decoder* 237 条 `███`
