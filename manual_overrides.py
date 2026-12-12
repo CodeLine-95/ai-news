@@ -4409,6 +4409,10 @@ TITLE_OVERRIDES = {
     'AI Security Risks Have Created a ‘Closing Window of Peril’': 'AI 安全风险造就了一个正在收拢的「危险窗口」',
     'Forensic Analysis Reveals Chip Origins of Open-Weight AI Models': '取证分析揭示开放权重 AI 模型的芯片来源',
     'AI Media in 2027: Localization Becomes Part of Production': '2027 年 AI 媒体：本地化成为制作环节的一部分',
+    'OpenAI reportedly sees major revenue slowdown': '据报道，OpenAI 营收大幅放缓',
+    'OpenAI’s new water and power numbers are missing the big picture': 'OpenAI 新公布的用水与用电数据未见全貌',
+    "Britain's AI safety watchdog laid out its first playbook for frontier models": '英国 AI 安全监管机构发布首份前沿模型行动指南',
+    'Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers': 'OpenAI 与 Anthropic 前安全内部人士转向立法者，要求约束前雇主',
 }
 
 SUMMARY_OVERRIDES = {
@@ -8814,4 +8818,8 @@ SUMMARY_OVERRIDES = {
     'AI Security Risks Have Created a ‘Closing Window of Peril’': '前美国网络安全和基础设施安全局（CISA）局长 Jen Easterly 接受《WIRED》专访，畅谈她如何看待当前这个由黑客攻击、系统中断与不安情绪交织而成的时刻，以及 AI 带来的新型安全风险。',
     'Forensic Analysis Reveals Chip Origins of Open-Weight AI Models': '自美国商务部 11 月限制远程访问先进 AI 芯片以来，美国芯片公司必须考虑其买家是否可能让中国或俄罗斯的客户远程访问。要求对强大芯片的远程访问取得许可是一回事，核实芯片究竟在哪里、谁在使用则是另一回事。上月《IEEE Spectrum》报道了多项定位受限 AI 芯片的努力，其中一些方法要求芯片向可信服务器发送信号，或进行物理检查。Sora 联合创作者、独立 AI 研究员 Will DePue 在 11 月开展的一项取证分析展示了远程调查的新路径：他利用多个开放权重 AI 模型的参数权重，推断出它们是在哪些芯片上训练的。',
     'AI Media in 2027: Localization Becomes Part of Production': '同一个故事译成另一种语言后，可能变成略有差异的故事。配音听起来也许逼真，但笑点失去了时机、人名被误读，或一句话产生了意外的含义。本地化是一项带有创意后果的制作决策，而 AI 让更多语言版本成为可能。',
+    'OpenAI reportedly sees major revenue slowdown': '据报道，OpenAI 在 11 月未达成大部分营收目标。',
+    'OpenAI’s new water and power numbers are missing the big picture': 'OpenAI 用芝麻粒和看电视秒数来衡量环境影响，而非数据中心真正给社区带来的负担。本周发布的一份新技术报告和博客文章披露，单次 ChatGPT 查询的中位能耗为 0.33 瓦时（约合 15 秒电视），用水 0.002 毫升，仅芝麻粒大小的一滴。但披露中藏着一个关键警告：OpenAI 衡量的是单次查询，而非运行这些查询的庞大数据中心，更不用说生活在数据中心阴影下的社区所受的影响。「它衡量的是查询，而不是社区。」',
+    "Britain's AI safety watchdog laid out its first playbook for frontier models": '英国人工智能安全研究所（AI Security Institute）发布了首批三份技术指南，概述前沿 AI 开发者应如何监控其系统、报告研究进展并记录风险。Anthropic、Google DeepMind 与 OpenAI 对早期草案提供了反馈，但该研究所表示，仅遵循这些指南并不足以认定某家开发商是安全的。',
+    'Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers': '前 OpenAI 与 Anthropic 的安全员工正推动立法，以放缓前沿 AI 的发展。他们指出，实验室内部的竞争压力已削弱了确保 AI 安全的努力。',
 }

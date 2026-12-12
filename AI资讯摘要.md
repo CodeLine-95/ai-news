@@ -1,15 +1,34 @@
 # AI 领域重点资讯摘要
 
-> 共 **3201** 条 · 覆盖 **31** 天 · 最后更新 **2026-12-13 00:59**
+> 共 **3195** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-13 02:07**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3201/3201 条英文，另有 0 条中文原文，其中 2 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3195/3195 条英文，另有 0 条中文原文，其中 2 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 500 · **融资** 331 · **大模型** 282 · **NVIDIA** 234 · **OpenAI** 197 · **Google** 197 · **Anthropic** 188 · **芯片** 121
+**AI Agent** 500 · **融资** 330 · **大模型** 281 · **NVIDIA** 234 · **OpenAI** 199 · **Google** 196 · **Anthropic** 189 · **芯片** 120
 
+
+## 2026-12-13（周日）· 4 条
+
+**当日要点**
+
+- `01:18` **英国 AI 安全监管机构发布首份前沿模型行动指南** — *The Decoder*
+- `01:24` **OpenAI 新公布的用水与用电数据未见全貌** — *The Verge*
+- `02:00` **OpenAI 与 Anthropic 前安全内部人士转向立法者，要求约束前雇主** — *TechCrunch*
+
+**全部资讯**
+
+- `02:00` **OpenAI 与 Anthropic 前安全内部人士转向立法者，要求约束前雇主**（原文：Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/)
+  - 前 OpenAI 与 Anthropic 的安全员工正推动立法，以放缓前沿 AI 的发展。他们指出，实验室内部的竞争压力已削弱了确保 AI 安全的努力。
+- `01:27` **据报道，OpenAI 营收大幅放缓**（原文：OpenAI reportedly sees major revenue slowdown） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/)
+  - 据报道，OpenAI 在 11 月未达成大部分营收目标。
+- `01:24` **OpenAI 新公布的用水与用电数据未见全貌**（原文：OpenAI’s new water and power numbers are missing the big picture） — *The Verge* · [阅读原文](https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures)
+  - OpenAI 用芝麻粒和看电视秒数来衡量环境影响，而非数据中心真正给社区带来的负担。本周发布的一份新技术报告和博客文章披露，单次 ChatGPT 查询的中位能耗为 0.33 瓦时（约合 15 秒电视），用水 0.002 毫升，仅芝麻粒大小的一滴。但披露中藏着一个关键警告：OpenAI 衡量的是单次查询，而非运行这些查询的庞大数据中心，更不用说生活在数据中心阴影下的社区所受的影响。
+- `01:18` **英国 AI 安全监管机构发布首份前沿模型行动指南**（原文：Britain's AI safety watchdog laid out its first playbook for frontier models） — *The Decoder* · [阅读原文](https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/)
+  - 英国人工智能安全研究所（AI Security Institute）发布了首批三份技术指南，概述前沿 AI 开发者应如何监控其系统、报告研究进展并记录风险。Anthropic、Google DeepMind 与 OpenAI 对早期草案提供了反馈，但该研究所表示，仅遵循这些指南并不足以认定某家开发商是安全的。
 
 ## 2026-12-12（周六）· 50 条
 
@@ -6467,13 +6486,13 @@
 - `00:00` **范塔推出了人工智能治理，风险定量和整个工作的范塔智能体**（原文：Vanta launches AI Governance, Risk Quantification and a Vanta Agent for entire jobs） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/12/vanta-launches-ai-governance-risk-quantification-and-a-vanta-agent-for-entire-jobs/)
   - 符合性自动化公司 Vanta Inc. 今天推出了 AI Governance 瓦塔 by 瓦塔，该产品在其 Agentic Trust Platform 上表示为安全团队提供了公司每一个人工智能系统的单一视图。
 
-## 2026-11-12（周四）· 138 条
+## 2026-11-12（周四）· 128 条
 
 **当日要点**
 
+- `02:16` **中国台湾芯片制造巨头台积电将向 Anthropic 与 OpenAI 投资 10 亿美元** — *Ars Technica*
 - `22:50` **Google 推出了隐私角度，因为 Gemini 驱动的智能眼镜首次起售 395 美元** — *Ars Technica*
 - `22:00` **Mount Thor 融资 4500 万美元，将苹果硬件引入智能体 AI 基础设施** — *Unite.AI*
-- `02:16` **中国台湾芯片制造巨头台积电将向 Anthropic 与 OpenAI 投资 10 亿美元** — *Ars Technica*
 
 **全部资讯**
 
@@ -6733,45 +6752,25 @@
   - 顶级芯片制造商台积电（TSMC）准备向 Anthropic 与 OpenAI 投资 10 亿美元。这将让这家中国台湾芯片制造商直接持有头部 AI 开发商的股权，尽管其自身代工业务已从 AI 数据中心建设中获利丰厚。据路透社报道，台积电董事会批准的方案包括向面向大型投资者预留的 OpenAI 优先股投资 5 亿美元，以及按预期 IPO 价格购买 Anthropic 普通股的另一笔 5 亿美元投资。
 - `02:11` **随着 Kubernetes 的推断面临着发射日期，CoreWeave 正在加深其开源参与度**（原文：As Kubernetes inference faces launch-day deadlines, CoreWeave deepens its open-source involvement） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/11/kubernetes-inference-takes-more-than-downloading-model-weights-kubeconna/)
   - 云提供商正在扩大 Kubernetes 的推断，以服务于最前沿的人工智能模型，他们在生产中遇到的问题正在帮助塑造他们依赖的开源项目。CoreWeave Inc. 位于 AI 智能体重新塑造企业基础设施的中心附近。
-- `02:00` **Gemini 决策 API：快速，校准的多元决策**（原文：Gemini Decisions API: Fast, calibrated multimodal decisions） — *Google Blog* · [阅读原文](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/)
-  - 满足 Gemini 决策 API，由我们的最先进模型 Gemini 决策为快速，校准的多模态决策提供动力。
-- `01:37` **现在，独立游戏界正在做一个清算**（原文：Big Walk used AI to fix a bug. Now the indie gaming world is having a reckoning.） — *Ars Technica* · [阅读原文](https://arstechnica.com/gaming/2026/11/big-walk-used-ai-to-fix-a-bug-now-the-indie-gaming-world-is-having-a-reckoning/)
-  - 在过去几年里，人们对人工智能工具在游戏开发中被广泛使用以及对这些工具的负责任披露给玩家进行了重大辩论。这场辩论本周在独立游戏开发领域爆发了大争议，因为大步开发商 House House 公开和迟到地披露了其受欢迎的合作拼图探索游戏中最小的 AI 使用。几个月来，这个争议一直在幕后起，因为独立游戏节颁奖典礼评委和评委会成员在私人讨论组中讨论了这个问题。
-- `01:30` **Amazon 的开源 AWS 模拟器允许开发人员本地验证他们的代码，而无需云计算**（原文：Amazon’s open-source AWS Emulator lets developers validate their code locally, without the cloud） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/11/amazons-open-source-aws-emulator-lets-developers-validate-their-code-locally-without-the-cloud/)
-  - Amazon Web Services Inc. 正在推出一个名为 AWS Emulator 的新服务，将其公开云计算平台推翻。它是一个由自主 AI 智能体建造的免费，本地托管的软件套件，可以在开发人员的工作站上复制公司数百个云服务。
-- `01:30` **尼奥云将面临一个震荡，因为云原生软件技能决定了谁能幸存下来**（原文：Neoclouds face a shakeout as cloud-native software skills decide who survives） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/11/ai-infrastructure-clouds-face-shakeout-over-software-skills-kubeconna/)
-  - 随着 GPU 资本涌入新的数据中心，人工智能基础设施云数量增加了，但站立容量证明比在规模上运行更容易。随着 Kubernetes 现在被硬化为人工智能工厂的操作层，云本土社区拥有许多这些新提供商缺乏的专业知识。
-- `01:28` **十一实验室发布了模型定制，十一 AI 和合作伙伴计划**（原文：ElevenLabs Unveils Model Customization, ElevenAI and Partner Program） — *Unite.AI* · [阅读原文](https://www.unite.ai/elevenlabs-unveils-model-customization-elevenai-and-partner-program/)
-  - 11 月 11 日，ElevenLabs 宣布，它将帮助企业通过使用现场部署数据来精细调选的开源语言模型和语音模型，以及在纽约峰会上推出的新 ElevenAI 工作场所应用程序和合作伙伴计划。该包将 ElevenLabs 扩展到超越语音生成和转录的软件，用于管理客户对话和员工工作。
-- `01:19` **密尔米 0.37.2 ll**（原文：llm 0.37.2） — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Nov/11/llm/)
-  - 发布：llm 0.37.2 修复了丹尼尔·德·阿拉奥在 GHSA-v9h7-jj4g-f862 和 GHSA-r639-rr7r-x72w 中报告的安全问题。LLM 有一个称为 extra-openai-models.yaml 的机制 - 现在由新 0.37 llm openai 端点添加命令管理 - 用于使用 LLM 与其他提供商的 OpenAI 兼容的 API 端点。
-- `01:12` **OpenEvidence 为临床医生推出免费的 Access Intelligence 工具**（原文：OpenEvidence Launches Free Access Intelligence Tools for Clinicians） — *Unite.AI* · [阅读原文](https://www.unite.ai/openevidence-launches-free-access-intelligence-tools-for-clinicians/)
-  - 2026 年 11 月 11 日，OpenEvidence 宣布推出 Access Intelligence——一套直接嵌入其临床 AI 平台的工具套件，并立即免费向所有临床医生开放。这些工具帮助处理可行性与覆盖范围相关任务，包括 2500 多项患者支持计划的可用性与资格信息。
-- `01:12` **希利克斯筹集了 620 万美元的预测种子，用于设备上的语音验证**（原文：Helix Raises $6.2M Pre-Seed for On-Device Voice Verification） — *Unite.AI* · [阅读原文](https://www.unite.ai/helix-raises-6-2m-pre-seed-for-on-device-voice-verification/)
-  - 2026 年 11 月 11 日，Helix 宣布，它已经筹集了 620 万美元的芝加哥风险公司的种子前轮融资，并与早期合作伙伴推出了其设备上的语音验证平台。该系统旨在四秒钟内确认人类，估计年龄，并从四个口头数字提供生物识别身份验证。
-- `01:09` **企业，而不是少数巨头，正在成为重要的 GPU 买家**（原文：Enterprises, not a handful of giants, are becoming the GPU buyers that matter） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/11/ai-native-applications-need-distributed-cloud-just-gpus-kubeconna/)
-  - 开发人工智能原生应用程序的企业正在发现，原始 GPU 容量仅占比方程的一半。随着 Kubernetes 用户从云原生转移到人工智能原生堆，问题正在从谁拥有最多的加速器转移到谁可以在全球范围内运行分布式，安全的工作负载。
-- `01:00` **一个初创公司希望用人工智能来打击人工智能生物武器**（原文：A Startup Wants to Fight AI Bioweapons With AI） — *Wired* · [阅读原文](https://www.wired.com/story/startup-fights-ai-bioweapons-with-ai/)
-  - 激进数字学开发了一种模型，它称可以在没有互联网连接的情况下识别自然和人工智能发明的病原体。
 
 ## 信源分布
 
-- *Unite.AI* 1547 条 `████████████████████`
-- *SiliconANGLE* 352 条 `█████`
-- *TechCrunch* 279 条 `████`
-- *The Decoder* 234 条 `███`
-- *The Verge* 160 条 `██`
-- *Wired* 93 条 `█`
+- *Unite.AI* 1544 条 `████████████████████`
+- *SiliconANGLE* 349 条 `█████`
+- *TechCrunch* 281 条 `████`
+- *The Decoder* 235 条 `███`
+- *The Verge* 161 条 `██`
+- *Wired* 92 条 `█`
 - *InfoQ AI* 84 条 `█`
 - *Marktechpost* 83 条 `█`
 - *OpenAI* 78 条 `█`
-- *Simon Willison* 60 条 `█`
-- *Ars Technica* 53 条 `█`
+- *Simon Willison* 59 条 `█`
+- *Ars Technica* 52 条 `█`
 - *ML Mastery* 33 条 `█`
 - *MIT News AI* 32 条 `█`
 - *NVIDIA Blog* 30 条 `█`
 - *MIT Tech Review* 26 条 `█`
-- *Google Blog* 23 条 `█`
 - *IEEE Spectrum AI* 22 条 `█`
+- *Google Blog* 22 条 `█`
 - *Google DeepMind* 12 条 `█`
 
