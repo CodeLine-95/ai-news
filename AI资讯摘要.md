@@ -1,17 +1,17 @@
 # AI 领域重点资讯摘要
 
-> 共 **3175** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-13 05:00**
+> 共 **3171** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-13 06:05**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3175/3175 条英文，另有 0 条中文原文，其中 2 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3171/3171 条英文，另有 0 条中文原文，其中 1 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 497 · **融资** 329 · **大模型** 280 · **NVIDIA** 233 · **OpenAI** 199 · **Google** 193 · **Anthropic** 188 · **芯片** 119
+**AI Agent** 496 · **融资** 328 · **大模型** 280 · **NVIDIA** 233 · **OpenAI** 200 · **Google** 192 · **Anthropic** 188 · **芯片** 118
 
 
-## 2026-12-13（周日）· 7 条
+## 2026-12-13（周日）· 9 条
 
 **当日要点**
 
@@ -21,6 +21,10 @@
 
 **全部资讯**
 
+- `05:23` **OpenAI 新增 12 份手稿，声称证明黎曼猜想与 abc 猜想**（原文：OpenAI Adds 12 Manuscripts Claiming Riemann and Abc Proofs） — *Unite.AI* · [阅读原文](https://www.unite.ai/openai-adds-12-manuscripts-claiming-riemann-and-abc-proofs/)
+  - 在 2026 年 12 月 12 日的一次提交中，OpenAI 向其公共数学库新增了 12 份数学手稿及配套的 Lean 形式化证明，其中包括对广义黎曼猜想和 abc 猜想的所谓证明。此次更新将目录从 376 个成果族、736 份手稿扩充到 379 个成果族、748 份手稿；一个成果族会将相关论文归为一组，例如主结论、配套论证或替代性证明。
+- `05:16` **据报道，Google 暂停与 AI 训练数据供应商 Mercor 的合作**（原文：Google Reportedly Pauses Work With AI Training-Data Provider Mercor） — *Unite.AI* · [阅读原文](https://www.unite.ai/google-reportedly-pauses-work-with-ai-training-data-provider-mercor/)
+  - 福布斯于 2026 年 12 月 11 日报道称，Mercor 最大客户之一 Google 已暂停与这家 AI 训练数据供应商的合作；该报道由 TechCrunch 于 2026 年 12 月 12 日转载。报道消息人士称，这一决定与 Mercor 在中国业务无关。Google 发言人拒绝置评，Mercor 方面也已获邀回应。报道称此举属于暂停，并未宣布终止双方关系。
 - `04:50` **Google 可能暂停了与数据标注初创公司 Mercor 的合作**（原文：Google may have paused its work with data labeling startup Mercor） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/)
   - 这则消息表面上与针对 Mercor 中国业务的指控无关。
 - `03:13` **研究人员用电子游戏挫败 AI 网络攻击**（原文：Researchers derailed AI cyberattacks with video games） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games)
@@ -6492,13 +6496,13 @@
 - `00:00` **范塔推出了人工智能治理，风险定量和整个工作的范塔智能体**（原文：Vanta launches AI Governance, Risk Quantification and a Vanta Agent for entire jobs） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/12/vanta-launches-ai-governance-risk-quantification-and-a-vanta-agent-for-entire-jobs/)
   - 符合性自动化公司 Vanta Inc. 今天推出了 AI Governance 瓦塔 by 瓦塔，该产品在其 Agentic Trust Platform 上表示为安全团队提供了公司每一个人工智能系统的单一视图。
 
-## 2026-11-12（周四）· 105 条
+## 2026-11-12（周四）· 99 条
 
 **当日要点**
 
 - `22:50` **Google 推出了隐私角度，因为 Gemini 驱动的智能眼镜首次起售 395 美元** — *Ars Technica*
 - `22:00` **Mount Thor 融资 4500 万美元，将苹果硬件引入智能体 AI 基础设施** — *Unite.AI*
-- `05:21` **Google 推出了 Gemini 决定 API 与 Gemini 决策 1 的 Gemini 决策 API 以 0.10 美元/月的 token** — *Marktechpost*
+- `22:11` **在间丑闻摧毁了 1.4 万亿美元的市场价值后，黄仁勋辞职了 Nvidia 首席执行官** — *The Decoder*
 
 **全部资讯**
 
@@ -6700,31 +6704,19 @@
   - 据「华尔街日报」报道，Nvidia 董事会正准备解雇首席执行官黄仁勋（Jensen Huang）在「纽约时报」报道称他与一名据称是中国间的女性发生了另一次外婚关系后几天就准备解雇了。据「时报」报道，Nvidia 的医疗保健副总裁 Kimberly Powell 与一名向他报告的高管发生了第二次涉案。据「日报」报道，Nvidia 董事会将在今天早些时候举行会议，以决定黄在该公司的未来。
 - `06:37` **Google 测试了 Tabletop，让小组使用 AI 智能体构建规划工具**（原文：Google tests Tabletop, letting groups build planning tools with an AI agent） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/11/google-tests-tabletop-letting-groups-build-planning-tools-with-an-ai-agent/)
   - 今天，Google 公司开始测试 Tabletop，这是一项 Google 实验室实验，小组共享在线空间，并要求 AI 智能体构建所需的规划工具。
-- `06:03` **双子决策 API**（原文：Gemini Decisions API） — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Nov/11/gemini-decisions-api/)
-  - 这种新型 API 几乎与 Jev 相同：它支持相同的三个类型的问题（是/否，选择和分数得分），甚至重复使用 Jev 的术语「Noul」来回答一个是/没有的问题。它的价格与 GPT-6 月球决策模型相同：每百万输入 token 的 10 美分，输出是免费的。Jev 仍然是三个中最便宜的，为每百万 4.2 美分。Jev 仅是文本（和 JSON）。OpenAI 可以处理文本和图像。
-- `05:54` **曼联不会让你的 AI 智能体预订你的航班**（原文：United won’t let your AI agent book your flight） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1031623/united-unauthorized-ai-agents)
-  - 据「华尔街日报」报道，该公司表示不会让个人人工智能助理在航空公司上预订门票，理由是隐私和监管问题。该公司表示，它还没有看到许多人试图使用 AI 智能体预订航班，这符合其他企业的观察，如 Doordash。但联合担心智能体可能会泄露客户的信息或购买他们不打算的东西，并且可能会绕过联邦规则关于航空公司需要与客户分享的信息，比如让他们证明他们的行李没有爆炸物。
-- `05:36` **应用生物学加入了达特斯计算机蛋白质设计学院**（原文：Applied Biologics Joins Dartmouth for Computational Protein Design） — *Unite.AI* · [阅读原文](https://www.unite.ai/applied-biologics-joins-dartmouth-for-computational-protein-design/)
-  - 应用生物学公司于 2026 年 11 月 11 日宣布，它已经与达特斯学院的泰耶学院工程学院签署了一项研究合作协议，致力于计算蛋白质工程和治疗蛋白质设计，最初包括其临床前骨关节炎基因治疗计划 APPB-515。通过达特斯工业博士课程建立的合作将与应用生物学的治疗开发活动结合蛋白质结构，动态和分子工程的计算方法。其范围涵盖了计算设计，工程和治疗蛋白质变体的评估，以便在基因治疗中潜在使用。
-- `05:21` **Google 推出了 Gemini 决定 API 与 Gemini 决策 1 的 Gemini 决策 API 以 0.10 美元/月的 token**（原文：Google Launches Gemini Decisions API With Gemini Decision 1 at $0.10/M Tokens） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/11/11/google-gemini-decisions-api-gemini-decision-1/)
-  - Google 推出了双子决策 API，由一个新的模型，双子决策 1（双子决策-1）驱动。双子决策 API 不生成文字。它得分高达 1,000 个打字问题与一个共享输入，并返回校准的概率。对于开发人员来说，这针对了经纪人内部的小分支调用：路由，政策检查，工具选择和评级。Google 每 100 万个输入 token 的价格为 0.10 美元，输出 token 是零的。
-- `05:18` **aws-emulator** — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Nov/11/aws-emulator/)
-  - 最后，AWS 的官方模拟器可以对其众多不同的服务进行本地克隆测试，而无需提供付费的 API 密钥。这是在 Rust 中编写的，由大量的智能体组成 - 在该项目的前三个星期中，有 29,684 次提交。斯瓦米尼塔纳（斯瓦米）斯瓦斯布拉曼尼安在 Werner Vogels 的博客上写道，它是如何出现的。它目前需要 Docker 在 macOS 或 Windows 上运行。
-- `05:12` **英国推断芯片开发商 Fractile 筹集了 7.2 亿美元的资金**（原文：British inference chip developer Fractile raises $720M in funding） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/11/inference-chip-developer-fractile-raises-720m-in-funding/)
-  - 英国创业公司 Fractile Ltd.，开发人工智能推断芯片，已经筹集了 7.2 亿美元的资金。路透社今天报道，该系列 C 轮由 Thrive Capital，Founders Fund，Lightspeed 和 Redpoint 领导。其中包括英国在内的约 12 位其他公司加入。
 
 ## 信源分布
 
-- *Unite.AI* 1536 条 `████████████████████`
-- *SiliconANGLE* 347 条 `█████`
+- *Unite.AI* 1537 条 `████████████████████`
+- *SiliconANGLE* 346 条 `█████`
 - *TechCrunch* 276 条 `████`
 - *The Decoder* 233 条 `███`
-- *The Verge* 162 条 `██`
+- *The Verge* 161 条 `██`
 - *Wired* 91 条 `█`
 - *InfoQ AI* 84 条 `█`
-- *Marktechpost* 82 条 `█`
+- *Marktechpost* 81 条 `█`
 - *OpenAI* 78 条 `█`
-- *Simon Willison* 58 条 `█`
+- *Simon Willison* 56 条 `█`
 - *Ars Technica* 51 条 `█`
 - *ML Mastery* 33 条 `█`
 - *MIT News AI* 32 条 `█`

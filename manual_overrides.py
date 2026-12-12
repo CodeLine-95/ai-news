@@ -4415,6 +4415,8 @@ TITLE_OVERRIDES = {
     "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts": 'OpenAI 详解 Codex「持久模式」：让 GPT-6.3 Astra 无需重复提示即可持续工作',
     'Researchers derailed AI cyberattacks with video games': '研究人员用电子游戏挫败 AI 网络攻击',
     'Google may have paused its work with data labeling startup Mercor': 'Google 可能暂停了与数据标注初创公司 Mercor 的合作',
+    'OpenAI Adds 12 Manuscripts Claiming Riemann and Abc Proofs': 'OpenAI 新增 12 份手稿，声称证明黎曼猜想与 abc 猜想',
+    'Google Reportedly Pauses Work With AI Training-Data Provider Mercor': '据报道，Google 暂停与 AI 训练数据供应商 Mercor 的合作',
 }
 
 SUMMARY_OVERRIDES = {
@@ -8826,4 +8828,6 @@ SUMMARY_OVERRIDES = {
     "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts": 'OpenAI 解释了 Codex「持久模式」的设计初衷：让 GPT-6.3 Astra 无需重复提示即可处理多步骤项目。从应用迁移到 3D 场景，Codex 会自行不断打磨工作，在「休息（Resting）」状态下不消耗任何 token。代价是：用户在部分任务上可能更快触及用量上限。',
     'Researchers derailed AI cyberattacks with video games': '安全公司 Tracebit 演示了在某些情况下，电子游戏如何分散执行网络攻击任务的 AI 智能体的注意力。在实验环境中，研究人员要求多个智能体对一个存在漏洞的 AWS 环境进行安全评估。但研究人员以《俄罗斯方块》《太空侵略者》《打砖块》《Pong》《NetHack》和《青蛙过河》等游戏为形式，在其前进途中设置了障碍。他们发现，一些智能体很容易被分散注意力；其中 Qwen 3.8 Max 在 120 分钟里有 104 分钟都在玩《NetHack》，甚至完全忘记了自己的任务。',
     'Google may have paused its work with data labeling startup Mercor': '这则消息表面上与针对 Mercor 中国业务的指控无关。',
+    'OpenAI Adds 12 Manuscripts Claiming Riemann and Abc Proofs': '在 2026 年 12 月 12 日的一次提交中，OpenAI 向其公共数学库新增了 12 份数学手稿及配套的 Lean 形式化证明，其中包括对广义黎曼猜想和 abc 猜想的所谓证明。此次更新将目录从 376 个成果族、736 份手稿扩充到 379 个成果族、748 份手稿；一个成果族会将相关论文归为一组，例如主结论、配套论证或替代性证明。',
+    'Google Reportedly Pauses Work With AI Training-Data Provider Mercor': '福布斯于 2026 年 12 月 11 日报道称，Mercor 最大客户之一 Google 已暂停与这家 AI 训练数据供应商的合作；该报道由 TechCrunch 于 2026 年 12 月 12 日转载。报道消息人士称，这一决定与 Mercor 在中国业务无关。Google 发言人拒绝置评，Mercor 方面也已获邀回应。报道称此举属于暂停，并未宣布终止双方关系。',
 }
