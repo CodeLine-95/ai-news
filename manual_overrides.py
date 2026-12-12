@@ -4402,6 +4402,7 @@ TITLE_OVERRIDES = {
     'OpenAI launches flagship GPT-6.3 model with efficiency, video processing improvements': 'OpenAI 推出旗舰 GPT-6.3 模型，效率与视频处理能力提升',
     'WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works': 'WhatsApp 推出诈骗预警工具，一文看懂它如何运作',
     'OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO': '据报道：OpenAI 11 月几乎未达标，但仍瞄准 2027 年 IPO',
+    'AI fan films have none of their low-budget predecessors’ human charm': 'AI 粉丝电影少了低成本前辈作品的那份人情味',
 }
 
 SUMMARY_OVERRIDES = {
@@ -8800,4 +8801,5 @@ SUMMARY_OVERRIDES = {
     'OpenAI launches flagship GPT-6.3 model with efficiency, video processing improvements': 'OpenAI Group PBC 今日开始推送新旗舰大语言模型 GPT-6.3 Astra。公司在编程、数据科学与法律工作等九个基准领域，将这一模型与 Anthropic PBC 的 Fable 5.2 进行对比。OpenAI 表示，GPT-6.3 Astra 在效率与视频处理方面均有提升。（原文在此处截断）',
     'WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works': '这项新功能借助设备端本地运行的 AI 检测潜在诈骗行为，可临时中止可疑聊天，并提供替代操作以保护用户安全。',
     'OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO': '据《华尔街日报》报道，OpenAI 在 11 月几乎未完成全部季度目标，企业业务较目标低 42%，主要原因是 GPT-6.2 Astra 发布表现疲软。尽管如此，公司仍坚持在 2027 年上半年上市的计划——若不想被 Anthropic 甩在身后，它必须这么做。',
+    'AI fan films have none of their low-budget predecessors’ human charm': '今年较受关注的 AI「电影」（如《奥德修斯：陨落》）大多只是对大片厂作品的苍白模仿：制作粗糙，但仍能看出创作者在努力复制专业制作、高质感影片的外观与手感。而最近网上流传的一系列 AI 短片，灵感似乎来自过去每隔几个月就会刷屏的低预算粉丝自制项目。然而，这些新视频缺少让业余致敬作品好看的那种真情实感与质朴巧思。',
 }

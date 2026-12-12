@@ -1,17 +1,17 @@
 # AI 领域重点资讯摘要
 
-> 共 **3260** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-12 19:03**
+> 共 **3258** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-12 20:00**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3260/3260 条英文，另有 0 条中文原文，其中 2 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3258/3258 条英文，另有 0 条中文原文，其中 2 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 512 · **融资** 341 · **大模型** 284 · **NVIDIA** 235 · **Google** 202 · **OpenAI** 198 · **Anthropic** 189 · **芯片** 122
+**AI Agent** 512 · **融资** 339 · **大模型** 284 · **NVIDIA** 235 · **Google** 202 · **OpenAI** 198 · **Anthropic** 189 · **芯片** 122
 
 
-## 2026-12-12（周六）· 43 条
+## 2026-12-12（周六）· 44 条
 
 **当日要点**
 
@@ -21,6 +21,8 @@
 
 **全部资讯**
 
+- `20:00` **AI 粉丝电影少了低成本前辈作品的那份人情味**（原文：AI fan films have none of their low-budget predecessors’ human charm） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman)
+  - 今年较受关注的 AI「电影」（如《奥德修斯：陨落》）大多只是对大片厂作品的苍白模仿：制作粗糙，但仍能看出创作者在努力复制专业制作、高质感影片的外观与手感。而最近网上流传的一系列 AI 短片，灵感似乎来自过去每隔几个月就会刷屏的低预算粉丝自制项目。然而，这些新视频缺少让业余致敬作品好看的那种真情实感与质朴巧思。
 - `19:01` **据报道：OpenAI 11 月几乎未达标，但仍瞄准 2027 年 IPO**（原文：OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO） — *The Decoder* · [阅读原文](https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/)
   - 据《华尔街日报》报道，OpenAI 在 11 月几乎未完成全部季度目标，企业业务较目标低 42%，主要原因是 GPT-6.2 Astra 发布表现疲软。尽管如此，公司仍坚持在 2027 年上半年上市的计划——若不想被 Anthropic 甩在身后，它必须这么做。
 - `18:30` **WhatsApp 推出诈骗预警工具，一文看懂它如何运作**（原文：WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works） — *Wired* · [阅读原文](https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/)
@@ -6770,7 +6772,7 @@
 - `00:00` **试图桌面：可以定制，协作空间，让小组一起规划，玩和做更多的事情**（原文：Try Tabletop: Customizable, collaborative spaces for groups to plan, play and do more together.） — *Google Blog* · [阅读原文](https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop/)
   - 桌面是 Google 实验室的一项新的团体协作实验。与团队建立互动行程，民意调查和括号。加入等待名单。
 
-## 2026-11-11（周三）· 51 条
+## 2026-11-11（周三）· 48 条
 
 **当日要点**
 
@@ -6876,20 +6878,14 @@
   - OpenAI 的季度收入增长了 50%，达到 100 亿美元，但仍在燃烧更多的现金。调整运营损失升到 109 亿美元，而竞争对手 Anthropic 在 170 亿美元的收入上运营得更有效。为了缩小这一差距，OpenAI 现在正在推动企业客户的价格战争。
 - `20:09` **在中国的制药商中，探索人工智能营销，而在抗毒品检查中，发现了人工智能营销**（原文：Drugmakers in China Explore AI Marketing Amid Anti-Graft Scrutiny） — *Unite.AI* · [阅读原文](https://www.unite.ai/drugmakers-in-china-explore-ai-marketing-amid-anti-graft-scrutiny/)
   - 路透社于 2026 年 11 月 11 日报道称，中国制药公司正在通过医疗人工智能助理和定制的疾病特定学术平台进行营销，因为更严格的反腐败执法使传统医生和医院访问复杂。这些机会分为两个不同的类别。
-- `19:54` **英国监管机构威胁大学受到制裁，除非他们采用 AI-proof 考试格式**（原文：UK regulator threatens universities with sanctions unless they adopt AI-proof exam formats） — *The Decoder* · [阅读原文](https://the-decoder.com/uk-regulator-threatens-universities-with-sanctions-unless-they-adopt-ai-proof-exam-formats/)
-  - 英国高等教育监管机构英国学生办公室表示，人工智能使得对学生课程进行公平评价「几乎不可能」。调查发现，学生在 ChatGPT 写完整的论文未被检测，而之后无法回忆基本内容。为了保护学位的信誉，大学现在必须回到传统考试，否则会面临制裁。
-- `19:31` **卡迪艾将 CZK130M 系列 A 提高到 CZK600M，以扩大 AI 电脑监测**（原文：Kardi Ai Raises CZK 130M Series A at CZK 600M to Expand AI ECG Monitoring） — *Unite.AI* · [阅读原文](https://www.unite.ai/kardi-ai-raises-czk-130m-series-a-at-czk-600m-to-expand-ai-ecg-monitoring/)
-  - 卡迪艾在 2026 年 11 月 11 日宣布，它在由德国医疗技术风险基金 Callisto Health 领导的 A 轮中筹集了 1.30 亿加，根据公司发布的信息，给捷克初创公司提供了 6 亿加的后期估值。这笔资金将用于欧洲和亚洲的进一步扩张，以及用于估计心脏病发作风险的模型。卡迪艾将这笔资金描述为迄今为止捷克医疗科技初创公司中最大的投资轮。
-- `19:04` **XpertDox 筹集了 2000 万美元的 A 轮资金，以扩大自主医疗编码**（原文：XpertDox Raises $20M Series A to Expand Autonomous Medical Coding） — *Unite.AI* · [阅读原文](https://www.unite.ai/xpertdox-raises-20m-series-a-to-expand-autonomous-medical-coding/)
-  - 2026 年 11 月 11 日，XpertDox 宣布了一项价值 2000 万美元的 A 轮，根据 Business Wire 的发布名单。Savant Growth 率先投资，由其投资伙伴 Kennet Partners 资助，以扩大该公司对医疗保健提供商的 AI 医疗编码业务。
 
 ## 信源分布
 
-- *Unite.AI* 1583 条 `████████████████████`
+- *Unite.AI* 1581 条 `████████████████████`
 - *SiliconANGLE* 357 条 `█████`
 - *TechCrunch* 283 条 `████`
-- *The Decoder* 238 条 `███`
-- *The Verge* 162 条 `██`
+- *The Decoder* 237 条 `███`
+- *The Verge* 163 条 `██`
 - *Wired* 94 条 `█`
 - *InfoQ AI* 85 条 `█`
 - *Marktechpost* 84 条 `█`

@@ -1,0 +1,162 @@
+{
+  "time": "2026-12-12 20:00",
+  "views": {
+    "light": {
+      "file": "/workspace/ai-news/2000_1212_patrol_默认浅色.png",
+      "entry_before_rules": 0,
+      "entry_before_content": "none",
+      "metrics_padding": [
+        "0px",
+        "0px",
+        "0px",
+        "0px"
+      ],
+      "metrics_padding_all_zero": true,
+      "sync_buttons": [],
+      "theme_btns": [
+        "dark",
+        "light",
+        "auto"
+      ],
+      "has_view_toggle": true,
+      "entries": 3258,
+      "data_theme": "light"
+    },
+    "dark": {
+      "file": "/workspace/ai-news/2000_1212_patrol_暗黑.png",
+      "entry_before_rules": 0,
+      "entry_before_content": "none",
+      "metrics_padding": [
+        "0px",
+        "0px",
+        "0px",
+        "0px"
+      ],
+      "metrics_padding_all_zero": true,
+      "sync_buttons": [],
+      "theme_btns": [
+        "dark",
+        "light",
+        "auto"
+      ],
+      "has_view_toggle": true,
+      "entries": 3258,
+      "data_theme": "dark"
+    },
+    "auto_dark": {
+      "file": "/workspace/ai-news/2000_1212_patrol_系统自动-跟随深色.png",
+      "entry_before_rules": 0,
+      "entry_before_content": "none",
+      "metrics_padding": [
+        "0px",
+        "0px",
+        "0px",
+        "0px"
+      ],
+      "metrics_padding_all_zero": true,
+      "sync_buttons": [],
+      "theme_btns": [
+        "dark",
+        "light",
+        "auto"
+      ],
+      "has_view_toggle": true,
+      "entries": 3258,
+      "data_theme": "dark"
+    },
+    "auto_light": {
+      "file": "/workspace/ai-news/2000_1212_patrol_系统自动-跟随浅色.png",
+      "entry_before_rules": 0,
+      "entry_before_content": "none",
+      "metrics_padding": [
+        "0px",
+        "0px",
+        "0px",
+        "0px"
+      ],
+      "metrics_padding_all_zero": true,
+      "sync_buttons": [],
+      "theme_btns": [
+        "dark",
+        "light",
+        "auto"
+      ],
+      "has_view_toggle": true,
+      "entries": 3258,
+      "data_theme": "light"
+    },
+    "en": {
+      "file": "/workspace/ai-news/2000_1212_patrol_英文原文.png",
+      "entry_before_rules": 0,
+      "entry_before_content": "none",
+      "metrics_padding": [
+        "0px",
+        "0px",
+        "0px",
+        "0px"
+      ],
+      "metrics_padding_all_zero": true,
+      "sync_buttons": [],
+      "theme_btns": [
+        "dark",
+        "light",
+        "auto"
+      ],
+      "has_view_toggle": true,
+      "entries": 3258,
+      "data_theme": "light"
+    },
+    "mobile": {
+      "file": "/workspace/ai-news/2000_1212_patrol_移动端.png",
+      "entry_before_rules": 0,
+      "entry_before_content": "none",
+      "metrics_padding": [
+        "0px",
+        "0px",
+        "0px",
+        "0px"
+      ],
+      "metrics_padding_all_zero": true,
+      "sync_buttons": [],
+      "theme_btns": [
+        "dark",
+        "light",
+        "auto"
+      ],
+      "has_view_toggle": true,
+      "entries": 3258,
+      "data_theme": "light"
+    },
+    "online": {
+      "file": "/workspace/ai-news/2000_1212_patrol_线上.png",
+      "entry_before_rules": 0,
+      "entry_before_content": "none",
+      "metrics_padding": [
+        "0px",
+        "0px",
+        "0px",
+        "0px"
+      ],
+      "metrics_padding_all_zero": true,
+      "sync_buttons": [],
+      "theme_btns": [
+        "dark",
+        "light",
+        "auto"
+      ],
+      "has_view_toggle": true,
+      "entries": 3258,
+      "data_theme": "light"
+    }
+  },
+  "assertions": {
+    "entry_before_rules_zero": true,
+    "entry_before_content_none": true,
+    "metrics_padding_all_zero": true,
+    "no_sync_buttons": true,
+    "theme_buttons_ok": true,
+    "auto_follows_dark": true,
+    "auto_follows_light": true,
+    "en_view_has_entries": true
+  }
+}
