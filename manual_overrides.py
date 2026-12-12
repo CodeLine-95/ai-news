@@ -4407,6 +4407,8 @@ TITLE_OVERRIDES = {
     'OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds': '研究发现：OpenAI、Google 与 Anthropic 依赖同一小群数据供应商',
     'Real-world business test shows leading AI agents still cannot turn a profit': '真实商业测试显示：领先 AI 智能体仍无法盈利',
     'AI Security Risks Have Created a ‘Closing Window of Peril’': 'AI 安全风险造就了一个正在收拢的「危险窗口」',
+    'Forensic Analysis Reveals Chip Origins of Open-Weight AI Models': '取证分析揭示开放权重 AI 模型的芯片来源',
+    'AI Media in 2027: Localization Becomes Part of Production': '2027 年 AI 媒体：本地化成为制作环节的一部分',
 }
 
 SUMMARY_OVERRIDES = {
@@ -8810,4 +8812,6 @@ SUMMARY_OVERRIDES = {
     'OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds': '根据发布在 arXiv 上的一项研究，OpenAI、Google 与 Anthropic 的训练数据来自一群数量惊人地少的共享供应商。研究人员分析了 1950 组供应商关系，发现像 Scale AI 这样的公司一旦发生中断或数据遭篡改，可能同时波及数家相互竞争的开发商。该供应网络还按国别分成美国与中国的两个集群。',
     'Real-world business test shows leading AI agents still cannot turn a profit': 'Andon Labs 给三个领先 AI 模型——GPT-6.2 Astra、Claude Fable 5.2 与 Gemini 4 Neon——各提供 1000 美元启动资金去创办真实企业。15 家初创公司无一实现盈利。GPT 削减了开支却没能拉到客户，Claude 的销售额最高，而 Gemini 则误报了账户持有人的身份。',
     'AI Security Risks Have Created a ‘Closing Window of Peril’': '前美国网络安全和基础设施安全局（CISA）局长 Jen Easterly 接受《WIRED》专访，畅谈她如何看待当前这个由黑客攻击、系统中断与不安情绪交织而成的时刻，以及 AI 带来的新型安全风险。',
+    'Forensic Analysis Reveals Chip Origins of Open-Weight AI Models': '自美国商务部 11 月限制远程访问先进 AI 芯片以来，美国芯片公司必须考虑其买家是否可能让中国或俄罗斯的客户远程访问。要求对强大芯片的远程访问取得许可是一回事，核实芯片究竟在哪里、谁在使用则是另一回事。上月《IEEE Spectrum》报道了多项定位受限 AI 芯片的努力，其中一些方法要求芯片向可信服务器发送信号，或进行物理检查。Sora 联合创作者、独立 AI 研究员 Will DePue 在 11 月开展的一项取证分析展示了远程调查的新路径：他利用多个开放权重 AI 模型的参数权重，推断出它们是在哪些芯片上训练的。',
+    'AI Media in 2027: Localization Becomes Part of Production': '同一个故事译成另一种语言后，可能变成略有差异的故事。配音听起来也许逼真，但笑点失去了时机、人名被误读，或一句话产生了意外的含义。本地化是一项带有创意后果的制作决策，而 AI 让更多语言版本成为可能。',
 }

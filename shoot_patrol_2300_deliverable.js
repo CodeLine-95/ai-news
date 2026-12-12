@@ -4,7 +4,7 @@ const { chromium } = require('/root/.nvm/versions/node/v22.13.1/lib/node_modules
 const LOCAL = 'http://127.0.0.1:8080/?sharecode=YM64NRHD37';
 const ONLINE = 'https://a7888a7e046ffc95b.app.workbuddy.host/?sharecode=YM64NRHD37';
 const OUT = '/workspace/ai-news';
-const STAMP = "deliverable_2300_1206";
+const STAMP = "2300_1212_patrol";
 
 async function checkStyles(page) {
   return await page.evaluate(() => {
