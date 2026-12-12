@@ -1,14 +1,14 @@
 # AI 领域重点资讯摘要
 
-> 共 **3273** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-12 14:00**
+> 共 **3272** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-12 14:59**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3273/3273 条英文，另有 0 条中文原文，其中 2 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3272/3272 条英文，另有 0 条中文原文，其中 2 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 516 · **融资** 341 · **大模型** 286 · **NVIDIA** 237 · **Google** 202 · **OpenAI** 198 · **Anthropic** 189 · **芯片** 122
+**AI Agent** 516 · **融资** 341 · **大模型** 286 · **NVIDIA** 236 · **Google** 202 · **OpenAI** 198 · **Anthropic** 189 · **芯片** 122
 
 
 ## 2026-12-12（周六）· 41 条
@@ -6766,7 +6766,7 @@
 - `00:00` **试图桌面：可以定制，协作空间，让小组一起规划，玩和做更多的事情**（原文：Try Tabletop: Customizable, collaborative spaces for groups to plan, play and do more together.） — *Google Blog* · [阅读原文](https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop/)
   - 桌面是 Google 实验室的一项新的团体协作实验。与团队建立互动行程，民意调查和括号。加入等待名单。
 
-## 2026-11-11（周三）· 66 条
+## 2026-11-11（周三）· 65 条
 
 **当日要点**
 
@@ -6906,12 +6906,10 @@
   - 2026 年 11 月 11 日，香港科学与技术大学（HKUST）宣布 ASD 超级智能体，这是一个用于自闭症查和家庭支持的 AI 平台，其初步面积在曲线分数为 0.92 以下，这是歧视性精度的衡量标准。在部署之前，计划进行进一步的临床研究和现实验证。该平台结合了早期风险选，个性化干预建议和对父母和护理人员的持续跟踪。
 - `15:00` **德维亚从 AI 智能体的隐私中出现，用于药品质量调查**（原文：Devia Emerges From Stealth With AI Agents for Pharmaceutical Quality Investigations） — *Unite.AI* · [阅读原文](https://www.unite.ai/devia-ai-agents-pharmaceutical-quality-investigations/)
   - 药品质量调查不仅仅是关闭门票，它必须解释发生错误的原因，确定原因，记录反应，并显示是否有史以来发生过相同的问题。Devia，一个来自密的苏黎世的 Visium 衍生公司，正在将 AI 智能体应用于该工作链，同时让质量专业人员负责决策。
-- `14:46` **采购通知详细四张 Nvidia H200 卡在黑名单上 NWPU**（原文：Procurement Notices Detail Four Nvidia H200 Cards at Blacklisted NWPU） — *Unite.AI* · [阅读原文](https://www.unite.ai/procurement-notices-detail-four-nvidia-h200-cards-at-blacklisted-nwpu/)
-  - 路透社于 2026 年 11 月 11 日报道，西北理工大学购买了 Nvidia H200 芯片，并租用了访问 Nvidia 驱动的服务器，尽管它在美国出口控制实体名单上。它对 26 个中国采购和企业记录的审查发现，大学通过国内供应商购买美国有限的 Nvidia 芯片或租用 Nvidia 电脑。
 
 ## 信源分布
 
-- *Unite.AI* 1591 条 `████████████████████`
+- *Unite.AI* 1590 条 `████████████████████`
 - *SiliconANGLE* 357 条 `████`
 - *TechCrunch* 284 条 `████`
 - *The Decoder* 237 条 `███`
