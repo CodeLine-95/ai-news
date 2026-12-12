@@ -1,17 +1,17 @@
 # AI 领域重点资讯摘要
 
-> 共 **3258** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-12 20:00**
+> 共 **3253** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-12 21:00**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3258/3258 条英文，另有 0 条中文原文，其中 2 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3253/3253 条英文，另有 0 条中文原文，其中 2 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 512 · **融资** 339 · **大模型** 284 · **NVIDIA** 235 · **Google** 202 · **OpenAI** 198 · **Anthropic** 189 · **芯片** 122
+**AI Agent** 513 · **融资** 338 · **大模型** 284 · **NVIDIA** 235 · **Google** 203 · **OpenAI** 199 · **Anthropic** 189 · **芯片** 122
 
 
-## 2026-12-12（周六）· 44 条
+## 2026-12-12（周六）· 47 条
 
 **当日要点**
 
@@ -21,8 +21,14 @@
 
 **全部资讯**
 
+- `20:41` **Molmo 3 将开源 3D 空间理解能力带入紧凑型视觉模型**（原文：Molmo 3 brings open-source 3D spatial understanding to compact vision models） — *The Decoder* · [阅读原文](https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/)
+  - 艾伦人工智能研究所（AI2）发布了 Molmo 3——一个开源的视觉模型，能够估算距离、判断物体表面的朝向，并在三维空间中检测物体。其 40 亿参数与 80 亿参数版本在深度估计任务上胜过 Gemini 4 Argon、GPT-6 Astra 等规模大得多的 API 模型。此外，它作为机器人控制器的基础也展现出明显优势。
+- `20:20` **研究发现：OpenAI、Google 与 Anthropic 依赖同一小群数据供应商**（原文：OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds） — *The Decoder* · [阅读原文](https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/)
+  - 根据发布在 arXiv 上的一项研究，OpenAI、Google 与 Anthropic 的训练数据来自一群数量惊人地少的共享供应商。研究人员分析了 1950 组供应商关系，发现像 Scale AI 这样的公司一旦发生中断或数据遭篡改，可能同时波及数家相互竞争的开发商。该供应网络还按国别分成美国与中国的两个集群。
 - `20:00` **AI 粉丝电影少了低成本前辈作品的那份人情味**（原文：AI fan films have none of their low-budget predecessors’ human charm） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman)
   - 今年较受关注的 AI「电影」（如《奥德修斯：陨落》）大多只是对大片厂作品的苍白模仿：制作粗糙，但仍能看出创作者在努力复制专业制作、高质感影片的外观与手感。而最近网上流传的一系列 AI 短片，灵感似乎来自过去每隔几个月就会刷屏的低预算粉丝自制项目。然而，这些新视频缺少让业余致敬作品好看的那种真情实感与质朴巧思。
+- `19:58` **真实商业测试显示：领先 AI 智能体仍无法盈利**（原文：Real-world business test shows leading AI agents still cannot turn a profit） — *The Decoder* · [阅读原文](https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/)
+  - Andon Labs 给三个领先 AI 模型——GPT-6.2 Astra、Claude Fable 5.2 与 Gemini 4 Neon——各提供 1000 美元启动资金去创办真实企业。15 家初创公司无一实现盈利。GPT 削减了开支却没能拉到客户，Claude 的销售额最高，而 Gemini 则误报了账户持有人的身份。
 - `19:01` **据报道：OpenAI 11 月几乎未达标，但仍瞄准 2027 年 IPO**（原文：OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO） — *The Decoder* · [阅读原文](https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/)
   - 据《华尔街日报》报道，OpenAI 在 11 月几乎未完成全部季度目标，企业业务较目标低 42%，主要原因是 GPT-6.2 Astra 发布表现疲软。尽管如此，公司仍坚持在 2027 年上半年上市的计划——若不想被 Anthropic 甩在身后，它必须这么做。
 - `18:30` **WhatsApp 推出诈骗预警工具，一文看懂它如何运作**（原文：WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works） — *Wired* · [阅读原文](https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/)
@@ -6772,7 +6778,7 @@
 - `00:00` **试图桌面：可以定制，协作空间，让小组一起规划，玩和做更多的事情**（原文：Try Tabletop: Customizable, collaborative spaces for groups to plan, play and do more together.） — *Google Blog* · [阅读原文](https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop/)
   - 桌面是 Google 实验室的一项新的团体协作实验。与团队建立互动行程，民意调查和括号。加入等待名单。
 
-## 2026-11-11（周三）· 48 条
+## 2026-11-11（周三）· 40 条
 
 **当日要点**
 
@@ -6862,29 +6868,13 @@
   - 2026 年 11 月 11 日，Metalenz 宣布收购了 PxE Imaging，一个位于以色列的初创公司，其 Holocoder 技术旨在用单个摄像头捕获颜色和深度信息。交易的条款没有披露。交易扩大了 Metalenz 从近红外传感业务到可见图像，同时建立了其建立的供应链。
 - `21:12` **特斯计划在美国发电机企业和意大利冷却器扩建**（原文：Munters Plans US Coil Venture and Italian Chiller Expansion） — *Unite.AI* · [阅读原文](https://www.unite.ai/munters-plans-us-coil-venture-and-italian-chiller-expansion/)
   - 蒙特斯集团于 2026 年 11 月 11 日宣布，与热交换器制造商洛丹（Lordan）共同投资 950 万美元，并在意大利北部扩建其冷却器生产设施的估计 2500 万欧元。这些项目涉及蒙特斯数据中心冷却供应链的不同阶段。美国的协议集中在确保组件，而意大利的项目随着欧洲需求的增长，增加了制造，开发和试验资源。
-- `21:00` **NSFsX-Labs 计划从慈善机构和投资者那里获得支持**（原文：NSF’s X-Labs Program Draws Support From Charities and Investors） — *IEEE Spectrum AI* · [阅读原文](https://spectrum.ieee.org/national-science-foundation-x-labs)
-  - 当美国国家科学基金会 5 月启动 X-Labs 计划时，该机构表示，风险较高，资金较高的奖项将创造新的合作伙伴关系，以应对迫切的科学和技术挑战。现在，NSF 正在增加这一想法，在 10 月份宣布，慈善机构，公司和投资基金将为 X-Lab 获胜者提供实用支持，如实验室空间，软件，共享设备，以及访问关键数据和专家指导。
-- `21:00` **什么是物理 AI？基础模型如何走进现实世界**（原文：What Is Physical AI? How Foundation Models Are Moving Into the Real World） — *Unite.AI* · [阅读原文](https://www.unite.ai/what-is-physical-ai-how-foundation-models-are-moving-into-the-real-world/)
-  - 物理 AI 将习得的感知、推理与控制能力应用到真实世界中行动的机器上；在这些场景里，不确定性、物理规律和安全约束都不容忽视。本指南解释了实践中真正重要的机制、权衡、评估方法与管控手段。
-- `20:58` **芬坎蒂里公司与 Poste Italiane 和 TIM 建立了船舶人工智能合作伙伴关系**（原文：Fincantieri Launches Shipyard AI Partnership with Poste Italiane and TIM） — *Unite.AI* · [阅读原文](https://www.unite.ai/fincantieri-launches-shipyard-ai-partnership-with-poste-italiane-and-tim/)
-  - 2026 年 11 月 11 日，Fincantieri 宣布与 Poste Italiane 和 TIM 建立战略合作伙伴关系，将工业人工智能带入船舶设计，建设和船舶管理领域。这些公司正在寻求建立他们称之为意大利首个国家物理人工智能价值链。这项合作推进了 Fincantieri Ontology，该公司 2026 F4 产业计划的运营支柱，涵盖了数字化，自动化和保护船舶建设过程。
-- `20:53` **Grok 构建的应用程序暴露了患者数据，简体密码以及 SpaceXAI 自己的销售管道**（原文：Grok-built apps exposed patient data, plaintext passwords, and SpaceXSI's own sales pipeline） — *The Decoder* · [阅读原文](https://the-decoder.com/grok-built-apps-exposed-patient-data-plaintext-passwords-and-spacexsis-own-sales-pipeline/)
-  - 安全公司 Claroc 发现，超过 35,000 个 Grok-构建的应用程序可以向任何人开放，不需要登录，包括患者数据和机密的 SpaceXAI 文件。原因：「任何与链接的人」被预选为默认的访问设置。SpaceXAI 只将其自己的 24 个员工应用程序离线。其余的应用程序仍然可访问。
-- `20:25` **莫迪开始在德克萨斯州生产 AI 数据中心的冷却器**（原文：Modine Starts Chiller Production in Texas for AI Data Centers） — *Unite.AI* · [阅读原文](https://www.unite.ai/modine-starts-chiller-production-in-texas-for-ai-data-centers/)
-  - 莫迪宣布于 2026 年 11 月 11 日开始商业生产，在德克萨斯州格兰普雷里（Grand Prairie）的新的 682,000 平方英尺的 Airedale 冷却厂，增加了数据中心冷却设备的美国制造能力。这个专门建造的工厂致力于生产 2MW 和 3MW 冷却器，免费冷却。增加的容量是针对超级云提供商，定位操作员和高密度人工智能计算环境的。总裁兼首席执行官 Neil D。
-- `20:14` **SwitchBot 推出了现有 U-Rail 窗的窗轨道 4**（原文：SwitchBot Launches Curtain Track 4 for Existing U-Rail Curtains） — *Unite.AI* · [阅读原文](https://www.unite.ai/switchbot-launches-curtain-track-4-for-existing-u-rail-curtains/)
-  - 提供人工智能化体现式家庭机器人系统的 SwitchBot 公司于 2026 年 11 月 11 日宣布了「幕轨 4」，使其通过商店和 Amazon 从 109.99 美元开始使用兼容的 U-rail 窗的改造引擎，以及每次充电可达 12 个月的 Battery+版本。其他上市的起始价格是 C$139.99,£99.99 和€99.99。
-- `20:12` **企业销售推动 OpenAI 的季度收入达到 100 亿美元，尽管它仍然落后于 Anthropic**（原文：Enterprise sales push OpenAI's quarterly revenue to $10 billion, though it still trails Anthropic） — *The Decoder* · [阅读原文](https://the-decoder.com/enterprise-sales-push-openais-quarterly-revenue-to-10-billion-though-it-still-trails-anthropic/)
-  - OpenAI 的季度收入增长了 50%，达到 100 亿美元，但仍在燃烧更多的现金。调整运营损失升到 109 亿美元，而竞争对手 Anthropic 在 170 亿美元的收入上运营得更有效。为了缩小这一差距，OpenAI 现在正在推动企业客户的价格战争。
-- `20:09` **在中国的制药商中，探索人工智能营销，而在抗毒品检查中，发现了人工智能营销**（原文：Drugmakers in China Explore AI Marketing Amid Anti-Graft Scrutiny） — *Unite.AI* · [阅读原文](https://www.unite.ai/drugmakers-in-china-explore-ai-marketing-amid-anti-graft-scrutiny/)
-  - 路透社于 2026 年 11 月 11 日报道称，中国制药公司正在通过医疗人工智能助理和定制的疾病特定学术平台进行营销，因为更严格的反腐败执法使传统医生和医院访问复杂。这些机会分为两个不同的类别。
 
 ## 信源分布
 
-- *Unite.AI* 1581 条 `████████████████████`
+- *Unite.AI* 1576 条 `████████████████████`
 - *SiliconANGLE* 357 条 `█████`
 - *TechCrunch* 283 条 `████`
-- *The Decoder* 237 条 `███`
+- *The Decoder* 238 条 `███`
 - *The Verge* 163 条 `██`
 - *Wired* 94 条 `█`
 - *InfoQ AI* 85 条 `█`
@@ -6897,6 +6887,6 @@
 - *NVIDIA Blog* 30 条 `█`
 - *MIT Tech Review* 26 条 `█`
 - *Google Blog* 24 条 `█`
-- *IEEE Spectrum AI* 23 条 `█`
+- *IEEE Spectrum AI* 22 条 `█`
 - *Google DeepMind* 13 条 `█`
 

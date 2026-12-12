@@ -4403,6 +4403,9 @@ TITLE_OVERRIDES = {
     'WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works': 'WhatsApp 推出诈骗预警工具，一文看懂它如何运作',
     'OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO': '据报道：OpenAI 11 月几乎未达标，但仍瞄准 2027 年 IPO',
     'AI fan films have none of their low-budget predecessors’ human charm': 'AI 粉丝电影少了低成本前辈作品的那份人情味',
+    'Molmo 3 brings open-source 3D spatial understanding to compact vision models': 'Molmo 3 将开源 3D 空间理解能力带入紧凑型视觉模型',
+    'OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds': '研究发现：OpenAI、Google 与 Anthropic 依赖同一小群数据供应商',
+    'Real-world business test shows leading AI agents still cannot turn a profit': '真实商业测试显示：领先 AI 智能体仍无法盈利',
 }
 
 SUMMARY_OVERRIDES = {
@@ -8802,4 +8805,7 @@ SUMMARY_OVERRIDES = {
     'WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works': '这项新功能借助设备端本地运行的 AI 检测潜在诈骗行为，可临时中止可疑聊天，并提供替代操作以保护用户安全。',
     'OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO': '据《华尔街日报》报道，OpenAI 在 11 月几乎未完成全部季度目标，企业业务较目标低 42%，主要原因是 GPT-6.2 Astra 发布表现疲软。尽管如此，公司仍坚持在 2027 年上半年上市的计划——若不想被 Anthropic 甩在身后，它必须这么做。',
     'AI fan films have none of their low-budget predecessors’ human charm': '今年较受关注的 AI「电影」（如《奥德修斯：陨落》）大多只是对大片厂作品的苍白模仿：制作粗糙，但仍能看出创作者在努力复制专业制作、高质感影片的外观与手感。而最近网上流传的一系列 AI 短片，灵感似乎来自过去每隔几个月就会刷屏的低预算粉丝自制项目。然而，这些新视频缺少让业余致敬作品好看的那种真情实感与质朴巧思。',
+    'Molmo 3 brings open-source 3D spatial understanding to compact vision models': '艾伦人工智能研究所（AI2）发布了 Molmo 3——一个开源的视觉模型，能够估算距离、判断物体表面的朝向，并在三维空间中检测物体。其 40 亿参数与 80 亿参数版本在深度估计任务上胜过 Gemini 4 Argon、GPT-6 Astra 等规模大得多的 API 模型。此外，它作为机器人控制器的基础也展现出明显优势。',
+    'OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds': '根据发布在 arXiv 上的一项研究，OpenAI、Google 与 Anthropic 的训练数据来自一群数量惊人地少的共享供应商。研究人员分析了 1950 组供应商关系，发现像 Scale AI 这样的公司一旦发生中断或数据遭篡改，可能同时波及数家相互竞争的开发商。该供应网络还按国别分成美国与中国的两个集群。',
+    'Real-world business test shows leading AI agents still cannot turn a profit': 'Andon Labs 给三个领先 AI 模型——GPT-6.2 Astra、Claude Fable 5.2 与 Gemini 4 Neon——各提供 1000 美元启动资金去创办真实企业。15 家初创公司无一实现盈利。GPT 削减了开支却没能拉到客户，Claude 的销售额最高，而 Gemini 则误报了账户持有人的身份。',
 }
