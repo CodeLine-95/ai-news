@@ -3,7 +3,7 @@ const { chromium } = require('/root/.nvm/versions/node/v22.13.1/lib/node_modules
 const LOCAL = 'http://127.0.0.1:8080/?sharecode=YM64NRHD37';
 const ONLINE = 'https://a7888a7e046ffc95b.app.workbuddy.host/?sharecode=YM64NRHD37';
 const OUT = '/workspace/ai-news/screenshots';
-const STAMP = 'deliverable_0500_1205';
+const STAMP = '0500_1213_patrol';
 
 async function checkStyles(page) {
   return await page.evaluate(() => {
@@ -38,7 +38,7 @@ async function checkStyles(page) {
 async function shoot(pw, url, name, opts) {
   const browser = await pw.launch({ args: ['--no-sandbox'] });
   const ctx = await browser.newContext({
-    viewport: { width: 1440, height: 1100 },
+    viewport: opts.viewport || { width: 1440, height: 1100 },
     device_scale_factor: 2,
     locale: 'zh-CN',
     colorScheme: opts.colorScheme || 'light',
@@ -70,6 +70,7 @@ async function shoot(pw, url, name, opts) {
   r.autoDark = await shoot(chromium, LOCAL, 'auto_dark', { theme: 'auto', colorScheme: 'dark' });
   r.autoLight = await shoot(chromium, LOCAL, 'auto_light', { theme: 'auto', colorScheme: 'light' });
   r.en = await shoot(chromium, LOCAL, 'en', { theme: 'light', view: 'en', colorScheme: 'light' });
-  r.online = await shoot(chromium, ONLINE, 'online', { theme: 'dark', colorScheme: 'dark' });
+  r.online = await shoot(chromium, ONLINE, 'online', { theme: 'light', colorScheme: 'light' });
+  r.mobile = await shoot(chromium, LOCAL, 'mobile', { theme: 'light', colorScheme: 'light', viewport: { width: 390, height: 844 } });
   console.log('\nDONE', JSON.stringify(r));
 })();

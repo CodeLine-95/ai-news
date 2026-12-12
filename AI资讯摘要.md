@@ -1,17 +1,17 @@
 # AI 领域重点资讯摘要
 
-> 共 **3183** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-13 03:59**
+> 共 **3175** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-13 05:00**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3183/3183 条英文，另有 0 条中文原文，其中 2 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3175/3175 条英文，另有 0 条中文原文，其中 2 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 498 · **融资** 330 · **大模型** 281 · **NVIDIA** 233 · **OpenAI** 199 · **Google** 194 · **Anthropic** 188 · **芯片** 119
+**AI Agent** 497 · **融资** 329 · **大模型** 280 · **NVIDIA** 233 · **OpenAI** 199 · **Google** 193 · **Anthropic** 188 · **芯片** 119
 
 
-## 2026-12-13（周日）· 6 条
+## 2026-12-13（周日）· 7 条
 
 **当日要点**
 
@@ -21,6 +21,8 @@
 
 **全部资讯**
 
+- `04:50` **Google 可能暂停了与数据标注初创公司 Mercor 的合作**（原文：Google may have paused its work with data labeling startup Mercor） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/)
+  - 这则消息表面上与针对 Mercor 中国业务的指控无关。
 - `03:13` **研究人员用电子游戏挫败 AI 网络攻击**（原文：Researchers derailed AI cyberattacks with video games） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games)
   - 安全公司 Tracebit 演示了在某些情况下，电子游戏如何分散执行网络攻击任务的 AI 智能体的注意力。在实验环境中，研究人员要求多个智能体对一个存在漏洞的 AWS 环境进行安全评估。但研究人员以《俄罗斯方块》《太空侵略者》《打砖块》《Pong》《NetHack》和《青蛙过河》等游戏为形式，在其前进途中设置了障碍。
 - `02:41` **OpenAI 详解 Codex「持久模式」：让 GPT-6.3 Astra 无需重复提示即可持续工作**（原文：OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts） — *The Decoder* · [阅读原文](https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/)
@@ -6490,7 +6492,7 @@
 - `00:00` **范塔推出了人工智能治理，风险定量和整个工作的范塔智能体**（原文：Vanta launches AI Governance, Risk Quantification and a Vanta Agent for entire jobs） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/12/vanta-launches-ai-governance-risk-quantification-and-a-vanta-agent-for-entire-jobs/)
   - 符合性自动化公司 Vanta Inc. 今天推出了 AI Governance 瓦塔 by 瓦塔，该产品在其 Agentic Trust Platform 上表示为安全团队提供了公司每一个人工智能系统的单一视图。
 
-## 2026-11-12（周四）· 114 条
+## 2026-11-12（周四）· 105 条
 
 **当日要点**
 
@@ -6710,35 +6712,17 @@
   - 最后，AWS 的官方模拟器可以对其众多不同的服务进行本地克隆测试，而无需提供付费的 API 密钥。这是在 Rust 中编写的，由大量的智能体组成 - 在该项目的前三个星期中，有 29,684 次提交。斯瓦米尼塔纳（斯瓦米）斯瓦斯布拉曼尼安在 Werner Vogels 的博客上写道，它是如何出现的。它目前需要 Docker 在 macOS 或 Windows 上运行。
 - `05:12` **英国推断芯片开发商 Fractile 筹集了 7.2 亿美元的资金**（原文：British inference chip developer Fractile raises $720M in funding） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/11/inference-chip-developer-fractile-raises-720m-in-funding/)
   - 英国创业公司 Fractile Ltd.，开发人工智能推断芯片，已经筹集了 7.2 亿美元的资金。路透社今天报道，该系列 C 轮由 Thrive Capital，Founders Fund，Lightspeed 和 Redpoint 领导。其中包括英国在内的约 12 位其他公司加入。
-- `04:57` **RHEL 10.3 和 9.9 带来生产准备的 AI 诊断**（原文：RHEL 10.3 and 9.9 Bring Production-Ready AI Diagnostics） — *Unite.AI* · [阅读原文](https://www.unite.ai/rhel-10-3-and-9-9-bring-production-ready-ai-diagnostics/)
-  - 2026 年 11 月 11 日，红帽宣布 Red Hat Enterprise Linux (RHEL) 10.3 和 9.9 的可用性，使人工智能辅助诊断成为支持的生产功能，以及新的操作系统完整性控制，人工智能监控仪表板和开发者工具更新。RHEL 的模型语境协议（MCP）服务器已经从开发者预览转向通用可用性。
-- `04:51` **Google DeepMind 发布了 AlphaGenome 2 用于细胞类型特定变体影响**（原文：Google DeepMind Releases AlphaGenome 2 for Cell-Type-Specific Variant Effects） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/11/11/google-deepmind-alphagenome-2-cell-type-variant-effects/)
-  - Google DeepMind 发布了 AlphaGenome 2，一种 DNA 模型，可以预测特定细胞类型的变体效应。AlphaGenome 2 是一个条件的序列到函数模型。它读取 1Mb 的 DNA 加上目标细胞状态。它的前任在大量组织中平均。新模型解决了密切相关的细胞类型，并适应了未见的单细胞数据集，而不需要微调。它可通过 AlphaGenome API 用于非商业研究。
-- `04:51` **Sleep.ai 筹集了 530 万美元来扩大 AI 健康模式和整合**（原文：Sleep.ai Raises $5.3M to Expand AI Health Models and Integrations） — *Unite.AI* · [阅读原文](https://www.unite.ai/sleep-ai-raises-5-3m-to-expand-ai-health-models-and-integrations/)
-  - 2026 年 11 月 11 日，Sleep.ai 宣布了 530 万美元的新资金，以支持新的合作伙伴集成，扩张在德国和其他市场，以及开发其基于 AI 的预测健康模型。Treasure Coast Ventures 领导了该投资，其中参与了哈佛商学院大纽约校友天使和其他投资者。
-- `04:45` **AWS 发布本地模拟器完全由自主 AI 智能体撰写**（原文：AWS Releases Local Emulator Written Entirely by Autonomous AI Agents） — *Unite.AI* · [阅读原文](https://www.unite.ai/aws-releases-local-emulator-written-entirely-by-autonomous-ai-agents/)
-  - 2026 年 11 月 11 日，AWS 发布了 AWS Emulator，这是由 438 个 AWS API 模型构建的可用本地模拟器，覆盖了 200 多个服务。自主 AI 智能体编写和测试了它的代码，让开发人员和编码智能体在没有 AWS 帐户的情况下在自己的机器上运行 AWS API。
-- `04:30` **Meta 基础设施主管桑托什·贾纳德汉将于 2027 年离职**（原文：Meta Infrastructure Chief Santosh Janardhan to Depart in 2027） — *Unite.AI* · [阅读原文](https://www.unite.ai/meta-infrastructure-chief-santosh-janardhan-to-depart-in-2027/)
-  - 据 CNBC 2026 年 11 月 11 日报道，彭博社首先披露，Meta 基础设施主管桑托什·贾纳德汉（Santosh Janardhan）将于 2027 年离职，CNBC 称已获得贾纳德汉的内部备忘录。前亚马逊云科技（AWS）高级副总裁 David Brown 将接任贾纳德汉，后者同时担任 Meta 工程联合负责人。贾纳德汉自 2009 年起在 Meta 工作。
-- `04:15` **为什么你害怕的数据中心可能永远不会被建造？**（原文：Why the data center you dread might never even be built） — *TechCrunch* · [阅读原文](https://techcrunch.com/video/why-the-data-center-you-dread-might-never-even-be-built/)
-  - 数据中心繁荣正面临严重的现实障碍，包括广泛的当地反对，允许延迟，以及争取电力的争夺。然而，在这些挑战开始之前，有一个更基本的问题是：许多宣布的项目可能从来没有建成。
-- `04:12` **Google 加入了 Gemini Decision 1 的决策模式波，在一个通行中得分 1000 个问题**（原文：Google joins the decision-model wave with Gemini Decision 1, scoring 1,000 questions in a single pass） — *The Decoder* · [阅读原文](https://the-decoder.com/google-joins-the-decision-model-wave-with-gemini-decision-1-scoring-1000-questions-in-a-single-pass/)
-  - 根据 Google 的说法，Gemini Decision 1 在 150 到 250 毫秒内返回结果，成本大约低于 Gemini 3.5 Flash-Lite 的五倍。
-- `04:12` **Meta 正在失去其长期以来的基础设施负责人**（原文：Meta is losing its longtime head of infrastructure） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/11/meta-is-losing-its-longtime-head-of-infrastructure/)
-  - 2009 年最初加入该公司的桑托什·贾纳德汉将辞职。
-- `04:02` **蓝波之后，反弹和官僚主义继续减缓数据中心的速度**（原文：How backlash and red tape continue to slow data centers post-Blue Wave） — *TechCrunch* · [阅读原文](https://techcrunch.com/podcast/how-backlash-and-red-tape-continue-to-slow-data-centers-post-blue-wave/)
-  - 数据中心繁荣正面临严重的现实障碍，包括广泛的当地反对，允许延迟，以及争取电力的争夺。然而，在这些挑战开始之前，有一个更基本的问题是：许多宣布的项目可能从来没有建成。
 
 ## 信源分布
 
-- *Unite.AI* 1540 条 `████████████████████`
+- *Unite.AI* 1536 条 `████████████████████`
 - *SiliconANGLE* 347 条 `█████`
-- *TechCrunch* 278 条 `████`
-- *The Decoder* 234 条 `███`
+- *TechCrunch* 276 条 `████`
+- *The Decoder* 233 条 `███`
 - *The Verge* 162 条 `██`
 - *Wired* 91 条 `█`
 - *InfoQ AI* 84 条 `█`
-- *Marktechpost* 83 条 `█`
+- *Marktechpost* 82 条 `█`
 - *OpenAI* 78 条 `█`
 - *Simon Willison* 58 条 `█`
 - *Ars Technica* 51 条 `█`
