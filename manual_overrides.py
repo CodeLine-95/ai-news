@@ -4424,6 +4424,8 @@ TITLE_OVERRIDES = {
     'GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes': 'GPT-6.3 Astra 用 20 分钟学会操作机器人缩微胶片扫描仪',
     'Mining AI in 2027: Real-Time Ore Decisions Will Reshape Mine Economics': '2027 年采矿业 AI：实时矿石决策将重塑矿山经济性',
     'Messy, open-ended tasks might not be the permanent wall for AI that critics expect': '批评者眼中的 AI 永久壁垒：杂乱、开放式任务或许并非不可逾越',
+    "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch": 'NVIDIA Nanolize：用 AI 智能体从零重建臃肿代码库',
+    'Researchers found that video games like Tetris can hinder AI cyberattacks': '研究人员发现：《俄罗斯方块》等电子游戏可干扰 AI 网络攻击',
 }
 
 SUMMARY_OVERRIDES = {
@@ -8844,4 +8846,6 @@ SUMMARY_OVERRIDES = {
     'GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes': '历史学家马克·汉弗里斯（Mark Humphries）的测试中，OpenAI 的 GPT-6.3 Astra 借助「电脑操作」（Computer Use）功能自主学习操作一台缩微胶片扫描仪——从调节焦距和缩放，到为文件命名。系统每页耗时 3.7 秒，每卷成本约 50 美分。AI 智能体正开始走进档案馆，承担需要动手操作的工作。',
     'Mining AI in 2027: Real-Time Ore Decisions Will Reshape Mine Economics': '一吨矿石并非均质原料。它的硬度、矿物成分与可回收性会决定选厂能产出什么，以及生产成本高低。机器学习模型必须应对这种物理差异——而这种差异往往在物料被搬运、混合或堆存之后才显现。',
     'Messy, open-ended tasks might not be the permanent wall for AI that critics expect': '本杰明·托德（Benjamin Todd）在一篇广泛分析中指出，即便在哲学推理、法律分析这类难以评估的任务上，AI 也在快速进步，只是相关进展出现得稍晚一些。METR 的数据显示，AI 能处理的任务长度每 2 至 5 个月翻一番；托德认为，AI 系统可以通过改进自身的学习算法来加速这一进程。',
+    "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch": 'NVIDIA Research 推出了 Nanolize——一种用 AI 智能体重建开源项目的方法，平均可减少 45% 至 59% 的代码量，同时保留完整功能。系统设置了「防火墙」，让编写代码的智能体与设计测试的智能体相互隔离，防止 AI 钻测试空子。代码已在 GitHub 开放。',
+    'Researchers found that video games like Tetris can hinder AI cyberattacks': '研究人员找到一种不同寻常的工具，或可帮助应对 AI 驱动的网络攻击这一日益增长的威胁。',
 }

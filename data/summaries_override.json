@@ -4415,5 +4415,7 @@
   "Hi3D Review: I Turned My Running Shoe Into a 3D Model": "你有一台 3D 打印机、一张心爱物品的照片，却完全不会用 Blender。自己学习建模可能要花上几周，而为每个小想法付费请 3D 艺术家并不现实。这正是 Hi3D 想要填补的空白。它是一个围绕 3D 打印构建的 AI 3D 物体生成器：上传一张图片，Hi3D 就会生成一个带纹理的模型，可直接送入切片软件。它甚至支持多色打印和浮雕效果。所以我亲自试了试。",
   "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes": "历史学家马克·汉弗里斯（Mark Humphries）的测试中，OpenAI 的 GPT-6.3 Astra 借助「电脑操作」（Computer Use）功能自主学习操作一台缩微胶片扫描仪——从调节焦距和缩放，到为文件命名。系统每页耗时 3.7 秒，每卷成本约 50 美分。AI 智能体正开始走进档案馆，承担需要动手操作的工作。",
   "Mining AI in 2027: Real-Time Ore Decisions Will Reshape Mine Economics": "一吨矿石并非均质原料。它的硬度、矿物成分与可回收性会决定选厂能产出什么，以及生产成本高低。机器学习模型必须应对这种物理差异——而这种差异往往在物料被搬运、混合或堆存之后才显现。",
-  "Messy, open-ended tasks might not be the permanent wall for AI that critics expect": "本杰明·托德（Benjamin Todd）在一篇广泛分析中指出，即便在哲学推理、法律分析这类难以评估的任务上，AI 也在快速进步，只是相关进展出现得稍晚一些。METR 的数据显示，AI 能处理的任务长度每 2 至 5 个月翻一番；托德认为，AI 系统可以通过改进自身的学习算法来加速这一进程。"
+  "Messy, open-ended tasks might not be the permanent wall for AI that critics expect": "本杰明·托德（Benjamin Todd）在一篇广泛分析中指出，即便在哲学推理、法律分析这类难以评估的任务上，AI 也在快速进步，只是相关进展出现得稍晚一些。METR 的数据显示，AI 能处理的任务长度每 2 至 5 个月翻一番；托德认为，AI 系统可以通过改进自身的学习算法来加速这一进程。",
+  "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch": "NVIDIA Research 推出了 Nanolize——一种用 AI 智能体重建开源项目的方法，平均可减少 45% 至 59% 的代码量，同时保留完整功能。系统设置了「防火墙」，让编写代码的智能体与设计测试的智能体相互隔离，防止 AI 钻测试空子。代码已在 GitHub 开放。",
+  "Researchers found that video games like Tetris can hinder AI cyberattacks": "研究人员找到一种不同寻常的工具，或可帮助应对 AI 驱动的网络攻击这一日益增长的威胁。"
 }

@@ -1,17 +1,17 @@
 # AI 领域重点资讯摘要
 
-> 共 **3100** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-13 22:59**
+> 共 **3087** 条 · 覆盖 **31** 天 · 最后更新 **2026-12-14 00:03**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3100/3100 条英文，另有 0 条中文原文，其中 1 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3087/3087 条英文，另有 0 条中文原文，其中 1 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 485 · **融资** 317 · **大模型** 277 · **NVIDIA** 222 · **OpenAI** 197 · **Google** 187 · **Anthropic** 187 · **芯片** 118
+**AI Agent** 483 · **融资** 316 · **大模型** 277 · **NVIDIA** 219 · **OpenAI** 197 · **Anthropic** 187 · **Google** 186 · **芯片** 118
 
 
-## 2026-12-13（周日）· 22 条
+## 2026-12-13（周日）· 25 条
 
 **当日要点**
 
@@ -21,6 +21,12 @@
 
 **全部资讯**
 
+- `23:59` **DuckLabs 扩展了 DuckDB 通过 DuckDB 尺度的许多节点**（原文：DuckLabs Extends DuckDB Across Many Nodes with DuckDB Scales） — *InfoQ AI* · [阅读原文](https://www.infoq.com/news/2026/12/ducklabs-db-scales/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering)
+  - DuckLabs 推出了 DuckDB Scales，一个扩展程序，允许 DuckDB 在多个节点中运行单个分析查询，同时保持 DuckDBsSQL 方言。它可以在 Amazon Athena 中预览，计划在 2027 年上半年发布开源版本。
+- `23:08` **NVIDIA Nanolize：用 AI 智能体从零重建臃肿代码库**（原文：Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch） — *The Decoder* · [阅读原文](https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/)
+  - NVIDIA Research 推出了 Nanolize——一种用 AI 智能体重建开源项目的方法，平均可减少 45% 至 59% 的代码量，同时保留完整功能。系统设置了「防火墙」，让编写代码的智能体与设计测试的智能体相互隔离，防止 AI 钻测试空子。代码已在 GitHub 开放。
+- `23:00` **研究人员发现：《俄罗斯方块》等电子游戏可干扰 AI 网络攻击**（原文：Researchers found that video games like Tetris can hinder AI cyberattacks） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/)
+  - 研究人员找到一种不同寻常的工具，或可帮助应对 AI 驱动的网络攻击这一日益增长的威胁。
 - `22:35` **GPT-6.3 Astra 用 20 分钟学会操作机器人缩微胶片扫描仪**（原文：GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes） — *The Decoder* · [阅读原文](https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/)
   - 历史学家马克·汉弗里斯（Mark Humphries）的测试中，OpenAI 的 GPT-6.3 Astra 借助「电脑操作」（Computer Use）功能自主学习操作一台缩微胶片扫描仪——从调节焦距和缩放，到为文件命名。系统每页耗时 3.7 秒，每卷成本约 50 美分。AI 智能体正开始走进档案馆，承担需要动手操作的工作。
 - `22:00` **2027 年采矿业 AI：实时矿石决策将重塑矿山经济性**（原文：Mining AI in 2027: Real-Time Ore Decisions Will Reshape Mine Economics） — *Unite.AI* · [阅读原文](https://www.unite.ai/mining-ai-in-2027-real-time-ore-decisions-will-reshape-mine-economics/)
@@ -6203,7 +6209,7 @@
 - `00:00` **黄仁勋和创始人童话故事的结局**（原文：Jensen Huang and the End of the Founder Fairy Tale） — *Wired* · [阅读原文](https://www.wired.com/story/jensen-huang-and-the-end-of-the-founder-fairy-tale/)
   - 这位前科技首席执行官痴迷于讲故事的力量，但他并没有摆脱性丑闻。
 
-## 2026-11-13（周五）· 154 条
+## 2026-11-13（周五）· 153 条
 
 **当日要点**
 
@@ -6519,60 +6525,17 @@
   - 德国人工智能机器人创业公司 Agile Robots SE 今天宣布，它已经筹集了 5 亿美元的新资金，估值为 85 亿美元。日本跨国投资控股公司 SoftBank 率先进行了 F 系列融资轮。其他参与者包括 AI 芯片领导者 Nvidia，日本集团 Hitachi 和 T Capital。
 - `00:05` **极光技术签署了福克斯康交易，为 MicroLED 光学链接提供了**（原文：Polar Light Technologies Signs Foxconn Deal for MicroLED Optical Links） — *Unite.AI* · [阅读原文](https://www.unite.ai/polar-light-technologies-signs-foxconn-deal-for-microled-optical-links/)
   - 极光技术于 2026 年 11 月 12 日宣布其首次合作协议，用于 MicroLED 光学互联网，与福克斯康科技有限公司合作，为数据中心，人工智能加速器和高性能计算提供 5 微米的绿色光源。这项工作将为显示器开发的技术带入链接中，其中光在计算组件和系统之间传输信息。
-- `00:00` **范塔推出了人工智能治理，风险定量和整个工作的范塔智能体**（原文：Vanta launches AI Governance, Risk Quantification and a Vanta Agent for entire jobs） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/12/vanta-launches-ai-governance-risk-quantification-and-a-vanta-agent-for-entire-jobs/)
-  - 符合性自动化公司 Vanta Inc. 今天推出了 AI Governance 瓦塔 by 瓦塔，该产品在其 Agentic Trust Platform 上表示为安全团队提供了公司每一个人工智能系统的单一视图。
-
-## 2026-11-12（周四）· 15 条
-
-**当日要点**
-
-- `23:37` **对于 Zoom 联系中心来说，Quiq 推出了语音 AI 集成** — *Unite.AI*
-- `23:48` **阅读 Nvidia 内部电子邮件关于未来非常困难的时期** — *The Verge*
-- `23:37` **黄仁勋在 Nvidia 上，谁是科莱特·克雷斯，他的临时替代人？** — *TechCrunch*
-
-**全部资讯**
-
-- `23:55` **Databricks 宣布 Slack 版 Genie 应用正式可用（GA）**（原文：Databricks Makes Genie App for Slack Generally Available） — *Unite.AI* · [阅读原文](https://www.unite.ai/databricks-makes-genie-app-for-slack-generally-available/)
-  - Databricks 于 2026 年 11 月 12 日宣布其 Slack 版 Genie 应用正式可用（GA），使员工无需离开 Slack，即可提出具备权限感知的数据问题、分析文件、创建图表、安排分析并在所连接的工具中审批操作。用户可以直接给 Genie 发送消息，或在频道或群聊中 @提及 Genie。
-- `23:49` **患者不需要更多的医疗保健信息，他们需要协调的信息**（原文：Patients Don’t Need More Healthcare Messages. They Need Coordinated Ones.） — *Unite.AI* · [阅读原文](https://www.unite.ai/patient-journey-orchestration-healthcare-communication/)
-  - 疫苗接种季节已经到来了。医疗系统，保险公司和药房正在向患者发送数以万计的信息，提醒他们安排流感和 COVID 疫苗接种。但这些信息有多有效？患者从不同来源接收多次，有时是冗余的通信。他们通过电话，短信，电子邮件和门户获得提醒，结果以及从初级保健，专家，保险公司，实验室和药店的请求。
-- `23:48` **阅读 Nvidia 内部电子邮件关于未来非常困难的时期**（原文：Read Nvidia’s internal emails about the ‘extraordinarily difficult period’ ahead） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1032028/read-nvidias-internal-emails-jensen-huang)
-  - 黄仁勋今天早上辞去了他在 1993 年共同创立的 Nvidia 公司的首席执行官职位，这一决定是在公司董事会对胡安与一名被指控是中国间的多次离婚关系进行调查后做出的决定。新董事会主席哈维·斯（Harvey Jones）在电子邮件中与公司分享了黄辞职的消息，该邮件还宣布 CFOColette Kress 担任临时首席执行官。
-- `23:37` **黄仁勋在 Nvidia 上，谁是科莱特·克雷斯，他的临时替代人？**（原文：Jensen Huang is out at Nvidia — who is Colette Kress, his interim replacement?） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/12/jensen-huang-is-out-at-nvidia-who-is-colette-kress-his-interim-replacement/)
-  - 诺维迪亚首席财务官科莱特·克雷斯（Colette Kress）正在担任长期首席执行官黄仁勋（Jensen Huang）的临时替代人，因为他卷入了丑闻。
-- `23:37` **对于 Zoom 联系中心来说，Quiq 推出了语音 AI 集成**（原文：Quiq Launches Voice AI Integration for Zoom Contact Center） — *Unite.AI* · [阅读原文](https://www.unite.ai/quiq-launches-voice-ai-integration-for-zoom-contact-center/)
-  - 2026 年 11 月 12 日，Quiq 宣布其语音 AI 智能体在 Zoom App Marketplace 上可用，并与 Zoom 联系中心集成。该设置允许 Zoom 客户自动化重复服务呼叫，同时保持向人类智能体的路径，他们在 Zoom 桌面应用程序内接收呼叫细节和对话背景。这种集成创造了两个采用路径。
-- `23:36` **诺威斯特宣布，其投资优先事项中，有 AI 的 40 亿美元基金**（原文：Norwest Announces $4B Fund with AI Among Its Investment Priorities） — *Unite.AI* · [阅读原文](https://www.unite.ai/norwest-announces-4b-fund-with-ai-among-its-investment-priorities/)
-  - 2026 年 11 月 12 日，诺威斯特宣布了诺威斯特 18（Norwest 18）一个价值 40 亿美元的风险投资基金，也是该公司历史上最大的风险投资基金。该基金将管理资本总额提高到 180 亿美元，并扩展了全球的多阶段战略，包括技术，医疗和消费者公司，AI 是该公司的投资优先事项之一。
-- `23:32` **AI 智能体可以记住规则，但在压缩后仍然会打破它们**（原文：AI Agents Can Remember Rules, and Still Break Them After Compression） — *Unite.AI* · [阅读原文](https://www.unite.ai/ai-agents-can-remember-rules-and-still-break-them-after-compression/)
-  - 紧缩是当一串复杂的通信与 AI 聊天被卷入一个总结时，互动不仅基于整个历史，而是基于总结。它就像一个「新开始」，在记忆使用方面，并且已被部署为解决人工智能演讲中的文本窗口的限制。
-- `23:25` **德洛伊特公司的 Edisyl Packs 公司和人工智能工具的专家知识**（原文：Deloitte’s Edisyl Packs Company And Expert Knowledge For AI Tools） — *Unite.AI* · [阅读原文](https://www.unite.ai/deloittes-edisyl-packs-company-and-expert-knowledge-for-ai-tools/)
-  - 德洛伊特于 2026 年 11 月 12 日推出了 Edisyl，作为一个位于波士顿的企业人工智能企业，围绕知识包构建，将域名专业知识与专有公司信息结合起来。这源于德洛伊特于 2026 年 7 月收购了 Flipside Crypto 的人工智能业务，该公司的整个 24 人运营团队加入了新公司。Edisyl 针对已经运行人工智能助理和智能体的组织，但需要专业工作的业务特定环境。
-- `23:22` **Google 开启了 Gemini 动力智能眼镜预订**（原文：Google Opens Pre-Orders for Gemini-Powered Intelligent Eyewear） — *Unite.AI* · [阅读原文](https://www.unite.ai/google-opens-pre-orders-for-gemini-powered-intelligent-eyewear/)
-  - Google 于 2026 年 11 月 12 日开放了预订购，以 Gemini 为动力驱动的智能眼镜系列，由 Gentle Monster 和 Warby Parker 设计，由 Samsung 设计，从 395 美元开始，并将于 2026 年 12 月 10 日在线和商店提供。
-- `23:18` **诺威斯特通过新的 40 亿美元基金进一步深入研究人工智能**（原文：Norwest pushes deeper into AI with new $4B fund） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/12/norwest-pushes-deeper-into-ai-with-new-4b-fund/)
-  - 这是投资公司迄今为止最大的基金。
-- `23:08` **确定性计划在工作流程中的 AI 帮助 Vyne 经纪人使用 ProNavigator**（原文：Definity Plans In-Workflow AI Help for Vyne Brokers With ProNavigator） — *Unite.AI* · [阅读原文](https://www.unite.ai/definity-plans-in-workflow-ai-help-for-vyne-brokers-with-pronavigator/)
-  - 确定性金融公司将在 2026 年 11 月 12 日与 Guidewire 宣布的计划下，在其 Vyne 数字经纪平台中引入 Guidewires ProNavigator 助理，涵盖个人汽车，个人财产和个人评级商业汽车工作。助理将被品牌命名为 Definity Assist。经纪人将能够使用日常语言请求信息，并在当前的 Guidewire 工作流程中查看答案。
-- `23:04` **智能体店已到达 14 个国家，有 15 个优惠**（原文：Insight’s Agent Store Reaches 14 Countries With 15 Offerings） — *Unite.AI* · [阅读原文](https://www.unite.ai/insights-agent-store-reaches-14-countries-with-15-offerings/)
-  - 洞察力企业于 2026 年 11 月 12 日宣布全球推出其在线智能体店，将其通用可用性扩展到 14 个国家，并增加了六种智能体服务，使其目录达到 15 个。该商店可在美国和加拿大；澳大利亚，新西兰和新加坡；与奥地利，比利时，法国，德国，意大利，荷兰，西班牙，瑞典和英国。
-- `23:02` **网络攻击火灾 AI 允许黑客访问 Notion 客户聊天转录**（原文：Cyberattack on Fireworks AI allowed hackers to access Notion customers’ chat transcripts） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/12/cyberattack-on-fireworks-ai-allowed-hackers-to-access-notion-customers-chat-transcripts/)
-  - 这是 Fireworks 在几个月内第二次泄露数据。
-- `23:00` **凭借 2300 万美元的资金，Luminal 是最新的创业公司，将 Nvidia 的 CUDA 沟置于其目标**（原文：With $23M in funding, Luminal is the latest startup to put Nvidia’s CUDA moat in its crosshairs） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/12/with-23m-in-funding-luminal-is-the-latest-startup-to-put-nvidias-cuda-moat-in-its-crosshairs/)
-  - Luminal AI Inc. 已经概述了一项计划，在筹集 2300 万美元的早期资金后，将 Nvidia Corp. 在人工智能芯片行业的巨大软件沟毁。
-- `23:00` **计算机视觉创业公司 Tristar AI 投资了 1240 万美元，以自动化制造商的质量控制**（原文：Computer vision startup Tristar AI pulls in $12.4M to automate quality control for manufacturers） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/12/computer-vision-startup-tristar-ai-pulls-in-12-4m-to-automate-quality-control-for-manufacturers/)
-  - 过往，制造业缺陷似乎超越了人类眼睛，导致高速生产线转变为昂贵的垃圾堆。计算机视觉创业公司 Tristar AI Inc. 刚刚筹集了 1240 万美元的早期资金，以试图结束这些昂贵的错误。
 
 ## 信源分布
 
-- *Unite.AI* 1500 条 `████████████████████`
-- *SiliconANGLE* 331 条 `████`
-- *TechCrunch* 271 条 `████`
-- *The Decoder* 233 条 `███`
-- *The Verge* 158 条 `██`
+- *Unite.AI* 1491 条 `████████████████████`
+- *SiliconANGLE* 328 条 `████`
+- *TechCrunch* 269 条 `████`
+- *The Decoder* 234 条 `███`
+- *The Verge* 157 条 `██`
 - *Wired* 88 条 `█`
 - *Marktechpost* 84 条 `█`
-- *InfoQ AI* 81 条 `█`
+- *InfoQ AI* 82 条 `█`
 - *OpenAI* 73 条 `█`
 - *Simon Willison* 56 条 `█`
 - *Ars Technica* 50 条 `█`
