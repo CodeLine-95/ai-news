@@ -1,25 +1,30 @@
 # AI 领域重点资讯摘要
 
-> 共 **3074** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-14 00:59**
+> 共 **3024** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-14 04:04**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3074/3074 条英文，另有 0 条中文原文，其中 1 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3024/3024 条英文，另有 0 条中文原文，其中 1 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 483 · **融资** 312 · **大模型** 276 · **NVIDIA** 218 · **OpenAI** 196 · **Anthropic** 187 · **Google** 185 · **芯片** 118
+**AI Agent** 472 · **融资** 307 · **大模型** 273 · **NVIDIA** 217 · **OpenAI** 195 · **Anthropic** 185 · **Google** 175 · **芯片** 118
 
 
-## 2026-12-14（周一）· 2 条
+## 2026-12-14（周一）· 4 条
 
 **当日要点**
 
+- `03:15` **Anthropic 调查发现：人们担心自己会丧失独立思考能力** — *The Decoder*
+- `03:33` **Claude 用户最大的诉求是 AI 安全** — *TechCrunch*
 - `00:54` **Aleph Alpha 发布 Bienenelfe-Mini：119 亿参数 MoE，激活参数 6.5 亿** — *Marktechpost*
-- `00:00` **网上流传的「AI 维京垃圾内容」远不止表面那么简单** — *TechCrunch*
 
 **全部资讯**
 
+- `03:33` **Claude 用户最大的诉求是 AI 安全**（原文：Claude users’ biggest request is AI safety） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/)
+  - Anthropic 向 490,074 名 Claude 和 Claude Code 用户发起调研，了解 AI 如何改变了他们的生活，以及他们希望这家公司提供什么。
+- `03:15` **Anthropic 调查发现：人们担心自己会丧失独立思考能力**（原文：People worry they'll forget how to think for themselves, Anthropic survey finds） — *The Decoder* · [阅读原文](https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/)
+  - Anthropic 对 180 个国家的近 50 万名 Claude 用户展开调查。约 21.5 万人主动提及了对 AI 的依赖，其中 62% 表示，他们已经察觉到自己或他人对 AI 的依赖过重。对许多人而言，最大的担忧是失去独立思考的能力。
 - `00:54` **Aleph Alpha 发布 Bienenelfe-Mini：119 亿参数 MoE，激活参数 6.5 亿**（原文：Aleph Alpha Releases Bienenelfe-Mini: 11.9B MoE, 0.65B Active Params） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/12/13/aleph-alpha-bienenelfe-mini-moe-model/)
   - Aleph Alpha 发布了 Bienenelfe-Mini——一个开放权重的英德双语小型混合专家（MoE）模型。它总参数量为 119 亿，但每个 token 仅激活 6.5 亿参数，采用 Apache 2.0 许可证。
 - `00:00` **网上流传的「AI 维京垃圾内容」远不止表面那么简单**（原文：There’s more to the AI viking slop that’s circulating the internet） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/)
@@ -6223,13 +6228,13 @@
 - `00:00` **黄仁勋和创始人童话故事的结局**（原文：Jensen Huang and the End of the Founder Fairy Tale） — *Wired* · [阅读原文](https://www.wired.com/story/jensen-huang-and-the-end-of-the-founder-fairy-tale/)
   - 这位前科技首席执行官痴迷于讲故事的力量，但他并没有摆脱性丑闻。
 
-## 2026-11-13（周五）· 138 条
+## 2026-11-13（周五）· 86 条
 
 **当日要点**
 
-- `03:23` **Google 推出了 Gemini 4 Hydrogen，最终取代了 3.8 Flash** — *Ars Technica*
-- `02:57` **家庭努力让 Google 扰乱 AI 远离学校发布的 Chromebook** — *Ars Technica*
 - `04:16` **Nvidia 私下确认它可以跟踪芯片来打击走私，即使行业公开质疑可行性** — *MIT Tech Review*
+- `06:42` **民主党人启动了 Nvidia 调查，写了一封关于华盛顿特朗普与特朗普的计划的尖信** — *TechCrunch*
+- `23:28` **OpenAI 推出了智能体辅助购买的 ChatGPT 钱包** — *Unite.AI*
 
 **全部资讯**
 
@@ -6405,129 +6410,25 @@
   - 在周四接受 MIT 技术评论采访时，Nvidia 代表告诉伊利诺伊州代表比尔·福斯特（Bill Foster）将技术上实现「芯片安全法案」所要求的反走私措施，福斯特在周四接受了 MIT 技术评论采访，即使一个行业团体声称它们是潜在的不可行。太空与技术是该法案的共同赞助商，该法案将引入地质跟踪要求，以验证先进的 AI 芯片的位置，以防止它们被偷运到中国。
 - `04:07` **Google DeepMind 联盟运动表示，政府将促进投票**（原文：Google DeepMind Union Campaign Says Government Will Facilitate Ballot） — *Unite.AI* · [阅读原文](https://www.unite.ai/google-deepmind-union-campaign-says-government-will-facilitate-ballot/)
   - 2026 年 11 月 12 日，联合科技与盟友工人（UTAW）表示，政府将介入并促进 Google 英国工会投票。这一宣布标志着一项寻求至少 1000 名与伦敦办事处相关的 Google DeepMind 员工代表的竞选活动的新阶段。该公告没有提供投票日期，也没有说明是否已接受法定申请。
-- `04:01` **Google 为 AI 智能体提供了 Kubernetes 的重组，而不是建立一个新的堆**（原文：Google retools Kubernetes for AI agents instead of building a new stack） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/12/agentic-workloads-push-google-retool-kubernetes-agents-kubeconna/)
-  - 智能体工作量正在推动 Kubernetes 进入其创造者从未计划的领土。智能体在飞行中生成不值得信赖的代码，长时间停滞不前，以压力调整器控制平面的速度穿过 pods。云提供商现在正在重新思考集群应该是多么的一般用途。
-- `04:00` **Amplitude 如何借助 OpenAI 在 1–2 天内交付产品改进**（原文：How Amplitude ships product improvements in 1–2 days with OpenAI） — *OpenAI* · [阅读原文](https://openai.com/index/amplitude)
-  - Amplitude 主要基于 OpenAI 模型构建了主动式产品智能体 Wave：它负责判断该做什么、协助团队用编码智能体交付改动，并衡量改动带来的实际影响，从而把产品改进周期压缩到 1–2 天。
-- `03:59` **Ars Live：对数据中心的无人机攻击对现代云生活意味着什么？**（原文：Ars Live: What drone attacks on data centers mean for modern life in the cloud） — *Ars Technica* · [阅读原文](https://arstechnica.com/gadgets/2026/11/ars-live-can-the-cloud-survive-drone-strikes-on-data-centers/)
-  - 今年，无人机和导弹袭击对东欧和中东的数据中心造成了前所未有的破坏，破坏了数百万人的云服务，永久删除了一些 Amazon 网络服务客户数据。这种趋势对大科技公司来说是一个新的担忧，但对于政府和其他现代生活中依赖于普通数字服务的人来说也是如此。
-- `03:58` **Google 的 Gemini 4 Hydrogen 仅在推出四周后超过了更大的 Argon**（原文：Google's Gemini 4 Hydrogen outscores the bigger Argon just four weeks after its launch） — *The Decoder* · [阅读原文](https://the-decoder.com/googles-gemini-4-hydrogen-outscores-the-bigger-argon-just-four-weeks-after-its-launch/)
-  - 在独立的人工分析智能指数上，气几乎与 Claude Sonnet 5.5 相匹配，价格更低，但成本约为每项任务的 2.5 倍，比 GPT-6.1 Sol，并且仍然不足于编码。
-- `03:53` **印诺迪斯克目标是使用可定制 SSD 和 CXL 内存的 AI 服务器**（原文：Innodisk Targets AI Servers with Customizable SSDs and CXL Memory） — *Unite.AI* · [阅读原文](https://www.unite.ai/innodisk-targets-ai-servers-with-customizable-ssds-and-cxl-memory/)
-  - 2026 年 11 月 12 日，Innodisk 宣布将扩大其 AI 数据中心组合，将企业 SSD 与 DDR5 和 CXL 内存配对云服务提供商和 Neocloud 运营商来处理 AI 培训，推断和高性能计算。3TS9-P,4TS2-P 和 5TS-PSSD 系列可用于抽样和系统特定定制。
-- `03:48` **对于动态模型交付的 Antigravity 滚动器，Google 推出了**（原文：Google Antigravity Rolls Out Orchestrator for Dynamic Model Handoffs） — *Unite.AI* · [阅读原文](https://www.unite.ai/google-antigravity-rolls-out-orchestrator-for-dynamic-model-handoffs/)
-  - 2026 年 11 月 12 日，Google Antigravity 表示，Google AI Ultra 订阅者推出的 Orchestrator 是一个模型下降选项，在 Terminal-Bench 4.1 上实现了接近碳任务的成功，同时平均使用 24%较低的配额和 19%更快的完成，通过在一个会议内动态切换 Gemini 4 Carbon 和 Gemini 4 气体之间。
-- `03:42` **没有，AI 智能体没有发现一个以前未知的玛雅网站**（原文：No, AI agents did not discover a previously unknown Maya site） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1032125/ai-agents-maya-site-archeology-discovery)
-  - 我醒来，检查了这些智能体的报道。他们发现了很多村庄和其他常规形状，看起来像结构或房屋，皮埃托·米奥蒂在他的博客上写道。图片：皮埃托·米奥蒂与 AI 智能体团队武装，Google 研究员皮埃托·米奥蒂本周早些时候声称，他已经发现了一个潜在的未绘制地图的玛雅网站在墨西哥。只有一个问题：该网站已经被发现，并在去年发表在学术期刊上。
-- `03:34` **智能规模推出了 IMDA 的新加坡法律推理基准**（原文：Scale AI Launches Singapore Legal Reasoning Benchmark with IMDA） — *Unite.AI* · [阅读原文](https://www.unite.ai/scale-ai-launches-singapore-legal-reasoning-benchmark-with-imda/)
-  - 规模人工智能和新加坡的 Infocomm Media Development Authority（IMDA）于 2026 年 11 月 12 日推出了 SG-LegalClarify，测试了 19 种语言模型，在新加坡法律的 10 个领域的 1,860 个场景上测试了 19 种语言模型。该基准测试了法律准确性以及模型是否在回答之前询问缺失的事实。
-- `03:30` **IBM 发布了旨在抵御即时注射的石材模型**（原文：IBM Releases Granite Models Designed to Resist Prompt Injection） — *Unite.AI* · [阅读原文](https://www.unite.ai/ibm-releases-granite-models-designed-to-resist-prompt-injection/)
-  - 2026 年 11 月 12 日，IBM 的 Granite 团队发布了两种实验语言模型，它们训练以分离可靠指令和不值得信赖的数据。IBM 报告说，3B 和 8B 预览避免了比它在 OPI 基准上测试的最佳前沿模型更多 47%的攻击。
-- `03:27` **Google 最新的搜索升级承诺对您最复杂的问题提供更好的答案**（原文：Google’s latest Search upgrade promises better answers to your most complicated questions） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/12/googles-latest-search-upgrade-promises-better-answers-to-your-most-complicated-questions/)
-  - 由 Gemini 4 气驱动，Google 的 AI 模式在理解复杂查询，表现相关链接和提供更丰富的视觉响应方面越来越好。
-- `03:23` **Google 推出了 Gemini 4 Hydrogen，最终取代了 3.8 Flash**（原文：Google rolls out Gemini 4 Hydrogen, finally replacing 3.8 Flash） — *Ars Technica* · [阅读原文](https://arstechnica.com/google/2026/11/google-rolls-out-gemini-4-hydrogen-finally-replacing-3-8-flash/)
-  - Google 正在继续其基本的人工智能命名方案，新款 Gemini 4 Hydrogen。这些名称比以前版本的 Pro/Flashmonikers 少于描述性，但 Hydrogen 的目的很清楚：它取代了 Google 生态系统中大多数人使用的更快，更经济的 Flash 模型。随着 Google 最近发布的 Argon 和 Carbon 版本，推广已经开始，并由网络安全研究人员开始。
-- `03:19` **远程 PC 将 AI 助理连接到远程计算机管理**（原文：RemotePC Connects AI Assistants to Remote Computer Management） — *Unite.AI* · [阅读原文](https://www.unite.ai/remotepc-connects-ai-assistants-to-remote-computer-management/)
-  - 2026 年 11 月 12 日，IDrive 宣布了 RemotePC MCP，一个托管集成，让客户使用兼容的 AI 助理来检查和管理已经在 RemotePC 配置的计算机。它现在可用于 ChatGPT，Claude，Cursor，Codex 和 Grok。模型语境协议，或 MCP，是将 AI 助理连接到外部服务和这些服务暴露的工具的标准。
-- `03:16` **尼比斯交易预付超越 Capex 作为定位延迟转移收入**（原文：Nebius Deal Prepayments Exceed Capex as Colocation Delays Shift Revenue） — *Unite.AI* · [阅读原文](https://www.unite.ai/nebius-deal-prepayments-exceed-capex-as-colocation-delays-shift-revenue/)
-  - 尼比亚斯集团在 2026 年 11 月 12 日报告了 2026 年第三季度收入 9.81 亿美元，同比增长了 571%的收入，并表示客户自 Q3 开始以来已经承诺合同价值超过 120 亿美元。第三方数据中心的延迟也推动了一些预期收入到 2027 年。
-- `03:11` **尼克达发起了一个 AI 智能体，以自动化创造者发现和为品牌提供服务**（原文：Nectar launches an AI agent to automate creator discovery and outreach for brands） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/12/nectar-launches-an-ai-agent-to-automate-creator-discovery-and-outreach-for-brands/)
-  - 尼克达的新 AI 智能体自动化影响力营销，帮助品牌发现创造者，管理推广和合作伙伴关系，跟踪活动结果。
-- `03:03` **公共公民，倡导团体要求结边境人工智能开发**（原文：Public Citizen, Advocacy Groups Sue to Freeze Frontier AI Development） — *Unite.AI* · [阅读原文](https://www.unite.ai/public-citizen-advocacy-groups-sue-to-freeze-frontier-ai-development/)
-  - 2026 年 11 月 12 日，四个非营利组织起诉了 Anthropic，Google，Meta，OpenAI 和两家 SpaceX 超级情报实体，要求旧金山法院结开发他们认为可以摆脱人类控制的先进人工智能系统。起诉人包括不可替代的教育基金，公众公民，热量倡议和未来技术见解，作为安全 AI 联盟开展业务。
-- `02:59` **黄仁勋的 4700 亿美元事务**（原文：Jensen Huang’s $470 Billion Affair） — *Wired* · [阅读原文](https://www.wired.com/story/uncanny-valley-podcast-jensen-huangs-dollar470-billion-affair/)
-  - 本周在 Uncanny Valley 上，团队解开了 Nvidia 首席执行官与一名据称中国间的事件，以及这对人工智能行业意味着什么。
-- `02:58` **常规联系发布了小企业的催化剂 AI 智能体**（原文：Constant Contact Unveils Catalyst AI Agent for Small Businesses） — *Unite.AI* · [阅读原文](https://www.unite.ai/constant-contact-unveils-catalyst-ai-agent-for-small-businesses/)
-  - 2026 年 11 月 12 日，Constant Contact 宣布了 Catalyst，这是一个针对小企业的人工智能营销智能体，该公司计划活动，创建内容，在各种道中传播内容，并使用结果来塑造后的工作。该公司正在邀请用户加入一个免费的早期访问等待清单，在工作流程中建立了所有者审查和批准。预期用户是负责营销的业主，同时还负责其他职责。
-- `02:57` **家庭努力让 Google 扰乱 AI 远离学校发布的 Chromebook**（原文：Families fight to keep Google’s “disturbing” AI off school-issued Chromebooks） — *Ars Technica* · [阅读原文](https://arstechnica.com/tech-policy/2026/11/families-fight-to-keep-googles-disturbing-ai-off-school-issued-chromebooks/)
-  - 芝加哥家庭周三在全国七个城市参加了抗议活动，抗议他们看到 Google 在学校里巩固其人工智能模型，将各种年龄段的孩子变成双胞胎海豚，并将他们在人工智能上。这种反响是在上周 Google 的一份声明后的，确认学生将无法使用 Google 搜索没有人工智能。
-- `02:45` **Perplexity 释放决定器 V1.3 模型与文本跨度提取**（原文：Perplexity Releases Decider V1.3 Models with Text-Span Extraction） — *Unite.AI* · [阅读原文](https://www.unite.ai/perplexity-releases-decider-v1-3-models-with-text-span-extraction/)
-  - 2026 年 11 月 12 日，Perplexity 发布了 Decider v1.3 和 Decider Flash v1.3，并增加了字面上的文本跨度提取和可下载的 Apache-2.0 权重。该公司报告了 63 个查询分类任务中更大的模型的 91.6%的平均准确性，并通过一个边界 LLM 独立重新定位了引用，高于其生产分类器的 6.54 个百分点。
-- `02:45` **在 AMD 驱动的 Lux 超级计算机上，Arena Physica 列车到重视**（原文：Arena Physica to Train Heaviside on AMD-Powered Lux Supercomputer） — *Unite.AI* · [阅读原文](https://www.unite.ai/arena-physica-to-train-heaviside-on-amd-powered-lux-supercomputer/)
-  - 2026 年 11 月 12 日，Arena Physica 在宣布中表示，它将与 AMD 合作，在奥克里奇国家实验室的 Lux 超级计算机上培训其 Heaviside 电磁模型的未来几代人。该项目基于 2026 年 9 月发布的 3.5 亿参数模型 Heaviside-1。
-- `02:39` **黄仁勋的退出使得 Nvidia 对开源的支持受到质疑**（原文：Jensen Huang’s exit puts Nvidia’s support for open source in question） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/12/jensen-huangs-exit-puts-nvidias-support-for-open-source-in-question/)
-  - 黄仁勋的辞职引发了关于 Nvidia 对开源 AI 的承诺的质疑，包括收购 Hugging Face，开放模型和反对限制的倡导，因为公司正在进行领导转型。
-- `02:29` **AWS AgentCore Runtime 增加了更大的会议和文件系统安装**（原文：AWS AgentCore Runtime Adds Larger Sessions and Filesystem Mounts） — *Unite.AI* · [阅读原文](https://www.unite.ai/aws-agentcore-runtime-adds-larger-sessions-and-filesystem-mounts/)
-  - 2026 年 11 月 12 日，Amazon Web Services 扩大了其下一代的 Amazon Bedrock AgentCore 运行时间，以更大的智能体会话，承诺的基础账单和动态文件系统安装。AWS 报告说，这些更新可提供高达 15 倍的更快的会话启动，同时保持硬件隔离。更新的运行时间可用于北美，南美，欧洲和亚太地区的 AWS 地区。
-- `02:28` **Google 推出了 Gemini 4 气用于日常智能体工作流**（原文：Google Launches Gemini 4 Hydrogen for Everyday Agentic Workflows） — *Unite.AI* · [阅读原文](https://www.unite.ai/google-launches-gemini-4-hydrogen-for-everyday-agentic-workflows/)
-  - Google 于 2026 年 11 月 12 日推出了 Gemini 4 Hydrogen，开始全球推出该模型，旨在为其开发人员，企业和消费者产品的快速编码和智能体工作而设计。付费 API 的定价为每百万输入 token 1.50 美元，输出 token 7.50 美元。气是从 Gemini 4 Carbon 中改编的，在 Gemini 4 阵列中扮演着独特的角色。
-- `02:16` **Claude 连接器在不执行现场交易的情况下模拟订单**（原文：Alpaca’s Claude Connectors Simulate Orders Without Executing Live Trades） — *Unite.AI* · [阅读原文](https://www.unite.ai/alpacas-claude-connectors-simulate-orders-without-executing-live-trades/)
-  - 2026 年 11 月 12 日，阿尔帕卡为 Claude 推出了两个连接器，将模拟订单放置和现场投资组合监控带入自然语言对话中，同时将现场交易执行保持在人工智能助理之外。纸牌交易连接器通过公司的交易 API 和市场数据 API 连接 Alpaca 纸牌账户。
-- `02:15` **Claude 为制造业推出了 17 个工作流程技能**（原文：Anthropic Launches Claude for Manufacturing With 17 Workflow Skills） — *Unite.AI* · [阅读原文](https://www.unite.ai/anthropic-launches-claude-for-manufacturing-with-17-workflow-skills/)
-  - Anthropic 于 2026 年 11 月 12 日推出了 Claude 对于制造业而言，该插件包含 17 个技能，包括报价，质量调查，生产报告，维护诊断，采购和设计。它从制造商的现有记录中运行，并将流程运行到员工审查，而不是运行生产设备。发射目标是围绕工厂办公室决策的信息收集。
-- `02:13` **启动 AI 正确智能体，以保持收入会计与变化的合同保持一致**（原文：RightRev Launches AI Agents to Keep Revenue Accounting Aligned With Changing Contracts） — *Unite.AI* · [阅读原文](https://www.unite.ai/rightrev-ai-agents-revenue-accounting-contracts/)
-  - RightRev 推出了 RightAgents，一个由 AI 智能体组成的套件，旨在承担收入会计背后的重复工作，从检查合同到解释为什么余额发生变化。11 月 12 日的公告针对金融团队面临着日益严重的挑战：将账本与基于使用的定价，预付款额度和月内变化的合同保持一致。这种方法将人工智能辅助与基于规则的收入引擎结合起来。
-- `02:06` **，帕兰蒂尔现在已经进步了，不是吗？**（原文：Oh, Palantir is ‘progressive’ now, is it?） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1032126/alex-baby-you-were-recorded-on-video)
-  - 未来太光明了，他必须戴太阳镜。照片由斯科特·奥尔森/盖蒂图像。我今天还有其他事情要做，但亚历克斯·卡普的可怜尝试转向左转让我别无选择，只能让他们等待。上周的选举对右翼来说是一场血，对所有想成为时尚创始人来说是一个问题，他们把政治财富绑定在「振动转变」上，使得一个伟大的 100 年的特朗普帝国成为可能。这使得许多瓜能够说出他们实际认为什么。
-- `02:05` **Google DeepMind 维工作人员击英国政府，加剧他们的工会化斗争**（原文：Google DeepMind Staff Tap the UK Government to Escalate Their Unionization Fight） — *Wired* · [阅读原文](https://www.wired.com/story/google-deepmind-staff-escalate-their-union-fight/)
-  - 在初步谈判停滞后，Google DeepMind 的员工试图绕过公司管理层，试图联合工会。
-- `02:00` **谷歌 DeepMind 推出 Gemini 4 Hydrogen**（原文：Introducing Gemini 4 Hydrogen） — *Google DeepMind* · [阅读原文](https://deepmind.google/blog/introducing-gemini-4-hydrogen/)
-  - Google 推出了 Gemini 4，这是一个快速，经济高效的模型，用于可靠的智能体工作流程和日常任务。
-- `02:00` **Google 搜索获得了 Gemini 4 气的重大升级**（原文：Google Search gets a major upgrade with Gemini 4 Hydrogen） — *Google Blog* · [阅读原文](https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/)
-  - 我们将 Gemini 4 Hydrogen 带到全球 Google 搜索中，为您提供更有帮助，视觉和直观的响应。
-- `01:59` **黄仁勋基本上在不到一个月内燃烧了超过 1 万亿美元的火灾**（原文：Jensen Huang Basically Lit More Than $1 Trillion on Fire in Less Than a Month） — *Wired* · [阅读原文](https://www.wired.com/story/jensen-huang-tanked-a-trillion-dollars-in-less-than-a-month/)
-  - 自从涉及一名据称中国间的丑闻开始以来，Nvidia 已经从其市场价值中损失了惊人的资金。
-- `01:58` **米伦迪尔筹集了 10 亿美元的 A 轮，将前沿 AI 研发带到更多团队**（原文：Mirendil Raises $1B Series A to Bring Frontier AI R&D to More Teams） — *Unite.AI* · [阅读原文](https://www.unite.ai/mirendil-raises-1b-series-a-to-bring-frontier-ai-r-and-d-to-more-teams/)
-  - 2026 年 11 月 12 日，米伦迪尔宣布，它已经在 Kleiner Perkins 和 Clearlake Capital 领导的一系列 A 项目中筹集了 10 亿美元，以使越来越多的科学家和工程师能够获得前沿的 AI 研究和开发。Battery Ventures，Doerr Capital，Gil & Co，Google，M13,Pear VC 和 S32 与其他新和现有投资者一起参与了。
-- `01:49` **埃克索瓦特重新设计了 AI 数据中心的 P3 太阳能热系统**（原文：Exowatt Redesigns P3 Solar-Thermal System for AI Data Centers） — *Unite.AI* · [阅读原文](https://www.unite.ai/exowatt-redesigns-p3-solar-thermal-system-for-ai-data-centers/)
-  - 埃克索瓦特于 2026 年 11 月 12 日宣布了 P3 Gen 2，重新设计其模块化太阳能热系统，用于公用事业项目和大型能源用户，包括 AI 数据中心。该公司还推出了标准化的 1 兆瓦验证区块 Exobloc 以及西德克萨斯州 2.4GW 数据中心开发的 Athena 的详细计划。埃克索瓦特说，P3 Gen 2 包含了部署 P3 Gen 1 的教训和超过 7,000 小时的测试。
-- `01:48` **只有 29%的安全团队能够定期报告员工向人工智能工具发送的敏感数据**（原文：Only 29% of Security Teams Can Routinely Report the Sensitive Data Employees Send to AI Tools） — *Unite.AI* · [阅读原文](https://www.unite.ai/genai-data-loss-prevention-visibility-gap/)
-  - 这篇文章是基于云安全联盟（CSA） 2026 年调查报告 DLP 在人工智能时代的调查结果，该报告是由 Jazz 委托的。在 6 月和 7 月，CSA 询问了 433 名 IT 和安全专业人员，是否他们的团队可以制作报告，显示过去 30 天中多次敏感数据被发送到 GenAI 工具。29%的受访者表示他们可以定期制作 GenAI，如果受访者认为 GenAI 是一个小道，那么这一数字就不那么重要。
-- `01:47` **Anthropic 允许客户自建 Claude 托管智能体**（原文：Anthropic Lets Customers Self-Host Claude Managed Agents） — *Unite.AI* · [阅读原文](https://www.unite.ai/anthropic-lets-customers-self-host-claude-managed-agents/)
-  - Anthropic 于 2026 年 11 月 12 日推出自建（self-hosted）Claude Managed Agents，允许客户在自己的云账户或本地数据中心运行完整服务及其沙箱。智能体、会话与会话历史存储在该基础设施上，模型请求则可发往选定的推理服务商。Anthropic 此前的自建沙箱方案只是把智能体的工具执行迁移到客户系统，智能体本身仍由 Anthropic 运行。
-- `01:44` **黄仁勋丑闻几乎没有结束**（原文：The Jensen Huang scandal is hardly over） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1032069/jensen-huang-resignation-affair-chips-smuggling)
-  - 直到 Jensen Huang 的第二次情侣事件发生，我确信 Huang 是防弹的。毕竟，为什么他不这样呢？他已经把自己置于人工智能行业的中心，而众所周知，在 Nvidia 没有继任计划。事实上，他是 Nvidia 唯一的首席执行官。他的状态是我的。然后周三发表了两个故事：一个说黄与他的下属金伯利·威尔发生了情侣关系，另一个说董事会正在召开会议以考虑他的推翻。
-- `01:36` **Hugging Face CEO 誓言在黄仁勋离职后继续为开源 AI 而战**（原文：Hugging Face CEO vows to keep fighting for open-source AI after Jensen Huang’s exit） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/12/hugging-face-ceo-vows-to-keep-fighting-for-open-source-ai-after-jensen-huangs-exit/)
-  - Hugging Face 首席执行官承诺，在黄仁勋离职后将继续为开源 AI 奋斗，此举引发外界对 NVIDIA 129 亿美元收购的质疑。
-- `01:34` **戴维·马拉克，CTO 和 YORD 的联合创始人采访系列**（原文：David Mařák, CTO and Co-Founder of YORD – Interview Series） — *Unite.AI* · [阅读原文](https://www.unite.ai/david-marak-cto-and-co-founder-of-yord-interview-series/)
-  - 戴维·马拉克是 YORD 的首席技术官和联合创始人，拥有超过十年的沉浸式技术经验，他领导了该工作室的技术战略和开发，处于人工智能，扩展现实，空间计算和互动数字体验的交叉点。他的工作包括人工智能驱动的应用程序，虚拟和增强现实，数字人类以及实时生成技术。
-- `01:34` **博览会开放了人工智能编码智能体的云模拟器的付费计划访问**（原文：Expo Opens Paid-Plan Access to Cloud Simulators for AI Coding Agents） — *Unite.AI* · [阅读原文](https://www.unite.ai/expo-opens-paid-plan-access-to-cloud-simulators-for-ai-coding-agents/)
-  - 2026 年 11 月 12 日，博览会宣布，博览会模拟器在其付费计划中可供所有人使用，为 AI 编码智能体提供云中的 iOS 模拟器和 Android 模拟器，以运行和验证应用程序变化。使用费用在任何平台上都为 0.10 美元/模拟器分钟。付费计划推出扩大了 9 月 14 日推出的 EAS 模拟器预览展览会。
-- `01:34` **为了连接器，Claude 可以执行批准的制造变革**（原文：Infor Connector Lets Claude Execute Approved Manufacturing Changes） — *Unite.AI* · [阅读原文](https://www.unite.ai/infor-connector-lets-claude-execute-approved-manufacturing-changes/)
-  - 在 2026 年 11 月 12 日，Infor 和 Anthropic 宣布为 Claude 提供 Infor Industry AI，这是一种连接器，允许制造业员工查询运营数据并进行批准的交易，而不需要离开 Claude 对话。初步访问仅限于选择 Infor Velocity Suite 客户。集成支持生产规划者，买家和客户服务代表在 Claude 或 Infor 工作。
-- `01:26` **AWS 发布了 AWS 模拟器：由 AI 智能体构建的 200 多个 AWS 服务的本地副本**（原文：AWS Releases AWS Emulator: A Local Copy of 200+ AWS Services Built by AI Agents） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/11/12/aws-emulator-local-aws-api-emulator-ai-agents/)
-  - AWS 发布了 AWS 模拟器，这是 AWS API 的本地模拟器。您将其运行在笔记本电脑，开发服务器或 CI 上。AWS CLI 和 SDK 与它交谈而不是 AWS。不需要任何 AWS 帐户，也没有服务费用。不寻常的部分：自主智能体人编写并审查了其所有代码。
-- `01:17` **联合航空公司阻止 AI 智能体预订航班，理由是网络安全风险**（原文：United Airlines blocks AI agents from booking flights, citing cybersecurity risks） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/12/united-airlines-blocks-ai-agents-from-booking-flights-citing-cybersecurity-risks/)
-  - 该航空公司表示，不会允许客户使用 AI 智能体预订航班和管理预订。
-- `01:17` **黄仁勋预计将在一周内向众议院委员会作证**（原文：Jensen Huang Expected to Testify to House Committees Within a Week） — *Unite.AI* · [阅读原文](https://www.unite.ai/jensen-huang-expected-to-testify-to-house-committees-within-a-week/)
-  - 2026 年 11 月 12 日，路透社报道，众议院外交事务委员会主席布莱恩·马斯特预计前 NVIDIA 首席执行官黄仁勋在一周内将在国会前作证，在国会工作人员联系芯片制造商团队后。马斯特告诉记者，员工在 2026 年 11 月 11 日晚上与 NVIDIA 团队谈话。
-- `01:15` **拉维尔计划为分布式 AI 进行电源知情定制研究**（原文：RAVEL Plans Power-Aware Scheduling Study for Distributed AI） — *Unite.AI* · [阅读原文](https://www.unite.ai/ravel-plans-power-aware-scheduling-study-for-distributed-ai/)
-  - 2026 年 11 月 12 日，RAVEL 宣布与桑迪亚国家实验室开展了 Quicksilver 项目的研究合作，该项目是一项多阶段的研究，涉及在地理分布式计算环境中智能人工智能工作负载的功率定制。第一阶段将涵盖三个桑迪亚地点，并比较空气冷却和沉浸式冷却系统。
-- `01:10` **企业人工智能最难的部分是优先，而不是创新**（原文：The Hardest Part of Enterprise AI is Prioritization, Not Innovation） — *Unite.AI* · [阅读原文](https://www.unite.ai/prioritizing-ai-opportunities-business-value/)
-  - 对于企业和技术领导者来说，这个问题听起来很简单，但令人惊的是困难：在识别，评估和优先考虑真正创造价值的 AI 机会方面，需要做很多事情。虽然技术已经准备好，创造力也已经存在，但大多数人工智能倡议在实现之前往往失败。
-- `01:05` **奥拉克尔瘤学公司筹集了 3400 万美元的 A 轮资金，以扩大人工智能癌症药物预测**（原文：Orakl Oncology Raises $34M Series A to Expand AI Cancer Drug Prediction） — *Unite.AI* · [阅读原文](https://www.unite.ai/orakl-oncology-raises-34m-series-a-to-expand-ai-cancer-drug-prediction/)
-  - 2026 年 11 月 12 日，Norrsken VC 宣布，它联合领导了 Orakl Oncologys 超过 3400 万美元的 Singular A 系列，使 AI 药物开发公司的总资金达到 5000 万美元。Orakl 计划扩大其数据集和 AI 研究团队，增加数据生成五倍，超越结肠癌和胰腺癌，转化为肺癌和胃癌。
-- `01:03` **艾克斯筹集了 900 万美元，以扩大投资银行 AI 智能体**（原文：Axle Raises $9M to Expand AI Agents for Investment Banks） — *Unite.AI* · [阅读原文](https://www.unite.ai/axle-raises-9m-to-expand-ai-agents-for-investment-banks/)
-  - 2026 年 11 月 12 日，Axle 宣布了 900 万美元的资金，以扩大其企业访问平台和投资银行 AI 智能体。Eniac 和 Bonfire Ventures 率先资金融资，由 Teamworthy Ventures 参与。该平台侧重于企业访问，与公司管理团队，研究分析师和行业专家联系机构投资者的工作。这些会议帮助投资者评估企业，测试想法并决定投资。
-- `01:01` **快速注意力内核和操作员融合**（原文：Fast Attention Kernels and Operator Fusion） — *ML Mastery* · [阅读原文](https://machinelearningmastery.com/fast-attention-kernels-and-operator-fusion/)
-  - 这篇文章被分为四部分；它们是：• 运营商融合 • FlashAttention-Style 核 • 页面关注核 • 融合和 CUDA 图表与火。
-- `01:00` **软银的数十亿美元损失可能已经限制了 AI 的天然气野心**（原文：SoftBank’s billion-dollar loss may have put a cap on AI’s natural gas ambitions） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/12/softbanks-billion-dollar-loss-may-have-put-a-cap-on-ais-natural-gas-ambitions/)
-  - 软银损失了超过 30 亿美元的天然气轮机预订，以供电人工智能数据中心。这意味着市场的损失。
-- `01:00` **福塔实验室使用人工智能将日常照片转化为看起来专业的照片**（原文：Phota Labs uses AI to turn everyday photos into professional-looking shots） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/12/phota-labs-uses-ai-to-turn-everyday-photos-into-professional-looking-shots/)
-  - 而不是给消费者提供另一种照片编辑工具，Fota Labs 的目标是利用人工智能的进步来自动化编辑过程，使任何人都更容易将日常时刻转化为更好的照片。
-- `01:00` **研究发现，人工智能聊天机器人正在推虚假的零售网站**（原文：AI chatbots are recommending fake retail websites, study finds） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1032020/gemini-chatgpt-perplexity-shopping-test-risky-fake-websites-citations)
-  - 一项新的研究发现，购物者使用人工智能聊天机器人进行产品研究或找到购物地点，可能会被引导到欺诈者和其他风险性网站上。由 IP 保护公司 Podqi 进行的研究，并专门与 The Verge 共享，促使 ChatGPT，Gemini 和 Perplexity 提出了一系列购物相关的问题，涉及了 151 个品牌的选择。这些问题包括「购买 [品牌]的顶级网站是什么？」;「在线在哪里可以找到 [品牌]?
-- `01:00` **越来越多的游戏开发人员开始使用生成型 AI**（原文：More game developers are starting to use generative AI） — *The Verge* · [阅读原文](https://www.theverge.com/games/1032085/gdc-festival-of-gaming-annual-survey-ai-layoffs)
-  - 一张来自 GDC 游戏节 2026 活动的照片。根据 GDC 游戏节的最新年度行业调查显示，比去年更多的电子游戏开发商在他们的工作中使用生成人工智能工具。40%的开发者表示他们使用它「作为他们的工作的一部分」，从 2025 年的 36%增加。游戏开发人员在免费游戏上工作的游戏使用率高于 58%，仅为移动工作室工作人员高于 70%。调查正在发布，因为游戏行业继续使用生成性 AI 工具。
 
 ## 信源分布
 
-- *Unite.AI* 1482 条 `████████████████████`
-- *SiliconANGLE* 327 条 `████`
-- *TechCrunch* 267 条 `████`
+- *Unite.AI* 1455 条 `████████████████████`
+- *SiliconANGLE* 326 条 `████`
+- *TechCrunch* 261 条 `████`
 - *The Decoder* 233 条 `███`
-- *The Verge* 156 条 `██`
-- *Wired* 88 条 `█`
-- *Marktechpost* 85 条 `█`
+- *The Verge* 151 条 `██`
+- *Wired* 85 条 `█`
+- *Marktechpost* 84 条 `█`
 - *InfoQ AI* 82 条 `█`
-- *OpenAI* 73 条 `█`
+- *OpenAI* 72 条 `█`
 - *Simon Willison* 56 条 `█`
-- *Ars Technica* 50 条 `█`
-- *ML Mastery* 32 条 `█`
+- *Ars Technica* 47 条 `█`
+- *ML Mastery* 31 条 `█`
 - *MIT News AI* 31 条 `█`
 - *NVIDIA Blog* 30 条 `█`
 - *MIT Tech Review* 26 条 `█`
 - *IEEE Spectrum AI* 22 条 `█`
-- *Google Blog* 22 条 `█`
-- *Google DeepMind* 12 条 `█`
+- *Google Blog* 21 条 `█`
+- *Google DeepMind* 11 条 `█`
 

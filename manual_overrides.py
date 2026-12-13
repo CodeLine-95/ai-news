@@ -4428,6 +4428,8 @@ TITLE_OVERRIDES = {
     'Researchers found that video games like Tetris can hinder AI cyberattacks': '研究人员发现：《俄罗斯方块》等电子游戏可干扰 AI 网络攻击',
     'Aleph Alpha Releases Bienenelfe-Mini: 11.9B MoE, 0.65B Active Params': 'Aleph Alpha 发布 Bienenelfe-Mini：119 亿参数 MoE，激活参数 6.5 亿',
     'There’s more to the AI viking slop that’s circulating the internet': '网上流传的「AI 维京垃圾内容」远不止表面那么简单',
+    'Claude users’ biggest request is AI safety': 'Claude 用户最大的诉求是 AI 安全',
+    "People worry they'll forget how to think for themselves, Anthropic survey finds": 'Anthropic 调查发现：人们担心自己会丧失独立思考能力',
 }
 
 SUMMARY_OVERRIDES = {
@@ -8852,4 +8854,6 @@ SUMMARY_OVERRIDES = {
     'Researchers found that video games like Tetris can hinder AI cyberattacks': '研究人员找到一种不同寻常的工具，或可帮助应对 AI 驱动的网络攻击这一日益增长的威胁。',
     'Aleph Alpha Releases Bienenelfe-Mini: 11.9B MoE, 0.65B Active Params': "Aleph Alpha 发布了 Bienenelfe-Mini——一个开放权重的英德双语小型混合专家（MoE）模型。它总参数量为 119 亿，但每个 token 仅激活 6.5 亿参数，采用 Apache 2.0 许可证。核心规格：原生上下文 262,144 token（外推可达约 100 万）；单 GPU 即可运行，FP8 权重约 12.2 GB（H100、B200），BF16 约 23.8 GB（单张 A100），笔记本与 CPU 可用 GGUF Q4_K_M 约 8 GB；在 Aleph Alpha 自测套件上综合得分 65.5，领先 Qwen3.5 4B（59.4），落后 Inkling 2 Mini（77.5），其中 AIME 2026（英文）最高达 86.9，Humanity's Last Exam Diamond（英文）最低为 5.4。Bienenelfe-Mini 是 Aleph Alpha Bienenelfe 系列中最小的成员，专为英语与德语设计的稀疏 MoE 语言模型。",
     'There’s more to the AI viking slop that’s circulating the internet': '这些视频呼应了在极右翼政治运动周围挥之不去的维京风格意象。',
+    'Claude users’ biggest request is AI safety': 'Anthropic 向 490,074 名 Claude 和 Claude Code 用户发起调研，了解 AI 如何改变了他们的生活，以及他们希望这家公司提供什么。',
+    "People worry they'll forget how to think for themselves, Anthropic survey finds": 'Anthropic 对 180 个国家的近 50 万名 Claude 用户展开调查。约 21.5 万人主动提及了对 AI 的依赖，其中 62% 表示，他们已经察觉到自己或他人对 AI 的依赖过重。对许多人而言，最大的担忧是失去独立思考的能力。',
 }
