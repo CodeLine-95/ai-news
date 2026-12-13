@@ -1,6 +1,6 @@
 # AI 领域重点资讯摘要
 
-> 共 **3159** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-13 10:04**
+> 共 **3159** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-13 12:00**
 
 > 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3159/3159 条英文，另有 0 条中文原文，其中 1 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
@@ -8,21 +8,27 @@
 
 ## 热点议题
 
-**AI Agent** 493 · **融资** 328 · **大模型** 280 · **NVIDIA** 230 · **OpenAI** 199 · **Google** 189 · **Anthropic** 188 · **芯片** 118
+**AI Agent** 492 · **融资** 328 · **大模型** 281 · **NVIDIA** 230 · **OpenAI** 200 · **Google** 189 · **Anthropic** 188 · **芯片** 118
 
 
-## 2026-12-13（周日）· 10 条
+## 2026-12-13（周日）· 13 条
 
 **当日要点**
 
 - `01:18` **英国 AI 安全监管机构发布首份前沿模型行动指南** — *The Decoder*
+- `11:17` **OpenAI 发布 GPT-6.3 Astra：以相同 API 价格实现 Terminal-Bench 4.1 上 67.3% 的成绩** — *Marktechpost*
 - `03:13` **研究人员用电子游戏挫败 AI 网络攻击** — *The Verge*
-- `01:24` **OpenAI 新公布的用水与用电数据未见全貌** — *The Verge*
 
 **全部资讯**
 
-- `09:23` **3D 评论：我把跑步鞋变成了一个 3D 模型**（原文：Hi3D Review: I Turned My Running Shoe Into a 3D Model） — *Unite.AI* · [阅读原文](https://www.unite.ai/hi3d-review/)
-  - 你有一个 3D 打印机，你喜欢的东西的照片，不知道如何使用 Blender。学习如何自行建模可能需要几周，并且为每一个小想法支付 3D 艺术家是不现实的。这是 Hi3D 试图填补的空白。这是一个围绕 3D 打印构建的 AI3D 对象生成器。你上传一个单一的图像，而 Hi3D 承诺一个纹理模型，你可以直接发送到你的切片机。甚至有多色打印和 реле的工具。所以我自己测试了它。
+- `11:17` **OpenAI 发布 GPT-6.3 Astra：以相同 API 价格实现 Terminal-Bench 4.1 上 67.3% 的成绩**（原文：OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/)
+  - OpenAI 发布了 GPT-6.3 Astra——面向编程、视觉设计与专业工作的新旗舰模型。作为闭源权重模型，它以与 GPT-6.2 Astra 相同的 API 价格接替后者，已在 ChatGPT、Codex 和 API 中以 gpt-6.3-astra 名称提供。对开发者而言最主要的变化是持久推理模式：该模式可让模型连续处理同一个问题最长 24 小时。
+- `10:41` **Cloudflare 在 Workers AI 上发布开放权重决策模型 Clef 2**（原文：Cloudflare Releases Clef 2, an Open-Weight Decision Model on Workers AI） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/)
+  - Cloudflare 发布了 Clef 2——其开放权重决策模型的第二代。该模型已在 Workers AI 上线，标识为 @cf/cloudflare/clef-2，采用 Apache 2.0 许可，权重已在 Hugging Face 提供。开发者可获得类型化、可被代码直接分支处理的答案，准确率高于初代 Clef。
+- `10:27` **LG Display 的 Real Face 为人形机器人带来软件驱动的面部表情**（原文：LG Display’s Real Face Adds Software-Driven Expressions to Humanoids） — *Unite.AI* · [阅读原文](https://www.unite.ai/lg-displays-real-face-adds-software-driven-expressions-to-humanoids/)
+  - LG Display 将在 CES 2027（2027 年 1 月于拉斯维加斯举行）展示一款人形机器人面部方案，通过软件控制的表情与眼神交流让交互更自然。在 2026 年 12 月 13 日的公告中，该公司将 Real Face Display 称为全球首个专为人形机器人设计的显示解决方案；该产品获得了 CES 2027 机器人领域创新奖。
+- `09:23` **Hi3D 评测：我把跑步鞋变成了 3D 模型**（原文：Hi3D Review: I Turned My Running Shoe Into a 3D Model） — *Unite.AI* · [阅读原文](https://www.unite.ai/hi3d-review/)
+  - 你有一台 3D 打印机、一张心爱物品的照片，却完全不会用 Blender。自己学习建模可能要花上几周，而为每个小想法付费请 3D 艺术家并不现实。这正是 Hi3D 想要填补的空白。它是一个围绕 3D 打印构建的 AI 3D 物体生成器：上传一张图片，Hi3D 就会生成一个带纹理的模型，可直接送入切片软件。它甚至支持多色打印和浮雕效果。所以我亲自试了试。
 - `05:23` **OpenAI 新增 12 份手稿，声称证明黎曼猜想与 abc 猜想**（原文：OpenAI Adds 12 Manuscripts Claiming Riemann and Abc Proofs） — *Unite.AI* · [阅读原文](https://www.unite.ai/openai-adds-12-manuscripts-claiming-riemann-and-abc-proofs/)
   - 在 2026 年 12 月 12 日的一次提交中，OpenAI 向其公共数学库新增了 12 份数学手稿及配套的 Lean 形式化证明，其中包括对广义黎曼猜想和 abc 猜想的所谓证明。此次更新将目录从 376 个成果族、736 份手稿扩充到 379 个成果族、748 份手稿；一个成果族会将相关论文归为一组，例如主结论、配套论证或替代性证明。
 - `05:16` **据报道，Google 暂停与 AI 训练数据供应商 Mercor 的合作**（原文：Google Reportedly Pauses Work With AI Training-Data Provider Mercor） — *Unite.AI* · [阅读原文](https://www.unite.ai/google-reportedly-pauses-work-with-ai-training-data-provider-mercor/)
@@ -6498,7 +6504,7 @@
 - `00:00` **范塔推出了人工智能治理，风险定量和整个工作的范塔智能体**（原文：Vanta launches AI Governance, Risk Quantification and a Vanta Agent for entire jobs） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/12/vanta-launches-ai-governance-risk-quantification-and-a-vanta-agent-for-entire-jobs/)
   - 符合性自动化公司 Vanta Inc. 今天推出了 AI Governance 瓦塔 by 瓦塔，该产品在其 Agentic Trust Platform 上表示为安全团队提供了公司每一个人工智能系统的单一视图。
 
-## 2026-11-12（周四）· 86 条
+## 2026-11-12（周四）· 83 条
 
 **当日要点**
 
@@ -6674,23 +6680,17 @@
   - 2026 年 11 月 12 日，NTT 宣布与 Sompo Holdings 签署合作协议，以促进实体人工智能在护理领域的实体部署。该协议于 2026 年 11 月 11 日签署，启动了一项研究，研究机器人和连接系统如何减少护理人员工作负担，同时在日本保持用户中心的护理。这些公司正在解决护理前线劳动力短缺问题，因为日本正朝着超级老龄化社会迈进，这一短缺预计会加剧。
 - `12:09` **ether 发布了 QVAC TPsy BotPsy 工具使用 AI 在个人设备上**（原文：Tether Releases QVAC BotPsy for Tool-Using AI on Personal Devices） — *Unite.AI* · [阅读原文](https://www.unite.ai/tether-releases-qvac-botpsy-for-tool-using-ai-on-personal-devices/)
   - 2026 年 11 月 11 日，Tether AI Research 宣布将 QVAC BotPsy-0.8B 发布，这是一个用于个人设备的工具调用的开放权重，8 亿参数模型，并报告说，它在六个智能体基准中超过了任何测试的模型，高达 120 亿参数。基于 Alibabas Qwen 3.5-0.8B 的 BotPsy 专注于功能调用和多步骤的局部部署工作流程。
-- `11:13` **谁可以取代黄仁勋？一个高度不科学的可能继任者的名单**（原文：Who could replace Jensen Huang? A highly unscientific list of possible successors） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/11/who-could-replace-jensen-huang-a-highly-unscientific-list-of-possible-successors/)
-  - 由于 Nvidia 没有继承计划，并没有热水的首席执行官，所以我们编写了一份短名单。
-- `10:48` **TIER IV 目标在日本港口的无人驾驶垃圾车运营**（原文：TIER IV Targets Driverless Dump Truck Operations at Japanese Port） — *Unite.AI* · [阅读原文](https://www.unite.ai/tier-iv-targets-driverless-dump-truck-operations-at-japanese-port/)
-  - 2026 年 11 月 12 日，TIER IV 宣布，它已与苏南批量码头合作，在日本东武山-库达马图港自动化船员垃圾货车路线。由东武山支持，两家公司的目标是到 2028 年底在港口实现无人驾驶运营。最初的工作涵盖了从 Shunan Bulk Terminal 的存储区到 Tokuyama 的内部发电设施的现有路线。
-- `10:27` **一十年后，KubeVirt 将虚拟机推进了 AI 智能体时代**（原文：A decade in, KubeVirt pushes virtual machines into the AI agent era） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/11/confidential-computing-ai-agents-push-kubevirt-vms-forward-kubeconna/)
-  - 机密计算正在引起新的兴趣，因为企业正在考虑它们最敏感的人工智能工作负载可以安全运行的地方。这种转变正在给虚拟机与 Kubernetes 上的容器一起发挥新的作用，而不是缓慢退休。
 
 ## 信源分布
 
 - *Unite.AI* 1536 条 `████████████████████`
-- *SiliconANGLE* 342 条 `████`
-- *TechCrunch* 273 条 `████`
+- *SiliconANGLE* 341 条 `████`
+- *TechCrunch* 272 条 `████`
 - *The Decoder* 233 条 `███`
 - *The Verge* 160 条 `██`
 - *Wired* 91 条 `█`
 - *InfoQ AI* 84 条 `█`
-- *Marktechpost* 81 条 `█`
+- *Marktechpost* 83 条 `█`
 - *OpenAI* 75 条 `█`
 - *Simon Willison* 56 条 `█`
 - *Ars Technica* 51 条 `█`
