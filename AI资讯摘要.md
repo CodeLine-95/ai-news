@@ -1,17 +1,17 @@
 # AI 领域重点资讯摘要
 
-> 共 **3148** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-13 18:00**
+> 共 **3126** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-13 21:00**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3148/3148 条英文，另有 0 条中文原文，其中 1 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3126/3126 条英文，另有 0 条中文原文，其中 1 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 492 · **融资** 325 · **大模型** 280 · **NVIDIA** 228 · **OpenAI** 199 · **Google** 189 · **Anthropic** 188 · **芯片** 118
+**AI Agent** 491 · **融资** 321 · **大模型** 278 · **NVIDIA** 228 · **OpenAI** 198 · **Google** 188 · **Anthropic** 188 · **芯片** 118
 
 
-## 2026-12-13（周日）· 14 条
+## 2026-12-13（周日）· 19 条
 
 **当日要点**
 
@@ -21,6 +21,16 @@
 
 **全部资讯**
 
+- `19:30` **我试过 Google 的 Nano Banana 3 和 AI 的编辑时代正式在这里**（原文：I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here） — *Wired* · [阅读原文](https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/)
+  - Google 最新的图像模型允许您调整照明，分层，并精确地编辑文本，使其比以往任何时候都更容易将合成调整作为真实的东西。
+- `19:27` **如何训练 LLM：从原始 Web 文本到推理模型的步骤指南**（原文：How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/12/13/how-llms-are-trained/)
+  - 每个现代的 LLM 都分为两个阶段：预训练数万亿个 token，然后后训练使其有用。Meta 的 Llama 3 405B 在高达 16,384 个 H100GPU 上消耗了 15.6T 文字 token 和 3.8×1025FLOPs。那个基模型仍然不是一个聊天机器人。监督的细节调整，偏好优化和，最近，强化学习将其变成一个。这本指南按照每个阶段进行步行。
+- `19:22` **数学教授称 OpenAI 的新扩展的里曼假设证明是「超人人工智能所诱惑的心理梦想」**（原文：Math professor calls OpenAI's new extended Riemann hypothesis proof "a psychedelic dream conjured up by a superhuman AI"） — *The Decoder* · [阅读原文](https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/)
+  - OpenAI 已经发布了 12 份新的数学手稿，其中包括一个大约 150 页的建议证明了延长的里曼假设。数学教授 Abhishek Saha 说，这项证明看起来像「一个超人人工智能发明的心理梦想，与可识别的人类数学几乎没有任何相似之处」。麻省理工学院数学家 Andrew Sutherland 报告说，拟议的证明通过了利恩测试。
+- `18:41` **几十年的人力管理研究如何引导 AI 智能体团队的设计**（原文：How decades of human management research could guide the design of AI agent teams） — *The Decoder* · [阅读原文](https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/)
+  - 斯坦福大学的研究人员希望将数十年的管理研究应用到 AI 智能体身上。在早期测试中，一个基于组织研究的原则设计的智能体系统解决了 78%的复杂数学问题，而 35%的智能体完全单独工作。但运行四个智能体团队的成本也几乎是三倍。
+- `18:25` **Google DeepMind 发布 AlphaFold Kinome:154M 基因预测跨越 6 种类型**（原文：Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/)
+  - Google DeepMind 发布了基于 AlphaFold 3 的 AlphaFold Kinome 模型。AlphaFold Kinome 预测哪个基因 ase 将酸标签添加到给定的蛋白质站点。它对该站点的每个候选 serine/threonine kinase 进行了排名，并获得了校准的信心分数。
 - `15:05` **AI46 签署了建立约旦的物理 AI 数据基础设施的谅解备忘录**（原文：AI46 Signs MoU to Build Jordan’s Physical AI Data Infrastructure） — *Unite.AI* · [阅读原文](https://www.unite.ai/ai46-signs-mou-to-build-jordans-physical-ai-data-infrastructure/)
   - AI46 与 CNTXT 和约旦工业物业公司（JIEC）签署了一份三边谅解备忘录，以在约旦建立国家基础设施，收集现实数据，培训机器人和其他物理人工智能系统。2026 年 12 月 13 日发布的 AI46 公告描述了一个计划的运营网络，经济数据明确被确定为预测而不是担保承诺。
 - `11:17` **OpenAI 发布 GPT-6.3 Astra：以相同 API 价格实现 Terminal-Bench 4.1 上 67.3% 的成绩**（原文：OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/)
@@ -6506,7 +6516,7 @@
 - `00:00` **范塔推出了人工智能治理，风险定量和整个工作的范塔智能体**（原文：Vanta launches AI Governance, Risk Quantification and a Vanta Agent for entire jobs） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/12/vanta-launches-ai-governance-risk-quantification-and-a-vanta-agent-for-entire-jobs/)
   - 符合性自动化公司 Vanta Inc. 今天推出了 AI Governance 瓦塔 by 瓦塔，该产品在其 Agentic Trust Platform 上表示为安全团队提供了公司每一个人工智能系统的单一视图。
 
-## 2026-11-12（周四）· 71 条
+## 2026-11-12（周四）· 44 条
 
 **当日要点**
 
@@ -6604,75 +6614,21 @@
   - 2026 年 11 月 12 日，哈茨 AI 宣布，已经筹集了 2400 万美元的系列 A 资金，以扩大其针对管理服务提供商（MSP）和招聘工程师的 AI 平台。Nadia Partners，Vestigo Ventures 和 The Private Shares Fund 支持了这一轮投资。Nadia Partners 合作伙伴兼前黑石首席技术官 Josh Schertzer 领导了该投资。
 - `21:14` **如果仓库试验成功，GXO 将目标达到 1000 架阿波罗人气化物**（原文：GXO Targets Up to 1,000 Apollo Humanoids If Warehouse Trials Succeed） — *Unite.AI* · [阅读原文](https://www.unite.ai/gxo-targets-up-to-1-000-apollo-humanoids-if-warehouse-trials-succeed/)
   - 2026 年 11 月 12 日，GXO 物流公司宣布与 Apptronik 签署了一份意图书，以扩大 Apollo 人形的仓库试验和开发机器人服务模型，为四年内部署最多 1000 台机器人提供条件。这些公司计划在 2027 年底在北美进行初步部署。进步取决于成功的部署和机器人满足共同达成的操作要求。
-- `21:00` **哈茨 AI 筹集了 2400 万美元，以帮助小企业通过其 MSP 进行 AI 原生化**（原文：Hatz AI raises $24M to help small businesses go AI-native through their MSPs） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/12/hatz-ai-raises-24m-to-help-small-businesses-go-ai-native-through-their-msps/)
-  - 大型企业已经成为人工智能技术的领先采用者，这使得它们对较小的竞争对手有不公平的优势。希望改变这一点，是一家名为 Hatz AI Inc. 的初创公司。
-- `21:00` **洛拉是什么？参数效率高的细调解释**（原文：What Is LoRA? Parameter-Efficient Fine-Tuning Explained） — *Unite.AI* · [阅读原文](https://www.unite.ai/what-is-lora-parameter-efficient-fine-tuning-explained/)
-  - 低级调整通过学习小级更新矩阵而不是更改每个原始参数来调整一个结的模型。本指南解释了实践中重要的机制、权衡取舍、评估与控制。
-- `20:57` **敏捷机器人将 5 亿美元的 F 系列增值至 85 亿美元，以扩大生产**（原文：Agile Robots Raises $500M Series F at $8.5B Valuation to Expand Production） — *Unite.AI* · [阅读原文](https://www.unite.ai/agile-robots-raises-500m-series-f-at-8-5b-valuation-to-expand-production/)
-  - 敏捷机器人于 2026 年 11 月 12 日宣布，它已以 850 亿美元的估值完成由软银集团领导的 500 亿美元的 F 轮交易，将投资资本总额提高到 2026 年 11 月 12 日。该公告包含了慕尼黑的日期，尽管其页面标题和公司新闻指数显示了 2026 年 11 月 10 日。公司 NVIDIA，Hitachi 和 Hitachi Ventures，以及 T.Capital 也参与了。
-- `20:57` **Worker.ai 购买了 DeltaGen，并推出了小型企业 AI 操作系统**（原文：Worker.ai Buys DeltaGen and Debuts Small-Business AI Operating System） — *Unite.AI* · [阅读原文](https://www.unite.ai/worker-ai-buys-deltagen-and-debuts-small-business-ai-operating-system/)
-  - 2026 年 11 月 12 日，Worker.ai 宣布收购 Techstars 支持的 DeltaGen 并推出了公司操作系统，该系统使用人工智能工作者来支持小企业，并得到 Veeam 创始人 Ratmir Timashev 的支持。Worker 由前私募股权运营商 John Roberts 和 DeltaGen 创始人 Rene Bystron 创立。
-- `20:38` **Gcore 探索了 100 兆瓦的哈萨克斯坦 AI 数据中心与 TengriAI**（原文：Gcore Explores 100 MW Kazakhstan AI Data Center With TengriAI） — *Unite.AI* · [阅读原文](https://www.unite.ai/gcore-explores-100-mw-kazakhstan-ai-data-center-with-tengriai/)
-  - 在 2026 年 11 月 12 日的公告中，Gcore 表示，它和 TengriAI 签署了一份谅解备忘录，旨在 2027 年至 2029 年间逐步探索高达 100 兆瓦（MW）的哈萨克斯坦 GPU 数据中心。该协议是探索性的，并不是最终的建设承诺。
-- `20:26` **数据中心供应链的多年交易**（原文：Meta Details Multi-Year Deals for AI Data Center Supply Chains） — *Unite.AI* · [阅读原文](https://www.unite.ai/meta-details-multi-year-deals-for-ai-data-center-supply-chains/)
-  - 2026 年 11 月 12 日，Meta 宣布了一套多年购买承诺，涵盖低碳水泥，接近零排放钢铁，电动卡车和用于建造和供应 AI 数据中心的行业的再生塑料。该水泥协议包括环保属性证书（EAC）绑定到至少 18 万 Sublime Systems 生产。
-- `20:22` **5 月移动目标超过 1 万辆大众 ID.Buzz Robotaxis**（原文：May Mobility Targets Over 10,000 Volkswagen ID. Buzz Robotaxis） — *Unite.AI* · [阅读原文](https://www.unite.ai/may-mobility-targets-over-10-000-volkswagen-id-buzz-robotaxis/)
-  - 2026 年 11 月 12 日，May Mobility 宣布计划将大众 ID 带到全球无人驾驶平台，目标是到 2031 年部署超过 1 万辆车辆。开发已经在进行中。公布的时间表要求美国道路测试将于 2027 年初开始，目标是 2028 年首次生产车辆交付。该计划使用 ID。
-- `20:09` **Google 深心将基因组人工智能从大量组织预测转移到单细胞类型分辨率，使用 AlphaGenome 2**（原文：Google Deepmind shifts genomics AI from bulk tissue predictions to single cell type resolution with AlphaGenome 2） — *The Decoder* · [阅读原文](https://the-decoder.com/google-deepmind-shifts-genomics-ai-from-bulk-tissue-predictions-to-single-cell-type-resolution-with-alphagenome-2/)
-  - Google Deepmind 推出了 AlphaGenome 2，一种 AI 模型，它分析了单个细胞类型的基因变异，而不是在大量组织中。通过超过 1.7 亿个细胞配置文件训练，它识别了与其前身相比的疾病相关基因变化几乎是两倍的。该模型可以通过 API 进行非商业研究，并将集成到 Google 的智能体平台 Antigravity。
-- `20:03` **生物材料公司筹集了 1800 万美元的 A 轮资金，以扩大 AI 酶设计和测试**（原文：Biomatter Raises $18M Series A to Expand AI Enzyme Design and Testing） — *Unite.AI* · [阅读原文](https://www.unite.ai/biomatter-raises-18m-series-a-to-expand-ai-enzyme-design-and-testing/)
-  - 2026 年 11 月 12 日，Biomatter 宣布，它已经关闭了由 Astanor 领导的超过 1800 万美元的 A 轮，由现有投资者 UVC Partners，Inventure 和 Metaplanet 参与。该公司将利用资金扩大其人工智能化酶设计工作和商业运营。这一扩张的核心部分是维尔尼斯的一个 2,000 平方米的设计和测试设施，Biomatter 计划在 2027 年开放。
-- `20:00` **蒙德里奥筹集了 375 万美元的种子轮到连接人工智能定价策略与交易执行**（原文：Mondrio Raises $3.75 Million Seed Round to Connect AI Pricing Strategy With Deal Execution） — *Unite.AI* · [阅读原文](https://www.unite.ai/mondrio-3-75-million-seed-ai-pricing-deal-execution/)
-  - 蒙德里奥已经筹集了 375 万美元的种子资金，以连接两个经常发生在单独系统中的活动：决定企业应该如何定价产品，并将这些决定纳入个人销售协议。这家总部位于阿姆斯特丹和旧金山的公司正在构建一个智能体定价平台，将客户的对话，产品变化和交易结果转化为建议，并帮助销售团队实施批准的定价。
-- `20:00` **戈 ondola 的收入翻了一番，因为它的团队使用 Codex 建立了更多的基础设施**（原文：Gondola doubles revenue as its team builds more with Codex） — *OpenAI* · [阅读原文](https://openai.com/business/customer-stories/gondola)
-  - Gondola 帮助创造者获得信誉和被聘请，Codex 提高了其主要工程师的产量 50%和 ChatGPT 简化了日常工作。
-- `19:50` **斯威姆兰被命名为弗罗斯特和苏利文 AISOC 雷达的愿景领袖**（原文：Swimlane Named Visionary Leader in Frost & Sullivan AI SOC Radar） — *Unite.AI* · [阅读原文](https://www.unite.ai/swimlane-named-visionary-leader-in-frost-and-sullivan-ai-soc-radar/)
-  - 2026 年 11 月 12 日，Swimlane 宣布，Frost & Sullivan 已将其命名为 2026 年 AI 安全运营中心（AI SOC）平台 Frost Radar 的愿景领袖，创新和增长分分别为 4.45 和 4.30，从五个中分别为 4.45。
-- `19:45` **Rafay 为 Kubernetes Pod 新增机密 AI 编排能力**（原文：Rafay Adds Confidential AI Orchestration for Kubernetes Pods） — *Unite.AI* · [阅读原文](https://www.unite.ai/rafay-adds-confidential-ai-orchestration-for-kubernetes-pods/)
-  - Rafay Systems 与 Fortanix 于 2026 年 11 月 11 日宣布，Rafay 平台现已编排运行在 CNCF 机密容器（CoCo）上的 Fortanix 机密 AI 工作负载，将其既有的机密虚拟机集成扩展到 Kubernetes Pod。该联合方案现已面向新云服务商、主权 AI 云与企业开放，补足了传统加密方案的空白。
-- `19:31` **人工智能行业想要我们的信任，但首先需要更好的控制**（原文：The AI Industry Wants Our Trust, But It Needs Better Controls First） — *Unite.AI* · [阅读原文](https://www.unite.ai/frontier-ai-security-controls/)
-  - 在安全方面，我们不能发现我们的控制器是否会发生错误后工作。我们测试它们。我们挑战它们。我们假设有人最终会发现我们错过的弱点。那就是安全 101。那么为什么前沿 AI 应该得到不同的标准？随着人工智能系统变得更加自主，并获得更多的实际系统，我们正在看到任何在网络安全的防御方面花时间的人都应该关注的事情：能力比控制更快。
-- `19:02` **构建自己的数据库的智能体正在迫使数据库重新思考**（原文：Agents that build their own databases are forcing a data foundation rethink） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/12/data-observability-becomes-must-ai-agents-build-databases-kubeconna/)
-  - AI 智能体正在改变企业如何创建，移动和管理信息，数据可观察性正在成为一种先决条件，而不是一种好处。模型得到了大部分关注，但它们下面的数据决定了它们是否能维持生产。
-- `19:00` **介绍：打开黑盒子：与基吉检查员一起选择 AI 智能体工具的关键解释性**（原文：Presentation: Opening the Black Box: Critical Explainability for AI Agent Tool Selection with Kiji Inspector） — *InfoQ AI* · [阅读原文](https://www.infoq.com/presentations/explainable-ai-llm-agent-decisions/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering)
-  - 哈尼斯·哈佩克分享了 Dataiku 的开源基吉检查员如何直接将 Sparse Autoencoders（SAEs）应用到决策 token 上，以揭示为什么智能体选择特定工具。通过超越表面的思想链叙述，他讨论了因果解消，通过补丁的 vLLM 引擎进行层激活提取，以及软件架构师和高级工程领导人的生产监测工作流程。
-- `19:00` **从 LLM 中获得可靠的结构化输出：验证，复试和限制式解码**（原文：Getting Reliable Structured Outputs from LLMs: Validation, Retries and Constrained Decoding） — *ML Mastery* · [阅读原文](https://machinelearningmastery.com/getting-reliable-structured-outputs-from-llms-validation-retries-and-constrained-decoding/)
-  - 固件套件将上述句子转化为十四个测试案例，从一个缺失的必需密钥和围绕 JSON 的代码围到一个伪造的报价，拒绝和没有第四次呼叫的疲劳。
-- `18:53` **帕纳索尼控股公司发布了 KMC 的物理 AI 参考模型**（原文：Panasonic Holdings Unveils KMC for Physical AI Reference Models） — *Unite.AI* · [阅读原文](https://www.unite.ai/panasonic-holdings-unveils-kmc-for-physical-ai-reference-models/)
-  - 2026 年 11 月 11 日，潘索尼克控股公司宣布了一项制造商共同倡议，项目名称是 KMC，旨在通过工业，政府和学术合作，在日本开发人工智能和机器人参考模型，并在工作场所部署它们。肯米奇是加快现场物理人工智能的更广泛努力的一部分，通过将人工智能与制造业专业知识结合起来，将人工智能应用于物理工作场所。
-- `18:37` **图亚通过云 API 连接 Meta 的 Muse 与智能家居设备**（原文：Tuya Connects Meta’s Muse to Smart Home Devices Through Cloud APIs） — *Unite.AI* · [阅读原文](https://www.unite.ai/tuya-connects-metas-muse-to-smart-home-devices-through-cloud-apis/)
-  - 2026 年 11 月 12 日，Tuya Smart 宣布了 Tuya Cloud Devices，这是一个开源技能，允许 Meta 的 Muse AI 智能体查询和控制用户的 Tuya 帐户中的设备，通过云 API，而不需要本地设备密钥，共享本地网络或固件更改。
-- `18:30` **亚历克斯·卡普说他是一个进步的。OK！这里是他最近说的其他一些东西**（原文：Alex Karp Said He’s a ‘Progressive.’ OK! Here’s Some Other Stuff He’s Said Recently） — *Wired* · [阅读原文](https://www.wired.com/story/alex-karp-said-hes-a-progressive-ok-heres-some-other-stuff-hes-said-recently/)
-  - 帕兰蒂尔首席执行官在最近的一次采访中宣扬了他的「进步」世界观。让我们看看这与两周前公司利电话期间的评论如何一致。
-- `18:23` **在预览中，Azure Logic Apps Standard 获得了本地 CLI**（原文：Azure Logic Apps Standard Gets a Local CLI in Preview） — *InfoQ AI* · [阅读原文](https://www.infoq.com/news/2026/11/logic-apps-local-cli/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering)
-  - Microsoft 发布了 Azure CLI 的逻辑应用扩展的公开预览，添加了本地项目创建，工作流程编制，运行时间生命周期，连接器管理，运行检查和 Logic Apps Standard 的测试架构，这些工作以前需要 VS Code 扩展。产品团队将终端表面视为人工智能辅助开发的确定性。
-- `18:22` **阿莱夫成为 OpenAI 的独家 ChatGPT 广告经销商，在 44 个国家销售**（原文：Aleph Becomes OpenAI’s Exclusive ChatGPT Ads Reseller in 44 Countries） — *Unite.AI* · [阅读原文](https://www.unite.ai/aleph-becomes-openais-exclusive-chatgpt-ads-reseller-in-44-countries/)
-  - 2026 年 11 月 12 日，Aleph 宣布，它已成为 OpenAI 在 44 个国家为 ChatGPT 广告的独家经销商，为品牌和机构提供了合同，支付，登录和支持的本地通道。参与的广告商签订合同并在本地发票，而阿勒团队则在每个市场提供登录和第一线支持。
-- `18:18` **摩根大通项目美国人机器人产量高达 400,000**（原文：J.P. Morgan Projects U.S. Humanoid Robot Output of Up to 400,000） — *Unite.AI* · [阅读原文](https://www.unite.ai/j-p-morgan-projects-u-s-humanoid-robot-output-of-up-to-400-000/)
-  - 2026 年 11 月 12 日，路透社报道称，摩根大通预计美国人形机器人生产量在 2030 年将达到 30 万 400 万台，到 2035 年将达到约 150 万台，因为行业从示威转向商业部署。经纪机构确定劳动力短缺，经济状况改善和生产能力的提高是制造业，物流和仓库的采用驱动力，企业正在寻求自动化重复任务。
-- `18:15` **飞行员找到了选择退出的方法**（原文：Google Wanted Spirit Airlines Data. Flight Attendants Found a Way to Opt Out） — *Wired* · [阅读原文](https://www.wired.com/story/google-wanted-spirit-airlines-data-flight-attendants-found-a-way-to-opt-out/)
-  - 代表已故航空公司的乘务员工会与 Google 达成协议，将 1000 万美元的数据销售的敏感员工记录清除。
-- `18:09` **澳大利亚拟议的人工智能安全法案将迫使前沿模型制造商向独立测试开放**（原文：Australia's proposed AI safety bill would force frontier model makers to open up to independent testing） — *The Decoder* · [阅读原文](https://the-decoder.com/australias-proposed-ai-safety-bill-would-force-frontier-model-makers-to-open-up-to-independent-testing/)
-  - 澳大利亚总理安东尼·阿尔巴尼斯领导的澳大利亚政府希望首次将边境人工智能公司的强制性安全规则纳入法律中。一个新的监管机构将强制执行独立的模型审计，并对违规行为实施严厉的处罚。通过这一举措，堪培拉在进入国际谈判之前故意优先考虑国内监管。
-- `18:06` **Google 开源 TPU 同步 KV 缓存和重量转移在 TPU**（原文：Google Open-Sources TPU Sync for KV Cache and Weight Transfer on TPUs） — *InfoQ AI* · [阅读原文](https://www.infoq.com/news/2026/11/google-tpu-sync/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering)
-  - Google 云提供了开源的 TPU 同步，这是一个原生 C++库，可以在 TPUHBM，主机 DRAM，共享存储和数据中心网络之间移动 KV 缓存块和模型权重。
-- `18:00` **尼布利希望帮助企业在筹集 2100 万美元后，了解他们的 AI 投资的价值**（原文：Nebuly wants to help enterprises understand exactly what their AI investments are worth after raising $21M） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/12/nebuly-wants-to-help-enterprises-understand-exactly-what-their-ai-investments-are-worth-after-raising-21m/)
-  - 一个意大利的初创公司 Nebuly S.r.l。表示，它将帮助组织更好地了解他们对人工智能投资的影响，在今天筹集了 2100 万美元的资金后，它们对其业绩产生了更好的影响。
 
 ## 信源分布
 
-- *Unite.AI* 1528 条 `████████████████████`
-- *SiliconANGLE* 341 条 `████`
+- *Unite.AI* 1513 条 `████████████████████`
+- *SiliconANGLE* 338 条 `████`
 - *TechCrunch* 272 条 `████`
 - *The Decoder* 233 条 `███`
 - *The Verge* 160 条 `██`
-- *Wired* 91 条 `█`
-- *InfoQ AI* 84 条 `█`
-- *Marktechpost* 82 条 `█`
-- *OpenAI* 74 条 `█`
+- *Wired* 90 条 `█`
+- *Marktechpost* 84 条 `█`
+- *InfoQ AI* 81 条 `█`
+- *OpenAI* 73 条 `█`
 - *Simon Willison* 56 条 `█`
 - *Ars Technica* 51 条 `█`
-- *ML Mastery* 33 条 `█`
+- *ML Mastery* 32 条 `█`
 - *MIT News AI* 31 条 `█`
 - *NVIDIA Blog* 30 条 `█`
 - *MIT Tech Review* 26 条 `█`
