@@ -1,17 +1,17 @@
 # AI 领域重点资讯摘要
 
-> 共 **3152** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-13 14:59**
+> 共 **3151** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-13 17:00**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3152/3152 条英文，另有 0 条中文原文，其中 1 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3151/3151 条英文，另有 0 条中文原文，其中 1 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 492 · **融资** 327 · **大模型** 280 · **NVIDIA** 228 · **OpenAI** 200 · **Google** 189 · **Anthropic** 188 · **芯片** 118
+**AI Agent** 492 · **融资** 326 · **大模型** 280 · **NVIDIA** 228 · **OpenAI** 200 · **Google** 189 · **Anthropic** 188 · **芯片** 118
 
 
-## 2026-12-13（周日）· 13 条
+## 2026-12-13（周日）· 14 条
 
 **当日要点**
 
@@ -21,6 +21,8 @@
 
 **全部资讯**
 
+- `15:05` **AI46 签署了建立约旦的物理 AI 数据基础设施的谅解备忘录**（原文：AI46 Signs MoU to Build Jordan’s Physical AI Data Infrastructure） — *Unite.AI* · [阅读原文](https://www.unite.ai/ai46-signs-mou-to-build-jordans-physical-ai-data-infrastructure/)
+  - AI46 与 CNTXT 和约旦工业物业公司（JIEC）签署了一份三边谅解备忘录，以在约旦建立国家基础设施，收集现实数据，培训机器人和其他物理人工智能系统。2026 年 12 月 13 日发布的 AI46 公告描述了一个计划的运营网络，经济数据明确被确定为预测而不是担保承诺。
 - `11:17` **OpenAI 发布 GPT-6.3 Astra：以相同 API 价格实现 Terminal-Bench 4.1 上 67.3% 的成绩**（原文：OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/)
   - OpenAI 发布了 GPT-6.3 Astra——面向编程、视觉设计与专业工作的新旗舰模型。作为闭源权重模型，它以与 GPT-6.2 Astra 相同的 API 价格接替后者，已在 ChatGPT、Codex 和 API 中以 gpt-6.3-astra 名称提供。对开发者而言最主要的变化是持久推理模式：该模式可让模型连续处理同一个问题最长 24 小时。
 - `10:41` **Cloudflare 在 Workers AI 上发布开放权重决策模型 Clef 2**（原文：Cloudflare Releases Clef 2, an Open-Weight Decision Model on Workers AI） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/)
@@ -6504,7 +6506,7 @@
 - `00:00` **范塔推出了人工智能治理，风险定量和整个工作的范塔智能体**（原文：Vanta launches AI Governance, Risk Quantification and a Vanta Agent for entire jobs） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/12/vanta-launches-ai-governance-risk-quantification-and-a-vanta-agent-for-entire-jobs/)
   - 符合性自动化公司 Vanta Inc. 今天推出了 AI Governance 瓦塔 by 瓦塔，该产品在其 Agentic Trust Platform 上表示为安全团队提供了公司每一个人工智能系统的单一视图。
 
-## 2026-11-12（周四）· 76 条
+## 2026-11-12（周四）· 74 条
 
 **当日要点**
 
@@ -6662,10 +6664,6 @@
   - 蓝媒体于 2026 年 11 月 12 日宣布，它已经与 ChatGPT 广告合作，为寻求国际客户的中国品牌建立和管理对话广告活动。这项工作集中在人们使用 ChatGPT 研究产品，比较选项和选择服务的时刻上。蓝媒体表示，ChatGPT 拥有超过 12 亿的每周活跃用户，并且 ChatGPT 广告在 2026 年 2 月在美国推出，已经扩展到北美，欧洲，亚洲，大洋洲，中东和北非的 89 多个市场。
 - `17:30` **假期外挂正在重新考虑它可以用 Codex 构建的东西**（原文：Holiday Extras is rethinking what it can build with Codex） — *OpenAI* · [阅读原文](https://openai.com/business/customer-stories/holidays-extras-codex)
   - 通过 Codex，Holiday Extras 将客户的专业知识转化为更好的应用程序，更高的预订转换率和新的增长机会。
-- `16:42` **IBM 宣布 IBM 量子夜 hawk r3：一个新的处理器支持 520 个可编程量子位数上的 10k 量子操作**（原文：IBM Announces IBM Quantum Nighthawk r3: A New Processor to Support 10k Quantum Operations on 520 Programmable Qubits） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/11/12/ibm-quantum-nighthawk-r3-520-qubits-1040-qubit-system-2027/)
-  - IBM 宣布了 IBM 量子夜 hawk r3，其下一个超导量子处理器。它旨在通过 520 个可编程量子位精确运行 10,000 个量子操作。到 2027 年，IBM 计划将 2 个 r3 芯片连接到一个 1,040 量子位系统中。对于开发人员来说，宣布是速度。目前的 Nighthawk r2 已经比 IBM 的早期处理器运行工作负载高达 19 倍。
-- `15:11` **尼布利筹集了 2100 万美元的 A 轮，以扩大企业人工智能测量**（原文：Nebuly Raises $21M Series A to Expand Enterprise AI Measurement） — *Unite.AI* · [阅读原文](https://www.unite.ai/nebuly-raises-21m-series-a-to-expand-enterprise-ai-measurement/)
-  - 2026 年 11 月 12 日，Nebuly 宣布，它已经筹集了由 Planven 领导的 2100 万美元的 A 轮资金，以扩大其企业 AI 智能体的经济价值测量平台。Exor Ventures，Tenacity Capital，TGVG Capital 和 Fastweb+Vodafone（通过 Founders Factory）与回归投资者和天使一起参与了。
 
 ## 信源分布
 
@@ -6676,7 +6674,7 @@
 - *The Verge* 160 条 `██`
 - *Wired* 91 条 `█`
 - *InfoQ AI* 84 条 `█`
-- *Marktechpost* 83 条 `█`
+- *Marktechpost* 82 条 `█`
 - *OpenAI* 75 条 `█`
 - *Simon Willison* 56 条 `█`
 - *Ars Technica* 51 条 `█`
