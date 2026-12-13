@@ -1,14 +1,14 @@
 # AI 领域重点资讯摘要
 
-> 共 **3024** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-14 04:04**
+> 共 **3014** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-14 04:59**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3024/3024 条英文，另有 0 条中文原文，其中 1 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3014/3014 条英文，另有 0 条中文原文，其中 1 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 472 · **融资** 307 · **大模型** 273 · **NVIDIA** 217 · **OpenAI** 195 · **Anthropic** 185 · **Google** 175 · **芯片** 118
+**AI Agent** 470 · **融资** 307 · **大模型** 273 · **NVIDIA** 216 · **OpenAI** 195 · **Anthropic** 183 · **Google** 174 · **芯片** 117
 
 
 ## 2026-12-14（周一）· 4 条
@@ -6228,13 +6228,13 @@
 - `00:00` **黄仁勋和创始人童话故事的结局**（原文：Jensen Huang and the End of the Founder Fairy Tale） — *Wired* · [阅读原文](https://www.wired.com/story/jensen-huang-and-the-end-of-the-founder-fairy-tale/)
   - 这位前科技首席执行官痴迷于讲故事的力量，但他并没有摆脱性丑闻。
 
-## 2026-11-13（周五）· 86 条
+## 2026-11-13（周五）· 76 条
 
 **当日要点**
 
-- `04:16` **Nvidia 私下确认它可以跟踪芯片来打击走私，即使行业公开质疑可行性** — *MIT Tech Review*
 - `06:42` **民主党人启动了 Nvidia 调查，写了一封关于华盛顿特朗普与特朗普的计划的尖信** — *TechCrunch*
 - `23:28` **OpenAI 推出了智能体辅助购买的 ChatGPT 钱包** — *Unite.AI*
+- `05:55` **Google 的新 Gemini 模型更能理解复杂的问题** — *The Verge*
 
 **全部资讯**
 
@@ -6390,36 +6390,16 @@
   - 麻省理工学院林肯实验室开发的三项技术是 2026 年 R&D100 奖获得者之一。这些奖项表彰了过去一年使用过渡或获得许可的 100 项最重要的创新。R&D 世界，一个在线出版物，管理了自 1963 年以来每年运行的奖项计划。全球竞赛由由科学技术专家和行业专业人士组成的独立小组评判。实验室的获胜者克服了提高系统安全性和能力的障碍。一种技术是旨在保护嵌入式计算机免受网络攻击的操作系统。
 - `05:13` **4Minds 在 5 亿美元的估值上筹集了 15 亿美元的 A 轮，以推进其人工智能平台**（原文：4Minds Raises $15M Series A at $500M Valuation to Advance Its AI Platform） — *Unite.AI* · [阅读原文](https://www.unite.ai/4minds-raises-15m-series-a-at-500m-valuation-to-advance-its-ai-platform/)
   - 总部位于达拉斯的 4Minds 于 2026 年 11 月 12 日宣布，它在 5 亿美元后估值的 A 轮中筹集了 1500 万美元，以推进其文本人工智能平台并接触更多企业，包括高度监管的组织。投资者包括 Waterwood Capital Group，Isom Holdings 以及来自能源和数据中心生态系统的家族办公室。
-- `04:52` **库伯尼特斯获得了第二次行动，因为 AI 智能体将一个提示转化为数千次推断呼叫**（原文：Kubernetes gets a second act as AI agents turn one prompt into thousands of inference calls） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/12/agentic-ai-systems-push-kubernetes-second-act-kubeconna/)
-  - 机器人人工智能系统的兴起让 Kubernetes，长期以来因其可靠性和可预测性而受到重视，获得了意想不到的第二次行动。随着人工智能支出从培训模式转向服务和运行智能体，开源社区正在开发工具来处理不断增长的推断请求。
-- `04:49` **巴黎信号周寻求将加密货币和机构融资桥梁**（原文：Paris Signal Week looks to bridge crypto and institutional finance） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/12/signal-week-raise-summit-cubeconversations/)
-  - 巴黎区块链周现在是信号周，反映了加密货币的全球扩张。新品名为的活动将与 RAISE 峰会，年一度的人工智能和网络会议，以及欧洲领先的物理人工智能峰会 Machina Summit 联合起来。活动组织者预计约有 2,500 人参加，突出了区块链技术的日益增长。
-- `04:48` **4 个见解从 Block Builderlab 发布会 2026:AI 智能体加入团队作为工作同事**（原文：4 insights from Block Builderlab Launch Event 2026: AI agents join the team as working colleagues） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/12/block-builderlab-launch-event-2026-ai-agents-join-team/)
-  - 在 2026 年 Block Builderlab 发布会上，AI 智能体从单个玩家聊天窗口转移到共享工作空间中。在那里，他们与被命名的团队成员一起工作。Block Inc。
-- `04:44` **在访问之前，准备表面证据和开放问题**（原文：Ambience Prepare Surfaces Evidence and Open Questions Before Visits） — *Unite.AI* · [阅读原文](https://www.unite.ai/ambience-prepare-surfaces-evidence-and-open-questions-before-visits/)
-  - 2026 年 11 月 12 日，Ambition Healthcare 推出了 Ambition Prepare，这是一个预访工作流程，其 Chart Prep 功能将纵向患者记录转化为基于证据的简报。该系统旨在调查即将到来的遭遇的记录，突出未解决的问题，并将临床决定留给临床医生。准备还包括图表聊天，允许临床医生询问有关患者图表的自然语言问题。
-- `04:35` **黄仁勋没有将自己的替代人命名为技术界最有权力的女性之一**（原文：Jensen Huang Didn’t Name His Own Replacement as One of Tech’s Most Powerful Women） — *Wired* · [阅读原文](https://www.wired.com/story/jensen-huang-colette-kress-replacement-powerful-women-in-tech/)
-  - 最近的一项 WIRED 调查探讨了对行业女性的「权力」的复杂定义。黄仁勋的回答现在似乎显示了他的盲点。
-- `04:27` **Anthropic 推出 Claude Meetings 测试版，支持实时视频通话**（原文：Anthropic Launches Claude Meetings Beta for Live Video Calls） — *Unite.AI* · [阅读原文](https://www.unite.ai/anthropic-launches-claude-meetings-beta-for-live-video-calls/)
-  - Anthropic 于 2026 年 11 月 12 日开始面向 Team 与 Enterprise 计划推出 Claude Meetings 测试版，让 Claude 作为可见参与者加入视频通话，回答问题并将讨论整理为笔记、待办事项和可编辑文档。通话中，参会者可口头或通过聊天向 Claude 提问。默认情况下 Claude 以文字作答，并可在获得相关人员许可后使用已连接的工具。
-- `04:26` **Claude Meetings 让 Anthropic 的 AI 加入你的视频会议**（原文：Claude Meetings lets Anthropic's AI join your video calls） — *The Decoder* · [阅读原文](https://the-decoder.com/claude-meetings-lets-anthropics-ai-join-your-video-calls/)
-  - Anthropic 正把 Claude 直接带入视频通话。Claude Meetings 可加入 Google Meet 会话，并实时创建文档、白板与会议纪要。该功能面向团队版与企业版开启测试，后续将支持更多平台。
-- `04:26` **据路透社报道，黄仁勋（Jensen Huang）有第三次情侣关系**（原文：Jensen Huang was having a third affair, Reuters reports） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/12/jensen-huang-was-having-a-third-affair-reuters-reports/)
-  - 路透社不透露与黄相关的新员工的名字，但表示她是 Nvidia 的员工。
-- `04:16` **Nvidia 私下确认它可以跟踪芯片来打击走私，即使行业公开质疑可行性**（原文：Nvidia privately confirmed it could track chips to fight smuggling, even as industry publicly questioned feasibility） — *MIT Tech Review* · [阅读原文](https://www.technologyreview.com/2026/11/12/1148483/nvidia-chip-tracking/)
-  - 在周四接受 MIT 技术评论采访时，Nvidia 代表告诉伊利诺伊州代表比尔·福斯特（Bill Foster）将技术上实现「芯片安全法案」所要求的反走私措施，福斯特在周四接受了 MIT 技术评论采访，即使一个行业团体声称它们是潜在的不可行。太空与技术是该法案的共同赞助商，该法案将引入地质跟踪要求，以验证先进的 AI 芯片的位置，以防止它们被偷运到中国。
-- `04:07` **Google DeepMind 联盟运动表示，政府将促进投票**（原文：Google DeepMind Union Campaign Says Government Will Facilitate Ballot） — *Unite.AI* · [阅读原文](https://www.unite.ai/google-deepmind-union-campaign-says-government-will-facilitate-ballot/)
-  - 2026 年 11 月 12 日，联合科技与盟友工人（UTAW）表示，政府将介入并促进 Google 英国工会投票。这一宣布标志着一项寻求至少 1000 名与伦敦办事处相关的 Google DeepMind 员工代表的竞选活动的新阶段。该公告没有提供投票日期，也没有说明是否已接受法定申请。
 
 ## 信源分布
 
-- *Unite.AI* 1455 条 `████████████████████`
-- *SiliconANGLE* 326 条 `████`
-- *TechCrunch* 261 条 `████`
-- *The Decoder* 233 条 `███`
+- *Unite.AI* 1452 条 `████████████████████`
+- *SiliconANGLE* 323 条 `████`
+- *TechCrunch* 260 条 `████`
+- *The Decoder* 232 条 `███`
 - *The Verge* 151 条 `██`
-- *Wired* 85 条 `█`
 - *Marktechpost* 84 条 `█`
+- *Wired* 84 条 `█`
 - *InfoQ AI* 82 条 `█`
 - *OpenAI* 72 条 `█`
 - *Simon Willison* 56 条 `█`
@@ -6427,7 +6407,7 @@
 - *ML Mastery* 31 条 `█`
 - *MIT News AI* 31 条 `█`
 - *NVIDIA Blog* 30 条 `█`
-- *MIT Tech Review* 26 条 `█`
+- *MIT Tech Review* 25 条 `█`
 - *IEEE Spectrum AI* 22 条 `█`
 - *Google Blog* 21 条 `█`
 - *Google DeepMind* 11 条 `█`
