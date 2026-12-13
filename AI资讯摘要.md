@@ -1,14 +1,14 @@
 # AI 领域重点资讯摘要
 
-> 共 **3161** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-13 08:07**
+> 共 **3160** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-13 09:18**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3161/3161 条英文，另有 0 条中文原文，其中 1 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3160/3160 条英文，另有 0 条中文原文，其中 1 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 494 · **融资** 328 · **大模型** 280 · **NVIDIA** 230 · **OpenAI** 199 · **Google** 191 · **Anthropic** 188 · **芯片** 118
+**AI Agent** 493 · **融资** 328 · **大模型** 280 · **NVIDIA** 230 · **OpenAI** 199 · **Google** 191 · **Anthropic** 188 · **芯片** 118
 
 
 ## 2026-12-13（周日）· 9 条
@@ -6496,7 +6496,7 @@
 - `00:00` **范塔推出了人工智能治理，风险定量和整个工作的范塔智能体**（原文：Vanta launches AI Governance, Risk Quantification and a Vanta Agent for entire jobs） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/12/vanta-launches-ai-governance-risk-quantification-and-a-vanta-agent-for-entire-jobs/)
   - 符合性自动化公司 Vanta Inc. 今天推出了 AI Governance 瓦塔 by 瓦塔，该产品在其 Agentic Trust Platform 上表示为安全团队提供了公司每一个人工智能系统的单一视图。
 
-## 2026-11-12（周四）· 89 条
+## 2026-11-12（周四）· 88 条
 
 **当日要点**
 
@@ -6682,12 +6682,10 @@
   - 通过强化学习进行模型细节调整，正在迅速成为人工智能基础设施中最具要求的工作之一。它在一个循环中混合了培训，推断和沙盒智能体工作，通常与研究代码纠在下面的系统中。
 - `09:22` **Google 通过 Gemini 决策 API 进入决策模型市场**（原文：Google enters decision model market with Gemini Decisions API） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/11/google-enters-the-decision-model-market-with-gemini-decisions-api/)
   - Google 公司今天推出了 Gemini Decisions API，这是一项人工智能服务，旨在以经济的方式回答用户的问题。它由一个名为 Gemini Decision1 的新 AI 模型驱动。传统的大语言模型旨在回答各种提示。
-- `08:51` **纳弗计划物流部门和 AI 智能体作为运营利**（原文：NAVER Plans Logistics Unit and AI Agent as Operating Profit Falls） — *Unite.AI* · [阅读原文](https://www.unite.ai/naver-plans-logistics-unit-and-ai-agent-as-operating-profit-falls/)
-  - 纳弗公司于 2026 年 11 月 12 日宣布计划建立一个物流子公司和一个人 AI 智能体应用程序，因为它报告了第三季度的收入为 3.4724 万亿克朗，同比增长 10.7%。随着人工智能相关投资的增加，运营利下降了 20.9%至 4513 亿克朗。商业业业务为子公司提供了建立的交易基础。
 
 ## 信源分布
 
-- *Unite.AI* 1536 条 `████████████████████`
+- *Unite.AI* 1535 条 `████████████████████`
 - *SiliconANGLE* 344 条 `████`
 - *TechCrunch* 273 条 `████`
 - *The Decoder* 233 条 `███`
