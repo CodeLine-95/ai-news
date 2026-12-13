@@ -3,7 +3,7 @@ const { chromium } = require('/root/.nvm/versions/node/v22.13.1/lib/node_modules
 const LOCAL = 'http://127.0.0.1:8080/?sharecode=YM64NRHD37';
 const ONLINE = 'https://a7888a7e046ffc95b.app.workbuddy.host/?sharecode=YM64NRHD37';
 const OUT = '/workspace/ai-news';
-const STAMP = "deliverable_1128_1300";
+const STAMP = "1300_1213_patrol";
 async function checkStyles(page) {
   return await page.evaluate(() => {
     const res = {};
@@ -52,6 +52,7 @@ async function shoot(pw, name, opts, url) {
   r.auto_dark = await shoot(chromium, 'auto_dark', { theme: 'auto', colorScheme: 'dark' });
   r.auto_light = await shoot(chromium, 'auto_light', { theme: 'auto', colorScheme: 'light' });
   r.en = await shoot(chromium, 'en', { theme: 'light', mode: 'en', colorScheme: 'light' });
+  r.mobile = await shoot(chromium, 'mobile', { theme: 'light', colorScheme: 'light' });
   r.online = await shoot(chromium, 'online', {}, ONLINE);
   require('fs').writeFileSync(`${OUT}/assert_1300.json`, JSON.stringify(r, null, 2));
   console.log('\nDONE');

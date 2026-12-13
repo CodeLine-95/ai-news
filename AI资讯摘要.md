@@ -1,8 +1,8 @@
 # AI 领域重点资讯摘要
 
-> 共 **3159** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-13 12:00**
+> 共 **3157** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-13 12:59**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3159/3159 条英文，另有 0 条中文原文，其中 1 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3157/3157 条英文，另有 0 条中文原文，其中 1 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
@@ -6504,7 +6504,7 @@
 - `00:00` **范塔推出了人工智能治理，风险定量和整个工作的范塔智能体**（原文：Vanta launches AI Governance, Risk Quantification and a Vanta Agent for entire jobs） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/12/vanta-launches-ai-governance-risk-quantification-and-a-vanta-agent-for-entire-jobs/)
   - 符合性自动化公司 Vanta Inc. 今天推出了 AI Governance 瓦塔 by 瓦塔，该产品在其 Agentic Trust Platform 上表示为安全团队提供了公司每一个人工智能系统的单一视图。
 
-## 2026-11-12（周四）· 83 条
+## 2026-11-12（周四）· 81 条
 
 **当日要点**
 
@@ -6676,14 +6676,10 @@
   - 据路透社报道，NVIDIA 董事会在 2026 年 11 月 11 日晚间举行会议，决定是否驱逐创始人兼首席执行官 Jensen Huang。华尔街日报首次报道该公司准备解雇他后，股票在延长交易中下跌了 8%。
 - `13:00` **新的研究可能会导致更快，可靠的 AI 模型来预测气候**（原文：New research could lead to faster, trustworthy AI models for climate prediction） — *MIT News AI* · [阅读原文](https://news.mit.edu/2026/new-research-could-lead-faster-trustworthy-ai-models-climate-prediction-1112)
   - 准确的，最新的气候预测对于提高电网的弹性，保护公共卫生，最大化农业产量等的规划决策至关重要。现在，麻省理工学院的研究人员开发了一种技术，简化了快速，可靠和可适应的人工智能模型的气候预测生产。这些专门的 AI 模型，称为气候模拟器，可以快速模拟人类活动对未来气候的影响，例如预测气温或海平面的影响。由于模拟器在几秒钟内运行，科学家们使用它们有效地测试数千种不同的气候情景。
-- `12:37` **索波和 NTT 研究护理机器人用于清洁和支持任务**（原文：Sompo and NTT Study Care Robots for Cleaning and Support Tasks） — *Unite.AI* · [阅读原文](https://www.unite.ai/sompo-and-ntt-study-care-robots-for-cleaning-and-support-tasks/)
-  - 2026 年 11 月 12 日，NTT 宣布与 Sompo Holdings 签署合作协议，以促进实体人工智能在护理领域的实体部署。该协议于 2026 年 11 月 11 日签署，启动了一项研究，研究机器人和连接系统如何减少护理人员工作负担，同时在日本保持用户中心的护理。这些公司正在解决护理前线劳动力短缺问题，因为日本正朝着超级老龄化社会迈进，这一短缺预计会加剧。
-- `12:09` **ether 发布了 QVAC TPsy BotPsy 工具使用 AI 在个人设备上**（原文：Tether Releases QVAC BotPsy for Tool-Using AI on Personal Devices） — *Unite.AI* · [阅读原文](https://www.unite.ai/tether-releases-qvac-botpsy-for-tool-using-ai-on-personal-devices/)
-  - 2026 年 11 月 11 日，Tether AI Research 宣布将 QVAC BotPsy-0.8B 发布，这是一个用于个人设备的工具调用的开放权重，8 亿参数模型，并报告说，它在六个智能体基准中超过了任何测试的模型，高达 120 亿参数。基于 Alibabas Qwen 3.5-0.8B 的 BotPsy 专注于功能调用和多步骤的局部部署工作流程。
 
 ## 信源分布
 
-- *Unite.AI* 1536 条 `████████████████████`
+- *Unite.AI* 1534 条 `████████████████████`
 - *SiliconANGLE* 341 条 `████`
 - *TechCrunch* 272 条 `████`
 - *The Decoder* 233 条 `███`
