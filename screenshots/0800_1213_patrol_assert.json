@@ -1,0 +1,28 @@
+{
+  "time": "2026-12-13 08:00（每小时例行巡检）",
+  "ok": true,
+  "service": "在线；08:07 整点抓取完成，窗口滚动后 3161 条，100% 翻译；本地/线上/报告三方一致",
+  "local_total": 3161,
+  "local_translated": 3161,
+  "online_total": 3161,
+  "online_translated": 3161,
+  "views": {
+    "light": {"theme": "light", "entries": 3161, "entry_before": false, "metrics_padding": "0px", "sync_button": false},
+    "dark": {"theme": "dark", "entries": 3161, "entry_before": false, "metrics_padding": "0px", "sync_button": false},
+    "auto_dark": {"theme": "dark", "entries": 3161, "entry_before": false, "metrics_padding": "0px", "sync_button": false},
+    "auto_light": {"theme": "light", "entries": 3161, "entry_before": false, "metrics_padding": "0px", "sync_button": false},
+    "en": {"theme": "light", "entries": 3161, "entry_before": false, "metrics_padding": "0px", "sync_button": false},
+    "online": {"theme": "light", "entries": 3161, "entry_before": false, "metrics_padding": "0px", "sync_button": false},
+    "mobile": {"theme": "light", "entries": 3161, "entry_before": false, "metrics_padding": "0px", "sync_button": false}
+  },
+  "report_checks": {
+    "day_groups": 32,
+    "date_format": "YYYY-MM-DD (全部通过)",
+    "timestamp_count": 3257,
+    "timestamp_format": "HH:MM (全部通过)",
+    "origin_annotations": 3160,
+    "read_original_links": 3161,
+    "translation_coverage": "3161/3161 (100%)"
+  },
+  "last_update": "2026-12-13T08:07:03.352323+08:00"
+}

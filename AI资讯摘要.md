@@ -1,14 +1,14 @@
 # AI 领域重点资讯摘要
 
-> 共 **3169** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-13 07:00**
+> 共 **3161** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-13 08:07**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3169/3169 条英文，另有 0 条中文原文，其中 1 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3161/3161 条英文，另有 0 条中文原文，其中 1 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 495 · **融资** 328 · **大模型** 280 · **NVIDIA** 232 · **OpenAI** 200 · **Google** 191 · **Anthropic** 188 · **芯片** 118
+**AI Agent** 494 · **融资** 328 · **大模型** 280 · **NVIDIA** 230 · **OpenAI** 199 · **Google** 191 · **Anthropic** 188 · **芯片** 118
 
 
 ## 2026-12-13（周日）· 9 条
@@ -6496,7 +6496,7 @@
 - `00:00` **范塔推出了人工智能治理，风险定量和整个工作的范塔智能体**（原文：Vanta launches AI Governance, Risk Quantification and a Vanta Agent for entire jobs） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/12/vanta-launches-ai-governance-risk-quantification-and-a-vanta-agent-for-entire-jobs/)
   - 符合性自动化公司 Vanta Inc. 今天推出了 AI Governance 瓦塔 by 瓦塔，该产品在其 Agentic Trust Platform 上表示为安全团队提供了公司每一个人工智能系统的单一视图。
 
-## 2026-11-12（周四）· 97 条
+## 2026-11-12（周四）· 89 条
 
 **当日要点**
 
@@ -6684,34 +6684,18 @@
   - Google 公司今天推出了 Gemini Decisions API，这是一项人工智能服务，旨在以经济的方式回答用户的问题。它由一个名为 Gemini Decision1 的新 AI 模型驱动。传统的大语言模型旨在回答各种提示。
 - `08:51` **纳弗计划物流部门和 AI 智能体作为运营利**（原文：NAVER Plans Logistics Unit and AI Agent as Operating Profit Falls） — *Unite.AI* · [阅读原文](https://www.unite.ai/naver-plans-logistics-unit-and-ai-agent-as-operating-profit-falls/)
   - 纳弗公司于 2026 年 11 月 12 日宣布计划建立一个物流子公司和一个人 AI 智能体应用程序，因为它报告了第三季度的收入为 3.4724 万亿克朗，同比增长 10.7%。随着人工智能相关投资的增加，运营利下降了 20.9%至 4513 亿克朗。商业业业务为子公司提供了建立的交易基础。
-- `08:00` **吉尔伯特+托宾重新考虑了法律业务，使用 AI**（原文：Gilbert + Tobin rethinks the business of law with AI） — *OpenAI* · [阅读原文](https://openai.com/index/gilbert-tobin-sam-nickless)
-  - 与吉尔伯特+托宾的合作伙伴和首席执行官 Sam Nickless 进行了对话。
-- `08:00` **支持人工智能和儿童安全研究**（原文：Supporting research on AI and children’s safety） — *OpenAI* · [阅读原文](https://openai.com/index/children-first-declaration)
-  - OpenAI 将 200 万美元用于人工智能和儿童安全的研究。这项工作支持共享工具来衡量年轻人的风险和机会。
-- `08:00` **ChatGPT 广告在 44 个国家增加了其市场存在**（原文：ChatGPT Ads increases its market presence in 44 countries） — *OpenAI* · [阅读原文](https://openai.com/ads/blog/chatgpt-ads-increases-its-market-presence)
-  - 阿莱夫被选为 44 个国家的独家零售商，为品牌和机构提供本地发票，亲身支持和本地市场专业知识。
-- `07:50` **展开的黄仁勋丑闻：一个时间表**（原文：The unfolding Jensen Huang scandal: a timeline） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/11/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/)
-  - 这起事件可能会对国家安全产生影响，因为美国和中国正在竞争开发最先进的人工智能基础设施。
-- `07:28` **据报道，Nvidia 股票下跌，董事会准备推翻首席执行官 Jensen Huang**（原文：Nvidia’s stock drops as board reportedly preps to oust CEO Jensen Huang） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/11/nvidias-stock-drops-as-board-reportedly-preps-to-oust-ceo-jensen-huang/)
-  - 截至周三晚上，Nvidia 董事会可能会决定将其 33 年的创始人兼首席执行官解雇。
-- `07:28` **AWS 增加了针对定制智能体和数据管道的直接网络搜索 API**（原文：AWS Adds Direct Web Search API for Custom Agents and Data Pipelines） — *Unite.AI* · [阅读原文](https://www.unite.ai/aws-adds-direct-web-search-api-for-custom-agents-and-data-pipelines/)
-  - Amazon 网页服务公司于 2026 年 11 月 11 日宣布为 Amazon Bedrock AgentCore 提供独立的 Web 搜索 API，允许应用程序通过一个签署的呼叫和没有网关来获取排名的网页结果。AWS 账单的搜索为每 1,000 个查询的 7 美元，API 为定制智能体，数据管道和现有应用程序而设计。
-- `07:19` **埃德尔拜特为其多用途的数据分析平台提供了 7000 万美元的收益**（原文：Edelbyte reels in $70M for its multipurpose data analytics platform） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/11/edelbyte-reels-in-70m-for-its-multi-purpose-data-analytics-platform/)
-  - 开发人员 Edelbyte Ltd. 为 AI 智能体优化的数据分析平台，今天推出了 7000 万美元的资金。该初创公司在两轮上筹集了资本。这笔投资由 Sequoia 和 Quiet Capital 领导，并由 Greenoaks 和 Swish Ventures 贡献。根据 CTech 的数据，Edelbyte 估值为 5 亿美元。
-- `07:17` **黄仁勋被指控与 Nvidia 公司的一名高管发生了另一段情侣关系**（原文：Jensen Huang accused of having another affair — with an Nvidia exec） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/11/jensen-huang-accused-of-having-another-affair-with-a-nvidia-exec/)
-  - 黄仁勋因承认与一名被指控是中国情报人员的女性发生了情侣关系而受到攻击，被指控与 Nvidia 的下属公司发生了单独的情侣关系。
 
 ## 信源分布
 
-- *Unite.AI* 1537 条 `████████████████████`
-- *SiliconANGLE* 345 条 `████`
-- *TechCrunch* 276 条 `████`
+- *Unite.AI* 1536 条 `████████████████████`
+- *SiliconANGLE* 344 条 `████`
+- *TechCrunch* 273 条 `████`
 - *The Decoder* 233 条 `███`
 - *The Verge* 160 条 `██`
 - *Wired* 91 条 `█`
 - *InfoQ AI* 84 条 `█`
 - *Marktechpost* 81 条 `█`
-- *OpenAI* 78 条 `█`
+- *OpenAI* 75 条 `█`
 - *Simon Willison* 56 条 `█`
 - *Ars Technica* 51 条 `█`
 - *ML Mastery* 33 条 `█`
