@@ -1,26 +1,28 @@
 # AI 领域重点资讯摘要
 
-> 共 **3014** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-14 04:59**
+> 共 **3004** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-14 06:00**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3014/3014 条英文，另有 0 条中文原文，其中 1 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3004/3004 条英文，另有 0 条中文原文，其中 1 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 470 · **融资** 307 · **大模型** 273 · **NVIDIA** 216 · **OpenAI** 195 · **Anthropic** 183 · **Google** 174 · **芯片** 117
+**AI Agent** 470 · **融资** 303 · **大模型** 272 · **NVIDIA** 216 · **OpenAI** 195 · **Anthropic** 183 · **Google** 173 · **芯片** 117
 
 
-## 2026-12-14（周一）· 4 条
+## 2026-12-14（周一）· 5 条
 
 **当日要点**
 
 - `03:15` **Anthropic 调查发现：人们担心自己会丧失独立思考能力** — *The Decoder*
 - `03:33` **Claude 用户最大的诉求是 AI 安全** — *TechCrunch*
-- `00:54` **Aleph Alpha 发布 Bienenelfe-Mini：119 亿参数 MoE，激活参数 6.5 亿** — *Marktechpost*
+- `05:51` **明年，Apple 可能会推出智能眼镜和许多 iPhone** — *TechCrunch*
 
 **全部资讯**
 
+- `05:51` **明年，Apple 可能会推出智能眼镜和许多 iPhone**（原文：Next year, Apple could launch smart glasses and so many iPhones） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/)
+  - Apple 将以大量新产品来纪念 iPhone20 周年。
 - `03:33` **Claude 用户最大的诉求是 AI 安全**（原文：Claude users’ biggest request is AI safety） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/)
   - Anthropic 向 490,074 名 Claude 和 Claude Code 用户发起调研，了解 AI 如何改变了他们的生活，以及他们希望这家公司提供什么。
 - `03:15` **Anthropic 调查发现：人们担心自己会丧失独立思考能力**（原文：People worry they'll forget how to think for themselves, Anthropic survey finds） — *The Decoder* · [阅读原文](https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/)
@@ -6228,13 +6230,13 @@
 - `00:00` **黄仁勋和创始人童话故事的结局**（原文：Jensen Huang and the End of the Founder Fairy Tale） — *Wired* · [阅读原文](https://www.wired.com/story/jensen-huang-and-the-end-of-the-founder-fairy-tale/)
   - 这位前科技首席执行官痴迷于讲故事的力量，但他并没有摆脱性丑闻。
 
-## 2026-11-13（周五）· 76 条
+## 2026-11-13（周五）· 65 条
 
 **当日要点**
 
 - `06:42` **民主党人启动了 Nvidia 调查，写了一封关于华盛顿特朗普与特朗普的计划的尖信** — *TechCrunch*
 - `23:28` **OpenAI 推出了智能体辅助购买的 ChatGPT 钱包** — *Unite.AI*
-- `05:55` **Google 的新 Gemini 模型更能理解复杂的问题** — *The Verge*
+- `06:50` **Google 发布了 Gemini 4 Hydrogen，这是一个低成本的模型，据说超过了 Argon** — *SiliconANGLE*
 
 **全部资讯**
 
@@ -6368,44 +6370,22 @@
   - 高性能计算和人工智能正在融合，由超级计算，加快系统，数据存储和高速网络方面的进步推动。这些技术的融合是本月在芝加哥的 SC26 期间的主要讨论主题。像戴尔科技公司，Google 公司和 Nvidia Corp. 等主要行业参与者。
 - `06:13` **IBM 获得了监控 AI 代理认证使用的 AuthMind**（原文：IBM Acquires AuthMind to Monitor AI Agent Credential Use） — *Unite.AI* · [阅读原文](https://www.unite.ai/ibm-acquires-authmind-to-monitor-ai-agent-credential-use/)
   - 2026 年 11 月 12 日，IBM 宣布收购了 AuthMind，一个专注于观察身份活动和发现威胁的身份安全公司。IBM 计划将 AuthMind 更深入地集成到 HashiCorp Vault 中，以便组织在发行时可以保护凭证和机密，而 AI 智能体在应用程序，工具和数据中使用它们。交易解决了验证后出现的盲点。
-- `05:55` **Google 的新 Gemini 模型更能理解复杂的问题**（原文：Google’s new Gemini model is better at understanding complicated questions） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1032505/google-search-ai-mode-gemini-4-hydrogen)
-  - Google 表示，其新的 Gemini 4 Hydrogen 模型可以给出更有用的答案复杂的问题，包括「多部分的问题，难以理解的字体错误或高度具体的请求」。新模型可以分解您的问题，并在答案中解决每个部分。
-- `05:54` **脑电脑提高了全年展望，因为云收入升了 265%**（原文：Cerebras Raises Full-Year Outlook as Cloud Revenue Jumps 265%） — *Unite.AI* · [阅读原文](https://www.unite.ai/cerebras-raises-full-year-outlook-as-cloud-revenue-jumps-265/)
-  - 脑电图系统于 2026 年 11 月 12 日提升了全年收入预测，在第三季度的 GAAP 收入同比增长了 55%至创纪录的 2.11 亿美元后，云和其他服务收入增长了 265%至 1.42 亿美元，该公司将增长归因于对高速人工智能推断的需求，但其 GAAP 净亏损扩大到 1.61 亿美元。
-- `05:45` **CopilotKit 发布了 OpenBot 1.0：一个 MIT 授权的，自主托管的 AI 同事，具有内置治理**（原文：CopilotKit Releases OpenBot 1.0: An MIT-Licensed, Self-Hostable AI Coworker With Built-In Governance） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/11/12/copilotkit-openbot-1-0-open-source-ai-coworker/)
-  - 大多数人工智能同事产品都是供应商锁定的。它们选择模型，托管数据，并编写规则。CopilotKit 正在采取相反的路径。OpenBot 1.0，发布于 11 月 9 日，是一个 MIT 授权的，自主托管的智能体工作空间。它所区分的是，一个公司带来了自己的模型，智能体和基础设施。管理是完全包装的，每一个 Bot 操作都会在运行前检查一项政策。OpenBot 是什么？
-- `05:45` **盖茨介绍了对小型 AI 服务器架构的自制冷**（原文：Gates Introduces Self-Cooling Pump for Compact AI Server Racks） — *Unite.AI* · [阅读原文](https://www.unite.ai/gates-introduces-self-cooling-pump-for-compact-ai-server-racks/)
-  - 盖茨工业公司于 2026 年 11 月 12 日推出了 ThermalCool 2100SS，将不钢冷却液循环添加到其数据中心投资组合中。为提供 AI 和高密度计算的架子级单元建造，它使用其循环的冷却液来冷却其发动机，并且在 4U 兼容的包装中被盖茨评价为每分钟高达 200 升，3 条。
-- `05:36` **AI 改变医疗收入周期的三种方式**（原文：3 ways AI is changing the healthcare revenue cycle） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/12/3-ways-ai-is-changing-the-healthcare-revenue-cycle-adonisai/)
-  - 医疗收入周期依赖团队调查被拒赔的申诉、核对付款方规则，并判断哪些问题需要人工介入。AI 智能体可以承担其中部分工作，但更难的问题是如何把它们融入医疗系统的运作方式。以 Mount Sinai Health System（西奈山医疗系统）为例，其实践展示了落地路径。
-- `05:35` **太空公司发布了 2 个 AI 超级计算机校园计划在德克萨斯州和亚利桑那州**（原文：SpaceX Unveils Two AI Supercomputing Campus Plans in Texas and Arizona） — *Unite.AI* · [阅读原文](https://www.unite.ai/spacex-unveils-two-ai-supercomputing-campus-plans-in-texas-and-arizona/)
-  - 2026 年 11 月 12 日，SpaceX 宣布计划建设两所人工智能超级计算机校园，占计划投资超过 740 亿美元：在德克萨斯州的星球基地达 240 亿美元，在亚利桑那州的科奇斯县还需要 500 亿美元，该校还需要县批准。
-- `05:31` **林土地 2500 万美元 A 系列作为标准资本领先轮**（原文：Luminal Lands $25M Series A as Standard Capital Leads the Round） — *Unite.AI* · [阅读原文](https://www.unite.ai/luminal-lands-25m-series-a-as-standard-capital-leads-the-round/)
-  - 2026 年 11 月 12 日该投资者宣布，Luminal 已经筹集了由标准资本领导的 2500 万美元的 A 轮资金。AI 基础设施创业公司正在扩大其编译器和托管推断业务到 Nvidia，AMD 和专业芯片，重点是从已经拥有的硬件客户中提取更多有用的工作。
-- `05:27` **尼比乌斯测试了 Neocloud 的游戏簿，计划支出 400 亿美元**（原文：Nebius tests the neocloud playbook with $40 billion in planned spending） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/12/nebius-tests-the-neocloud-playbook-with-40-billion-in-planned-spending/)
-  - 尼比乌斯计划通过客户预付款和贷款资助其 400 亿美元的人工智能基础设施扩张，尽管 Microsoft 数据中心的延迟引发了有关其融资模式的问题。
-- `05:16` **尽管人工智能云运营商 Nebius 的股票出现了 16%+的下跌，尽管季度表现强**（原文：Shares of AI cloud operator Nebius drop 16%+ despite strong quarterly results） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/12/shares-of-ai-cloud-operator-nebius-drop-16-despite-strong-quarterly-results/)
-  - 在发布第三季度财务结果后，人工智能云运营商 Nebius Holdings NV 的股票今天下跌了 17%。该公司调整的利和收入超过了预期。此次抛售可能是由其全年预测引起的，但未达到共识估计。也可能是 Nvidia Corp 突然离开。
-- `05:15` **林肯实验室的三项技术将获得 2026 年的 R&D100 奖项**（原文：Three Lincoln Laboratory technologies receive 2026 R&D 100 Awards） — *MIT News AI* · [阅读原文](https://news.mit.edu/2026/lincoln-laboratory-technologies-receive-rd-100-awards-1112)
-  - 麻省理工学院林肯实验室开发的三项技术是 2026 年 R&D100 奖获得者之一。这些奖项表彰了过去一年使用过渡或获得许可的 100 项最重要的创新。R&D 世界，一个在线出版物，管理了自 1963 年以来每年运行的奖项计划。全球竞赛由由科学技术专家和行业专业人士组成的独立小组评判。实验室的获胜者克服了提高系统安全性和能力的障碍。一种技术是旨在保护嵌入式计算机免受网络攻击的操作系统。
-- `05:13` **4Minds 在 5 亿美元的估值上筹集了 15 亿美元的 A 轮，以推进其人工智能平台**（原文：4Minds Raises $15M Series A at $500M Valuation to Advance Its AI Platform） — *Unite.AI* · [阅读原文](https://www.unite.ai/4minds-raises-15m-series-a-at-500m-valuation-to-advance-its-ai-platform/)
-  - 总部位于达拉斯的 4Minds 于 2026 年 11 月 12 日宣布，它在 5 亿美元后估值的 A 轮中筹集了 1500 万美元，以推进其文本人工智能平台并接触更多企业，包括高度监管的组织。投资者包括 Waterwood Capital Group，Isom Holdings 以及来自能源和数据中心生态系统的家族办公室。
 
 ## 信源分布
 
-- *Unite.AI* 1452 条 `████████████████████`
-- *SiliconANGLE* 323 条 `████`
+- *Unite.AI* 1447 条 `████████████████████`
+- *SiliconANGLE* 321 条 `████`
 - *TechCrunch* 260 条 `████`
 - *The Decoder* 232 条 `███`
-- *The Verge* 151 条 `██`
-- *Marktechpost* 84 条 `█`
+- *The Verge* 150 条 `██`
 - *Wired* 84 条 `█`
+- *Marktechpost* 83 条 `█`
 - *InfoQ AI* 82 条 `█`
 - *OpenAI* 72 条 `█`
 - *Simon Willison* 56 条 `█`
 - *Ars Technica* 47 条 `█`
 - *ML Mastery* 31 条 `█`
-- *MIT News AI* 31 条 `█`
+- *MIT News AI* 30 条 `█`
 - *NVIDIA Blog* 30 条 `█`
 - *MIT Tech Review* 25 条 `█`
 - *IEEE Spectrum AI* 22 条 `█`
