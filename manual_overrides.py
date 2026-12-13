@@ -4421,6 +4421,9 @@ TITLE_OVERRIDES = {
     'Cloudflare Releases Clef 2, an Open-Weight Decision Model on Workers AI': 'Cloudflare 在 Workers AI 上发布开放权重决策模型 Clef 2',
     'LG Display’s Real Face Adds Software-Driven Expressions to Humanoids': 'LG Display 的 Real Face 为人形机器人带来软件驱动的面部表情',
     'Hi3D Review: I Turned My Running Shoe Into a 3D Model': 'Hi3D 评测：我把跑步鞋变成了 3D 模型',
+    'GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes': 'GPT-6.3 Astra 用 20 分钟学会操作机器人缩微胶片扫描仪',
+    'Mining AI in 2027: Real-Time Ore Decisions Will Reshape Mine Economics': '2027 年采矿业 AI：实时矿石决策将重塑矿山经济性',
+    'Messy, open-ended tasks might not be the permanent wall for AI that critics expect': '批评者眼中的 AI 永久壁垒：杂乱、开放式任务或许并非不可逾越',
 }
 
 SUMMARY_OVERRIDES = {
@@ -8838,4 +8841,7 @@ SUMMARY_OVERRIDES = {
     'Cloudflare Releases Clef 2, an Open-Weight Decision Model on Workers AI': 'Cloudflare 发布了 Clef 2——其开放权重决策模型的第二代。该模型已在 Workers AI 上线，标识为 @cf/cloudflare/clef-2，采用 Apache 2.0 许可，权重已在 Hugging Face 提供。开发者可获得类型化、可被代码直接分支处理的答案，准确率高于初代 Clef。可通过 GPULeaderboard.com 的 Chrome 扩展查看部署选项与规格。要点速览——规模：据 Hugging Face 列表显示总参数 570 亿，活跃参数未披露；Workers AI 上上下文长度为 65,536 token；运行方式：Cloudflare 托管的 Workers AI，或通过 Transformers / vLLM 在自有 CUDA GPU 上运行；显存需求未披露，社区已有量化版本；性能：在 Cloudflare 自建对比表中与 6 个模型对比，12 项决策基准里 9 项排名第一；最佳成绩：PhishNChips 准确率 99.8，而 Baseten Bison 1 为 98.1。',
     'LG Display’s Real Face Adds Software-Driven Expressions to Humanoids': 'LG Display 将在 CES 2027（2027 年 1 月于拉斯维加斯举行）展示一款人形机器人面部方案，通过软件控制的表情与眼神交流让交互更自然。在 2026 年 12 月 13 日的公告中，该公司将 Real Face Display 称为全球首个专为人形机器人设计的显示解决方案；该产品获得了 CES 2027 机器人领域创新奖。',
     'Hi3D Review: I Turned My Running Shoe Into a 3D Model': '你有一台 3D 打印机、一张心爱物品的照片，却完全不会用 Blender。自己学习建模可能要花上几周，而为每个小想法付费请 3D 艺术家并不现实。这正是 Hi3D 想要填补的空白。它是一个围绕 3D 打印构建的 AI 3D 物体生成器：上传一张图片，Hi3D 就会生成一个带纹理的模型，可直接送入切片软件。它甚至支持多色打印和浮雕效果。所以我亲自试了试。',
+    'GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes': '历史学家马克·汉弗里斯（Mark Humphries）的测试中，OpenAI 的 GPT-6.3 Astra 借助「电脑操作」（Computer Use）功能自主学习操作一台缩微胶片扫描仪——从调节焦距和缩放，到为文件命名。系统每页耗时 3.7 秒，每卷成本约 50 美分。AI 智能体正开始走进档案馆，承担需要动手操作的工作。',
+    'Mining AI in 2027: Real-Time Ore Decisions Will Reshape Mine Economics': '一吨矿石并非均质原料。它的硬度、矿物成分与可回收性会决定选厂能产出什么，以及生产成本高低。机器学习模型必须应对这种物理差异——而这种差异往往在物料被搬运、混合或堆存之后才显现。',
+    'Messy, open-ended tasks might not be the permanent wall for AI that critics expect': '本杰明·托德（Benjamin Todd）在一篇广泛分析中指出，即便在哲学推理、法律分析这类难以评估的任务上，AI 也在快速进步，只是相关进展出现得稍晚一些。METR 的数据显示，AI 能处理的任务长度每 2 至 5 个月翻一番；托德认为，AI 系统可以通过改进自身的学习算法来加速这一进程。',
 }

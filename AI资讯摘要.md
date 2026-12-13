@@ -1,17 +1,17 @@
 # AI 领域重点资讯摘要
 
-> 共 **3126** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-13 21:00**
+> 共 **3100** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-13 22:59**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3126/3126 条英文，另有 0 条中文原文，其中 1 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3100/3100 条英文，另有 0 条中文原文，其中 1 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 491 · **融资** 321 · **大模型** 278 · **NVIDIA** 228 · **OpenAI** 198 · **Google** 188 · **Anthropic** 188 · **芯片** 118
+**AI Agent** 485 · **融资** 317 · **大模型** 277 · **NVIDIA** 222 · **OpenAI** 197 · **Google** 187 · **Anthropic** 187 · **芯片** 118
 
 
-## 2026-12-13（周日）· 19 条
+## 2026-12-13（周日）· 22 条
 
 **当日要点**
 
@@ -21,6 +21,12 @@
 
 **全部资讯**
 
+- `22:35` **GPT-6.3 Astra 用 20 分钟学会操作机器人缩微胶片扫描仪**（原文：GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes） — *The Decoder* · [阅读原文](https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/)
+  - 历史学家马克·汉弗里斯（Mark Humphries）的测试中，OpenAI 的 GPT-6.3 Astra 借助「电脑操作」（Computer Use）功能自主学习操作一台缩微胶片扫描仪——从调节焦距和缩放，到为文件命名。系统每页耗时 3.7 秒，每卷成本约 50 美分。AI 智能体正开始走进档案馆，承担需要动手操作的工作。
+- `22:00` **2027 年采矿业 AI：实时矿石决策将重塑矿山经济性**（原文：Mining AI in 2027: Real-Time Ore Decisions Will Reshape Mine Economics） — *Unite.AI* · [阅读原文](https://www.unite.ai/mining-ai-in-2027-real-time-ore-decisions-will-reshape-mine-economics/)
+  - 一吨矿石并非均质原料。它的硬度、矿物成分与可回收性会决定选厂能产出什么，以及生产成本高低。机器学习模型必须应对这种物理差异——而这种差异往往在物料被搬运、混合或堆存之后才显现。
+- `21:22` **批评者眼中的 AI 永久壁垒：杂乱、开放式任务或许并非不可逾越**（原文：Messy, open-ended tasks might not be the permanent wall for AI that critics expect） — *The Decoder* · [阅读原文](https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/)
+  - 本杰明·托德（Benjamin Todd）在一篇广泛分析中指出，即便在哲学推理、法律分析这类难以评估的任务上，AI 也在快速进步，只是相关进展出现得稍晚一些。METR 的数据显示，AI 能处理的任务长度每 2 至 5 个月翻一番；托德认为，AI 系统可以通过改进自身的学习算法来加速这一进程。
 - `19:30` **我试过 Google 的 Nano Banana 3 和 AI 的编辑时代正式在这里**（原文：I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here） — *Wired* · [阅读原文](https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/)
   - Google 最新的图像模型允许您调整照明，分层，并精确地编辑文本，使其比以往任何时候都更容易将合成调整作为真实的东西。
 - `19:27` **如何训练 LLM：从原始 Web 文本到推理模型的步骤指南**（原文：How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/12/13/how-llms-are-trained/)
@@ -6516,13 +6522,13 @@
 - `00:00` **范塔推出了人工智能治理，风险定量和整个工作的范塔智能体**（原文：Vanta launches AI Governance, Risk Quantification and a Vanta Agent for entire jobs） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/12/vanta-launches-ai-governance-risk-quantification-and-a-vanta-agent-for-entire-jobs/)
   - 符合性自动化公司 Vanta Inc. 今天推出了 AI Governance 瓦塔 by 瓦塔，该产品在其 Agentic Trust Platform 上表示为安全团队提供了公司每一个人工智能系统的单一视图。
 
-## 2026-11-12（周四）· 44 条
+## 2026-11-12（周四）· 15 条
 
 **当日要点**
 
-- `22:50` **Google 推出了隐私角度，因为 Gemini 驱动的智能眼镜首次起售 395 美元** — *Ars Technica*
-- `22:00` **Mount Thor 融资 4500 万美元，将苹果硬件引入智能体 AI 基础设施** — *Unite.AI*
-- `22:11` **在间丑闻摧毁了 1.4 万亿美元的市场价值后，黄仁勋辞职了 Nvidia 首席执行官** — *The Decoder*
+- `23:37` **对于 Zoom 联系中心来说，Quiq 推出了语音 AI 集成** — *Unite.AI*
+- `23:48` **阅读 Nvidia 内部电子邮件关于未来非常困难的时期** — *The Verge*
+- `23:37` **黄仁勋在 Nvidia 上，谁是科莱特·克雷斯，他的临时替代人？** — *TechCrunch*
 
 **全部资讯**
 
@@ -6556,78 +6562,20 @@
   - Luminal AI Inc. 已经概述了一项计划，在筹集 2300 万美元的早期资金后，将 Nvidia Corp. 在人工智能芯片行业的巨大软件沟毁。
 - `23:00` **计算机视觉创业公司 Tristar AI 投资了 1240 万美元，以自动化制造商的质量控制**（原文：Computer vision startup Tristar AI pulls in $12.4M to automate quality control for manufacturers） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/12/computer-vision-startup-tristar-ai-pulls-in-12-4m-to-automate-quality-control-for-manufacturers/)
   - 过往，制造业缺陷似乎超越了人类眼睛，导致高速生产线转变为昂贵的垃圾堆。计算机视觉创业公司 Tristar AI Inc. 刚刚筹集了 1240 万美元的早期资金，以试图结束这些昂贵的错误。
-- `22:55` **由于事业丑闻，Nvidia 首席执行官黄仁勋辞职**（原文：Nvidia CEO Jensen Huang resigns following affairs scandal） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/12/nvidia-ceo-jensen-huang-resigns-following-affairs-scandal/)
-  - 在一场丑闻中，Nvidia Corp. 董事会今天宣布了现在前首席执行官和人工智能芯片制造商总裁 Jensen Huang 辞职，并任命目前的执行副总裁和首席财务官 Colette Kress 为临时首席执行官。
-- `22:52` **J.Crew 推出了 Claude-Powered Style Advisor 为了服装购物**（原文：J.Crew Launches Claude-Powered Style Advisor for Outfit Shopping） — *Unite.AI* · [阅读原文](https://www.unite.ai/j-crew-launches-claude-powered-style-advisor-for-outfit-shopping/)
-  - 2026 年 11 月 12 日，J.Crew 推出了 JCrew.com 的 AI 风格设计师，推了完整的服装，而不是单独搜索单独的项目。Anthropic 表示，美国推出涵盖了女性和男性的风格，并使用了多个 Claude 模型，每个人都分配了不同的角色。购物者可以描述海婚礼或首次面试所需的东西，获得完整的外观，并从那里不断精炼建议。
-- `22:50` **Google 推出了隐私角度，因为 Gemini 驱动的智能眼镜首次起售 395 美元**（原文：Google pushes privacy angle as Gemini-powered smartglasses debut starting at $395） — *Ars Technica* · [阅读原文](https://arstechnica.com/google/2026/11/google-pushes-privacy-angle-as-gemini-powered-smartglasses-debut-starting-at-395/)
-  - 智能眼镜一直面临着接受的艰难道路。不仅把电脑在鼻子上是一个不舒服的提议，而且隐私方面一直困扰着人们自 Google 眼镜的日子以来。现在，Google 已经准备好在几次预览其计划后，再次推出 Gemini 时代的「智能眼镜」。今天，由 Gentle Monster 和 Warby Parker 预订了第一款眼镜，但它们不是冲动购买。
-- `22:46` **广场使 Squaremates AI 智能体成为主机板界面**（原文：Square Makes Squaremates AI Agent the Main Dashboard Interface） — *Unite.AI* · [阅读原文](https://www.unite.ai/square-makes-squaremates-ai-agent-the-main-dashboard-interface/)
-  - 2026 年 11 月 12 日，Squaremates Square 宣布，其 SquarematesAI 商业智能体通常可供美国卖家使用，并且已成为他们登录后使用 Square Dashboard 的主要方式。新工具用于连接外部 AI 助理和建立卖家特定应用程序也可以免费使用。Squaremates 设计用于在自己的安全工作空间中处理复杂的多步骤工作，使用云计算在卖家业务的更多部分运营。
-- `22:35` **Baidu 发起了验证人工智能模型服务的 Token 交易所**（原文：Baidu Launches Token Exchange for Verified AI Model Services） — *Unite.AI* · [阅读原文](https://www.unite.ai/baidu-launches-token-exchange-for-verified-ai-model-services/)
-  - Baidu 于 2026 年 11 月 12 日在 Baidu 世界 2026 发布会上推出了比较和购买人工智能模型服务的 Token 交易所，同时还推出了其模型，智能体，云和芯片的升级。该公司报告说，交易所平均每天超过 5000 万次电话，一个月后每天超过 7000 亿 Token。Token 交易所为企业和个人用户提供了一个比较价格和性能的地方，然后访问多个模型提供商的服务。
-- `22:32` **拒绝，讨价还价，愤怒：我们与人工智能的关系将接下来到哪里？**（原文：Denial, Bargaining, Anger: Where Our Relationship With AI Goes Next） — *Unite.AI* · [阅读原文](https://www.unite.ai/ai-backlash-grief-public-trust/)
-  - 在 ChatGPT 公开亮相后近四年，我们与人工智能的集体关系遵循了类似五个悲伤阶段的模式。我们正在哀悼的是熟悉的，以及在任何聊天机器人到来之前已经挂在线索上的稳定感。阶段并没有在直线移动，每个阶段的痕迹不断重新浮现。
-- `22:20` **NVIDIA 名字 Colette Kress 临时首席执行官 Huangs 辞职后**（原文：NVIDIA Names Colette Kress Interim CEO Following Huang’s Resignation） — *Unite.AI* · [阅读原文](https://www.unite.ai/nvidia-names-colette-kress-interim-ceo-following-huangs-resignation/)
-  - 2026 年 11 月 12 日，NVIDIA 宣布 Jensen Huang 已经辞职了总统，首席执行官和董事，即时有效。董事会任命首席财务官 Colette Kress 为临时首席执行官和 Harvey Jones 为董事长。董事会接受了 Huang 的辞职，并于 2026 年 11 月 11 日举行了两次任命，该日期是 NVIDIA 的 8-K 表格中记录的。
-- `22:14` **与 Nvidia 公司新临时首席执行官 Colette Kress 见面**（原文：Meet Colette Kress, Nvidia’s New Interim CEO） — *Wired* · [阅读原文](https://www.wired.com/story/who-is-colette-kress-the-woman-who-could-succeed-jensen-huang/)
-  - 长期以来的 Nvidia 首席财务官帮助公司转变为一个人工智能强国。周四在 Jensen Huang 辞职后，她现在正在掌控公司。
-- `22:11` **在间丑闻摧毁了 1.4 万亿美元的市场价值后，黄仁勋辞职了 Nvidia 首席执行官**（原文：Jensen Huang resigns as Nvidia CEO after espionage scandal wipes out $1.4 trillion in market value） — *The Decoder* · [阅读原文](https://the-decoder.com/jensen-huang-resigns-as-nvidia-ceo-after-espionage-scandal-wipes-out-1-4-trillion-in-market-value/)
-  - 根据 2026 年 11 月 12 日的一份声明，黄仁勋辞去了 Nvidia 的首席执行官，总裁和董事会成员职位，并立即实施。文章称，在间丑闻结束后，黄仁勋辞去了 Nvidia 的首席执行官职位。
-- `22:10` **我评测了苹果 HomeView，欢迎提问**（原文：I reviewed the Apple HomeView, ask me anything） — *The Verge* · [阅读原文](https://www.theverge.com/tech/1031868/i-reviewed-the-apple-homeview-ask-me-anything)
-  - 近距离体验苹果 HomeView。照片：The Verge 的亨特·麦克雷（Hunter McRae）。你好！我是 The Verge 的高级智能家居评测员 Jen Tuohy。我测试过亚马逊和谷歌推出的每一款智能显示器，过去一周我一直在体验苹果的首款产品——售价 299 美元的 HomeView。
-- `22:07` **Q-CTRL 筹集了 2.9 亿美元的 C 系列规模 AI 驱动量子软件**（原文：Q-CTRL Raises $290M Series C to Scale AI-Driven Quantum Software） — *Unite.AI* · [阅读原文](https://www.unite.ai/q-ctrl-raises-290m-series-c-to-scale-ai-driven-quantum-software/)
-  - CTRL 于 2026 年 11 月 12 日宣布，由 Salesforce Ventures 领导的 2.9 亿美元的 C 轮项目将扩大其人工智能驱动的量子基础设施软件，并扩大全球部署旨在没有 GPS 运行的导航系统。Bullhound Capital 和 Affinity Partners 也进行了重大投资。
-- `22:00` **独家：Menlo IRIS 扩展提供了安全团队在没有新浏览器的情况下对人工智能使用的控制**（原文：Exclusive: Menlo IRIS extension gives security teams control over AI use without a new browser） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/12/exclusive-menlo-iris-extension-gives-security-teams-control-over-ai-use-without-a-new-browser/)
-  - 浏览器安全公司 Menlo Security Inc. 今天推出了 Menlo IRIS 浏览器扩展，这是一种新产品，它将其企业浏览器安全控制添加到员工已经使用的浏览器中，而不需要将它们转换为单独的安全浏览器。
-- `22:00` **Clipto 使 ChatGPT 和 Claude 能够搜索和分析多年的会议和视频通话**（原文：Clipto enables ChatGPT and Claude to search and analyze years of people’s meetings and video calls） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/12/clipto-enables-chatgpt-and-claude-to-search-and-analyze-years-of-peoples-meetings-and-video-calls/)
-  - 像 ChatGPT 和 Claude 这样的人工智能助理已经成为全球数以百万计的员工的必不可少工具，帮助他们在几秒钟内编写电子邮件，通过查看该人访问的任何数据来生成复杂的代码和草案报告。但有一件事在这些聊天机器人知识中缺失。
-- `22:00` **ServiceNow 推出了人工智能引擎，以加速 CRM 竞争对手的迁移**（原文：ServiceNow launches AI-powered engine to accelerate migrations from CRM rivals） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/12/servicenow-launches-ai-powered-engine-to-accelerate-migrations-from-crm-rivals/)
-  - ServiceNow Inc. 正在竞标通过人工智能驱动的引擎从其他客户关系管理供应商那里窃取业务，它表示可以从几个月到几个星期减少企业 CRM 实现。新的自主 CRM 引擎使用人工智能来分析现有的 CRM 环境，建议业务流程改进和自动部署重新设计的工作流程在 ServiceNows 平台上。
-- `22:00` **广场将 Squaremates 的 AI 智能体从 beta 中提取出来，向卖家开放了自己的 AI 软件**（原文：Square takes Squaremates AI agent out of beta and opens up to sellers’ own AI software） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/12/square-takes-squaremates-ai-agent-out-of-beta-and-opens-up-to-sellers-own-ai-software/)
-  - 区块公司拥有的商业平台 Square 今天将其 Squaremates 人工智能商业智能体为美国的卖家提供，该智能体在 4 月份以 Managerbot 的名义进入开放 beta 后。
-- `22:00` **Qvyon 推出了 800 万美元，以提高物理人工智能部署的安全性**（原文：Qvyon launches with $8M to improve safety for physical AI deployments） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/12/qvyon-launches-with-8m-to-improve-safety-for-physical-ai-deployments/)
-  - 物理人工智能验证基础设施和软件开发公司 Qvyon Technologies Inc. 今天推出了 800 万美元的总资金，以帮助公司在部署前验证自动驾驶汽车和机器人。Mac 风险投资率先资金，其中包括 BDC Capital，BKR Capital 和 Spotlight 副总裁。
-- `22:00` **Horizon3 基于 NodeZero 攻击数据成立对抗智能前沿实验室**（原文：Horizon3 launches Adversarial Intelligence Frontier Lab built on NodeZero attack data） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/12/horizon3-launches-adversarial-intelligence-frontier-lab-built-on-nodezero-attack-data/)
-  - 自主渗透测试公司 Horizon3 AI Inc. 今日宣布成立新的对抗智能前沿实验室。该实验室将利用其渗透测试服务 NodeZero 的数据，该服务已被包括银行、联邦机构和医院在内的 7,000 多家组织使用。普渡大学的 Z. Berkay Celik 被任命为该实验室首任主任。
-- `22:00` **Mount Thor 融资 4500 万美元，将苹果硬件引入智能体 AI 基础设施**（原文：Mount Thor Raises $45 Million to Bring Apple Hardware to Agentic AI Infrastructure） — *Unite.AI* · [阅读原文](https://www.unite.ai/mount-thor-45-million-apple-hardware-agentic-ai-infrastructure/)
-  - Mount Thor 已完成 4500 万美元股权融资，用于把苹果硬件作为云基础设施提供给 AI 研究与部署。这家旧金山初创公司瞄准的是计算机操作智能体日益增长的需求：它们需要访问完整的 macOS 环境，以便在其中学习、运行应用并长时间执行任务。
-- `22:00` **基隆筹集了 3000 万美元，以扩大企业 AI 智能体控制和降低成本**（原文：Kindo Raises $30 Million to Expand Enterprise AI Agent Control and Reduce Costs） — *Unite.AI* · [阅读原文](https://www.unite.ai/kindo-30-million-enterprise-ai-agent-control/)
-  - 基隆已经筹集了 3000 万美元的资金扩张，以扩大其企业 AI 智能体管理平台，使其总资金增加到 5760 万美元。这笔资金由 Crosspoint Capital 和 Forgepoint Capital 共同筹集，支持一家公司重点关注一个不断增长的运营问题：控制 AI 智能体可以访问什么，他们做什么，他们花费多少。
-- `21:58` **黄仁勋辞职了 Nvidia 首席执行官**（原文：Jensen Huang Resigns as Nvidia CEO） — *Wired* · [阅读原文](https://www.wired.com/story/nvidia-ceo-jensen-huang-steps-down/)
-  - 尼迪亚联合创始人兼首席执行官周四辞职，因为该公司开始调查他与一名据称是中国间的关系。
-- `21:56` **维尔蒂夫发布了人工智能数据中心的户外中电压 UPS**（原文：Vertiv Unveils Outdoor Medium-Voltage UPS for AI Data Centers） — *Unite.AI* · [阅读原文](https://www.unite.ai/vertiv-unveils-outdoor-medium-voltage-ups-for-ai-data-centers/)
-  - 维尔蒂夫于 2026 年 11 月 12 日推出了 PowerNexus MV UPS，描述了一个 3.0MVA 户外系统，旨在保护 AI 数据中心在它们的中电网连接时。该公司预计 2027 年中旬开始发货，用于配色，新云和超级运营商。该平台结合了不间断的电源（UPS），故障通行和 AI 电源平滑。
-- `21:53` **在间，情报丑闻中，Nvidia 首席执行官黄仁勋辞职**（原文：Nvidia CEO Jensen Huang resigns amid spy, affair scandals） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1031689/jensen-huang-fired-nvidia)
-  - 上个月在柏林 GTC 上映了黄仁勋。照片：索伦·斯塔赫/图片联盟通过盖蒂图像公司董事会与长期的联合创始人，总裁和首席执行官黄仁勋分开了，这是在两起外婚事件发生的报道之后 - 一个与一名据称中国间和一个向胡安报告的 Nvidia 高管的报道。周四发布的新闻稿，在周三晚上的董事会议后，宣布了胡安的辞职，即时有效，目前的首席执行官科莱特·克雷斯被任命为临时首席执行官。
-- `21:51` **纳沃卡带来了 AI 支付工具在持有者设定的限制下**（原文：Navoka Arrives With Payment Tools for AI Under Holder-Set Limits） — *Unite.AI* · [阅读原文](https://www.unite.ai/navoka-arrives-with-payment-tools-for-ai-under-holder-set-limits/)
-  - 2026 年 11 月 12 日，Wirex 推出了 Navoka，一个专门的人工智能支付和金融智能体，其专用的稳定币钱包，IBAN 和借记卡，以及其 Full Stack London 活动。该智能体可以购物，支付发票和账单，发送资金，并按照账户持有人设定的指示和支出限制处理承包商的支付。
-- `21:48` **ElevenLabs Scribe v3 Live 使用对话环境来阻止语音智能体切断中文调用者**（原文：ElevenLabs Scribe v3 Live uses conversational context to stop voice agents from cutting off callers mid-sentence） — *The Decoder* · [阅读原文](https://the-decoder.com/elevenlabs-scribe-v3-live-uses-conversational-context-to-stop-voice-agents-from-cutting-off-callers-mid-sentence/)
-  - 十一实验室发布了 Scribe v3 和 Scribe v3 Live，这两种新的语音识别模型，旨在通过背景噪音和交叉操作进行精确的转录。人工分析的基准证实，Scribe v3 在精度方面几乎超过了 OpenAI，Google 和 Microsoft 等竞争对手。这种精度却有成本。Microsoft 和 xAI 这样的竞争对手运行得多倍快，收取约一半的价格。
-- `21:35` **尼 CE 升级了管理企业 AI 智能体的 Cognigy**（原文：NiCE Upgrades Cognigy for Governed Enterprise AI Agents） — *Unite.AI* · [阅读原文](https://www.unite.ai/nice-upgrades-cognigy-for-governed-enterprise-ai-agents/)
-  - 2026 年 11 月 12 日，NiCE 宣布其下一代的 Cognigy 平台，用于构建和管理企业客户服务 AI 智能体，增加了 AI 辅助开发，可重复使用技能，决策追踪和本土语音互动。该发布也改变了客户如何访问和支付这些智能体后面的模型。
-- `21:30` **现实客户端项目教导了我们如何选择 RAG 或精细调节？**（原文：RAG or Fine-Tuning? What Real Client Projects Taught Us About Choosing） — *Unite.AI* · [阅读原文](https://www.unite.ai/rag-vs-fine-tuning-enterprise-ai/)
-  - 我几乎每次企业人工智能对话都能在第一小时内达到相同的叉子。客户端有一个很大的语言模型，在演示中令人印象深刻，但不知道他们的产品，政策或写作方式。房间里有人问：我们应该对数据进行细节调整，或者我们应该围绕它构建检索增强生成（RAG）？真诚的答案是，这个问题通常是错误的框架。RAG 和细节调整解决了不同的问题。
-- `21:26` **九个韩国初创公司正在争夺 Disrupt 2027s Startup Battlefield 200 竞赛中的一席之地**（原文：Nine Korean startups vie for a spot in Disrupt 2027’s Startup Battlefield 200 competition） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/12/nine-korean-startups-vie-for-a-spot-in-disrupt-2027s-startup-battlefield-200-competition/)
-  - 这些初创公司在医疗保健，金融科技，能源，半导体和人工智能等深度技术领域工作。所有九家公司都希望进入美国。
-- `21:18` **哈茨 AI 确保了 2400 万美元的 A 轮，以增长其工程团队**（原文：Hatz AI Secures $24M Series A to Grow Its Engineering Teams） — *Unite.AI* · [阅读原文](https://www.unite.ai/hatz-ai-secures-24m-series-a-to-grow-its-engineering-teams/)
-  - 2026 年 11 月 12 日，哈茨 AI 宣布，已经筹集了 2400 万美元的系列 A 资金，以扩大其针对管理服务提供商（MSP）和招聘工程师的 AI 平台。Nadia Partners，Vestigo Ventures 和 The Private Shares Fund 支持了这一轮投资。Nadia Partners 合作伙伴兼前黑石首席技术官 Josh Schertzer 领导了该投资。
-- `21:14` **如果仓库试验成功，GXO 将目标达到 1000 架阿波罗人气化物**（原文：GXO Targets Up to 1,000 Apollo Humanoids If Warehouse Trials Succeed） — *Unite.AI* · [阅读原文](https://www.unite.ai/gxo-targets-up-to-1-000-apollo-humanoids-if-warehouse-trials-succeed/)
-  - 2026 年 11 月 12 日，GXO 物流公司宣布与 Apptronik 签署了一份意图书，以扩大 Apollo 人形的仓库试验和开发机器人服务模型，为四年内部署最多 1000 台机器人提供条件。这些公司计划在 2027 年底在北美进行初步部署。进步取决于成功的部署和机器人满足共同达成的操作要求。
 
 ## 信源分布
 
-- *Unite.AI* 1513 条 `████████████████████`
-- *SiliconANGLE* 338 条 `████`
-- *TechCrunch* 272 条 `████`
+- *Unite.AI* 1500 条 `████████████████████`
+- *SiliconANGLE* 331 条 `████`
+- *TechCrunch* 271 条 `████`
 - *The Decoder* 233 条 `███`
-- *The Verge* 160 条 `██`
-- *Wired* 90 条 `█`
+- *The Verge* 158 条 `██`
+- *Wired* 88 条 `█`
 - *Marktechpost* 84 条 `█`
 - *InfoQ AI* 81 条 `█`
 - *OpenAI* 73 条 `█`
 - *Simon Willison* 56 条 `█`
-- *Ars Technica* 51 条 `█`
+- *Ars Technica* 50 条 `█`
 - *ML Mastery* 32 条 `█`
 - *MIT News AI* 31 条 `█`
 - *NVIDIA Blog* 30 条 `█`
