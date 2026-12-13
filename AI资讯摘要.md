@@ -1,14 +1,14 @@
 # AI 领域重点资讯摘要
 
-> 共 **3151** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-13 17:00**
+> 共 **3148** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-13 18:00**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3151/3151 条英文，另有 0 条中文原文，其中 1 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3148/3148 条英文，另有 0 条中文原文，其中 1 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 492 · **融资** 326 · **大模型** 280 · **NVIDIA** 228 · **OpenAI** 200 · **Google** 189 · **Anthropic** 188 · **芯片** 118
+**AI Agent** 492 · **融资** 325 · **大模型** 280 · **NVIDIA** 228 · **OpenAI** 199 · **Google** 189 · **Anthropic** 188 · **芯片** 118
 
 
 ## 2026-12-13（周日）· 14 条
@@ -6506,7 +6506,7 @@
 - `00:00` **范塔推出了人工智能治理，风险定量和整个工作的范塔智能体**（原文：Vanta launches AI Governance, Risk Quantification and a Vanta Agent for entire jobs） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/12/vanta-launches-ai-governance-risk-quantification-and-a-vanta-agent-for-entire-jobs/)
   - 符合性自动化公司 Vanta Inc. 今天推出了 AI Governance 瓦塔 by 瓦塔，该产品在其 Agentic Trust Platform 上表示为安全团队提供了公司每一个人工智能系统的单一视图。
 
-## 2026-11-12（周四）· 74 条
+## 2026-11-12（周四）· 71 条
 
 **当日要点**
 
@@ -6658,16 +6658,10 @@
   - Google 云提供了开源的 TPU 同步，这是一个原生 C++库，可以在 TPUHBM，主机 DRAM，共享存储和数据中心网络之间移动 KV 缓存块和模型权重。
 - `18:00` **尼布利希望帮助企业在筹集 2100 万美元后，了解他们的 AI 投资的价值**（原文：Nebuly wants to help enterprises understand exactly what their AI investments are worth after raising $21M） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/12/nebuly-wants-to-help-enterprises-understand-exactly-what-their-ai-investments-are-worth-after-raising-21m/)
   - 一个意大利的初创公司 Nebuly S.r.l。表示，它将帮助组织更好地了解他们对人工智能投资的影响，在今天筹集了 2100 万美元的资金后，它们对其业绩产生了更好的影响。
-- `17:48` **SE3 筹集了 3000 万美元的 A 轮，用于自主系统的空间人工智能规模**（原文：SE3 Raises $30M Series A to Scale Spatial AI for Autonomous Systems） — *Unite.AI* · [阅读原文](https://www.unite.ai/se3-raises-30m-series-a-to-scale-spatial-ai-for-autonomous-systems/)
-  - 2026 年 11 月 12 日，SE3 宣布，它已经筹集了由 Accel 领导的 3000 万美元的系列 A 资金，包括 Keen，Lakestar 和 Seedcamp 的参与，用于开发和扩展无人机和其他自动驾驶系统的空间情报软件。这家位于慕尼黑的公司将计算机视觉和人工智能结合起来，将传感器数据转化为空间理解，使机器能够自主运行。
-- `17:35` **蓝媒体推出了为中国品牌的 ChatGPT 广告合作伙伴关系**（原文：BlueMedia Launches ChatGPT Ads Partnership for Chinese Brands） — *Unite.AI* · [阅读原文](https://www.unite.ai/bluemedia-launches-chatgpt-ads-partnership-for-chinese-brands/)
-  - 蓝媒体于 2026 年 11 月 12 日宣布，它已经与 ChatGPT 广告合作，为寻求国际客户的中国品牌建立和管理对话广告活动。这项工作集中在人们使用 ChatGPT 研究产品，比较选项和选择服务的时刻上。蓝媒体表示，ChatGPT 拥有超过 12 亿的每周活跃用户，并且 ChatGPT 广告在 2026 年 2 月在美国推出，已经扩展到北美，欧洲，亚洲，大洋洲，中东和北非的 89 多个市场。
-- `17:30` **假期外挂正在重新考虑它可以用 Codex 构建的东西**（原文：Holiday Extras is rethinking what it can build with Codex） — *OpenAI* · [阅读原文](https://openai.com/business/customer-stories/holidays-extras-codex)
-  - 通过 Codex，Holiday Extras 将客户的专业知识转化为更好的应用程序，更高的预订转换率和新的增长机会。
 
 ## 信源分布
 
-- *Unite.AI* 1530 条 `████████████████████`
+- *Unite.AI* 1528 条 `████████████████████`
 - *SiliconANGLE* 341 条 `████`
 - *TechCrunch* 272 条 `████`
 - *The Decoder* 233 条 `███`
@@ -6675,7 +6669,7 @@
 - *Wired* 91 条 `█`
 - *InfoQ AI* 84 条 `█`
 - *Marktechpost* 82 条 `█`
-- *OpenAI* 75 条 `█`
+- *OpenAI* 74 条 `█`
 - *Simon Willison* 56 条 `█`
 - *Ars Technica* 51 条 `█`
 - *ML Mastery* 33 条 `█`
