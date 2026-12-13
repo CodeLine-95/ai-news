@@ -4426,6 +4426,8 @@ TITLE_OVERRIDES = {
     'Messy, open-ended tasks might not be the permanent wall for AI that critics expect': '批评者眼中的 AI 永久壁垒：杂乱、开放式任务或许并非不可逾越',
     "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch": 'NVIDIA Nanolize：用 AI 智能体从零重建臃肿代码库',
     'Researchers found that video games like Tetris can hinder AI cyberattacks': '研究人员发现：《俄罗斯方块》等电子游戏可干扰 AI 网络攻击',
+    'Aleph Alpha Releases Bienenelfe-Mini: 11.9B MoE, 0.65B Active Params': 'Aleph Alpha 发布 Bienenelfe-Mini：119 亿参数 MoE，激活参数 6.5 亿',
+    'There’s more to the AI viking slop that’s circulating the internet': '网上流传的「AI 维京垃圾内容」远不止表面那么简单',
 }
 
 SUMMARY_OVERRIDES = {
@@ -8848,4 +8850,6 @@ SUMMARY_OVERRIDES = {
     'Messy, open-ended tasks might not be the permanent wall for AI that critics expect': '本杰明·托德（Benjamin Todd）在一篇广泛分析中指出，即便在哲学推理、法律分析这类难以评估的任务上，AI 也在快速进步，只是相关进展出现得稍晚一些。METR 的数据显示，AI 能处理的任务长度每 2 至 5 个月翻一番；托德认为，AI 系统可以通过改进自身的学习算法来加速这一进程。',
     "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch": 'NVIDIA Research 推出了 Nanolize——一种用 AI 智能体重建开源项目的方法，平均可减少 45% 至 59% 的代码量，同时保留完整功能。系统设置了「防火墙」，让编写代码的智能体与设计测试的智能体相互隔离，防止 AI 钻测试空子。代码已在 GitHub 开放。',
     'Researchers found that video games like Tetris can hinder AI cyberattacks': '研究人员找到一种不同寻常的工具，或可帮助应对 AI 驱动的网络攻击这一日益增长的威胁。',
+    'Aleph Alpha Releases Bienenelfe-Mini: 11.9B MoE, 0.65B Active Params': "Aleph Alpha 发布了 Bienenelfe-Mini——一个开放权重的英德双语小型混合专家（MoE）模型。它总参数量为 119 亿，但每个 token 仅激活 6.5 亿参数，采用 Apache 2.0 许可证。核心规格：原生上下文 262,144 token（外推可达约 100 万）；单 GPU 即可运行，FP8 权重约 12.2 GB（H100、B200），BF16 约 23.8 GB（单张 A100），笔记本与 CPU 可用 GGUF Q4_K_M 约 8 GB；在 Aleph Alpha 自测套件上综合得分 65.5，领先 Qwen3.5 4B（59.4），落后 Inkling 2 Mini（77.5），其中 AIME 2026（英文）最高达 86.9，Humanity's Last Exam Diamond（英文）最低为 5.4。Bienenelfe-Mini 是 Aleph Alpha Bienenelfe 系列中最小的成员，专为英语与德语设计的稀疏 MoE 语言模型。",
+    'There’s more to the AI viking slop that’s circulating the internet': '这些视频呼应了在极右翼政治运动周围挥之不去的维京风格意象。',
 }

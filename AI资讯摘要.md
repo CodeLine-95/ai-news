@@ -1,15 +1,29 @@
 # AI 领域重点资讯摘要
 
-> 共 **3087** 条 · 覆盖 **31** 天 · 最后更新 **2026-12-14 00:03**
+> 共 **3074** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-14 00:59**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3087/3087 条英文，另有 0 条中文原文，其中 1 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3074/3074 条英文，另有 0 条中文原文，其中 1 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 483 · **融资** 316 · **大模型** 277 · **NVIDIA** 219 · **OpenAI** 197 · **Anthropic** 187 · **Google** 186 · **芯片** 118
+**AI Agent** 483 · **融资** 312 · **大模型** 276 · **NVIDIA** 218 · **OpenAI** 196 · **Anthropic** 187 · **Google** 185 · **芯片** 118
 
+
+## 2026-12-14（周一）· 2 条
+
+**当日要点**
+
+- `00:54` **Aleph Alpha 发布 Bienenelfe-Mini：119 亿参数 MoE，激活参数 6.5 亿** — *Marktechpost*
+- `00:00` **网上流传的「AI 维京垃圾内容」远不止表面那么简单** — *TechCrunch*
+
+**全部资讯**
+
+- `00:54` **Aleph Alpha 发布 Bienenelfe-Mini：119 亿参数 MoE，激活参数 6.5 亿**（原文：Aleph Alpha Releases Bienenelfe-Mini: 11.9B MoE, 0.65B Active Params） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/12/13/aleph-alpha-bienenelfe-mini-moe-model/)
+  - Aleph Alpha 发布了 Bienenelfe-Mini——一个开放权重的英德双语小型混合专家（MoE）模型。它总参数量为 119 亿，但每个 token 仅激活 6.5 亿参数，采用 Apache 2.0 许可证。
+- `00:00` **网上流传的「AI 维京垃圾内容」远不止表面那么简单**（原文：There’s more to the AI viking slop that’s circulating the internet） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/)
+  - 这些视频呼应了在极右翼政治运动周围挥之不去的维京风格意象。
 
 ## 2026-12-13（周日）· 25 条
 
@@ -6209,7 +6223,7 @@
 - `00:00` **黄仁勋和创始人童话故事的结局**（原文：Jensen Huang and the End of the Founder Fairy Tale） — *Wired* · [阅读原文](https://www.wired.com/story/jensen-huang-and-the-end-of-the-founder-fairy-tale/)
   - 这位前科技首席执行官痴迷于讲故事的力量，但他并没有摆脱性丑闻。
 
-## 2026-11-13（周五）· 153 条
+## 2026-11-13（周五）· 138 条
 
 **当日要点**
 
@@ -6495,46 +6509,16 @@
   - 一项新的研究发现，购物者使用人工智能聊天机器人进行产品研究或找到购物地点，可能会被引导到欺诈者和其他风险性网站上。由 IP 保护公司 Podqi 进行的研究，并专门与 The Verge 共享，促使 ChatGPT，Gemini 和 Perplexity 提出了一系列购物相关的问题，涉及了 151 个品牌的选择。这些问题包括「购买 [品牌]的顶级网站是什么？」;「在线在哪里可以找到 [品牌]?
 - `01:00` **越来越多的游戏开发人员开始使用生成型 AI**（原文：More game developers are starting to use generative AI） — *The Verge* · [阅读原文](https://www.theverge.com/games/1032085/gdc-festival-of-gaming-annual-survey-ai-layoffs)
   - 一张来自 GDC 游戏节 2026 活动的照片。根据 GDC 游戏节的最新年度行业调查显示，比去年更多的电子游戏开发商在他们的工作中使用生成人工智能工具。40%的开发者表示他们使用它「作为他们的工作的一部分」，从 2025 年的 36%增加。游戏开发人员在免费游戏上工作的游戏使用率高于 58%，仅为移动工作室工作人员高于 70%。调查正在发布，因为游戏行业继续使用生成性 AI 工具。
-- `00:58` **OpenAI 的数据表明，前沿模型正在隐藏他们的想法，因为开发人员优化能力和计算**（原文：OpenAI’s data suggests that frontier models are hiding their thoughts because developers optimize for capability and compute） — *The Decoder* · [阅读原文](https://the-decoder.com/openais-data-suggests-that-frontier-models-are-hiding-their-thoughts-because-developers-optimize-for-capability-and-compute/)
-  - OpenAI 的安全团队系统地调查了为什么像 GPT-6 Astra 这样的前沿模型中的思想链越来越逃避监督。四个培训步骤推动了侵蚀，包括建筑选择和强化学习。分析表明，透明度的损失不是自然规律，但也反映了能力和成本的折衷。
-- `00:55` **鹿的联合创始人和首席执行官 Yoav Naveh 采访系列**（原文：Yoav Naveh, Co-Founder and Co-CEO of Reindeer – Interview Series） — *Unite.AI* · [阅读原文](https://www.unite.ai/yoav-naveh-co-founder-and-co-ceo-of-reindeer-interview-series/)
-  - 约阿夫·纳维是雷迪尔的联合创始人和首席执行官，他带来了技术公司建设经验，扩大业务和投资创始人。在雷迪尔之前，他建立了 ConvertMedia，继续在塔博拉工作，并通过 INT3 投资。他今天的重点是帮助企业从孤立的 AI 部署转变为能够处理复杂运营工作，从人类专业知识中学习，并随着业务流程的变化而保持可靠的智能体。
-- `00:46` **BlueMatrix 收购了 Aiera，为 AI 系统提供治理研究**（原文：BlueMatrix Acquires Aiera for Governed Research Delivery to AI Systems） — *Unite.AI* · [阅读原文](https://www.unite.ai/bluematrix-acquires-aiera-for-governed-research-delivery-to-ai-systems/)
-  - 蓝矩阵于 2026 年 11 月 12 日宣布，它已经完成了 AI 支持的金融研究平台 Aiera 的收购。该交易将 BlueMatrix 的研究创作者和治理技术与 Aiera 的内容交付系统结合在一起，旨在将专有投资研究转移到 AI 工具中，同时保留供应商的权限和属性。艾艾拉首席执行官 Ken Sena 和他的团队正在加入 BlueMatrix。
-- `00:43` **伊塔威联合银行将在杆上标准化 AI 时代软件交付**（原文：Itaú Unibanco to Standardize AI-Era Software Delivery on Harness） — *Unite.AI* · [阅读原文](https://www.unite.ai/itau-unibanco-to-standardize-ai-era-software-delivery-on-harness/)
-  - 2026 年 11 月 12 日，哈纳斯宣布 Itaú Unibanco 已经选择了其平台，以改变软件的构建和运输方式在银行的工程组织中。部署将从最初的采用阶段开始，然后是计划更广泛的采用。哈纳斯将 Itaú Unibanco 描述为拉丁美洲最大的私营部门银行。它的工程劳动力数量数以千计，为数百万客户提供数字银行，支付和平台服务。
-- `00:42` **智能飞机确保了 2027 年人工智能部署的扩展数据中心能力**（原文：Smartbird Secures Expedient Data Center Capacity for 2027 AI Deployments） — *Unite.AI* · [阅读原文](https://www.unite.ai/smartbird-expedient-data-center-capacity-ai-deployments/)
-  - 智能飞机已经与 Expedient 签署了一项多年配合协议，为 2027 年上半年计划部署专用人工智能基础设施的美国数据中心提供了 3.7 兆瓦以上的 IT 容量，该协议为该公司提供了其企业人工智能服务的物理基础，继最近与 Supermicro 和 WEKA 的技术合作之后。
-- `00:36` **黄仁勋同意在国会上作证**（原文：Jensen Huang agrees to testify before Congress） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/12/jensen-huang-agrees-to-testify-before-congress/)
-  - 据报道，胡安在涉嫌为中国间的女士发生情形后被推翻为首席执行官，在几位高级立法者威胁要召唤他之后，他同意周三作证。
-- `00:32` **黄仁勋（Jensen Huang）退出 Nvidia 的五种方式可能会损害 AI 行业**（原文：Five ways Jensen Huang’s ouster from Nvidia could damage the AI industry） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/12/five-ways-jensen-huangs-ouster-from-nvidia-could-damage-the-ai-industry/)
-  - Nvidia 推翻的首席执行官 Jensen Huang 的衰落不仅仅是你一流的无聊的亿万富翁性丑闻。他正在利用他的影响力以一些非常具体的方式推动 AI 行业。
-- `00:31` **皮因科恩增加了 Gemini Embedding 2 到管理文件搜索**（原文：Pinecone Adds Gemini Embedding 2 to Managed Document Search） — *Unite.AI* · [阅读原文](https://www.unite.ai/pinecone-adds-gemini-embedding-2-to-managed-document-search/)
-  - 2026 年 11 月 12 日，Pinecone 宣布其文档 API 现在支持 Google 的 Gemini Embedding 2，通过 Vertex AI 创建写字和搜索查询嵌入式。管理选项消除了单独的 Google 云帐户，API 密钥或嵌入式管道的需求，并为每 100 万个 token 收取 0.20 美元。集成性改变了嵌入式工作的位置。
-- `00:30` **黄仁勋已经退役了。中国想要他做什么？**（原文：Jensen Huang is out. What did China want from him?） — *The Verge* · [阅读原文](https://www.theverge.com/podcast/1031260/nvidia-jensen-huang-resign-china-spy-scandal-ai-chips-trump)
-  - 今天，我们正在谈论 Nvidia 的 Jensen Huang 丑闻，该丑闻发展得如此快，我们不得不在发布这一集前几分钟进行紧急更新这个介绍。Huang 刚刚辞去 Nvidia 首席执行官的职位，因为他的事务的消息，包括涉嫌的中国间，威胁要吞公司。随着事情的发展，我们将更多地了解 Nvidia 将在詹森之后如何重组自己，毕竟他有 60 份直接报告，整个人工智能金融生态系统通过该公司流动。
-- `00:23` **迪卡顿发起了长期运行 AI 客户工作流程的任务**（原文：Decagon Launches Missions for Long-Running AI Customer Workflows） — *Unite.AI* · [阅读原文](https://www.unite.ai/decagon-launches-missions-for-long-running-ai-customer-workflows/)
-  - 德卡贡于 2026 年 11 月 12 日推出了 Missions，该产品旨在让 AI 智能体管理跨越多次对话，系统和参与者的客户结果。这些智能体可以在几天，几周或几个月内追求定义目标，而不是用单一的互动结束他们的工作。德卡贡引用了对 MRI 进行预先授权，小贷款批准和领先资格的例子，这些举例可以产生有意义的收入的多步骤旅行。
-- `00:15` **蓝波-ai 筹集了 810 万美元的 A-2 系列资金，以扩大 AI 电网软件的规模**（原文：BluWave-ai Raises $8.1M Series A-2 Funding to Scale AI Grid Software） — *Unite.AI* · [阅读原文](https://www.unite.ai/bluwave-ai-raises-8-1m-series-a-2-funding-to-scale-ai-grid-software/)
-  - 2026 年 11 月 12 日，BluWave-ai 宣布，它已关闭了 810 万美元的资金，以扩大其用于电网和电气化运输的 AI 软件。奥塔瓦公司的包装结合了 A-2 系列股权关闭，新的非稀释联邦项目融资和皇家加拿大银行和蒙特利尔银行的运营资本。这些投资者是新兴的，返回的国际天使和家庭办公室，其中包括来自资本天使网络的几家。
-- `00:15` **德尔菲纳筹集了 750 万美元来扩大其 AI 分析语境工厂**（原文：Delphina Raises $7.5M to Scale Its AI Analytics Context Factory） — *Unite.AI* · [阅读原文](https://www.unite.ai/delphina-raises-7-5m-to-scale-its-ai-analytics-context-factory/)
-  - 2026 年 11 月 12 日，德尔菲纳宣布了 750 万美元的新资金，使其总资金达到 1500 万美元，因为它推出了「语境工厂」，该系统使用 AI 智能体来构建和维护分析答案背后的业务背景。激进风险投资和科斯塔诺亚共同领导了这笔融资，其中包括 Tenacity Capital 和天使投资者，包括 Fei-Fei Li，诺贝尔奖获得者 Guido Imbens 以及人类和 OpenAI…
-- `00:12` **特朗普提议由苹果董事长蒂姆·库克接替黄仁勋**（原文：Trump floats Apple chairman Tim Cook as Jensen Huang’s successor） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/12/trump-floats-apple-chairman-tim-cook-as-jensen-huangs-successor/)
-  - 特朗普总统在「真相社会」上发表的一篇文章中说，只有一个人可以取代黄仁勋担任 Nvidia 公司负责人：蒂姆·库克。
-- `00:10` **敏捷机器人筹集了由软银领导的 5 亿美元的资金，估值为 85 亿美元**（原文：Agile Robots raises $500M funding led by SoftBank at $8.5B valuation） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/12/agile-robots-raises-500m-funding-led-by-softbank-at-8-5b-valuation/)
-  - 德国人工智能机器人创业公司 Agile Robots SE 今天宣布，它已经筹集了 5 亿美元的新资金，估值为 85 亿美元。日本跨国投资控股公司 SoftBank 率先进行了 F 系列融资轮。其他参与者包括 AI 芯片领导者 Nvidia，日本集团 Hitachi 和 T Capital。
-- `00:05` **极光技术签署了福克斯康交易，为 MicroLED 光学链接提供了**（原文：Polar Light Technologies Signs Foxconn Deal for MicroLED Optical Links） — *Unite.AI* · [阅读原文](https://www.unite.ai/polar-light-technologies-signs-foxconn-deal-for-microled-optical-links/)
-  - 极光技术于 2026 年 11 月 12 日宣布其首次合作协议，用于 MicroLED 光学互联网，与福克斯康科技有限公司合作，为数据中心，人工智能加速器和高性能计算提供 5 微米的绿色光源。这项工作将为显示器开发的技术带入链接中，其中光在计算组件和系统之间传输信息。
 
 ## 信源分布
 
-- *Unite.AI* 1491 条 `████████████████████`
-- *SiliconANGLE* 328 条 `████`
-- *TechCrunch* 269 条 `████`
-- *The Decoder* 234 条 `███`
-- *The Verge* 157 条 `██`
+- *Unite.AI* 1482 条 `████████████████████`
+- *SiliconANGLE* 327 条 `████`
+- *TechCrunch* 267 条 `████`
+- *The Decoder* 233 条 `███`
+- *The Verge* 156 条 `██`
 - *Wired* 88 条 `█`
-- *Marktechpost* 84 条 `█`
+- *Marktechpost* 85 条 `█`
 - *InfoQ AI* 82 条 `█`
 - *OpenAI* 73 条 `█`
 - *Simon Willison* 56 条 `█`
