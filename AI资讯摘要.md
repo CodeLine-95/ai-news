@@ -1,17 +1,17 @@
 # AI 领域重点资讯摘要
 
-> 共 **3160** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-13 09:18**
+> 共 **3159** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-13 10:04**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3160/3160 条英文，另有 0 条中文原文，其中 1 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3159/3159 条英文，另有 0 条中文原文，其中 1 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 493 · **融资** 328 · **大模型** 280 · **NVIDIA** 230 · **OpenAI** 199 · **Google** 191 · **Anthropic** 188 · **芯片** 118
+**AI Agent** 493 · **融资** 328 · **大模型** 280 · **NVIDIA** 230 · **OpenAI** 199 · **Google** 189 · **Anthropic** 188 · **芯片** 118
 
 
-## 2026-12-13（周日）· 9 条
+## 2026-12-13（周日）· 10 条
 
 **当日要点**
 
@@ -21,6 +21,8 @@
 
 **全部资讯**
 
+- `09:23` **3D 评论：我把跑步鞋变成了一个 3D 模型**（原文：Hi3D Review: I Turned My Running Shoe Into a 3D Model） — *Unite.AI* · [阅读原文](https://www.unite.ai/hi3d-review/)
+  - 你有一个 3D 打印机，你喜欢的东西的照片，不知道如何使用 Blender。学习如何自行建模可能需要几周，并且为每一个小想法支付 3D 艺术家是不现实的。这是 Hi3D 试图填补的空白。这是一个围绕 3D 打印构建的 AI3D 对象生成器。你上传一个单一的图像，而 Hi3D 承诺一个纹理模型，你可以直接发送到你的切片机。甚至有多色打印和 реле的工具。所以我自己测试了它。
 - `05:23` **OpenAI 新增 12 份手稿，声称证明黎曼猜想与 abc 猜想**（原文：OpenAI Adds 12 Manuscripts Claiming Riemann and Abc Proofs） — *Unite.AI* · [阅读原文](https://www.unite.ai/openai-adds-12-manuscripts-claiming-riemann-and-abc-proofs/)
   - 在 2026 年 12 月 12 日的一次提交中，OpenAI 向其公共数学库新增了 12 份数学手稿及配套的 Lean 形式化证明，其中包括对广义黎曼猜想和 abc 猜想的所谓证明。此次更新将目录从 376 个成果族、736 份手稿扩充到 379 个成果族、748 份手稿；一个成果族会将相关论文归为一组，例如主结论、配套论证或替代性证明。
 - `05:16` **据报道，Google 暂停与 AI 训练数据供应商 Mercor 的合作**（原文：Google Reportedly Pauses Work With AI Training-Data Provider Mercor） — *Unite.AI* · [阅读原文](https://www.unite.ai/google-reportedly-pauses-work-with-ai-training-data-provider-mercor/)
@@ -6496,7 +6498,7 @@
 - `00:00` **范塔推出了人工智能治理，风险定量和整个工作的范塔智能体**（原文：Vanta launches AI Governance, Risk Quantification and a Vanta Agent for entire jobs） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/12/vanta-launches-ai-governance-risk-quantification-and-a-vanta-agent-for-entire-jobs/)
   - 符合性自动化公司 Vanta Inc. 今天推出了 AI Governance 瓦塔 by 瓦塔，该产品在其 Agentic Trust Platform 上表示为安全团队提供了公司每一个人工智能系统的单一视图。
 
-## 2026-11-12（周四）· 88 条
+## 2026-11-12（周四）· 86 条
 
 **当日要点**
 
@@ -6678,15 +6680,11 @@
   - 2026 年 11 月 12 日，TIER IV 宣布，它已与苏南批量码头合作，在日本东武山-库达马图港自动化船员垃圾货车路线。由东武山支持，两家公司的目标是到 2028 年底在港口实现无人驾驶运营。最初的工作涵盖了从 Shunan Bulk Terminal 的存储区到 Tokuyama 的内部发电设施的现有路线。
 - `10:27` **一十年后，KubeVirt 将虚拟机推进了 AI 智能体时代**（原文：A decade in, KubeVirt pushes virtual machines into the AI agent era） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/11/confidential-computing-ai-agents-push-kubevirt-vms-forward-kubeconna/)
   - 机密计算正在引起新的兴趣，因为企业正在考虑它们最敏感的人工智能工作负载可以安全运行的地方。这种转变正在给虚拟机与 Kubernetes 上的容器一起发挥新的作用，而不是缓慢退休。
-- `09:51` **Google 的 GKE Labs 将强化学习转化为 Kubernetes 工作负载**（原文：Google’s GKE Labs turns reinforcement learning into a Kubernetes workload） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/11/model-fine-tuning-kubernetes-google-s-openrl-explained-kubeconna/)
-  - 通过强化学习进行模型细节调整，正在迅速成为人工智能基础设施中最具要求的工作之一。它在一个循环中混合了培训，推断和沙盒智能体工作，通常与研究代码纠在下面的系统中。
-- `09:22` **Google 通过 Gemini 决策 API 进入决策模型市场**（原文：Google enters decision model market with Gemini Decisions API） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/11/google-enters-the-decision-model-market-with-gemini-decisions-api/)
-  - Google 公司今天推出了 Gemini Decisions API，这是一项人工智能服务，旨在以经济的方式回答用户的问题。它由一个名为 Gemini Decision1 的新 AI 模型驱动。传统的大语言模型旨在回答各种提示。
 
 ## 信源分布
 
-- *Unite.AI* 1535 条 `████████████████████`
-- *SiliconANGLE* 344 条 `████`
+- *Unite.AI* 1536 条 `████████████████████`
+- *SiliconANGLE* 342 条 `████`
 - *TechCrunch* 273 条 `████`
 - *The Decoder* 233 条 `███`
 - *The Verge* 160 条 `██`
