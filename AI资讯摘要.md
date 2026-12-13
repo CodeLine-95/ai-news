@@ -1,14 +1,14 @@
 # AI 领域重点资讯摘要
 
-> 共 **3157** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-13 12:59**
+> 共 **3154** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-13 13:59**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3157/3157 条英文，另有 0 条中文原文，其中 1 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3154/3154 条英文，另有 0 条中文原文，其中 1 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 492 · **融资** 328 · **大模型** 281 · **NVIDIA** 230 · **OpenAI** 200 · **Google** 189 · **Anthropic** 188 · **芯片** 118
+**AI Agent** 492 · **融资** 328 · **大模型** 280 · **NVIDIA** 229 · **OpenAI** 200 · **Google** 189 · **Anthropic** 188 · **芯片** 118
 
 
 ## 2026-12-13（周日）· 13 条
@@ -6504,7 +6504,7 @@
 - `00:00` **范塔推出了人工智能治理，风险定量和整个工作的范塔智能体**（原文：Vanta launches AI Governance, Risk Quantification and a Vanta Agent for entire jobs） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/12/vanta-launches-ai-governance-risk-quantification-and-a-vanta-agent-for-entire-jobs/)
   - 符合性自动化公司 Vanta Inc. 今天推出了 AI Governance 瓦塔 by 瓦塔，该产品在其 Agentic Trust Platform 上表示为安全团队提供了公司每一个人工智能系统的单一视图。
 
-## 2026-11-12（周四）· 81 条
+## 2026-11-12（周四）· 78 条
 
 **当日要点**
 
@@ -6670,16 +6670,10 @@
   - 西门子于 2026 年 11 月 12 日上调中期增长目标。截至 2026 年 9 月 30 日的财年，可比订单增长 25%，达到创纪录的 1082 亿欧元。公司将更高的目标与工业 AI、数字化、电气化及数据中心需求联系起来。
 - `14:29` **中国人工智能公司在出口控制担忧中寻求海外 Nvidia 容量**（原文：Chinese AI Firms Seek Overseas Nvidia Capacity Amid Export-Control Fears） — *Unite.AI* · [阅读原文](https://www.unite.ai/chinese-ai-firms-seek-overseas-nvidia-capacity-amid-export-control-fears/)
   - 中国人工智能公司正在寻求在海外数据中心租用由 Nvidia 芯片驱动的计算能力，因为他们担心围绕 Nvidia 首席执行官 Jensen Huang 的争议可能会促使美国对远程访问的限制更加严格，路透社于 2026 年 11 月 12 日报道，援引三个熟悉此事的人。一个主要的中国云提供商已经内部讨论了锁定海外 Nvidia 容量，一些公司已经向数据中心运营商询问了预订情况。
-- `13:50` **在香港峰会上，BioMap 发布了 11 项 AI 生命科学合作**（原文：BioMap Unveils 11 AI Life-Science Collaborations at Hong Kong Summit） — *Unite.AI* · [阅读原文](https://www.unite.ai/biomap-unveils-11-ai-life-science-collaborations-at-hong-kong-summit/)
-  - 在 2026 年香港举行的国际生物计算创新峰会上，BioMap 宣布与 11 个合作伙伴的合作，将其 AI 基础模型工作扩展到药物研究，中国传统医学，农业繁殖和海外扩张。峰会于 2026 年 11 月 6 日在香港会议和展览中心开幕。
-- `13:46` **NVIDIA 董事会重视移除首席执行官 Jensen Huang 作为股票滑幅**（原文：NVIDIA Board Weighs Removing CEO Jensen Huang as Shares Slide） — *Unite.AI* · [阅读原文](https://www.unite.ai/nvidia-board-weighs-removing-ceo-jensen-huang-as-shares-slide/)
-  - 据路透社报道，NVIDIA 董事会在 2026 年 11 月 11 日晚间举行会议，决定是否驱逐创始人兼首席执行官 Jensen Huang。华尔街日报首次报道该公司准备解雇他后，股票在延长交易中下跌了 8%。
-- `13:00` **新的研究可能会导致更快，可靠的 AI 模型来预测气候**（原文：New research could lead to faster, trustworthy AI models for climate prediction） — *MIT News AI* · [阅读原文](https://news.mit.edu/2026/new-research-could-lead-faster-trustworthy-ai-models-climate-prediction-1112)
-  - 准确的，最新的气候预测对于提高电网的弹性，保护公共卫生，最大化农业产量等的规划决策至关重要。现在，麻省理工学院的研究人员开发了一种技术，简化了快速，可靠和可适应的人工智能模型的气候预测生产。这些专门的 AI 模型，称为气候模拟器，可以快速模拟人类活动对未来气候的影响，例如预测气温或海平面的影响。由于模拟器在几秒钟内运行，科学家们使用它们有效地测试数千种不同的气候情景。
 
 ## 信源分布
 
-- *Unite.AI* 1534 条 `████████████████████`
+- *Unite.AI* 1532 条 `████████████████████`
 - *SiliconANGLE* 341 条 `████`
 - *TechCrunch* 272 条 `████`
 - *The Decoder* 233 条 `███`
@@ -6691,7 +6685,7 @@
 - *Simon Willison* 56 条 `█`
 - *Ars Technica* 51 条 `█`
 - *ML Mastery* 33 条 `█`
-- *MIT News AI* 32 条 `█`
+- *MIT News AI* 31 条 `█`
 - *NVIDIA Blog* 30 条 `█`
 - *MIT Tech Review* 26 条 `█`
 - *IEEE Spectrum AI* 22 条 `█`
