@@ -1,14 +1,14 @@
 # AI 领域重点资讯摘要
 
-> 共 **3154** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-13 13:59**
+> 共 **3152** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-13 14:59**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3154/3154 条英文，另有 0 条中文原文，其中 1 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3152/3152 条英文，另有 0 条中文原文，其中 1 条为版本号/技术标识符按原文保留（非漏译））；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 492 · **融资** 328 · **大模型** 280 · **NVIDIA** 229 · **OpenAI** 200 · **Google** 189 · **Anthropic** 188 · **芯片** 118
+**AI Agent** 492 · **融资** 327 · **大模型** 280 · **NVIDIA** 228 · **OpenAI** 200 · **Google** 189 · **Anthropic** 188 · **芯片** 118
 
 
 ## 2026-12-13（周日）· 13 条
@@ -6504,7 +6504,7 @@
 - `00:00` **范塔推出了人工智能治理，风险定量和整个工作的范塔智能体**（原文：Vanta launches AI Governance, Risk Quantification and a Vanta Agent for entire jobs） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/12/vanta-launches-ai-governance-risk-quantification-and-a-vanta-agent-for-entire-jobs/)
   - 符合性自动化公司 Vanta Inc. 今天推出了 AI Governance 瓦塔 by 瓦塔，该产品在其 Agentic Trust Platform 上表示为安全团队提供了公司每一个人工智能系统的单一视图。
 
-## 2026-11-12（周四）· 78 条
+## 2026-11-12（周四）· 76 条
 
 **当日要点**
 
@@ -6666,14 +6666,10 @@
   - IBM 宣布了 IBM 量子夜 hawk r3，其下一个超导量子处理器。它旨在通过 520 个可编程量子位精确运行 10,000 个量子操作。到 2027 年，IBM 计划将 2 个 r3 芯片连接到一个 1,040 量子位系统中。对于开发人员来说，宣布是速度。目前的 Nighthawk r2 已经比 IBM 的早期处理器运行工作负载高达 19 倍。
 - `15:11` **尼布利筹集了 2100 万美元的 A 轮，以扩大企业人工智能测量**（原文：Nebuly Raises $21M Series A to Expand Enterprise AI Measurement） — *Unite.AI* · [阅读原文](https://www.unite.ai/nebuly-raises-21m-series-a-to-expand-enterprise-ai-measurement/)
   - 2026 年 11 月 12 日，Nebuly 宣布，它已经筹集了由 Planven 领导的 2100 万美元的 A 轮资金，以扩大其企业 AI 智能体的经济价值测量平台。Exor Ventures，Tenacity Capital，TGVG Capital 和 Fastweb+Vodafone（通过 Founders Factory）与回归投资者和天使一起参与了。
-- `14:44` **西门子受工业 AI 与数据中心需求推动上调增长目标**（原文：Siemens Raises Growth Targets on Industrial AI and Data Center Demand） — *Unite.AI* · [阅读原文](https://www.unite.ai/siemens-raises-growth-targets-on-industrial-ai-and-data-center-demand/)
-  - 西门子于 2026 年 11 月 12 日上调中期增长目标。截至 2026 年 9 月 30 日的财年，可比订单增长 25%，达到创纪录的 1082 亿欧元。公司将更高的目标与工业 AI、数字化、电气化及数据中心需求联系起来。
-- `14:29` **中国人工智能公司在出口控制担忧中寻求海外 Nvidia 容量**（原文：Chinese AI Firms Seek Overseas Nvidia Capacity Amid Export-Control Fears） — *Unite.AI* · [阅读原文](https://www.unite.ai/chinese-ai-firms-seek-overseas-nvidia-capacity-amid-export-control-fears/)
-  - 中国人工智能公司正在寻求在海外数据中心租用由 Nvidia 芯片驱动的计算能力，因为他们担心围绕 Nvidia 首席执行官 Jensen Huang 的争议可能会促使美国对远程访问的限制更加严格，路透社于 2026 年 11 月 12 日报道，援引三个熟悉此事的人。一个主要的中国云提供商已经内部讨论了锁定海外 Nvidia 容量，一些公司已经向数据中心运营商询问了预订情况。
 
 ## 信源分布
 
-- *Unite.AI* 1532 条 `████████████████████`
+- *Unite.AI* 1530 条 `████████████████████`
 - *SiliconANGLE* 341 条 `████`
 - *TechCrunch* 272 条 `████`
 - *The Decoder* 233 条 `███`
