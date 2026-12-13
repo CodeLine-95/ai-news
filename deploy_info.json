@@ -14,7 +14,7 @@
     "report": "report.py在抓取周期自动重建3157条/32天/100%覆盖，按天分组YYYY-MM-DD，每条HH:MM，中文译文为主并括注英文原标题",
     "css_checks": "七视图浏览器实测全绿：entry::before规则0/content=none、metrics四向padding=0px、无同步按钮（本地+线上+移动端）",
     "theme_checks": "light/dark/auto三模式可用；auto跟随系统实测正确（深色系统->dark、浅色系统->light）；英文原文视图可切换",
-    "git_push": "见顶层git_commit字段（本轮截图脚本时间戳更新+新增移动端视图）",
+    "git_push": "387e26a 已推送 github.com/CodeLine-95/ai-news.git (main)",
     "republish": "未重新发布（static前端代码无变更；线上数据经后端调度已自动同步至3157/3157，sharecode完整保留，域名不变）",
     "screenshots": [
       "1300_1213_patrol_light.png",
@@ -167,11 +167,12 @@
       "1800_1212_patrol_线上.png"
     ],
     "translation_coverage": "100%（3263/3263）",
-    "manual_polish_this_run": 0
+    "manual_polish_this_run": 0,
+    "git_commit": "387e26a"
   },
   "last_inspection": "2026-12-13 13:00 例行巡检通过（13:00整点抓取+净3157条100%覆盖+报告自动重建+七视图全绿）",
   "last_patrol": "2026-12-13 13:00",
-  "git_commit": "3529117",
+  "git_commit": "387e26a",
   "patrol_note": "13:00巡检：服务在线，13点整点抓取完成(新增0条，滚动净3157条100%覆盖)，报告自动重建，七视图全绿；线上已自动同步3157/3157，无需重新发布；截图脚本改动待git push。",
   "last_update": "2026-12-13T12:59:57.982590+08:00",
   "wiregard": null,
