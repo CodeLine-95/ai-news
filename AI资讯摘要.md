@@ -1,17 +1,17 @@
 # AI 领域重点资讯摘要
 
-> 共 **2996** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-14 17:05**
+> 共 **2998** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-14 18:03**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（2996/2996 条英文，另有 0 条中文原文）；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（2998/2998 条英文，另有 0 条中文原文）；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 469 · **融资** 303 · **大模型** 271 · **NVIDIA** 212 · **OpenAI** 194 · **Anthropic** 184 · **Google** 171 · **芯片** 114
+**AI Agent** 470 · **融资** 303 · **大模型** 271 · **NVIDIA** 212 · **OpenAI** 194 · **Anthropic** 184 · **Google** 170 · **芯片** 114
 
 
-## 2026-12-14（周一）· 23 条
+## 2026-12-14（周一）· 26 条
 
 **当日要点**
 
@@ -21,6 +21,12 @@
 
 **全部资讯**
 
+- `17:56` **韩国公布了免费全国性的人工智能服务，可用于日常使用**（原文：South Korea Unveils Free Nationwide AI Services for Everyday Use） — *Unite.AI* · [阅读原文](https://www.unite.ai/south-korea-unveils-free-nationwide-ai-services-for-everyday-use/)
+  - 韩国科技和信息通信部和由 SK 电信，卡卡奥和 KT 领导的联盟于 2026 年 12 月 14 日在首尔展示了三项国家人工智能服务，预计将于 2026 年 12 月 14 日在首尔公开推出。韩国时间 12 月 15 日上午 10 点，所有 AI 服务将于 2026 年 12 月 15 日在韩国时间提供，官方程序材料将其描述为整个人口免费。
+- `17:50` **n8n 为预览版智能体新增 Microsoft Teams、WhatsApp 与 API 渠道**（原文：N8n Adds Microsoft Teams, WhatsApp and API Channels to Agents Preview） — *Unite.AI* · [阅读原文](https://www.unite.ai/n8n-adds-microsoft-teams-whatsapp-and-api-channels-to-agents-preview/)
+  - 现在，n8n 用户可将同一个 AI 智能体接入 Microsoft Teams 对话、WhatsApp 客户聊天，以及通过 API 接入自有软件。n8n 于 2026 年 12 月 14 日宣布这些渠道；全部已在稳定版中可用，智能体本身仍处于预览阶段，而引导式 Teams 配置在 n8n v3.6 中处于测试阶段。
+- `17:15` **华为详解面向企业网络的 Stellar AI 自动化方案**（原文：Huawei Details Stellar AI Automation for Enterprise Networks） — *Unite.AI* · [阅读原文](https://www.unite.ai/huawei-details-stellar-ai-automation-for-enterprise-networks/)
+  - 华为详细介绍了其 Stellar AI 自动驾驶网络（ADN）——一种企业网络架构，随着客户将智能体引入办公与生产环境，该架构使用 AI 智能体进行监控、安全与维护。在 2026 年 12 月 14 日发布的一份新闻稿中，该公司称其故障自愈覆盖了 95% 的场景，处理准确率达 95%，并由全天候网络智能体监控软硬件协同提供支持。
 - `16:27` **律所 Advokatfirman Fylgia 试点后拟在全所推广 Harvey**（原文：Advokatfirman Fylgia Plans Firmwide Harvey Rollout After Pilot） — *Unite.AI* · [阅读原文](https://www.unite.ai/advokatfirman-fylgia-plans-firmwide-harvey-rollout-after-pilot/)
   - 斯德哥尔摩商业律所 Advokatfirman Fylgia 正将其全体律师与业务支持人员迁至 Harvey 的法律 AI 平台，全面过渡计划于 2027 年 1 月完成。Harvey 于 2026 年 12 月 14 日宣布此次扩张，此前 Fylgia 已开始使用该平台处理法律事务。该决定源于一次结构化评估：Fylgia 在真实案件中将 Harvey 与其原有法律 AI 工具进行对照测试。
 - `15:45` **赛力斯推出 AIROB，将汽车工程延伸至物理 AI**（原文：SERES Launches AIROB to Extend Vehicle Engineering Into Physical AI） — *Unite.AI* · [阅读原文](https://www.unite.ai/seres-launches-airob-to-extend-vehicle-engineering-into-physical-ai/)
@@ -6268,13 +6274,13 @@
 - `00:00` **黄仁勋和创始人童话故事的结局**（原文：Jensen Huang and the End of the Founder Fairy Tale） — *Wired* · [阅读原文](https://www.wired.com/story/jensen-huang-and-the-end-of-the-founder-fairy-tale/)
   - 这位前科技首席执行官痴迷于讲故事的力量，但他并没有摆脱性丑闻。
 
-## 2026-11-13（周五）· 38 条
+## 2026-11-13（周五）· 37 条
 
 **当日要点**
 
 - `23:28` **OpenAI 推出了智能体辅助购买的 ChatGPT 钱包** — *Unite.AI*
-- `17:45` **Google 发布了 Gemini 4 气：比 Gemini 3.8 快 2.5 倍** — *Marktechpost*
 - `18:32` **Google 发布了 TPU 同步：开源 KV 缓存传输的 TPU** — *Marktechpost*
+- `21:53` **Google 开源环境质量智能体（AQuA）诊断生产 AI 智能体失败** — *InfoQ AI*
 
 **全部资讯**
 
@@ -6352,19 +6358,17 @@
   - Google 云发布了 TPU Sync，一个开源 C++库，用于移动 KV 缓存和云 TPUs 上的模型重量。Google TPU Sync KV 缓存传输库将 TPU HBM，主机 DRAM，共享存储和数据中心网络作为一个内存层次结构。它针对一个越来越大的瓶颈：移动模型状态，而不是计算它。在 235B 到 480B 参数 MoE 模型上，Google 报告了 90%以上的 KV 传输延迟。
 - `18:06` **xFusion 在 ChiNextIPO 中寻求 80 亿人民币；注册仍在待定**（原文：xFusion Seeks RMB 8B in ChiNext IPO; Registration Still Pending） — *Unite.AI* · [阅读原文](https://www.unite.ai/xfusion-seeks-rmb-8b-in-chinext-ipo-registration-still-pending/)
   - 深证券交易所的上市委员会于 2026 年 11 月 12 日清除了 xFusion Digital Technologies ChiNextIPO 申请，发现 AI 服务器制造商满足了发行，上市和披露要求。拟议的投资目标是计算基础设施，制造，研究和营业资本的 80 亿人民币。这一决定并没有完成 IPO。交易所的项目记录显示，2026 年 5 月 22 日接受，6 月 4 日开始查询，没有登记结果。
-- `17:45` **Google 发布了 Gemini 4 气：比 Gemini 3.8 快 2.5 倍**（原文：Google Releases Gemini 4 Hydrogen: 2.5x Faster Than Gemini 3.8 Flash） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/11/13/google-gemini-4-hydrogen/)
-  - Google 发布了 Gemini 4 Hydrogen，一个用于编码和智能体工作的快速模型。Gemini 4 Hydrogen 是 Google DeepMind 的专有模型，用于日常智能体循环。它位于 Gemini 4Carbon 和 Gemini 4 Argon 的前沿模型以下。Google 称之为其每天的智能体工作流动驱动器。
 
 ## 信源分布
 
-- *Unite.AI* 1458 条 `████████████████████`
+- *Unite.AI* 1461 条 `████████████████████`
 - *SiliconANGLE* 310 条 `████`
 - *TechCrunch* 258 条 `████`
 - *The Decoder* 232 条 `███`
 - *The Verge* 150 条 `██`
-- *Marktechpost* 82 条 `█`
 - *InfoQ AI* 82 条 `█`
 - *Wired* 82 条 `█`
+- *Marktechpost* 81 条 `█`
 - *OpenAI* 71 条 `█`
 - *Simon Willison* 57 条 `█`
 - *Ars Technica* 46 条 `█`

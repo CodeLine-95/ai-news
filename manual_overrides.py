@@ -4446,6 +4446,8 @@ TITLE_OVERRIDES = {
     'Constl Secures About $60M in Equity to Expand AI-Ready Networks': 'Constl 获得约 6000 万美元股权融资，扩建 AI 就绪网络',
     'Gain Announces $150M Minority Investment to Fund AI and US Expansion': 'Gain 宣布获 1.5 亿美元少数股权投资，用于 AI 与美国扩张',
     'SK Telecom to Launch A.ll AI Agent With Phone and Text Access': 'SK 电讯将推出 A.ll AI 智能体，支持电话与短信接入',
+    'N8n Adds Microsoft Teams, WhatsApp and API Channels to Agents Preview': 'n8n 为预览版智能体新增 Microsoft Teams、WhatsApp 与 API 渠道',
+    'Huawei Details Stellar AI Automation for Enterprise Networks': '华为详解面向企业网络的 Stellar AI 自动化方案',
 }
 
 SUMMARY_OVERRIDES = {
@@ -8888,4 +8890,6 @@ SUMMARY_OVERRIDES = {
     'Constl Secures About $60M in Equity to Expand AI-Ready Networks': 'Constl 从 360 ONE Asset 获得约 6000 万美元股权融资，用于扩建其覆盖全印度的光纤网络，服务超大规模云厂商、数据中心运营商与云平台。这家 Space World Group 子公司在 2026 年 12 月 14 日的公告中表示，随着 AI 应用的数据密度不断提升，该笔资金将支持数字基础设施枢纽之间的高容量、低时延链路。',
     'Gain Announces $150M Minority Investment to Fund AI and US Expansion': '私募市场情报公司 Gain 即将从私募股权公司 Great Hill Partners 处获得约 1.5 亿美元的战略少数股权投资，资金将用于美国扩张与 AI 开发。Gain 于 2026 年 12 月 14 日宣布该项投资，交易仍需满足惯常的交割条件。联合创始人 Nicola Ebmeyer 与 Frister Haveman 将继续以联席 CEO 身份领导公司，并保留重要股东地位。',
     'SK Telecom to Launch A.ll AI Agent With Phone and Text Access': 'SK 电讯将于 2026 年 12 月 15 日通过普通电话与短信提供其 A.ll AI 智能体，用户无需安装应用或注册即可提问。该运营商于 2026 年 12 月 14 日宣布此项服务，电话接入不受用户所属移动运营商限制，同一 AI 也通过移动应用与 PC 网页端提供。A.ll 是该运营商 A. 的改版升级。',
+    'N8n Adds Microsoft Teams, WhatsApp and API Channels to Agents Preview': '现在，n8n 用户可将同一个 AI 智能体接入 Microsoft Teams 对话、WhatsApp 客户聊天，以及通过 API 接入自有软件。n8n 于 2026 年 12 月 14 日宣布这些渠道；全部已在稳定版中可用，智能体本身仍处于预览阶段，而引导式 Teams 配置在 n8n v3.6 中处于测试阶段。该智能体在这些界面中保持相同的工具、知识与审批规则，发布更新后会同步应用到智能体所连接的各处。',
+    'Huawei Details Stellar AI Automation for Enterprise Networks': '华为详细介绍了其 Stellar AI 自动驾驶网络（ADN）——一种企业网络架构，随着客户将智能体引入办公与生产环境，该架构使用 AI 智能体进行监控、安全与维护。在 2026 年 12 月 14 日发布的一份新闻稿中，该公司称其故障自愈覆盖了 95% 的场景，处理准确率达 95%，并由全天候网络智能体监控软硬件协同提供支持。',
 }
