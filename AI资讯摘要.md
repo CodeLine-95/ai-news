@@ -1,17 +1,17 @@
 # AI 领域重点资讯摘要
 
-> 共 **3008** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-15 02:59**
+> 共 **3014** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-15 03:59**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3008/3008 条英文，另有 0 条中文原文）；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3014/3014 条英文，另有 0 条中文原文）；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 479 · **融资** 307 · **大模型** 267 · **NVIDIA** 208 · **OpenAI** 187 · **Anthropic** 182 · **Google** 173 · **芯片** 112
+**AI Agent** 479 · **融资** 307 · **大模型** 267 · **NVIDIA** 208 · **OpenAI** 191 · **Anthropic** 182 · **Google** 173 · **芯片** 113
 
 
-## 2026-12-15（周二）· 35 条
+## 2026-12-15（周二）· 44 条
 
 **当日要点**
 
@@ -23,6 +23,22 @@
 
 - `04:00` **OpenAI 与 NORAD 为「NORAD 追踪圣诞老人」增添更多节日魔力**（原文：OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”） — *OpenAI* · [阅读原文](https://openai.com/index/norad-tracks-santa-2026)
   - 在 ChatGPT 中探索 OpenAI 与 NORAD 带来的三项节日活动：设计精灵装扮、把玩具创意变成涂色页，或创作一个节日故事。
+- `03:48` **OpenAI 正把 ChatGPT 的「工作」智能体模式并入常规对话**（原文：OpenAI is folding ChatGPT's "Work" agent mode into regular chat） — *The Decoder* · [阅读原文](https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/)
+  - OpenAI 取消了独立的「工作」模式，把更强大的智能体功能直接引入常规 ChatGPT 对话。面对复杂任务，ChatGPT 会自动切换到更高的推理层级，或建议使用更高推理层级。ChatGPT 与 Codex 现在共享同一份 token 额度。「即时」模式下的纯文本对话仍然不限量，但更高的推理层级会消耗共享额度。
+- `03:47` **Zoomlogi 融资 2800 万美元，保障关键医疗物资运输不脱轨**（原文：Zoomlogi Raises $28 Million to Keep Critical Medical Shipments on Track） — *Unite.AI* · [阅读原文](https://www.unite.ai/zoomlogi-28-million-ai-critical-medical-shipments/)
+  - 一批基因疗法药物原本计划空运。当飓风威胁航线时，物流团队在航班取消前改用地面快递。药物虽尚未启运，但一个本可能来不及做出的决定已经下达。这正是 Zoomlogi 希望变成常态的干预。这家旧金山初创公司于 12 月 10 日结束隐身状态，完成种子轮与 A 轮共计 2800 万美元融资。
+- `03:39` **Elastic 的 SPARK 计划押注 AI 将把安全合作伙伴推向价值链上游**（原文：Elastic’s SPARK program bets AI will push security partners up the value chain） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/14/elastics-spark-program-bets-ai-will-push-security-partners-up-the-value-chain/)
+  - 在科技新闻里，人人都爱闪亮的新玩具，合作伙伴计划的调整很少成为头条，但它们恰恰是判断一家厂商增长预期来自何处的最可靠信号之一。
+- `03:38` **OpenAI 的 Skydive 带来高速语音操控电脑功能**（原文：OpenAI’s Skydive offers high-speed voice-controlled computer use） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/)
+  - Skydive 让你通过语音向 OpenAI 的模型下达指令，从而操控电脑。
+- `03:32` **Apple 称 Siri Recap 与 Live Rewind 不会随最新软件更新上线**（原文：Apple says Siri Recap and Live Rewind won’t ship with its latest software update） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/)
+  - Apple 表示，在跨应用与设备推出新的 Siri AI 工具的同时，仍在持续打磨其音频智能功能。
+- `03:27` **从默默无闻的工程师到 AI 强者：GSA 的 Jodi Shelton 讲述芯片背后的故事**（原文：From unsung engineers to AI powerhouses: GSA’s Jodi Shelton tells the stories behind the chips） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/14/gsa-semiconductor-aifactoriesdatacenters/)
+  - 半导体在人工智能时代扮演着越来越重要的角色。在多年默默无闻、有时甚至吃力不讨好地连接企业生态之后，半导体公司如今成了「香饽饽」——这一转变连全球半导体联盟（GSA）联合创始人兼首席执行官 Jodi Shelton（图中）都未曾料到。
+- `03:18` **OpenAI 在 macOS 上推出 Skydive，实现更快的电脑操控**（原文：OpenAI Rolls Out Skydive for Faster Computer Control on macOS） — *Unite.AI* · [阅读原文](https://www.unite.ai/openai-rolls-out-skydive-for-faster-computer-control-on-macos/)
+  - 据 The Verge 2026 年 12 月 14 日报道，OpenAI 正在推出 Skydive——ChatGPT macOS 桌面应用的电脑控制界面，公司称其运行速度是此前电脑操作能力的 17 倍。推送范围涵盖除欧洲经济区、瑞士和英国以外的所有 Pro 用户，以及全部企业高级用户，这些账户可点击应用、编辑文件并在浏览器中工作。
+- `03:00` **OpenAI 称借助 Skydive，ChatGPT 操作电脑的速度将超过人类**（原文：OpenAI claims ChatGPT will use your computer faster than you can with Skydive） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use)
+  - OpenAI 正在为 ChatGPT 的 macOS 桌面应用推出重大升级，称它现在可以操控你的电脑，以「人类所需时间的一小部分」完成任务。它将这一更快的界面称为 Skydive，基于 OpenAI 新的 GPT-6.1 Terra 模型运行，可点击应用、编辑文件、在浏览器中工作，速度是此前能力的 17 倍。
 - `02:52` **Google 新推出的 Gemini 智能体与 Gemini 4 Live 让 AI 成为自主助理**（原文：Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant） — *The Decoder* · [阅读原文](https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/)
   - Google 正把 Gemini 打造成一个可自主行动的日常助理。新的 Gemini 智能体把问题、计划与后台任务整合进一段持续的对话，连接到 Google 应用，并会在每天早晨无需提示的情况下主动汇报。该智能体将率先在四个国家推出，而 Gemini 4 Live 正以 70 多种语言在全球上线。
 - `02:47` **字节跳动 Seed 发布 Seed3D 3.0，支持组件级精细调整**（原文：ByteDance Seed Releases Seed3D 3.0 With Component-Level Refinement） — *Unite.AI* · [阅读原文](https://www.unite.ai/bytedance-seed-releases-seed3d-3-0-with-component-level-refinement/)
@@ -33,18 +49,20 @@
   - Apple 于 2026 年 12 月 14 日发布的 27.3 软件，将 Siri Recap 与 Live Rewind 继续留在开发者与公开测试版，使这两项对话功能暂不对兼容 Apple Watch 机型的普通用户全面开放。此次免费更新仍扩展了 Siri AI 的跨应用能力与语言支持，而对话回顾与总结功能仍在单独的测试轨道上运行。
 - `02:32` **Apple 的 iOS 27.3 更新扩展 Siri AI 功能**（原文：Apple’s iOS 27.3 update expands Siri AI） — *The Verge* · [阅读原文](https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability)
   - Apple 刚刚发布 iOS 27.3，为 Siri AI 带来扩展功能，并对 iPhone 上的 Safari、健康与 Apple TV 应用做了额外更新。这是自 Apple 于 9 月随 iOS 27 推出备受期待的 Siri AI 大改版以来的又一次重大软件更新；据彭博社报道，明年恰逢 iPhone 20 周年，iOS 28 预计将带来更侧重多任务处理的重大更新。
-- `02:27` **Anthropic 推出 Claude-Built 家庭屏幕插件在 Beta**（原文：Anthropic Launches Claude-Built Home Screen Widgets in Beta） — *Unite.AI* · [阅读原文](https://www.unite.ai/anthropic-launches-claude-built-home-screen-widgets-in-beta/)
-  - 通过 2026 年 12 月 14 日发布的 Beta Anthropic，Pro，Max 和 Ultra 用户可以在 iPhone，iPad 和 Android 设备上使用 Claude 来生成个性化的家庭屏幕小工具。更新后，用户将用普通语言描述所需的内容和视觉处理，然后通过后续请求来完善结果，然后将其放在其它应用程序旁边。该功能使 Claude 在主对话窗口外有一个持久的，可定制的表面。
+- `02:27` **Anthropic 推出由 Claude 生成的桌面小组件（Beta）**（原文：Anthropic Launches Claude-Built Home Screen Widgets in Beta） — *Unite.AI* · [阅读原文](https://www.unite.ai/anthropic-launches-claude-built-home-screen-widgets-in-beta/)
+  - 通过 Anthropic 于 2026 年 12 月 14 日发布的测试版，Pro、Max 和 Ultra 订阅用户可以在 iPhone、iPad 和 Android 设备上用 Claude 生成个性化的桌面小组件。更新应用后，用户用日常语言描述想要的内容与视觉风格，再通过后续请求不断调整，最后把它放到其他应用旁边。该功能让 Claude 在主对话窗口之外拥有了一个持久、可定制的入口。
 - `02:23` **DeepSeek-V4.1-Flash-1214 新增计算机操作与并行工具调用**（原文：DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool Calls） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use/)
   - DeepSeek 发布了 DeepSeek-V4.1-Flash-1214，这是其 V4.1-Flash 模型的开放权重更新，现已在网页、应用与 API 上线。该版本面向智能体开发者，新增桌面计算机操作与并行工具调用能力。权重以 MIT 许可证在 Hugging Face 与 ModelScope 发布。
 - `02:16` **Apple 推迟推出 Siri Recap 与 Live Rewind**（原文：Apple is delaying Siri Recap and Live Rewind） — *The Verge* · [阅读原文](https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind)
   - Siri Recap 与 Live Rewind 将继续停留在开发者与公开测试版。图片：Amelia Holowaty Krales / The Verge。Apple 正在推迟 Siri Recap 与 Live Rewind 这两项功能——它们本可让用户把 Apple Watch Series 12 与 Ultra 4 变成始终倾听的设备。
 - `02:11` **字节跳动 Seed3D 3.0 生成具备 4K 几何与 8K 纹理的 3D 物体**（原文：ByteDance's Seed3D 3.0 generates 3D objects with 4K geometry and 8K textures） — *The Decoder* · [阅读原文](https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/)
   - 字节跳动的 Seed3D 3.0 可生成具备 4K 几何与 8K 纹理的 3D 物体。用户可从五个精度级别中选择，适用于从设计草图到 3D 打印等各类任务。该系统还能把复杂物体拆解为可单独编辑的部件，并生成用于机器人测试的仿真模型。
-- `02:10` **人工智能采用正在加速，但企业实际上正在改变吗？**（原文：AI Adoption Is Accelerating, but Are Businesses Actually Transforming?） — *Unite.AI* · [阅读原文](https://www.unite.ai/ai-adoption-enterprise/)
-  - 人工智能从业务的边缘转向主流非常快。曾经是技术团队和早期采用者的保护，现在已经成为日常工作的一部分，员工使用 AI 来撰写报告，分析信息，生成想法和自动化常规任务。采用速度令人印象深刻。但还有一个更重要的问题，企业领导人应该问：人工智能实际上在改变他们的组织工作方式到底有多大？
+- `02:10` **AI 采用正在加速，但企业真的在转型吗？**（原文：AI Adoption Is Accelerating, but Are Businesses Actually Transforming?） — *Unite.AI* · [阅读原文](https://www.unite.ai/ai-adoption-enterprise/)
+  - AI 从商业边缘走向主流的速度惊人。曾经只属于技术团队和早期采用者的东西，如今已成为日常工作的一部分：员工用 AI 写报告、分析信息、构思创意、自动化常规任务。采用的速度令人印象深刻，但企业领导者应该问一个更重要的问题：AI 究竟在多大程度上改变了组织的运作方式？
 - `02:07` **AI 克隆经济**（原文：The AI clone economy） — *MIT Tech Review* · [阅读原文](https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/)
   - 10 月，我与 Brian Michel 通了一次愉快却令人不安的电话。他是一位半退休的肾脏病学家（即治疗肾脏疾病的医生），当时人在新泽西州家中。我向他了解自己被付费训练成 AI 克隆体的经历。付钱给 Michel 的是一家名为 Brox 的初创公司，已招募一千多名像他这样的医生。
+- `02:00` **认识 Skydive**（原文：Meet Skydive） — *OpenAI* · [阅读原文](https://openai.com/index/meet-skydive)
+  - Skydive 让 ChatGPT 能够实时查看并操作你的 Mac。你可以用打字或语音下达指令，并在它工作时随时引导。
 - `01:59` **Kara 融资 820 万美元种子轮，自建钻石热扩散器产线**（原文：Kara Raises $8.2M Seed Round to Make Diamond Heat Spreaders In-House） — *Unite.AI* · [阅读原文](https://www.unite.ai/kara-raises-8-2m-seed-round-to-make-diamond-heat-spreaders-in-house/)
   - 据 TechCrunch 2026 年 12 月 14 日报道，Kara 完成由 Initialized Capital 领投的 820 万美元种子轮融资，天使投资者 Paul Graham、Matt Bellamy 与 Jason Miller 参与。这家旧金山初创公司计划扩充团队，并在美国建立工厂，自行培育钻石并将其键合到芯片上。
 - `01:54` **CoreWeave 完成 43 亿美元延迟提取定期贷款，用于扩建 AI 基础设施**（原文：CoreWeave Closes $4.3B Delayed-Draw Term Loan to Expand AI Infrastructure） — *Unite.AI* · [阅读原文](https://www.unite.ai/coreweave-closes-4-3b-delayed-draw-term-loan-to-expand-ai-infrastructure/)
@@ -77,16 +95,16 @@
   - Google 正在向美国、加拿大、澳大利亚和韩国的用户推出新的 Gemini 智能体。
 - `01:00` **Gemini AI 正进行一次类似 Muse 的智能体化改造**（原文：Gemini AI is getting a Muse-like agentic makeover） — *The Verge* · [阅读原文](https://www.theverge.com/tech/1055733/google-gemini-ai-agent)
   - Google 正在对 Gemini 进行大幅改造，使其外观与功能更像 Meta Muse 这类热门 AI 智能体，此举带有几分追赶意味。虽然 Google 可以说今年早些时候凭令人印象深刻的 Gemini Spark 抢先于 Meta 推出 AI 智能体，但 Spark 最初被限制在 Google 的 AI Ultra 套餐内，也不像 Meta 免费的 Muse 那样引起轰动。
-- `00:50` **蓝云首席执行官 Jim Martindale 采访系列**（原文：Jim Martindale, CEO of BlueCloud – Interview Series） — *Unite.AI* · [阅读原文](https://www.unite.ai/jim-martindale-ceo-of-bluecloud-interview-series/)
-  - 吉姆·马丁达尔是蓝云的首席执行官，他带来了 25 多年的经验，领导和扩展专业服务和技术咨询组织。在加入蓝云之前，他领导了 Globant 在北美的企业平台业务，并在 Navint 合作伙伴的首席执行官担任了十多年，在那里他增加了业务的十倍。
-- `00:29` **对于 AutoBarista 设置的 SharkNinja Pilots Live Video 和语音 AI**（原文：SharkNinja Pilots Live Video and Voice AI for AutoBarista Setup） — *Unite.AI* · [阅读原文](https://www.unite.ai/sharkninja-pilots-live-video-and-voice-ai-for-autobarista-setup/)
-  - 在美国的 Select AutoBarista 客户将能够将智能手机摄像头指向他们的机器，并通过 Glimpse，下一个版本的 SharkNinjas 解盒智能体，在 2026 年 12 月 14 日周的限量试点中提出口头设置问题。Salesforce 于 12 月 14 日宣布与 SharkNinja 合作的项目，其功能嵌入了 SharkNinja 现有的移动支持助理。
-- `00:27` **戴尔建造了人工智能工厂。真正的斗争是谁经营它**（原文：Dell built the AI factory. The real battle is over who runs it） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/14/dell-built-the-ai-factory-the-real-battle-is-over-who-runs-it/)
-  - 当我在 5 月份在拉斯维加斯的戴尔科技世界与戴尔科技公司（Dell Technologies Inc.）产品营销高级副总裁 Jon Siegal 见面时，他将个人电脑描述为一个免费 token 生成器。
-- `00:23` **当人工智能开始运行你的业务部分时，谁真正控制着？**（原文：When AI Starts Running Parts of Your Business, Who’s Really in Control?） — *Unite.AI* · [阅读原文](https://www.unite.ai/enterprise-ai-governance-accountability/)
-  - 我认为现在每个首席执行官都应该问一个问题，它与人工智能的复杂性有着很少的关系。如果人工智能越来越多地参与您的业务的日常运营，您仍然可以自信地声称您控制它吗？这是一个几年前看起来有些荒谬的问题。我们与人工智能合作的大部分都涉及生成内容，总结信息，帮助人们更快地完成工作。
-- `00:19` **蒂姆·格兰特，TensorX 首席执行官面试系列**（原文：Tim Grant, CEO of TensorX – Interview Series） — *Unite.AI* · [阅读原文](https://www.unite.ai/tim-grant-ceo-of-tensorx-interview-series/)
-  - 蒂姆·格兰特是 TensorX 的首席执行官。他的职业生涯涵盖了金融技术和数字资产，他担任了 UBS，R3,SIX 数字交易所和 Galaxy Digital Europe 的职位。担任 TensorX 的执行董事长后，他进入了首席执行官的职位，为公司在主权人工智能方面的工作带来了监管市场基础设施建设的经验。TensorX 为开发人员和企业提供了开放权重模型的 AI 推理基础设施。
+- `00:50` **BlueCloud 首席执行官 Jim Martindale——访谈系列**（原文：Jim Martindale, CEO of BlueCloud – Interview Series） — *Unite.AI* · [阅读原文](https://www.unite.ai/jim-martindale-ceo-of-bluecloud-interview-series/)
+  - Jim Martindale 是 BlueCloud 的首席执行官，拥有超过 25 年领导与扩展专业服务及技术咨询机构的经验。加入 BlueCloud 前，他负责 Globant 在北美的企业平台业务，并在 Navint Partners 担任 CEO 十余年，期间将业务规模扩大了十倍。
+- `00:29` **SharkNinja 试点用实时视频与语音 AI 辅助 AutoBarista 设置**（原文：SharkNinja Pilots Live Video and Voice AI for AutoBarista Setup） — *Unite.AI* · [阅读原文](https://www.unite.ai/sharkninja-pilots-live-video-and-voice-ai-for-autobarista-setup/)
+  - 美国部分 AutoBarista 用户将可以把智能手机摄像头对准机器，通过 Glimpse 用语音提出设置问题——Glimpse 是 SharkNinja「开箱智能体」的下一代版本，试点将于 2026 年 12 月 14 日当周启动。Salesforce 于 12 月 14 日宣布与 SharkNinja 合作该项目，相关能力已嵌入 SharkNinja 现有的移动支持助手。
+- `00:27` **戴尔建好了 AI 工厂，真正的争夺战在于谁来运营它**（原文：Dell built the AI factory. The real battle is over who runs it） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/14/dell-built-the-ai-factory-the-real-battle-is-over-who-runs-it/)
+  - 今年 5 月，我在拉斯维加斯的戴尔科技世界大会上采访了戴尔科技高级产品营销副总裁 Jon Siegal，他把个人电脑形容为一台「免费的令牌生成器」。
+- `00:23` **当 AI 开始接管业务的部分环节，谁才是真正掌控者？**（原文：When AI Starts Running Parts of Your Business, Who’s Really in Control?） — *Unite.AI* · [阅读原文](https://www.unite.ai/enterprise-ai-governance-accountability/)
+  - 我认为每位 CEO 当下都应该问自己一个问题，而出人意料的是，它与 AI 的复杂程度关系不大。如果 AI 越来越多地参与到业务的日常运营中，你还能自信地说自己掌控着局面吗？几年之前，这个问题还显得有些荒谬——当时我们用 AI 做的主要是生成内容、汇总信息，帮助人们稍稍加快工作速度。
+- `00:19` **TensorX 首席执行官 Tim Grant——访谈系列**（原文：Tim Grant, CEO of TensorX – Interview Series） — *Unite.AI* · [阅读原文](https://www.unite.ai/tim-grant-ceo-of-tensorx-interview-series/)
+  - Tim Grant 是 TensorX 的首席执行官。他的职业生涯横跨金融科技与数字资产，曾在瑞银（UBS）、R3、SIX Digital Exchange 和 Galaxy Digital Europe 任职。在担任 TensorX 执行董事长后，他转任 CEO，把为受监管市场搭建基础设施的经验带入公司的主权 AI 业务。TensorX 为部署开放权重模型的开发者与企业提供 AI 推理基础设施。
 - `00:07` **DeepSeek V4.1-Flash-1214 更新通过并行工具调用与更强的计算机控制能力提升智能体速度**（原文：DeepSeek's V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control） — *The Decoder* · [阅读原文](https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/)
   - DeepSeek 正在为 V4.1-Flash 增加并行工具调用，称其可帮助智能体大幅更快地完成任务。尽管基准分数大幅跃升，该模型仍明显落后于领先的闭源模型，且差距甚至可能略有扩大。但在某些情况下，DeepSeek 的价格仍远低于西方竞争对手。
 - `00:03` **Keyfactor 为 AgileSec 新增后量子就绪仪表板**（原文：Keyfactor Adds Post-Quantum Readiness Dashboard to AgileSec） — *Unite.AI* · [阅读原文](https://www.unite.ai/keyfactor-adds-post-quantum-readiness-dashboard-to-agilesec/)
@@ -6310,13 +6328,13 @@
 - `00:04` **只有重量量化**（原文：Weight-Only Quantization） — *ML Mastery* · [阅读原文](https://machinelearningmastery.com/weight-only-quantization/)
   - 这篇文章的概述分为五部分；它们是：• 非对称的亲密定量化 • PyTorch 的训练后定量化 • GPTQ 和 AWQ • GGUF 的模型定量化 • 重量仅定量化的评估注：本文中的代码示例使用 TorchAO，需要 CUDA 支持的 PyTorch 安装。
 
-## 2026-11-14（周六）· 29 条
+## 2026-11-14（周六）· 26 条
 
 **当日要点**
 
 - `06:43` **黄仁勋的离职在人工智能创业融资中造成了巨大突破，VC 和创始人表示** — *TechCrunch*
-- `03:37` **创业公司 LangChain 的 AI 智能体达到了 30 亿美元的估值** — *TechCrunch*
 - `23:00` **解雇 Sam Altman 的 OpenAI 董事会成员说，我们仍然不能信任 AI 首席执行官** — *The Verge*
+- `04:45` **ChatGPT 钱包允许 OpenAI 的点智能体为您购买** — *The Verge*
 
 **全部资讯**
 
@@ -6372,31 +6390,25 @@
   - 2026 年 11 月 13 日，Decagon 宣布，Hertz 将加入其个人智能体门户端的试点项目，该项目将允许租户要求 Meta 的 Muse 更改或延长现有预订，并在同一个对话中获得确认结果。连接将使用 Poppy，Meta 的实现开放的个人智能体协议，将 Muse 与 Hertzs 的人工智能预订和客户支持平台联系起来。
 - `04:07` **黄仁勋的推翻可能可以追溯到 Nvidia 的风险性商业行为，而不是他的个人生活**（原文：Jensen Huang's ouster likely traces back to Nvidia's risky business practices more than his personal life） — *The Decoder* · [阅读原文](https://the-decoder.com/jensen-huangs-ouster-likely-traces-back-to-nvidias-risky-business-practices-more-than-his-personal-life/)
   - 据华尔街日报报报道，黄仁勋（Jensen Huang）很可能因为风险性商业行为而离开了 Nvidia，而不是因为其他任何事情。至少，这些做法使他成为内部敌人。该公司为云计算提供商提供了数十亿美元的财务保障，包括计划与 OpenAI 达成 2500 亿美元的交易。临时首席执行官兼当时的首席财务官 Colette Kress 试图控制风险，据报道 Huang 不喜欢这一点。
-- `03:37` **创业公司 LangChain 的 AI 智能体达到了 30 亿美元的估值**（原文：AI agent startup LangChain hits $3B valuation） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/13/ai-agent-startup-langchain-hits-3b-valuation/)
-  - 朗格链现在声称其模型和平台无神论智能体管理工具朗格斯密的 7,000 名客户。
-- `03:08` **Microsoft 365 在 24 小时工作后恢复了生命**（原文：Microsoft 365 Crawls Back to Life After a 24-Hour Outage） — *Wired* · [阅读原文](https://www.wired.com/story/microsoft-365-crawls-back-to-life-after-a-24-hour-outage/)
-  - 该公司表示，一个糟糕的更新，而不是网络攻击或人工智能，导致其世界各地的服务器崩。
-- `03:00` **微资助如何帮助工程师建立可信的 AI**（原文：How Microcredentials Help Engineers Build Trustworthy AI） — *IEEE Spectrum AI* · [阅读原文](https://spectrum.ieee.org/microcredentials-trustworthy-ai)
-  - 工程团队正在以惊人的速度努力整合人工智能，但他们正遇到一个巨大的新障碍：合规性问题。将高层次的人工智能伦理，治理和审计转化为日常运营工作流成为业界最困难的挑战之一。AI 道德指开发人员使用的原则来管理和运营工作流程。治理指组织对 AI 工作流程建立的规则和程序以及它们如何与组织数据交互。审计是评估和验证系统的过程，以确保安全，公平，透明和法律遵守。
 
 ## 信源分布
 
-- *Unite.AI* 1465 条 `████████████████████`
-- *SiliconANGLE* 310 条 `████`
-- *TechCrunch* 255 条 `███`
-- *The Decoder* 232 条 `███`
-- *The Verge* 153 条 `██`
-- *Wired* 84 条 `█`
+- *Unite.AI* 1467 条 `████████████████████`
+- *SiliconANGLE* 312 条 `████`
+- *TechCrunch* 256 条 `███`
+- *The Decoder* 233 条 `███`
+- *The Verge* 154 条 `██`
+- *Wired* 83 条 `█`
 - *InfoQ AI* 82 条 `█`
 - *Marktechpost* 79 条 `█`
-- *OpenAI* 72 条 `█`
+- *OpenAI* 73 条 `█`
 - *Simon Willison* 57 条 `█`
 - *Ars Technica* 47 条 `█`
 - *ML Mastery* 31 条 `█`
 - *NVIDIA Blog* 30 条 `█`
 - *MIT News AI* 28 条 `█`
 - *MIT Tech Review* 27 条 `█`
-- *IEEE Spectrum AI* 24 条 `█`
+- *IEEE Spectrum AI* 23 条 `█`
 - *Google Blog* 21 条 `█`
 - *Google DeepMind* 11 条 `█`
 
