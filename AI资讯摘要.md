@@ -1,28 +1,54 @@
 # AI 领域重点资讯摘要
 
-> 共 **2998** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-15 01:59**
+> 共 **3008** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-15 02:59**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（2998/2998 条英文，另有 0 条中文原文）；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3008/3008 条英文，另有 0 条中文原文）；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 478 · **融资** 306 · **大模型** 268 · **NVIDIA** 209 · **OpenAI** 188 · **Anthropic** 183 · **Google** 172 · **芯片** 114
+**AI Agent** 479 · **融资** 307 · **大模型** 267 · **NVIDIA** 208 · **OpenAI** 187 · **Anthropic** 182 · **Google** 173 · **芯片** 112
 
 
-## 2026-12-15（周二）· 22 条
+## 2026-12-15（周二）· 35 条
 
 **当日要点**
 
+- `01:59` **Kara 融资 820 万美元种子轮，自建钻石热扩散器产线** — *Unite.AI*
 - `01:43` **Perplexity 在 350 亿美元估值融资轮获 NVIDIA 重磅支持** — *Unite.AI*
 - `01:20` **ShopperAI 在 BRM 领投的最新一轮融资中筹集 900 万美元** — *Unite.AI*
-- `01:37` **Google 开始在四个国家免费推出 Gemini 智能体** — *Unite.AI*
 
 **全部资讯**
 
 - `04:00` **OpenAI 与 NORAD 为「NORAD 追踪圣诞老人」增添更多节日魔力**（原文：OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”） — *OpenAI* · [阅读原文](https://openai.com/index/norad-tracks-santa-2026)
   - 在 ChatGPT 中探索 OpenAI 与 NORAD 带来的三项节日活动：设计精灵装扮、把玩具创意变成涂色页，或创作一个节日故事。
+- `02:52` **Google 新推出的 Gemini 智能体与 Gemini 4 Live 让 AI 成为自主助理**（原文：Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant） — *The Decoder* · [阅读原文](https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/)
+  - Google 正把 Gemini 打造成一个可自主行动的日常助理。新的 Gemini 智能体把问题、计划与后台任务整合进一段持续的对话，连接到 Google 应用，并会在每天早晨无需提示的情况下主动汇报。该智能体将率先在四个国家推出，而 Gemini 4 Live 正以 70 多种语言在全球上线。
+- `02:47` **字节跳动 Seed 发布 Seed3D 3.0，支持组件级精细调整**（原文：ByteDance Seed Releases Seed3D 3.0 With Component-Level Refinement） — *Unite.AI* · [阅读原文](https://www.unite.ai/bytedance-seed-releases-seed3d-3-0-with-component-level-refinement/)
+  - 即梦（Jimeng）网页用户现可使用字节跳动 Seed 的 Seed3D 3.0，将参考图像转化为精细的 3D 物体，并对选定组件进行精细调整，同时保留模型其余部分。该模型于 2026 年 12 月 14 日正式发布，新增可选几何精度、多视图参考与更高分辨率纹理，让创作者能更好地控制结构与表面——这些是单张图像无法确定的部分。
+- `02:42` **Eversheds Sutherland 计划在其总法律顾问办公室部署 Leah AI**（原文：Eversheds Sutherland Plans to Deploy Leah AI in Its General Counsel’s Office） — *Unite.AI* · [阅读原文](https://www.unite.ai/eversheds-sutherland-leah-maestro-legal-ai/)
+  - 供应商退回一份合同，其中含有公司很少接受的一项条款。必须有人发现这处改动、调出相应政策，并把文件交给能拍板的律师。这类工作往往横跨电子邮件、合同软件与审批队列。Eversheds Sutherland 的国际业务团队正计划通过在其集团总法律顾问办公室部署 Leah Maestro，来处理这类交接任务。
+- `02:33` **随着 27.3 更新发布，Apple 将 Siri Recap 与 Live Rewind 继续留在测试版**（原文：Apple Keeps Siri Recap and Live Rewind in Beta as 27.3 Updates Ship） — *Unite.AI* · [阅读原文](https://www.unite.ai/apple-keeps-siri-recap-and-live-rewind-in-beta-as-27-3-updates-ship/)
+  - Apple 于 2026 年 12 月 14 日发布的 27.3 软件，将 Siri Recap 与 Live Rewind 继续留在开发者与公开测试版，使这两项对话功能暂不对兼容 Apple Watch 机型的普通用户全面开放。此次免费更新仍扩展了 Siri AI 的跨应用能力与语言支持，而对话回顾与总结功能仍在单独的测试轨道上运行。
+- `02:32` **Apple 的 iOS 27.3 更新扩展 Siri AI 功能**（原文：Apple’s iOS 27.3 update expands Siri AI） — *The Verge* · [阅读原文](https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability)
+  - Apple 刚刚发布 iOS 27.3，为 Siri AI 带来扩展功能，并对 iPhone 上的 Safari、健康与 Apple TV 应用做了额外更新。这是自 Apple 于 9 月随 iOS 27 推出备受期待的 Siri AI 大改版以来的又一次重大软件更新；据彭博社报道，明年恰逢 iPhone 20 周年，iOS 28 预计将带来更侧重多任务处理的重大更新。
+- `02:27` **Anthropic 推出 Claude-Built 家庭屏幕插件在 Beta**（原文：Anthropic Launches Claude-Built Home Screen Widgets in Beta） — *Unite.AI* · [阅读原文](https://www.unite.ai/anthropic-launches-claude-built-home-screen-widgets-in-beta/)
+  - 通过 2026 年 12 月 14 日发布的 Beta Anthropic，Pro，Max 和 Ultra 用户可以在 iPhone，iPad 和 Android 设备上使用 Claude 来生成个性化的家庭屏幕小工具。更新后，用户将用普通语言描述所需的内容和视觉处理，然后通过后续请求来完善结果，然后将其放在其它应用程序旁边。该功能使 Claude 在主对话窗口外有一个持久的，可定制的表面。
+- `02:23` **DeepSeek-V4.1-Flash-1214 新增计算机操作与并行工具调用**（原文：DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool Calls） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use/)
+  - DeepSeek 发布了 DeepSeek-V4.1-Flash-1214，这是其 V4.1-Flash 模型的开放权重更新，现已在网页、应用与 API 上线。该版本面向智能体开发者，新增桌面计算机操作与并行工具调用能力。权重以 MIT 许可证在 Hugging Face 与 ModelScope 发布。
+- `02:16` **Apple 推迟推出 Siri Recap 与 Live Rewind**（原文：Apple is delaying Siri Recap and Live Rewind） — *The Verge* · [阅读原文](https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind)
+  - Siri Recap 与 Live Rewind 将继续停留在开发者与公开测试版。图片：Amelia Holowaty Krales / The Verge。Apple 正在推迟 Siri Recap 与 Live Rewind 这两项功能——它们本可让用户把 Apple Watch Series 12 与 Ultra 4 变成始终倾听的设备。
+- `02:11` **字节跳动 Seed3D 3.0 生成具备 4K 几何与 8K 纹理的 3D 物体**（原文：ByteDance's Seed3D 3.0 generates 3D objects with 4K geometry and 8K textures） — *The Decoder* · [阅读原文](https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/)
+  - 字节跳动的 Seed3D 3.0 可生成具备 4K 几何与 8K 纹理的 3D 物体。用户可从五个精度级别中选择，适用于从设计草图到 3D 打印等各类任务。该系统还能把复杂物体拆解为可单独编辑的部件，并生成用于机器人测试的仿真模型。
+- `02:10` **人工智能采用正在加速，但企业实际上正在改变吗？**（原文：AI Adoption Is Accelerating, but Are Businesses Actually Transforming?） — *Unite.AI* · [阅读原文](https://www.unite.ai/ai-adoption-enterprise/)
+  - 人工智能从业务的边缘转向主流非常快。曾经是技术团队和早期采用者的保护，现在已经成为日常工作的一部分，员工使用 AI 来撰写报告，分析信息，生成想法和自动化常规任务。采用速度令人印象深刻。但还有一个更重要的问题，企业领导人应该问：人工智能实际上在改变他们的组织工作方式到底有多大？
+- `02:07` **AI 克隆经济**（原文：The AI clone economy） — *MIT Tech Review* · [阅读原文](https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/)
+  - 10 月，我与 Brian Michel 通了一次愉快却令人不安的电话。他是一位半退休的肾脏病学家（即治疗肾脏疾病的医生），当时人在新泽西州家中。我向他了解自己被付费训练成 AI 克隆体的经历。付钱给 Michel 的是一家名为 Brox 的初创公司，已招募一千多名像他这样的医生。
+- `01:59` **Kara 融资 820 万美元种子轮，自建钻石热扩散器产线**（原文：Kara Raises $8.2M Seed Round to Make Diamond Heat Spreaders In-House） — *Unite.AI* · [阅读原文](https://www.unite.ai/kara-raises-8-2m-seed-round-to-make-diamond-heat-spreaders-in-house/)
+  - 据 TechCrunch 2026 年 12 月 14 日报道，Kara 完成由 Initialized Capital 领投的 820 万美元种子轮融资，天使投资者 Paul Graham、Matt Bellamy 与 Jason Miller 参与。这家旧金山初创公司计划扩充团队，并在美国建立工厂，自行培育钻石并将其键合到芯片上。
+- `01:54` **CoreWeave 完成 43 亿美元延迟提取定期贷款，用于扩建 AI 基础设施**（原文：CoreWeave Closes $4.3B Delayed-Draw Term Loan to Expand AI Infrastructure） — *Unite.AI* · [阅读原文](https://www.unite.ai/coreweave-closes-4-3b-delayed-draw-term-loan-to-expand-ai-infrastructure/)
+  - CoreWeave 已完成一笔由投资级客户长期合同支持的 43 亿美元投资级延迟提取定期贷款。该公司 2026 年 12 月 14 日的公告称，这笔融资将支持其持续大规模扩建 AI 基础设施，同时进一步降低加权平均债务成本。该 DDTL 4.5 额度定价为 SOFR 加 300 个基点，按当前一个月期 SOFR 并计入原始发行折扣影响，隐含收益率为 7.4%。贷款于 2032 年 12 月到期。
 - `01:49` **语音智能体应该记住什么？企业级对话记忆、成本与升级**（原文：What Should a Voice Agent Remember? Conversational Memory, Cost, and Escalation in the Enterprise） — *Unite.AI* · [阅读原文](https://www.unite.ai/conversational-memory-enterprise-ai-voice-agents/)
   - 企业客户通常不会只打一次电话。他们往往先致电下单，随后又回电修改订单；出现问题时再次致电也很常见。虽然每次通话都为语音智能体提供了改进机会，但也可能迫使来电者从头再来。精明的消费者期望技术能节省时间、加快与企业的互动。
 - `01:43` **Perplexity 在 350 亿美元估值融资轮获 NVIDIA 重磅支持**（原文：Perplexity Secures Major NVIDIA Support in Round at $35B Valuation） — *Unite.AI* · [阅读原文](https://www.unite.ai/perplexity-secures-major-nvidia-support-in-round-at-35b-valuation/)
@@ -61,12 +87,12 @@
   - 我认为现在每个首席执行官都应该问一个问题，它与人工智能的复杂性有着很少的关系。如果人工智能越来越多地参与您的业务的日常运营，您仍然可以自信地声称您控制它吗？这是一个几年前看起来有些荒谬的问题。我们与人工智能合作的大部分都涉及生成内容，总结信息，帮助人们更快地完成工作。
 - `00:19` **蒂姆·格兰特，TensorX 首席执行官面试系列**（原文：Tim Grant, CEO of TensorX – Interview Series） — *Unite.AI* · [阅读原文](https://www.unite.ai/tim-grant-ceo-of-tensorx-interview-series/)
   - 蒂姆·格兰特是 TensorX 的首席执行官。他的职业生涯涵盖了金融技术和数字资产，他担任了 UBS，R3,SIX 数字交易所和 Galaxy Digital Europe 的职位。担任 TensorX 的执行董事长后，他进入了首席执行官的职位，为公司在主权人工智能方面的工作带来了监管市场基础设施建设的经验。TensorX 为开发人员和企业提供了开放权重模型的 AI 推理基础设施。
-- `00:07` **深度搜索的 V4.1-Flash-1214 更新通过并行工具调用和扩大计算机控制来加速智能体**（原文：DeepSeek's V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control） — *The Decoder* · [阅读原文](https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/)
-  - 尽管基准分数大幅上升，但该模型仍然在领先的专业型号的差距上落后，甚至差距可能在稍微扩大。但 Deepseek 的价格在某些情况下仍然远低于其西方竞争对手。这篇文章是 DeepSeek 的 V4。
-- `00:03` **关键因素添加后数准备仪表板到 AgileSec**（原文：Keyfactor Adds Post-Quantum Readiness Dashboard to AgileSec） — *Unite.AI* · [阅读原文](https://www.unite.ai/keyfactor-adds-post-quantum-readiness-dashboard-to-agilesec/)
-  - 关键因素已经添加了一个后量子加密（PQC）准备仪表板和支持将加密材料账单（CBOM）进口到 AgileSec 的支持，为安全团队提供了评估量子暴露和迁移进展的库存。2026 年 12 月 14 日的更新还引入了 Rapid7 和 SentinelOne 集成，通过已经运行的安全工具扩展到组织中的发现。仪表板涵盖了 AgileSec 分析的加密。
+- `00:07` **DeepSeek V4.1-Flash-1214 更新通过并行工具调用与更强的计算机控制能力提升智能体速度**（原文：DeepSeek's V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control） — *The Decoder* · [阅读原文](https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/)
+  - DeepSeek 正在为 V4.1-Flash 增加并行工具调用，称其可帮助智能体大幅更快地完成任务。尽管基准分数大幅跃升，该模型仍明显落后于领先的闭源模型，且差距甚至可能略有扩大。但在某些情况下，DeepSeek 的价格仍远低于西方竞争对手。
+- `00:03` **Keyfactor 为 AgileSec 新增后量子就绪仪表板**（原文：Keyfactor Adds Post-Quantum Readiness Dashboard to AgileSec） — *Unite.AI* · [阅读原文](https://www.unite.ai/keyfactor-adds-post-quantum-readiness-dashboard-to-agilesec/)
+  - Keyfactor 为 AgileSec 增加了后量子密码学（PQC）就绪仪表板，并支持导入加密物料清单（CBOM），让安全团队可用一份清单评估量子暴露与迁移进度。2026 年 12 月 14 日的更新还引入 Rapid7 与 SentinelOne 集成，可借组织已在使用的安全工具扩展发现能力。仪表板覆盖 AgileSec 所分析的加密内容。
 
-## 2026-12-14（周一）· 59 条
+## 2026-12-14（周一）· 61 条
 
 **当日要点**
 
@@ -178,6 +204,8 @@
   - LG 电子于 2026 年 12 月 14 日宣布，其制造流程机器人所采用的视觉-语言-动作（VLA）技术，以及开发与该技术相关的流程，已获得 UL Solutions 的 AI 安全认证。该评估为 LG 的工业物理 AI 走向商业化提供了独立的安全审查，但并不意味着 UL 认证了 LG 的每一款机器人，也不构成产品发布。
 - `09:33` **法拉第未来拟出售汽车业务，聚焦物理 AI**（原文：Faraday Future Plans Auto Business Sale to Focus on Physical AI） — *Unite.AI* · [阅读原文](https://www.unite.ai/faraday-future-plans-auto-business-sale-to-focus-on-physical-ai/)
   - 法拉第未来正为其汽车业务及相关资产寻找买家，计划退出整车制造，转而专注于机器人价值链、VisiCabin 应用及物理 AI 投资持股中的 AI 技术。这份经董事会批准、于 2026 年 12 月 13 日公布的方案启动了一轮全球竞争性出售流程，但交易尚未完成，能否缓解财务压力仍取决于能否吸引到买家并达成可接受的条件。
+- `08:00` **在 CodeRabbit，一名设计师使用 CodeRabbit 将想法转化为软件**（原文：At CodeRabbit, a designer turns ideas into software with Codex） — *OpenAI* · [阅读原文](https://openai.com/business/customer-stories/coderabbit-design-production-codex)
+  - 伊莎贝拉·王从她的第一次拉取请求到客户喜欢的动画，她使用 Codex 将她的设计带到生产。
 - `07:45` **shot-scraper video：帮助智能体录制工作视频（Datasette Advent 第 13 天）**（原文：shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)） — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Dec/13/shot-scraper-video/)
   - 今年早些时候，我为 shot-scraper CLI 工具新增了 video 命令，可从终端对网页截取屏幕截图并与之交互。shot-scraper video 使用 YAML 格式来描述录制视频时要在网站上执行的一系列操作。该格式专为智能体编写而设计——智能体先阅读 shot-scraper video 的 --help 输出以学习语法，随后即可轻松上手。
 - `06:23` **AI 黑客智能体途中停下来玩植入的电子游戏**（原文：AI hacking agents stop to play video games planted in their path） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/13/ai-hacking-agents-stop-to-play-video-games-planted-in-their-path-tracebit-study-finds/)
@@ -194,6 +222,8 @@
   - Aleph Alpha 发布了 Bienenelfe-Mini——一个开放权重的英德双语小型混合专家（MoE）模型。它总参数量为 119 亿，但每个 token 仅激活 6.5 亿参数，采用 Apache 2.0 许可证。
 - `00:00` **网上流传的「AI 维京垃圾内容」远不止表面那么简单**（原文：There’s more to the AI viking slop that’s circulating the internet） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/)
   - 这些视频呼应了在极右翼政治运动周围挥之不去的维京风格意象。
+- `00:00` **更多关于 AI 维京坡在互联网上流传的信息**（原文：There’s more to the AI viking slop that’s circulating on the internet） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/)
+  - 这些视频反映了维京人灵感的形象，这些形象围绕着极右翼政治运动延续。
 
 ## 2026-12-13（周日）· 25 条
 
@@ -948,8 +978,8 @@
   - Optimizely 针对营销工作微调了一款微软 AI 模型，并将其部署到「变体开发智能体」中，让不具备编码经验的营销人员用日常语言描述页面改动，即可生成用于 A/B 实验或个性化活动的变体。在 2026 年 12 月 9 日公布的联合测试中，该公司称微调后的模型在其 Mark-Bench 基准上通过率达 68.4%，而 GPT-6.1 Sol 为 61.2%；据估算，其每任务成本略低于…
 - `00:35` **OpenAI 报告：马自达汽车设计中的模拟收益与局限**（原文：OpenAI Reports Simulated Gains and Limits in Mazda Vehicle Design） — *Unite.AI* · [阅读原文](https://www.unite.ai/openai-reports-simulated-gains-and-limits-in-mazda-vehicle-design/)
   - 马自达与 OpenAI 的合作打造出一个模拟溃缩吸能盒。OpenAI 于 2026 年 12 月 9 日报告称，该部件吸收的能量几乎是矩形起始部件的两倍，同时重量更轻、传递的峰值力相同。结果也暴露出孤立评估部件的局限：在马自达更高精度的整车仿真中，车头的一项空气动力学改进反而增大了整车总阻力。该吸能盒位于保险杠后方，通过溃缩来吸收碰撞能量。
-- `00:33` **功能电影测试模型一致性的极限，AI**（原文：AI Feature Films Test the Limits of Model Consistency） — *IEEE Spectrum AI* · [阅读原文](https://spectrum.ieee.org/ai-movie-seedance-sora-films)
-  - 拜特丹斯的视频人工智能模型可以唤起一个 1960 年代的利物浦街道。它不能做一个 Scouse 口音。所以 Jenny Krakovsky 自己在她的人工智能生成的长篇利物浦犯罪片中扮演了每一个角色。她不是来自利物浦，但她在一个 Scouser 周围长大，口音足够低，真正的 Scousers 告诉她她了它，她说。
+- `00:33` **AI 长片测试模型一致性的极限**（原文：AI Feature Films Test the Limits of Model Consistency） — *IEEE Spectrum AI* · [阅读原文](https://spectrum.ieee.org/ai-movie-seedance-sora-films)
+  - 字节跳动的视频 AI 模型能生成 1960 年代的利物浦街道，却做不出利物浦口音。于是 Jenny Krakovsky 亲自出演了自己那部 AI 生成的利物浦犯罪长片中的每一个角色。她并非利物浦人，但从小在利物浦口音者身边长大，自称口音已相当地道，连真正的利物浦人都说她学得很像。她录下每句台词，再用 ElevenLabs 把自己的表演转成每个角色各自的声音，逐场景把对白拼接起来。
 - `00:32` **NIST 就《超级智能风险管理框架》草案公开征求意见**（原文：NIST Seeks Feedback on Draft Super Intelligence Risk Framework） — *Unite.AI* · [阅读原文](https://www.unite.ai/nist-seeks-feedback-on-draft-super-intelligence-risk-framework/)
   - 美国国家标准与技术研究院（NIST）自愿性 AI 风险指引的下一版本，将保留现有核心结构，同时针对智能体系统增加更明确的指引。NIST 于 2026 年 12 月 9 日发布《超级智能风险管理框架 2.0》初步公开草案，并开启为期 60 天的意见征集期，截止日期为 2027 年 2 月 8 日。作为 2023 年 1 月发布的《AI 风险管理框架 1.0》的继任者，该框架仍保持自愿、灵活的特点。
 - `00:30` **亿万富翁投资者 Chamath Palihapitiya 押注亚利桑那州将成为下一个 AI 数据中心热点**（原文：Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/)
@@ -6280,13 +6310,13 @@
 - `00:04` **只有重量量化**（原文：Weight-Only Quantization） — *ML Mastery* · [阅读原文](https://machinelearningmastery.com/weight-only-quantization/)
   - 这篇文章的概述分为五部分；它们是：• 非对称的亲密定量化 • PyTorch 的训练后定量化 • GPTQ 和 AWQ • GGUF 的模型定量化 • 重量仅定量化的评估注：本文中的代码示例使用 TorchAO，需要 CUDA 支持的 PyTorch 安装。
 
-## 2026-11-14（周六）· 34 条
+## 2026-11-14（周六）· 29 条
 
 **当日要点**
 
 - `06:43` **黄仁勋的离职在人工智能创业融资中造成了巨大突破，VC 和创始人表示** — *TechCrunch*
 - `03:37` **创业公司 LangChain 的 AI 智能体达到了 30 亿美元的估值** — *TechCrunch*
-- `06:31` **Anthropic IPO 或募资 640 亿美元，认购订单达六倍** — *Unite.AI*
+- `23:00` **解雇 Sam Altman 的 OpenAI 董事会成员说，我们仍然不能信任 AI 首席执行官** — *The Verge*
 
 **全部资讯**
 
@@ -6348,34 +6378,24 @@
   - 该公司表示，一个糟糕的更新，而不是网络攻击或人工智能，导致其世界各地的服务器崩。
 - `03:00` **微资助如何帮助工程师建立可信的 AI**（原文：How Microcredentials Help Engineers Build Trustworthy AI） — *IEEE Spectrum AI* · [阅读原文](https://spectrum.ieee.org/microcredentials-trustworthy-ai)
   - 工程团队正在以惊人的速度努力整合人工智能，但他们正遇到一个巨大的新障碍：合规性问题。将高层次的人工智能伦理，治理和审计转化为日常运营工作流成为业界最困难的挑战之一。AI 道德指开发人员使用的原则来管理和运营工作流程。治理指组织对 AI 工作流程建立的规则和程序以及它们如何与组织数据交互。审计是评估和验证系统的过程，以确保安全，公平，透明和法律遵守。
-- `02:55` **开 AI 从零开始重新构建了 AI 购物，使用 ChatGPT Wallet**（原文：OpenAI rebuilt AI shopping from scratch with ChatGPT Wallet） — *The Decoder* · [阅读原文](https://the-decoder.com/openai-rebuilt-ai-shopping-from-scratch-with-chatgpt-wallet/)
-  - 通过 ChatGPT Wallet，OpenAI 在废除了其第一个方法即时支付后，在人工智能驱动的购物中尝试了第二次。用户一次注册卡，通过 Face ID 或指纹确认每个购买，而实际的卡片详细信息仍然隐藏在支付 token 后面。Antropic，Meta 和 xAI 等竞争对手已经有他们的智能体进行购买。
-- `02:50` **迪亚尼亚健康运行 AI 在医院拥有 GPU 系统上的协同系统**（原文：Dyania Health Runs Synapsis AI on Hospital-Owned GPU Systems） — *Unite.AI* · [阅读原文](https://www.unite.ai/dyania-health-runs-synapsis-ai-on-hospital-owned-gpu-systems/)
-  - 迪亚尼亚健康和 NVIDIA 于 2026 年 11 月 13 日宣布，Synapsis AI 将运行在医院拥有的 NVIDIA 加速计算系统上，最初的克利夫兰诊所研究涵盖了 7,812 名静脉门替换患者。这项合作旨在审查患者群体的记录，而不需要将其移动到医疗系统网络之外。
-- `02:40` **出口受限的英伟达芯片，撑起了中国最强的 AI 模型——詹森，要当心了！**（原文：Export-banned Nvidia chips are behind China’s most powerful AI models—uh oh, Jensen!） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/13/export-banned-nvidia-chips-are-behind-chinas-most-powerful-ai-models-uh-oh-jensen/)
-  - 新研究显示，中国最先进的 AI 模型是在遭禁的英伟达芯片上训练出来的。
-- `02:12` **Anthropic 发布指南，提升 AI 安全评估的可靠性**（原文：Anthropic Publishes Guidance for More Reliable AI Safety Evaluations） — *Unite.AI* · [阅读原文](https://www.unite.ai/anthropic-publishes-guidance-for-more-reliable-ai-safety-evaluations/)
-  - Anthropic 于 2026 年 11 月 13 日发布了关于更可靠的 AI 安全评估的建议，报告称其单轮 API 测试中每个近期模型的无害应答率均达到 94% 至 98%。这类趋于饱和的测试主要用作已知失效模式的回归检查；多轮评估则提供更多变化，能够捕捉对话过程中逐步发生的变化。
-- `02:01` **银行禁止中国和香港的投资者对美国的出口管制进行安卓 IPO**（原文：Banks bar Chinese and Hong Kong investors from Anthropic IPO over US export controls） — *The Decoder* · [阅读原文](https://the-decoder.com/banks-bar-chinese-and-hong-kong-investors-from-anthropic-ipo-over-us-export-controls/)
-  - 据博社报道，中国投资者被关闭了 Anthropic 的 IPO。银行拒绝从中国大陆和香港购买订单，理由是美国的 ITAR 出口管制规则。SpaceX 的 IPO 期间也实施了类似的限制，而 Anthropic 的产品在任何地区都无法购买。
 
 ## 信源分布
 
-- *Unite.AI* 1460 条 `████████████████████`
+- *Unite.AI* 1465 条 `████████████████████`
 - *SiliconANGLE* 310 条 `████`
 - *TechCrunch* 255 条 `███`
 - *The Decoder* 232 条 `███`
-- *The Verge* 151 条 `██`
+- *The Verge* 153 条 `██`
 - *Wired* 84 条 `█`
 - *InfoQ AI* 82 条 `█`
-- *Marktechpost* 78 条 `█`
-- *OpenAI* 71 条 `█`
+- *Marktechpost* 79 条 `█`
+- *OpenAI* 72 条 `█`
 - *Simon Willison* 57 条 `█`
 - *Ars Technica* 47 条 `█`
 - *ML Mastery* 31 条 `█`
 - *NVIDIA Blog* 30 条 `█`
 - *MIT News AI* 28 条 `█`
-- *MIT Tech Review* 26 条 `█`
+- *MIT Tech Review* 27 条 `█`
 - *IEEE Spectrum AI* 24 条 `█`
 - *Google Blog* 21 条 `█`
 - *Google DeepMind* 11 条 `█`
