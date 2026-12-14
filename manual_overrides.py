@@ -4439,6 +4439,13 @@ TITLE_OVERRIDES = {
     'Kakao Unveils Toktok Baksa AI Agent for KakaoTalk and PC Web': 'Kakao 推出 Toktok Baksa AI 智能体，可在 KakaoTalk 与 PC 网页版中使用',
     'Korea Eximbank Plans ₩20B Direct Investment in DEEPX for AI Chips': '韩国进出口银行拟向 AI 芯片企业 DEEPX 直接投资 200 亿韩元',
     'Amodei Says No Anthropic Model Is Too Dangerous to Release': '阿莫迪称 Anthropic 没有任何模型危险到不能发布',
+    'Advokatfirman Fylgia Plans Firmwide Harvey Rollout After Pilot': '律所 Advokatfirman Fylgia 试点后拟在全所推广 Harvey',
+    'SERES Launches AIROB to Extend Vehicle Engineering Into Physical AI': '赛力斯推出 AIROB，将汽车工程延伸至物理 AI',
+    'Black Box Secures Expanded Hyperscaler Order for US Data Center': 'Black Box 获得美国数据中心超大规模云厂商追加订单',
+    'DNP and ATOM Sign MOU for Japanese Humanoid Robot Development': '大日本印刷与 ATOM 签署谅解备忘录，合作开发日本人形机器人',
+    'Constl Secures About $60M in Equity to Expand AI-Ready Networks': 'Constl 获得约 6000 万美元股权融资，扩建 AI 就绪网络',
+    'Gain Announces $150M Minority Investment to Fund AI and US Expansion': 'Gain 宣布获 1.5 亿美元少数股权投资，用于 AI 与美国扩张',
+    'SK Telecom to Launch A.ll AI Agent With Phone and Text Access': 'SK 电讯将推出 A.ll AI 智能体，支持电话与短信接入',
 }
 
 SUMMARY_OVERRIDES = {
@@ -8874,4 +8881,11 @@ SUMMARY_OVERRIDES = {
     'Kakao Unveils Toktok Baksa AI Agent for KakaoTalk and PC Web': 'Kakao 及其联盟于 2026 年 12 月 14 日推出 Toktok Baksa——一款可在 KakaoTalk 内部、以及通过 PC 网页版运行的 AI 智能体，无需单独安装应用。韩国科学技术信息部的一份公告显示，发布活动于当天韩国时间下午 2 点举行，公众可于 2026 年 12 月 15 日上午 10 点（韩国时间）开始使用。Toktok Baksa 是 Kakao 参与政府支持的 Moduui AI 计划的项目，同期还有 SKT 与 KT 的服务。',
     'Korea Eximbank Plans ₩20B Direct Investment in DEEPX for AI Chips': '韩国进出口银行于 2026 年 12 月 14 日表示，将向 DEEPX 直接投资 200 亿韩元，用于开发下一代端侧 AI 半导体并扩大出口。这笔投资使该行的 AI 融资从数据中心芯片与云服务，延伸至面向机器人和工业设备的低功耗元器件。DEEPX 的低功耗芯片业务主打端侧 AI——计算在设备本地完成，而非将工作负载发往外部服务器或云端。',
     'Amodei Says No Anthropic Model Is Too Dangerous to Release': '在 CBS News 于 2026 年 12 月 13 日播出的《60 分钟》访谈中，被问及 Anthropic 是否造出过危险或不可预测到不宜发布的模型时，CEO 达里奥·阿莫迪回答「没有」。这一回答把焦点转向 Anthropic 对尚未发布系统的判断——此前该公司曾披露，对评估「模型 7」（Model 7）的把握有所下降。阿莫迪表示，发布决策既考量模型能力，也考量 Anthropic 所能掌握的关于其行为的全部信息。',
+    'Advokatfirman Fylgia Plans Firmwide Harvey Rollout After Pilot': '斯德哥尔摩商业律所 Advokatfirman Fylgia 正将其全体律师与业务支持人员迁至 Harvey 的法律 AI 平台，全面过渡计划于 2027 年 1 月完成。Harvey 于 2026 年 12 月 14 日宣布此次扩张，此前 Fylgia 已开始使用该平台处理法律事务。该决定源于一次结构化评估：Fylgia 在真实案件中将 Harvey 与其原有法律 AI 工具进行对照测试。',
+    'SERES Launches AIROB to Extend Vehicle Engineering Into Physical AI': '赛力斯（SERES）于 2026 年 12 月 14 日推出 AIROB，创立了一个物理 AI 品牌，将其智能汽车工程能力延伸至面向真实世界任务的机器人。公司计划于 2026 年 12 月 17 日发布首款消费级四足机器人，因此该产品属于未来发布，而非本次品牌推出的一部分。该名称结合 AI 与 robot（机器人），表达赛力斯以人工智能为核心、以机器人为物理载体的思路。',
+    'Black Box Secures Expanded Hyperscaler Order for US Data Center': '该公司宣布，Black Box 已从一家未具名的全球超大规模云厂商处获得价值超过 5 亿美元的订单，用于美国一个大型数据中心基础设施项目。其中仅部分为新增业务：约 2 亿美元是将此前已计入 Black Box 在手订单的临时订单与授权转为正式订单，另有超过 3 亿美元为全新业务。',
+    'DNP and ATOM Sign MOU for Japanese Humanoid Robot Development': '大日本印刷（DNP）与人形机器人初创公司 ATOM 签署协议，将面向制造、物流、零售及商业设施联合开发日本本土人形机器人。这份 2026 年 12 月 14 日的谅解备忘录涵盖物理 AI（即感知并判断真实世界状况、通过机器人采取行动的系统），以及机器人零部件与安全领域；示范应用与商业化仍在联合研究中。',
+    'Constl Secures About $60M in Equity to Expand AI-Ready Networks': 'Constl 从 360 ONE Asset 获得约 6000 万美元股权融资，用于扩建其覆盖全印度的光纤网络，服务超大规模云厂商、数据中心运营商与云平台。这家 Space World Group 子公司在 2026 年 12 月 14 日的公告中表示，随着 AI 应用的数据密度不断提升，该笔资金将支持数字基础设施枢纽之间的高容量、低时延链路。',
+    'Gain Announces $150M Minority Investment to Fund AI and US Expansion': '私募市场情报公司 Gain 即将从私募股权公司 Great Hill Partners 处获得约 1.5 亿美元的战略少数股权投资，资金将用于美国扩张与 AI 开发。Gain 于 2026 年 12 月 14 日宣布该项投资，交易仍需满足惯常的交割条件。联合创始人 Nicola Ebmeyer 与 Frister Haveman 将继续以联席 CEO 身份领导公司，并保留重要股东地位。',
+    'SK Telecom to Launch A.ll AI Agent With Phone and Text Access': 'SK 电讯将于 2026 年 12 月 15 日通过普通电话与短信提供其 A.ll AI 智能体，用户无需安装应用或注册即可提问。该运营商于 2026 年 12 月 14 日宣布此项服务，电话接入不受用户所属移动运营商限制，同一 AI 也通过移动应用与 PC 网页端提供。A.ll 是该运营商 A. 的改版升级。',
 }

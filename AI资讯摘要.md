@@ -1,26 +1,40 @@
 # AI 领域重点资讯摘要
 
-> 共 **2991** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-14 14:05**
+> 共 **2996** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-14 17:05**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（2991/2991 条英文，另有 0 条中文原文）；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（2996/2996 条英文，另有 0 条中文原文）；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 469 · **融资** 303 · **大模型** 271 · **NVIDIA** 212 · **OpenAI** 195 · **Anthropic** 184 · **Google** 172 · **芯片** 114
+**AI Agent** 469 · **融资** 303 · **大模型** 271 · **NVIDIA** 212 · **OpenAI** 194 · **Anthropic** 184 · **Google** 171 · **芯片** 114
 
 
-## 2026-12-14（周一）· 16 条
+## 2026-12-14（周一）· 23 条
 
 **当日要点**
 
 - `03:15` **Anthropic 调查发现：人们担心自己会丧失独立思考能力** — *The Decoder*
 - `12:03` **阿莫迪称 Anthropic 没有任何模型危险到不能发布** — *Unite.AI*
-- `03:33` **Claude 用户最大的诉求是 AI 安全** — *TechCrunch*
+- `14:42` **Constl 获得约 6000 万美元股权融资，扩建 AI 就绪网络** — *Unite.AI*
 
 **全部资讯**
 
+- `16:27` **律所 Advokatfirman Fylgia 试点后拟在全所推广 Harvey**（原文：Advokatfirman Fylgia Plans Firmwide Harvey Rollout After Pilot） — *Unite.AI* · [阅读原文](https://www.unite.ai/advokatfirman-fylgia-plans-firmwide-harvey-rollout-after-pilot/)
+  - 斯德哥尔摩商业律所 Advokatfirman Fylgia 正将其全体律师与业务支持人员迁至 Harvey 的法律 AI 平台，全面过渡计划于 2027 年 1 月完成。Harvey 于 2026 年 12 月 14 日宣布此次扩张，此前 Fylgia 已开始使用该平台处理法律事务。该决定源于一次结构化评估：Fylgia 在真实案件中将 Harvey 与其原有法律 AI 工具进行对照测试。
+- `15:45` **赛力斯推出 AIROB，将汽车工程延伸至物理 AI**（原文：SERES Launches AIROB to Extend Vehicle Engineering Into Physical AI） — *Unite.AI* · [阅读原文](https://www.unite.ai/seres-launches-airob-to-extend-vehicle-engineering-into-physical-ai/)
+  - 赛力斯（SERES）于 2026 年 12 月 14 日推出 AIROB，创立了一个物理 AI 品牌，将其智能汽车工程能力延伸至面向真实世界任务的机器人。公司计划于 2026 年 12 月 17 日发布首款消费级四足机器人，因此该产品属于未来发布，而非本次品牌推出的一部分。该名称结合 AI 与 robot（机器人），表达赛力斯以人工智能为核心、以机器人为物理载体的思路。
+- `14:58` **Black Box 获得美国数据中心超大规模云厂商追加订单**（原文：Black Box Secures Expanded Hyperscaler Order for US Data Center） — *Unite.AI* · [阅读原文](https://www.unite.ai/black-box-secures-expanded-hyperscaler-order-for-us-data-center/)
+  - 该公司宣布，Black Box 已从一家未具名的全球超大规模云厂商处获得价值超过 5 亿美元的订单，用于美国一个大型数据中心基础设施项目。其中仅部分为新增业务：约 2 亿美元是将此前已计入 Black Box 在手订单的临时订单与授权转为正式订单，另有超过 3 亿美元为全新业务。
+- `14:56` **大日本印刷与 ATOM 签署谅解备忘录，合作开发日本人形机器人**（原文：DNP and ATOM Sign MOU for Japanese Humanoid Robot Development） — *Unite.AI* · [阅读原文](https://www.unite.ai/dnp-and-atom-sign-mou-for-japanese-humanoid-robot-development/)
+  - 大日本印刷（DNP）与人形机器人初创公司 ATOM 签署协议，将面向制造、物流、零售及商业设施联合开发日本本土人形机器人。这份 2026 年 12 月 14 日的谅解备忘录涵盖物理 AI（即感知并判断真实世界状况、通过机器人采取行动的系统），以及机器人零部件与安全领域；示范应用与商业化仍在联合研究中。
+- `14:42` **Constl 获得约 6000 万美元股权融资，扩建 AI 就绪网络**（原文：Constl Secures About $60M in Equity to Expand AI-Ready Networks） — *Unite.AI* · [阅读原文](https://www.unite.ai/constl-secures-about-60m-in-equity-to-expand-ai-ready-networks/)
+  - Constl 从 360 ONE Asset 获得约 6000 万美元股权融资，用于扩建其覆盖全印度的光纤网络，服务超大规模云厂商、数据中心运营商与云平台。这家 Space World Group 子公司在 2026 年 12 月 14 日的公告中表示，随着 AI 应用的数据密度不断提升，该笔资金将支持数字基础设施枢纽之间的高容量、低时延链路。
+- `14:40` **Gain 宣布获 1.5 亿美元少数股权投资，用于 AI 与美国扩张**（原文：Gain Announces $150M Minority Investment to Fund AI and US Expansion） — *Unite.AI* · [阅读原文](https://www.unite.ai/gain-announces-150m-minority-investment-to-fund-ai-and-us-expansion/)
+  - 私募市场情报公司 Gain 即将从私募股权公司 Great Hill Partners 处获得约 1.5 亿美元的战略少数股权投资，资金将用于美国扩张与 AI 开发。Gain 于 2026 年 12 月 14 日宣布该项投资，交易仍需满足惯常的交割条件。联合创始人 Nicola Ebmeyer 与 Frister Haveman 将继续以联席 CEO 身份领导公司，并保留重要股东地位。
+- `14:15` **SK 电讯将推出 A.ll AI 智能体，支持电话与短信接入**（原文：SK Telecom to Launch A.ll AI Agent With Phone and Text Access） — *Unite.AI* · [阅读原文](https://www.unite.ai/sk-telecom-to-launch-a-ll-ai-agent-with-phone-and-text-access/)
+  - SK 电讯将于 2026 年 12 月 15 日通过普通电话与短信提供其 A.ll AI 智能体，用户无需安装应用或注册即可提问。该运营商于 2026 年 12 月 14 日宣布此项服务，电话接入不受用户所属移动运营商限制，同一 AI 也通过移动应用与 PC 网页端提供。A.ll 是该运营商 A. 的改版升级。
 - `13:40` **Kakao 推出 Toktok Baksa AI 智能体，可在 KakaoTalk 与 PC 网页版中使用**（原文：Kakao Unveils Toktok Baksa AI Agent for KakaoTalk and PC Web） — *Unite.AI* · [阅读原文](https://www.unite.ai/kakao-unveils-toktok-baksa-ai-agent-for-kakaotalk-and-pc-web/)
   - Kakao 及其联盟于 2026 年 12 月 14 日推出 Toktok Baksa——一款可在 KakaoTalk 内部、以及通过 PC 网页版运行的 AI 智能体，无需单独安装应用。韩国科学技术信息部的一份公告显示，发布活动于当天韩国时间下午 2 点举行，公众可于 2026 年 12 月 15 日上午 10 点（韩国时间）开始使用。
 - `13:35` **韩国进出口银行拟向 AI 芯片企业 DEEPX 直接投资 200 亿韩元**（原文：Korea Eximbank Plans ₩20B Direct Investment in DEEPX for AI Chips） — *Unite.AI* · [阅读原文](https://www.unite.ai/korea-eximbank-plans-20b-direct-investment-in-deepx-for-ai-chips/)
@@ -5873,7 +5887,7 @@
 - `00:00` **NVIDIA 宣布 Rubin HPC 一个新的 GPU 来加速科学，工程和分析智能体**（原文：NVIDIA Announces Rubin HPC — A New GPU to Accelerate Agents for Science, Engineering and Analytics） — *NVIDIA Blog* · [阅读原文](https://blogs.nvidia.com/blog/rubin-hpc/)
   - 今天在 SC26 上宣布，NVIDIA Rubin HPC 是 NVIDIA Vera Rubin 平台中的新 GPU，旨在加速对科学，工程和分析工作流程的模拟和数据处理。随着智能体帮助科学家和工程师探索更多候选材料，分子和设计，他们依赖模拟来测试这些想法并指导他们的下一步。鲁宾 HPC 将加速这些模拟，缩短从探索到科学发现和工业设计的路径。
 
-## 2026-11-16（周一）· 95 条
+## 2026-11-16（周一）· 96 条
 
 **当日要点**
 
@@ -6011,6 +6025,8 @@
   - SAS 于 2026 年 11 月 16 日宣布与 Posit PBC 合作，将其临床研究技术与 Posit 的开源开发工具连接起来，最初是针对 SAS 和 R 组合的监管临床开发工作流。Posit 以前被称为 RStudio。
 - `16:00` **检测智能体工具允许 AI 智能体在运行应用程序中测试疑似缺陷**（原文：Detectify’s Agentic Tooling lets AI agents test suspected flaws in running applications） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/16/detectifys-agentic-tooling-lets-ai-agents-test-suspected-flaws-in-running-applications/)
   - 瑞典应用程序安全公司 Detectify AB 今天推出了 Agentic Tooling，这是一套旨在让组织自己的 AI 智能体测试是否可以在运行应用程序中利用疑似漏洞的工具。新的一款安全账本，也是该计划的一部分，旨在记录每个测试背后的证据。
+- `16:00` **我们的第一阶段的嵌入式评估**（原文：Our first phase of embedded assessments） — *OpenAI* · [阅读原文](https://openai.com/index/our-first-phase-of-embedded-assessments)
+  - OpenAI 开始与 Apollo Research，METR，Transluce 和 Goodfire 进行嵌入式评估，以独立评估模型配合，保障和监控系统。
 - `15:17` **Flagship Pioneering 在伦敦设立实验室，孵化 AI 原生公司**（原文：Flagship Pioneering Launches London Lab to Build AI-Native Companies） — *Unite.AI* · [阅读原文](https://www.unite.ai/flagship-pioneering-launches-london-lab-to-build-ai-native-companies/)
   - Flagship Pioneering 于 2026 年 11 月 16 日宣布，将在伦敦设立 Flagship Origination Lab, U.K.，初期投入 1 亿英镑。该实验室将构思、测试、资助并孵化 AI 原生平台公司，是 Flagship 在美国之外首个专门的公司创建单元。伦敦团队隶属于 Flagship Labs，将聚焦人类与行星健康及其他科学与技术前沿。
 - `15:08` **商家计划为日本流行文化商品的 AI-led 美国企业**（原文：Mercari Plans AI-Led US Venture for Japanese Pop Culture Goods） — *Unite.AI* · [阅读原文](https://www.unite.ai/mercari-plans-ai-led-us-venture-for-japanese-pop-culture-goods/)
@@ -6252,7 +6268,7 @@
 - `00:00` **黄仁勋和创始人童话故事的结局**（原文：Jensen Huang and the End of the Founder Fairy Tale） — *Wired* · [阅读原文](https://www.wired.com/story/jensen-huang-and-the-end-of-the-founder-fairy-tale/)
   - 这位前科技首席执行官痴迷于讲故事的力量，但他并没有摆脱性丑闻。
 
-## 2026-11-13（周五）· 41 条
+## 2026-11-13（周五）· 38 条
 
 **当日要点**
 
@@ -6338,24 +6354,18 @@
   - 深证券交易所的上市委员会于 2026 年 11 月 12 日清除了 xFusion Digital Technologies ChiNextIPO 申请，发现 AI 服务器制造商满足了发行，上市和披露要求。拟议的投资目标是计算基础设施，制造，研究和营业资本的 80 亿人民币。这一决定并没有完成 IPO。交易所的项目记录显示，2026 年 5 月 22 日接受，6 月 4 日开始查询，没有登记结果。
 - `17:45` **Google 发布了 Gemini 4 气：比 Gemini 3.8 快 2.5 倍**（原文：Google Releases Gemini 4 Hydrogen: 2.5x Faster Than Gemini 3.8 Flash） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/11/13/google-gemini-4-hydrogen/)
   - Google 发布了 Gemini 4 Hydrogen，一个用于编码和智能体工作的快速模型。Gemini 4 Hydrogen 是 Google DeepMind 的专有模型，用于日常智能体循环。它位于 Gemini 4Carbon 和 Gemini 4 Argon 的前沿模型以下。Google 称之为其每天的智能体工作流动驱动器。
-- `16:00` **盾牌帮助技术人员将遗留门户工作交给 OpenAI**（原文：Shield helps technicians hand off legacy portal work with OpenAI） — *OpenAI* · [阅读原文](https://openai.com/business/customer-stories/shield)
-  - 盾牌使用 OpenAI 来帮助 IT 技术人员在传统门户上完成工作。它的造智能体导航系统，以便技术人员能够专注于需要他们的判断力的问题。
-- `16:00` **我们的第一阶段的嵌入式评估**（原文：Our first phase of embedded assessments） — *OpenAI* · [阅读原文](https://openai.com/index/our-first-phase-of-embedded-assessments)
-  - OpenAI 开始与 Apollo Research，METR，Transluce 和 Goodfire 进行嵌入式评估，以独立评估模型配合，保障和监控系统。
-- `15:42` **Google 云是为了维持在 Kubernetes 上运行的空虚 AI 智能体的代价**（原文：Google Cloud takes aim at the cost of keeping idle AI agents running on Kubernetes） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/13/distributed-training-inference-google-s-agent-projects-kubeconna/)
-  - 库伯尼特斯已经成为分布式培训和推断的平台，但当它运行 AI 智能体大部分时间都在等待时，计算账单会发生什么呢？当智能体的容器或虚拟机保持配置时，客户支付等待以及工作。
 
 ## 信源分布
 
-- *Unite.AI* 1451 条 `████████████████████`
-- *SiliconANGLE* 311 条 `████`
+- *Unite.AI* 1458 条 `████████████████████`
+- *SiliconANGLE* 310 条 `████`
 - *TechCrunch* 258 条 `████`
 - *The Decoder* 232 条 `███`
 - *The Verge* 150 条 `██`
 - *Marktechpost* 82 条 `█`
 - *InfoQ AI* 82 条 `█`
 - *Wired* 82 条 `█`
-- *OpenAI* 72 条 `█`
+- *OpenAI* 71 条 `█`
 - *Simon Willison* 57 条 `█`
 - *Ars Technica* 46 条 `█`
 - *ML Mastery* 31 条 `█`
