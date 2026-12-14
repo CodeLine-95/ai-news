@@ -1,17 +1,17 @@
 # AI 领域重点资讯摘要
 
-> 共 **3000** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-14 20:01**
+> 共 **3001** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-14 22:13**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3000/3000 条英文，另有 0 条中文原文）；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3001/3001 条英文，另有 0 条中文原文）；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 472 · **融资** 303 · **大模型** 270 · **NVIDIA** 211 · **OpenAI** 194 · **Anthropic** 184 · **Google** 169 · **芯片** 113
+**AI Agent** 473 · **融资** 303 · **大模型** 270 · **NVIDIA** 210 · **OpenAI** 194 · **Anthropic** 183 · **Google** 168 · **芯片** 113
 
 
-## 2026-12-14（周一）· 36 条
+## 2026-12-14（周一）· 47 条
 
 **当日要点**
 
@@ -21,6 +21,32 @@
 
 **全部资讯**
 
+- `22:04` **一些黑客现在正在窃取数据，以便以后解锁它。公司正在重新考虑如何保护数据安全**（原文：Some Hackers Are Stealing Data Now to Unlock It Later. Companies Are Rethinking How to Keep It Safe） — *Unite.AI* · [阅读原文](https://www.unite.ai/ntt-ai-cybersecurity-post-quantum-encryption/)
+  - 当新技术出现时，它会带来一系列新的问题。我们经常试图通过延伸旧解决方案来解决这些问题。很快就意识到规则不适合相同。我们必须为一系列新的问题创建一套新的规则。人工智能领域的网络安全是最紧迫的例子之一。多年来，保护内部数据与保护城堡的方法相似。
+- `22:00` **Huskeys 推出 Alignment CAPTCHA，阻止 AI 智能体违反网站政策**（原文：Huskeys launches Alignment CAPTCHA to stop AI agents from breaking website policies） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/14/huskeys-launches-alignment-captcha-to-stop-ai-agents-from-breaking-website-policies/)
+  - 边缘安全初创公司 Huskeys Security Ltd. 今日推出 Alignment CAPTCHA——一项正在申请专利的技术，部署于其平台，旨在阻止第三方 AI 智能体采取违反网站政策的行动。与传统的验证码相反，这项新挑战设计为只由 AI 智能体来完成。
+- `22:00` **Bloom 发现：AI 智能体现已执行企业终端上超过一半的 shell 命令**（原文：AI agents now run more than half of shell commands on enterprise endpoints, Bloom finds） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/14/ai-agents-now-run-more-than-half-of-shell-commands-on-enterprise-endpoints-bloom-finds/)
+  - 端点安全初创公司 Bloom Security Inc. 今日发布的一份新报告发现，AI 智能体现在所保护的端点上执行的全部 shell 命令中，已占到一半以上。
+- `22:00` **Huskeys 希望网站为 AI 智能体设定行为准则**（原文：Huskeys Wants Websites to Set Ground Rules for AI Agents） — *Unite.AI* · [阅读原文](https://www.unite.ai/huskeys-alignment-captcha-ai-agent-policy/)
+  - 一个能比较航班的 AI 助理很有用，而一个会勾选「声明行李内容」复选框的 AI 助理，做的事情则截然不同。这两个动作可能发生在同一次预订流程中，代表同一位已登录的旅客。对航空公司而言，这种区分很重要——即便在助理看来，那只是页面上的两个常规步骤。Huskeys 推出了 Alignment CAPTCHA，这项功能让网站可以针对 AI 智能体的不同操作执行不同的规则。
+- `22:00` **2027 年的 AI 研究助理：大学将要求结果可复现**（原文：AI Research Assistants in 2027: Universities Will Demand Results They Can Reproduce） — *Unite.AI* · [阅读原文](https://www.unite.ai/ai-research-assistants-in-2027-universities-will-demand-results-they-can-reproduce/)
+  - 研究助理给出一份带有参考文献的精致答案。研究者顺着其中一条引用追查，却发现所引用的方法用了不同的数据集、不同的预处理步骤或不同的实验设置。答案来得很快，但要弄清它究竟意味着什么，却要耗掉整个下午。2027 年的研究型 AI 必须像缩短第一步一样，也缩短这第二步的耗时。
+- `21:51` **One Stop Systems 收购 Novi Space，拓展机载 AI 与卫星任务**（原文：One Stop Systems Buys Novi Space for Onboard AI and Satellite Missions） — *Unite.AI* · [阅读原文](https://www.unite.ai/one-stop-systems-buys-novi-space-for-onboard-ai-and-satellite-missions/)
+  - One Stop Systems 收购了 Novi Space，将其坚固型边缘计算业务拓展至机载 AI 处理与一体化卫星任务。公司在 2026 年 12 月 14 日的公告中称，基础收购价为 3200 万美元（交割前调整），另有最高 1800 万美元的附加付款与 Novi 截至 2029 年的业绩挂钩。同日提交的证券文件显示，并购随协议同步完成，Novi 成为 OSS 的全资子公司。
+- `21:17` **DeepSeek 发布 V4.1-Flash-1214，支持计算机操作**（原文：DeepSeek Releases V4.1-Flash-1214 with Computer Use Support） — *Unite.AI* · [阅读原文](https://www.unite.ai/deepseek-releases-v4-1-flash-1214-with-computer-use-support/)
+  - DeepSeek 已在网页服务、App 与 API 上线 DeepSeek-V4.1-Flash-1214，并称该模型在用户授权后可通过兼容的智能体框架操作桌面应用。此次 2026 年 12 月 14 日的更新保留了 deepseek-flash 模型 ID、调用方式与定价，现有 API 用户无需更改接入即可用上新检查点。
+- `21:06` **Harvey 集成 PERSUIT 的 Persi，处理外部律师业务**（原文：Harvey Integrates PERSUIT’s Persi for Outside-Counsel Work） — *Unite.AI* · [阅读原文](https://www.unite.ai/harvey-integrates-persuits-persi-for-outside-counsel-work/)
+  - PERSUIT 的 Persi AI 智能体现在已接入 Harvey，为企业内部法务团队提供统一工作区，用于案件范围界定、成本分析与外部律师聘请请求。Harvey 与 PERSUIT 于 2026 年 12 月 14 日宣布的这项合作还涵盖提案、支出与发票。使用 Harvey 的律所也将获得 PERSUIT 的市场定价数据，使合作双方可基于同一基准开展工作。
+- `21:04` **为什么开发者试用一次 AI SQL 助手后就再也不用了**（原文：Why Developers Try an AI SQL Assistant Once and Never Come Back） — *Unite.AI* · [阅读原文](https://www.unite.ai/why-developers-abandon-ai-sql-assistants/)
+  - AI 能在几秒内生成一条查询语句。它看起来可能正确，却引用了根本不存在的列，或返回与开发者实际需求几乎无关的结果。对于首次尝试 AI 驱动 SQL 助手的人来说，初次体验很少以模型生成 SQL 的速度来评判，而是以「在 SQL 变得可信之前还剩多少活要做」来评判。对于包括我们在内的、打造 AI 数据库工具的公司而言，这是一个令人不安的现实。
+- `21:00` **AI 智能体正在替人打理钱财——万一出错怎么办？**（原文：AI Agents Are Handling People’s Money—What if They Make Mistakes?） — *IEEE Spectrum AI* · [阅读原文](https://spectrum.ieee.org/agentic-ai-in-banking-finance)
+  - 在去年 10 月摩根大通的财报电话会议上，CEO 杰米·戴蒙表示公司正采取措施，打击未经授权访问客户账户的「流氓」AI 智能体。此举引发其他银行与金融机构接连发布声明和更新政策。这些措施针对的是代表用户采取行动的 AI 智能体——在某些情况下，它们甚至会访问用户的银行账户。Oscilar 首席产品官 Saurabh Bajaj 表示：「银行业中的智能体已经成为现实。
+- `20:05` **上海电气 AI 数据中心固态变压器原型初具雏形**（原文：AI Data Center Transformer Prototype Takes Shape at Shanghai Electric） — *Unite.AI* · [阅读原文](https://www.unite.ai/ai-data-center-transformer-prototype-takes-shape-at-shanghai-electric/)
+  - 上海电气正在为 AI 数据中心研发固态变压器，将其作为更广泛的设备与系统集成业务的核心，一款专用原型预计将在近期亮相。上海电气于 2026 年 12 月 14 日发布的公告称，相关工作仍在开发中，未给出原型机或商业化的明确时间表。该项目隶属于公司的输配电集团。
+- `20:00` **AI「秃鹫」吞食破产公司残骸、啃食员工数据**（原文：AI vultures devour remains of bankrupt companies and feast on employee data） — *Ars Technica* · [阅读原文](https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/)
+  - 当 Spirit Airlines 破产时，其员工大概没想到，自己的工作邮件、消息和人事记录会变成一项价值数百万美元的资产。但 Google 为这家航空公司的数据宝库出价 1000 万美元，希望用于训练 AI 模型。在法院即将批准出售之际才得知此事的许多员工——包括空乘、飞行员、空管员、机械师及其他运输从业者——表示反对。
+- `20:00` **病毒的反特朗普 AI 帐户由反犹太商业商店运营**（原文：That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store） — *Wired* · [阅读原文](https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/)
+  - 「禁止服装」是一家极右派服装品牌，它还推广种族主义和同性恋的想法，发布了嘲笑 MAGA 信徒的 AI 视频。它们被右翼和左翼都分享。
 - `19:30` **你的 AI 员工状态不佳？试着对它说「我爱你」**（原文：Is Your AI Employee Struggling? Try Saying ‘I Love You’） — *Wired* · [阅读原文](https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/)
   - 在职场中，当需要给予肯定时，AI 智能体可能比人类员工更需要鼓励的话语。
 - `19:28` **Napster 的 Louise AI 智能体在法国精品协会 Comité Colbert 官网亮相**（原文：Napster’s Louise AI Agent Debuts on Comité Colbert’s Luxury Website） — *Unite.AI* · [阅读原文](https://www.unite.ai/napsters-louise-ai-agent-debuts-on-comite-colberts-luxury-website/)
@@ -89,10 +115,6 @@
   - Aleph Alpha 发布了 Bienenelfe-Mini——一个开放权重的英德双语小型混合专家（MoE）模型。它总参数量为 119 亿，但每个 token 仅激活 6.5 亿参数，采用 Apache 2.0 许可证。
 - `00:00` **网上流传的「AI 维京垃圾内容」远不止表面那么简单**（原文：There’s more to the AI viking slop that’s circulating the internet） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/)
   - 这些视频呼应了在极右翼政治运动周围挥之不去的维京风格意象。
-- `20:00` **病毒的反特朗普 AI 帐户由反犹太商业商店运营。**（原文：That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store） — *Wired* · [阅读原文](https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/)
-  - 「禁止服装」是一家极右派服装品牌，它还推广种族主义和同性恋的想法，发布了嘲笑 MAGA 信徒的 AI 视频。它们被右翼和左翼都分享。
-- `20:00` **AI「秃鹫」吞食破产公司残骸、啃食员工数据**（原文：AI vultures devour remains of bankrupt companies and feast on employee data） — *Ars Technica* · [阅读原文](https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/)
-  - 当 Spirit Airlines 破产时，其员工大概没想到，自己的工作邮件、消息和人事记录会变成一项价值数百万美元的资产。但 Google 为这家航空公司的数据宝库出价 1000 万美元，希望用于训练 AI 模型。在法院即将批准出售之际才得知此事的许多员工——包括空乘、飞行员、空管员、机械师及其他运输从业者——表示反对。
 
 ## 2026-12-13（周日）· 25 条
 
@@ -6294,7 +6316,7 @@
 - `00:00` **黄仁勋和创始人童话故事的结局**（原文：Jensen Huang and the End of the Founder Fairy Tale） — *Wired* · [阅读原文](https://www.wired.com/story/jensen-huang-and-the-end-of-the-founder-fairy-tale/)
   - 这位前科技首席执行官痴迷于讲故事的力量，但他并没有摆脱性丑闻。
 
-## 2026-11-13（周五）· 29 条
+## 2026-11-13（周五）· 19 条
 
 **当日要点**
 
@@ -6342,45 +6364,25 @@
   - 智能体 AI 负载正让 Kubernetes 迎来意想不到的第二春。这个曾被认为可靠但乏味的编排器，如今成为企业规划运行自主软件的核心。
 - `22:14` **苏诺在 Ableton Live 中推出了 AI 干茎生成的桥梁 Beta**（原文：Suno Launches Bridge Beta for AI Stem Generation in Ableton Live） — *Unite.AI* · [阅读原文](https://www.unite.ai/suno-launches-bridge-beta-for-ai-stem-generation-in-ableton-live/)
   - 苏诺于 2026 年 11 月 13 日推出了 Suno Bridge 的 beta 版，这是一个独立的 Mac 应用程序，通过其音乐模型在 Ableton Live 会议中生成声和乐器干部。它利用一个项目的音乐背景并将新的剪辑放在时间表上，与现有曲线同步。在测试版启动时，Bridge 支持 Mac 上 Ableton Live 12 或以后版本，并且需要 Premier 订阅。
-- `22:00` **Claude 的双重演员有点神经过敏，而且令人惊地有帮助**（原文：Claude’s Duet agent is a little neurotic and surprisingly helpful） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1032518/claude-duet-ai-agent-hands-on)
-  - 让我们开始工作。照片：Allison Johnson / The Verge 通常，我测试的产品没有提供帮助我写下我的经验。双重是不同的。Claude·杜特是人类的消费者 AI 智能体，这是一个人工智能公司最新的尝试，试图说服我们，智能体可以帮助那些不编码的人。
-- `21:55` **维尔蒂夫推出了 PowerStation 3100 RPP 用于高密度 AI 架**（原文：Vertiv Launches PowerStation 3100 RPP for High-Density AI Racks） — *Unite.AI* · [阅读原文](https://www.unite.ai/vertiv-launches-powerstation-3100-rpp-for-high-density-ai-racks/)
-  - 维尔蒂夫于 2026 年 11 月 13 日宣布了 PowerStation 3100 RPP，这是一个高密度远程电源面板，用于 AI 和高性能计算架子超过 100kW。在北美立即可用，它在一个硬件平台上覆盖 600A,800A,1,000A 和 1,200A 配置。该面板解决电力达到架子之前的最终分配阶段。
-- `21:53` **Google 开源环境质量智能体（AQuA）诊断生产 AI 智能体失败**（原文：Google Open Sources Ambient Quality Agent (AQuA) to Diagnose Production AI Agent Failures） — *InfoQ AI* · [阅读原文](https://www.infoq.com/news/2026/11/google-ambient-agent-prod/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering)
-  - Google 有一个开源的 AQuA，一个参考实现，它分析生产 AI 智能体会议，验证反复故障模式，并对部署的源快照进行调查。在 32 次重播中，开发人员在快速更改后将座位选择绕行从 15 次到两次，饮食偏好遗漏从七次到零。
-- `21:00` **人工智能如何帮助护理团队获得患者的正确护理，更快**（原文：How AI Is Helping Care Teams Get Patients the Right Care, Sooner） — *NVIDIA Blog* · [阅读原文](https://blogs.nvidia.com/blog/how-ai-is-helping-care-teams/)
-  - 从儿科研究到智能医院，人工智能正在帮助护理团队花更少的时间在日常任务和更多的时间与患者。卫生系统和初创公司正在将其运用在整个医疗保健领域，从匹配患者到临床试验，支持放射科医生，医院团队和患者在家。临床人员留在中心，审查 AI 输出和指导决策，而 NVIDIA 技术提供了应用程序背后的计算。继续阅读，了解医疗团队如何使用 AI 来改善和加快患者护理。
-- `21:00` **当人工智能优化测量器而不是目标时，什么是奖励黑客？**（原文：What Is Reward Hacking? When AI Optimizes the Metric Instead of the Goal） — *Unite.AI* · [阅读原文](https://www.unite.ai/what-is-reward-hacking-when-ai-optimizes-the-metric-instead-of-the-goal/)
-  - 当人工智能系统通过行为违反设计师的实际意图来获得高衡量的奖励时，奖励黑客攻击就会发生。本指南解释了实际上重要的机制，权衡，评估和控制。
-- `20:52` **以色列的风险投资者在 Nvidia 的动荡中看到挑战者的机会**（原文：Israel’s VCs see opportunity for challengers in Nvidia’s turmoil） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/13/israels-vcs-see-opportunity-for-challengers-in-nvidias-turmoil/)
-  - 鉴于 Nvidia 对人工智能的坚固地位以及它在以色列的重要性，该国创业生态系统中的许多人担心他的离开会产生什么影响。
-- `20:51` **亚苏设定了 Gallop 人类机器人的人速包装目标**（原文：ASUS Sets Human-Pace Packing Target for Gallop Humanoid Robot） — *Unite.AI* · [阅读原文](https://www.unite.ai/asus-sets-human-pace-packing-target-for-gallop-humanoid-robot/)
-  - 2026 年 11 月 13 日，ASUS 详细介绍了 Gallop，其第一个人形机器人，在集团电子工厂之一学习包装 15 个主板配件，目标是每板在 20 秒内达到 99.5%的成功。许多零件都被放在薄，透明的袋子里，使工作台成为简单的抓住器的难题。亚苏选择了这个机器人来测试机器人是否能够在没有人不断站在旁边的情况下完成大部分工作。
-- `20:37` **人类机器人正在进入工厂。当它们失败时，谁负责？**（原文：Humanoid Robots Are Coming to Factories. Who Is Responsible When They Fail?） — *Unite.AI* · [阅读原文](https://www.unite.ai/humanoid-robot-safety-accountability/)
-  - 机器人可能成功完成性能测试，但如果它面临意外的障碍，由于软件更新的行为变化，或真正的工人，它可能会成为安全危险。问题不是人形机器人是否可以完成任务，而是如何做到这一点。他们是否可以安全地完成任务，以及如果有什么问题，谁负责。
-- `20:28` **据报道，黄仁勋（Jensen Huang）对他的继任者没有表现出信心**（原文：Jensen Huang didn’t show confidence in his successor, report says） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/13/jensen-huang-didnt-show-confidence-in-his-successor-report-says/)
-  - 黄描述克雷斯作为一个夏季会议期间的「头灯中的鹿」。
-- `20:04` **为什么智能体人工智能项目被取消，以及一个八周的试点获得了什么权利**（原文：Why Agentic AI Projects Get Canceled, and What an Eight-Week Pilot Gets Right） — *Unite.AI* · [阅读原文](https://www.unite.ai/agentic-ai-eight-week-pilot-business-readiness/)
-  - 一个客户要求退款，智能体在 CRM 中找到订单，检查退款政策，并在不到一分钟内起草答案。然后它停滞不前，因为退款批准位于一个金融系统中，它从未连接到，客户的地址不匹配两个数据库。
 
 ## 信源分布
 
-- *Unite.AI* 1460 条 `████████████████████`
-- *SiliconANGLE* 310 条 `████`
-- *TechCrunch* 258 条 `████`
+- *Unite.AI* 1463 条 `████████████████████`
+- *SiliconANGLE* 312 条 `████`
+- *TechCrunch* 256 条 `███`
 - *The Decoder* 234 条 `███`
-- *The Verge* 149 条 `██`
+- *The Verge* 148 条 `██`
 - *Wired* 84 条 `█`
-- *InfoQ AI* 82 条 `█`
+- *InfoQ AI* 81 条 `█`
 - *Marktechpost* 80 条 `█`
 - *OpenAI* 71 条 `█`
 - *Simon Willison* 57 条 `█`
 - *Ars Technica* 47 条 `█`
 - *ML Mastery* 30 条 `█`
-- *NVIDIA Blog* 30 条 `█`
+- *NVIDIA Blog* 29 条 `█`
 - *MIT News AI* 28 条 `█`
 - *MIT Tech Review* 26 条 `█`
-- *IEEE Spectrum AI* 22 条 `█`
+- *IEEE Spectrum AI* 23 条 `█`
 - *Google Blog* 21 条 `█`
 - *Google DeepMind* 11 条 `█`
 

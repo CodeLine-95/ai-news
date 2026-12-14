@@ -4455,6 +4455,16 @@ TITLE_OVERRIDES = {
     'Napster’s Louise AI Agent Debuts on Comité Colbert’s Luxury Website': 'Napster 的 Louise AI 智能体在法国精品协会 Comité Colbert 官网亮相',
     'Who Checks What a Sponsored AI Agent Tells You?': '谁来核实赞助式 AI 智能体告诉你的内容？',
     'AI vultures devour remains of bankrupt companies and feast on employee data': 'AI「秃鹫」吞食破产公司残骸、啃食员工数据',
+    'AI agents now run more than half of shell commands on enterprise endpoints, Bloom finds': 'Bloom 发现：AI 智能体现已执行企业终端上超过一半的 shell 命令',
+    'One Stop Systems Buys Novi Space for Onboard AI and Satellite Missions': 'One Stop Systems 收购 Novi Space，拓展机载 AI 与卫星任务',
+    'DeepSeek Releases V4.1-Flash-1214 with Computer Use Support': 'DeepSeek 发布 V4.1-Flash-1214，支持计算机操作',
+    'Harvey Integrates PERSUIT’s Persi for Outside-Counsel Work': 'Harvey 集成 PERSUIT 的 Persi，处理外部律师业务',
+    'Why Developers Try an AI SQL Assistant Once and Never Come Back': '为什么开发者试用一次 AI SQL 助手后就再也不用了',
+    'AI Data Center Transformer Prototype Takes Shape at Shanghai Electric': '上海电气 AI 数据中心固态变压器原型初具雏形',
+    'AI Agents Are Handling People’s Money—What if They Make Mistakes?': 'AI 智能体正在替人打理钱财——万一出错怎么办？',
+    'Huskeys launches Alignment CAPTCHA to stop AI agents from breaking website policies': 'Huskeys 推出 Alignment CAPTCHA，阻止 AI 智能体违反网站政策',
+    'Huskeys Wants Websites to Set Ground Rules for AI Agents': 'Huskeys 希望网站为 AI 智能体设定行为准则',
+    'AI Research Assistants in 2027: Universities Will Demand Results They Can Reproduce': '2027 年的 AI 研究助理：大学将要求结果可复现',
 }
 
 SUMMARY_OVERRIDES = {
@@ -8906,4 +8916,14 @@ SUMMARY_OVERRIDES = {
     'Napster’s Louise AI Agent Debuts on Comité Colbert’s Luxury Website': '访问 Comité Colbert 改版后网站的访客，现在可以与由 Napster 开发的实时 AI 智能体 Louise 对话，了解这家法国精品协会的会员品牌及其工艺。Napster 于 2026 年 12 月 14 日宣布上线，Louise 支持 60 种语言，并能将用户对接给协会成员以解答进一步的问题。',
     'Who Checks What a Sponsored AI Agent Tells You?': 'ChatGPT 中的广告现在可以回答后续提问。OpenAI 于 9 月 16 日开始与部分美国广告主测试这一名为「赞助智能体」的形式。11 月 10 日，它向更多企业开放：符合条件的美国电商与在线服务企业现在可以创建商业智能体，并将其作为自家 ChatGPT 广告的落地页进行赞助。《广告管理器指南》称，赞助版本将在未来几周陆续面向符合条件的广告主推出。广告销售也正在铺开。',
     'AI vultures devour remains of bankrupt companies and feast on employee data': '当 Spirit Airlines 破产时，其员工大概没想到，自己的工作邮件、消息和人事记录会变成一项价值数百万美元的资产。但 Google 为这家航空公司的数据宝库出价 1000 万美元，希望用于训练 AI 模型。在法院即将批准出售之际才得知此事的许多员工——包括空乘、飞行员、空管员、机械师及其他运输从业者——表示反对。他们认为，出售这些记录会在未经同意的情况下暴露薪酬记录、健康信息、纪律处分记录、事故报告等机密数据。一些劳工代表警告，其影响将超出个人隐私范畴。',
+    'AI agents now run more than half of shell commands on enterprise endpoints, Bloom finds': '端点安全初创公司 Bloom Security Inc. 今日发布的一份新报告发现，AI 智能体现在所保护的端点上执行的全部 shell 命令中，已占到一半以上。',
+    'One Stop Systems Buys Novi Space for Onboard AI and Satellite Missions': 'One Stop Systems 收购了 Novi Space，将其坚固型边缘计算业务拓展至机载 AI 处理与一体化卫星任务。公司在 2026 年 12 月 14 日的公告中称，基础收购价为 3200 万美元（交割前调整），另有最高 1800 万美元的附加付款与 Novi 截至 2029 年的业绩挂钩。同日提交的证券文件显示，并购随协议同步完成，Novi 成为 OSS 的全资子公司。',
+    'DeepSeek Releases V4.1-Flash-1214 with Computer Use Support': 'DeepSeek 已在网页服务、App 与 API 上线 DeepSeek-V4.1-Flash-1214，并称该模型在用户授权后可通过兼容的智能体框架操作桌面应用。此次 2026 年 12 月 14 日的更新保留了 deepseek-flash 模型 ID、调用方式与定价，现有 API 用户无需更改接入即可用上新检查点。这项名为「Computer Use」的桌面功能在模型与本地客户端之间建立了一个交互闭环。',
+    'Harvey Integrates PERSUIT’s Persi for Outside-Counsel Work': 'PERSUIT 的 Persi AI 智能体现在已接入 Harvey，为企业内部法务团队提供统一工作区，用于案件范围界定、成本分析与外部律师聘请请求。Harvey 与 PERSUIT 于 2026 年 12 月 14 日宣布的这项合作还涵盖提案、支出与发票。使用 Harvey 的律所也将获得 PERSUIT 的市场定价数据，使合作双方可基于同一基准开展工作。能否使用取决于用户所在机构是否采用 PERSUIT。',
+    'Why Developers Try an AI SQL Assistant Once and Never Come Back': 'AI 能在几秒内生成一条查询语句。它看起来可能正确，却引用了根本不存在的列，或返回与开发者实际需求几乎无关的结果。对于首次尝试 AI 驱动 SQL 助手的人来说，初次体验很少以模型生成 SQL 的速度来评判，而是以「在 SQL 变得可信之前还剩多少活要做」来评判。对于包括我们在内的、打造 AI 数据库工具的公司而言，这是一个令人不安的现实。',
+    'AI Data Center Transformer Prototype Takes Shape at Shanghai Electric': '上海电气正在为 AI 数据中心研发固态变压器，将其作为更广泛的设备与系统集成业务的核心，一款专用原型预计将在近期亮相。上海电气于 2026 年 12 月 14 日发布的公告称，相关工作仍在开发中，未给出原型机或商业化的明确时间表。该项目隶属于公司的输配电集团。',
+    'AI Agents Are Handling People’s Money—What if They Make Mistakes?': '在去年 10 月摩根大通的财报电话会议上，CEO 杰米·戴蒙表示公司正采取措施，打击未经授权访问客户账户的「流氓」AI 智能体。此举引发其他银行与金融机构接连发布声明和更新政策。这些措施针对的是代表用户采取行动的 AI 智能体——在某些情况下，它们甚至会访问用户的银行账户。Oscilar 首席产品官 Saurabh Bajaj 表示：「银行业中的智能体已经成为现实。银行和支付公司正在决定，是否应允许智能体开户、登录或付款。问题在于，它们往往不知道对方是智能体，因为它看起来就像又一个普通人。」Oscilar 是一家位于帕洛阿尔托的初创公司，为银行与金融机构提供智能体风险管理服务。',
+    'Huskeys launches Alignment CAPTCHA to stop AI agents from breaking website policies': '边缘安全初创公司 Huskeys Security Ltd. 今日推出 Alignment CAPTCHA——一项正在申请专利的技术，部署于其平台，旨在阻止第三方 AI 智能体采取违反网站政策的行动。与传统的验证码相反，这项新挑战设计为只由 AI 智能体来完成。',
+    'Huskeys Wants Websites to Set Ground Rules for AI Agents': '一个能比较航班的 AI 助理很有用，而一个会勾选「声明行李内容」复选框的 AI 助理，做的事情则截然不同。这两个动作可能发生在同一次预订流程中，代表同一位已登录的旅客。对航空公司而言，这种区分很重要——即便在助理看来，那只是页面上的两个常规步骤。Huskeys 推出了 Alignment CAPTCHA，这项功能让网站可以针对 AI 智能体的不同操作执行不同的规则。',
+    'AI Research Assistants in 2027: Universities Will Demand Results They Can Reproduce': '研究助理给出一份带有参考文献的精致答案。研究者顺着其中一条引用追查，却发现所引用的方法用了不同的数据集、不同的预处理步骤或不同的实验设置。答案来得很快，但要弄清它究竟意味着什么，却要耗掉整个下午。2027 年的研究型 AI 必须像缩短第一步一样，也缩短这第二步的耗时。',
 }
