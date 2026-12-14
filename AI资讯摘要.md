@@ -1,6 +1,6 @@
 # AI 领域重点资讯摘要
 
-> 共 **2992** 条 · 覆盖 **31** 天 · 最后更新 **2026-12-15 00:00**
+> 共 **2992** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-15 00:59**
 
 > 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（2992/2992 条英文，另有 0 条中文原文）；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
@@ -8,8 +8,33 @@
 
 ## 热点议题
 
-**AI Agent** 473 · **融资** 305 · **大模型** 268 · **NVIDIA** 208 · **OpenAI** 189 · **Anthropic** 183 · **Google** 168 · **芯片** 114
+**AI Agent** 473 · **融资** 305 · **大模型** 267 · **NVIDIA** 208 · **OpenAI** 188 · **Anthropic** 182 · **Google** 168 · **芯片** 114
 
+
+## 2026-12-15（周二）· 7 条
+
+**当日要点**
+
+- `00:29` **对于 AutoBarista 设置的 SharkNinja Pilots Live Video 和语音 AI** — *Unite.AI*
+- `00:19` **蒂姆·格兰特，TensorX 首席执行官面试系列** — *Unite.AI*
+- `00:03` **关键因素添加后数准备仪表板到 AgileSec** — *Unite.AI*
+
+**全部资讯**
+
+- `00:50` **蓝云首席执行官 Jim Martindale 采访系列**（原文：Jim Martindale, CEO of BlueCloud – Interview Series） — *Unite.AI* · [阅读原文](https://www.unite.ai/jim-martindale-ceo-of-bluecloud-interview-series/)
+  - 吉姆·马丁达尔是蓝云的首席执行官，他带来了 25 多年的经验，领导和扩展专业服务和技术咨询组织。在加入蓝云之前，他领导了 Globant 在北美的企业平台业务，并在 Navint 合作伙伴的首席执行官担任了十多年，在那里他增加了业务的十倍。
+- `00:29` **对于 AutoBarista 设置的 SharkNinja Pilots Live Video 和语音 AI**（原文：SharkNinja Pilots Live Video and Voice AI for AutoBarista Setup） — *Unite.AI* · [阅读原文](https://www.unite.ai/sharkninja-pilots-live-video-and-voice-ai-for-autobarista-setup/)
+  - 在美国的 Select AutoBarista 客户将能够将智能手机摄像头指向他们的机器，并通过 Glimpse，下一个版本的 SharkNinjas 解盒智能体，在 2026 年 12 月 14 日周的限量试点中提出口头设置问题。Salesforce 于 12 月 14 日宣布与 SharkNinja 合作的项目，其功能嵌入了 SharkNinja 现有的移动支持助理。
+- `00:27` **戴尔建造了人工智能工厂。真正的斗争是谁经营它**（原文：Dell built the AI factory. The real battle is over who runs it） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/14/dell-built-the-ai-factory-the-real-battle-is-over-who-runs-it/)
+  - 当我在 5 月份在拉斯维加斯的戴尔科技世界与戴尔科技公司（Dell Technologies Inc.）产品营销高级副总裁 Jon Siegal 见面时，他将个人电脑描述为一个免费 token 生成器。
+- `00:23` **当人工智能开始运行你的业务部分时，谁真正控制着？**（原文：When AI Starts Running Parts of Your Business, Who’s Really in Control?） — *Unite.AI* · [阅读原文](https://www.unite.ai/enterprise-ai-governance-accountability/)
+  - 我认为现在每个首席执行官都应该问一个问题，它与人工智能的复杂性有着很少的关系。如果人工智能越来越多地参与您的业务的日常运营，您仍然可以自信地声称您控制它吗？这是一个几年前看起来有些荒谬的问题。我们与人工智能合作的大部分都涉及生成内容，总结信息，帮助人们更快地完成工作。
+- `00:19` **蒂姆·格兰特，TensorX 首席执行官面试系列**（原文：Tim Grant, CEO of TensorX – Interview Series） — *Unite.AI* · [阅读原文](https://www.unite.ai/tim-grant-ceo-of-tensorx-interview-series/)
+  - 蒂姆·格兰特是 TensorX 的首席执行官。他的职业生涯涵盖了金融技术和数字资产，他担任了 UBS，R3,SIX 数字交易所和 Galaxy Digital Europe 的职位。担任 TensorX 的执行董事长后，他进入了首席执行官的职位，为公司在主权人工智能方面的工作带来了监管市场基础设施建设的经验。TensorX 为开发人员和企业提供了开放权重模型的 AI 推理基础设施。
+- `00:07` **深度搜索的 V4.1-Flash-1214 更新通过并行工具调用和扩大计算机控制来加速智能体**（原文：DeepSeek's V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control） — *The Decoder* · [阅读原文](https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/)
+  - 尽管基准分数大幅上升，但该模型仍然在领先的专业型号的差距上落后，甚至差距可能在稍微扩大。但 Deepseek 的价格在某些情况下仍然远低于其西方竞争对手。这篇文章是 DeepSeek 的 V4。
+- `00:03` **关键因素添加后数准备仪表板到 AgileSec**（原文：Keyfactor Adds Post-Quantum Readiness Dashboard to AgileSec） — *Unite.AI* · [阅读原文](https://www.unite.ai/keyfactor-adds-post-quantum-readiness-dashboard-to-agilesec/)
+  - 关键因素已经添加了一个后量子加密（PQC）准备仪表板和支持将加密材料账单（CBOM）进口到 AgileSec 的支持，为安全团队提供了评估量子暴露和迁移进展的库存。2026 年 12 月 14 日的更新还引入了 Rapid7 和 SentinelOne 集成，通过已经运行的安全工具扩展到组织中的发现。仪表板涵盖了 AgileSec 分析的加密。
 
 ## 2026-12-14（周一）· 59 条
 
@@ -6225,7 +6250,7 @@
 - `00:04` **只有重量量化**（原文：Weight-Only Quantization） — *ML Mastery* · [阅读原文](https://machinelearningmastery.com/weight-only-quantization/)
   - 这篇文章的概述分为五部分；它们是：• 非对称的亲密定量化 • PyTorch 的训练后定量化 • GPTQ 和 AWQ • GGUF 的模型定量化 • 重量仅定量化的评估注：本文中的代码示例使用 TorchAO，需要 CUDA 支持的 PyTorch 安装。
 
-## 2026-11-14（周六）· 50 条
+## 2026-11-14（周六）· 43 条
 
 **当日要点**
 
@@ -6321,31 +6346,17 @@
   - Google 云在 2026 年 11 月 13 日扩大了其 AI 智能体监测和评估工具，并增加了客户控制的登录，仪表板，隐私保障和在 BigQuery 和 Looker 中支出的限制，用于使用 Agent Development Kit（ADK）或 LangGraph 构建的管理数据智能体和定制智能体。该系统使用了第一方和定制智能体的通用远程测量路径。
 - `01:16` **康奈利斯发布了 CN6000:800G 网络为 AI 和超级计算机意味着什么**（原文：Cornelis Unveils CN6000: What 800G Networking Means for AI and Supercomputers） — *Unite.AI* · [阅读原文](https://www.unite.ai/cornelis-cn6000-800g-networking-ai-hpc-explained/)
   - 康尼利斯推出了 CN6000，一个 800 吉加比特的网络家族，旨在减少 AI 加速器和超级计算机等待数据的时间。它的标题声称是惊人的：其 Omni-Path SuperNIC 上每秒可达 16 亿条消息。然而，了解这意味着什么，需要分离三个不同的网络性能测量：带宽，消息速率和延迟。
-- `00:50` **维克多·科伊布拉，CTO 和管理合作伙伴在阿尔提法克特面试系列**（原文：Victor Coimbra, CTO and Managing Partner at Artefact – Interview Series） — *Unite.AI* · [阅读原文](https://www.unite.ai/victor-coimbra-cto-and-managing-partner-at-artefact-interview-series/)
-  - 维克多·科姆布拉是阿尔特法克特的首席技术官和管理合伙人，在那里他领导了整个美洲的人工智能，数据科学和工程工作。他的职业生涯结合了贝恩和埃森哲的商业战略经验，并与提供人工智能和机器学习系统在复杂的企业环境中的实践领导。他专注于帮助组织将技术能力与可衡量的业务结果联系起来，包括扩展 AI 所需的架构，治理和运营模式。
-- `00:38` **阿维安卡将哈维法律人工智能移动到试点后的部门广泛使用**（原文：Avianca Moves Harvey Legal AI Into Department-Wide Use After Pilot） — *Unite.AI* · [阅读原文](https://www.unite.ai/avianca-moves-harvey-legal-ai-into-department-wide-use-after-pilot/)
-  - 阿维安卡正在其法律部门推出哈维的法律人工智能平台，哈维在 2026 年 11 月 13 日宣布，在试点后为 14 个法律管理部门提供了定制培训。该法律组织在航空，监管和商业事务上以西班牙语，葡萄牙语和英语工作。它的任务包括哥伦比亚，萨尔瓦多和巴西，以及包括卡戈，德普里萨和 LifeMiles 在内的区域企业。
-- `00:37` **Anthropic 的 Claude 对于制造业而言将 AI 直接插入工厂软件中，以自动化工业工作流程**（原文：Anthropic's Claude for Manufacturing plugs AI directly into factory software to automate industrial workflows） — *The Decoder* · [阅读原文](https://the-decoder.com/anthropics-claude-for-manufacturing-plugs-ai-directly-into-factory-software-to-automate-industrial-workflows/)
-  - Anthropic 的新 Claude 对于制造业而言插件将 AI 直接连接到 Autodesk Fusion，Oracle NetSuite 和 Infor。它的 17 个专业技能使 AI 能够起草报价，比较供应商，并在交付延迟时进行备份订单，所有这些都是经过人类批准的。该插件尚未控制物理机器，但 Anthropic 正在单独开发模型硬件标准。
-- `00:20` **兰格链确保了 3 亿美元的 C 系列在 30 亿美元的智能体治理估值**（原文：LangChain Secures $300M Series C at $3B Valuation for Agent Governance） — *Unite.AI* · [阅读原文](https://www.unite.ai/langchain-secures-300m-series-c-at-3b-valuation-for-agent-governance/)
-  - 2026 年 11 月 13 日，兰格链宣布，它在一轮 C 轮中筹集了 3 亿美元的资金。现有投资者 CapitalG 率先提供资金。资本支持兰格链在 LangSmith 上的工作，该平台为操作，改进和管理智能体，无论构建它们的框架如何。
-- `00:18` **理解 AI 为什么数据含义是可信和可解释的 AI 的关键**（原文：AI That Understands – Why Data Meaning Is the Key to Trustworthy and Explainable AI） — *Unite.AI* · [阅读原文](https://www.unite.ai/semantic-models-logical-data-architecture-ai/)
-  - 强大但脆弱的人工智能悖论近年来取得了非凡的进展。从预测模型到能够生成文字，图像和代码的生成系统，人工智能已成为今天组织的最强大的技术力量之一。然而，随着这个力量的增长，它的弱点也会增加，如幻觉，隐藏的偏见，缺乏解释性和治理挑战。
-- `00:10` **Perplexity 释放决定器 v1.3：开放式权重决策模型添加位置**（原文：Perplexity Releases Decider v1.3: Open-Weight Decision Models Add Locate） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/11/13/perplexity-decider-v1-3-open-weight-decision-models-locate/)
-  - 迷已经发布了 pplx-decider-v1.3 和 pplx-decider-flash-v1.3，其开放权重决策模型的最新版本。迷决策者 v1.3 是一个决策模型，返回概率，而不是生成文本。它回答是/不是，多选择和评分有关文本或图像输入的问题。主要的补充是 Locate，它根据类型或指示提取了精确的文本跨度。在 Hugging Face 上的 Apache 2.0 下，重量运行。
-- `00:03` **数据片详细介绍了 OpenAI 工具的三个企业采用途径**（原文：Databricks Details Three Enterprise Adoption Paths for OpenAI Tools） — *Unite.AI* · [阅读原文](https://www.unite.ai/databricks-details-three-enterprise-adoption-paths-for-openai-tools/)
-  - 2026 年 11 月 13 日，Databricks 发布了企业采用概述，描述了使用 OpenAI 工具与公司数据的三个方法：通过 Genie 进行 ChatGPT 分析，中央控制的 Codex 部署和作为 Databricks Apps 托管的定制智能体。该指南建立在 2025 年 9 月 25 日宣布的多年合作伙伴关系上。
 
 ## 信源分布
 
 - *Unite.AI* 1459 条 `████████████████████`
-- *SiliconANGLE* 310 条 `████`
+- *SiliconANGLE* 311 条 `████`
 - *TechCrunch* 254 条 `███`
 - *The Decoder* 232 条 `███`
 - *The Verge* 149 条 `██`
 - *Wired* 83 条 `█`
 - *InfoQ AI* 81 条 `█`
-- *Marktechpost* 80 条 `█`
+- *Marktechpost* 79 条 `█`
 - *OpenAI* 70 条 `█`
 - *Simon Willison* 57 条 `█`
 - *Ars Technica* 47 条 `█`
