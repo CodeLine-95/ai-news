@@ -1272,7 +1272,7 @@
   "Google gives Gemini the ability to use your Mac for you": "Google 让双胞胎能够为您使用 Mac",
   "Introducing Tool Retrieval in the Gemini API": "在 Gemini API 中引入工具检索",
   "Stockland’s 444 MW Sydney Data Center Plan Enters Public Review": "444 兆瓦的悉尼数据中心计划进入公共审查",
-  "Perplexity Launches Orchestrator API for Failover and Model Routing": "迷性发射器器 API 用于故障和模型路由",
+  "Perplexity Launches Orchestrator API for Failover and Model Routing": "Perplexity 推出 Orchestrator API，支持故障转移与模型路由",
   "Perplexity Publishes Guide to Managed RAG for Enterprise AI": "Perplexity 出版了管理 RAG 的指南，用于企业 AI",
   "Meta’s AI agent Muse is mixing up conversations and exposing private data, report says": "报告称，Meta AI 智能体 Muse 正在混杂对话并暴露私人数据",
   "Google Opens Genie 4 World Generation to Gemini API Developers": "Google 向 Gemini API 开发人员开放了 Genie 4 世界一代",
@@ -1391,7 +1391,7 @@
   "Hammerspace enters the hardware market with new storage and intelligence capabilities": "汉默斯太空进入硬件市场，带来了新的存储和智能功能",
   "How Shopify Orchestrates AI-Powered Mobile App Development Without Overloading Developers' Machines": "如何 Shopify Orchestrates AI 驱动的移动应用程序开发，而不会过度加载开发人员的机器",
   "Clearing Up the Confusion on AI Data Retention: Two Standard Designs Explained": "消除人工智能数据保留的混乱：解释了两个标准设计",
-  "Perplexity Launches Orchestrator API With Same-Model Failover": "迷性推出了乐队演唱器 API 与相同模式失败",
+  "Perplexity Launches Orchestrator API With Same-Model Failover": "Perplexity 推出支持同模型故障转移的 Orchestrator API",
   "California DMV Restricts Waymo Freeway Rides After Safety Incidents": "加州 DMV 限制了 Waymo 免费公路乘坐后的安全事件",
   "Putting a spotlight on AI, society, and humanity": "聚焦人工智能，社会和人类",
   "Idle, then spiking: Why AI agents are breaking Kubernetes resource planning": "无力，然后起：为什么 AI 智能体正在打破 Kubernetes 资源规划",
@@ -1431,7 +1431,7 @@
   "Firebolt Purchase Gives MongoDB a Low-Latency Engine for AI Agents": "Firebolt Purchase 让 MongoDB 成为 AI 智能体的低延迟引擎",
   "Promise Robotics Raises $40M CAD Series B to Expand AI Homebuilding": "承诺机器人技术将筹集 4000 万美元的 CAD 系列 B，以扩大 AI 家居建设",
   "Proton’s Lumo, a privacy-focused alternative to ChatGPT and Claude, arrives on desktop": "基于隐私的 ChatGPT 和 Claude 的替代品 Protons Lumo 到达桌面",
-  "Perplexity Launches Multiagent to Coordinate Frontier AI Models": "迷性推出了多个智能体来协调前沿 AI 模型",
+  "Perplexity Launches Multiagent to Coordinate Frontier AI Models": "Perplexity 推出 Multiagent，协调多个前沿 AI 模型",
   "AI models can be tricked into identifying civilians as military targets by telling them it’s a game": "人工智能模型可以被欺骗，让他们识别平民作为军事目标，告诉他们这是一个游戏",
   "Islo Raises $15M to Scale Its Enterprise Software Factory": "伊斯洛筹集了 1500 万美元来扩大其企业软件工厂",
   "You.com Launches Extract API for Document Retrieval and PDF Parsing": "You.com 推出了文件检索和 PDF 解析的提取 API",
@@ -4513,5 +4513,6 @@
   "OpenAI launches Skydive to let ChatGPT control computers via live video": "OpenAI 推出 Skydive，让 ChatGPT 借助实时视频操控电脑",
   "Perplexity raises at $35 billion valuation with participation from Nvidia": "Perplexity 以 350 亿美元估值融资，Nvidia 参与投资",
   "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing": "Dan Huttenlocher 将卸任 MIT 施瓦茨曼计算机学院院长",
-  "Aspen Digital Finds Businesses Are Underestimating the Post-Quantum Transition": "Aspen Digital 发现企业低估了后量子转型"
+  "Aspen Digital Finds Businesses Are Underestimating the Post-Quantum Transition": "Aspen Digital 发现企业低估了后量子转型",
+  "Battery Ventures Puts Cloud Backlog at $1.8 Trillion as AI Spending Climbs": "Battery Ventures 报告：AI 支出攀升，云订单积压达 1.8 万亿美元"
 }

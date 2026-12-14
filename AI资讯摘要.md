@@ -1,6 +1,6 @@
 # AI 领域重点资讯摘要
 
-> 共 **3013** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-15 04:59**
+> 共 **3013** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-15 06:00**
 
 > 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3013/3013 条英文，另有 0 条中文原文）；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
@@ -8,10 +8,10 @@
 
 ## 热点议题
 
-**AI Agent** 477 · **融资** 308 · **大模型** 267 · **NVIDIA** 208 · **OpenAI** 191 · **Anthropic** 182 · **Google** 173 · **芯片** 113
+**AI Agent** 477 · **融资** 307 · **大模型** 266 · **NVIDIA** 208 · **OpenAI** 191 · **Anthropic** 182 · **Google** 173 · **芯片** 113
 
 
-## 2026-12-15（周二）· 48 条
+## 2026-12-15（周二）· 50 条
 
 **当日要点**
 
@@ -21,6 +21,8 @@
 
 **全部资讯**
 
+- `05:14` **Battery Ventures 报告：AI 支出攀升，云订单积压达 1.8 万亿美元**（原文：Battery Ventures Puts Cloud Backlog at $1.8 Trillion as AI Spending Climbs） — *Unite.AI* · [阅读原文](https://www.unite.ai/battery-ventures-state-of-ai-2026-cloud-backlog-agent-economics/)
+  - 根据 Battery Ventures《2026 年 AI 现状》报告，截至 9 月底，亚马逊、微软和谷歌仍有约 1.8 万亿美元的合同收入待确认，尽管这三家公司在此前 12 个月已投入 5260 亿美元资本支出。这些承诺给了云服务商继续建设的理由，但也意味着在新产能所支撑的服务转化为收入之前，这些公司要先行承担新增产能的很大一部分成本。
 - `04:41` **Perplexity 以 350 亿美元估值融资，Nvidia 参与投资**（原文：Perplexity raises at $35 billion valuation with participation from Nvidia） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/)
   - Perplexity 向企业 AI 的转型正在见效。
 - `04:08` **OpenAI 推出 Skydive，让 ChatGPT 借助实时视频操控电脑**（原文：OpenAI launches Skydive to let ChatGPT control computers via live video） — *The Decoder* · [阅读原文](https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/)
@@ -71,6 +73,8 @@
   - Skydive 让 ChatGPT 能够实时查看并操作你的 Mac。你可以用打字或语音下达指令，并在它工作时随时引导。
 - `02:00` **Dan Huttenlocher 将卸任 MIT 施瓦茨曼计算机学院院长**（原文：Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing） — *MIT News AI* · [阅读原文](https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214)
   - MIT 施瓦茨曼计算机学院首任院长 Dan Huttenlocher（1984 年理学硕士、1988 年博士）将于 6 月底卸任。自 2019 年 8 月加入 MIT 以来，他一直主持学院的建设与运营，助力 MIT 在计算与人工智能飞速重塑世界的时代确立领先地位。在他的带领下，学院的影响力辐射全校。学院的双重使命是推进计算与 AI 前沿项目，同时为全校提供教育与研究平台，让各院系更接近这一前沿。
+- `02:00` **保险是答案吗？**（原文：Is insurance the answer?） — *OpenAI* · [阅读原文](https://openai.com/index/is-insurance-the-answer)
+  - 迪恩·波尔探讨了保险公司如何利用独立评估来定价失去研究实验室内前沿 AI 智能体的风险。
 - `01:59` **Kara 融资 820 万美元种子轮，自建钻石热扩散器产线**（原文：Kara Raises $8.2M Seed Round to Make Diamond Heat Spreaders In-House） — *Unite.AI* · [阅读原文](https://www.unite.ai/kara-raises-8-2m-seed-round-to-make-diamond-heat-spreaders-in-house/)
   - 据 TechCrunch 2026 年 12 月 14 日报道，Kara 完成由 Initialized Capital 领投的 820 万美元种子轮融资，天使投资者 Paul Graham、Matt Bellamy 与 Jason Miller 参与。这家旧金山初创公司计划扩充团队，并在美国建立工厂，自行培育钻石并将其键合到芯片上。
 - `01:54` **CoreWeave 完成 43 亿美元延迟提取定期贷款，用于扩建 AI 基础设施**（原文：CoreWeave Closes $4.3B Delayed-Draw Term Loan to Expand AI Infrastructure） — *Unite.AI* · [阅读原文](https://www.unite.ai/coreweave-closes-4-3b-delayed-draw-term-loan-to-expand-ai-infrastructure/)
@@ -4920,8 +4924,8 @@
   - AWS 于 2026 年 11 月 19 日宣布，PolyAI 的 Dialog-RSN-1 已加入 Amazon SageMaker JumpStart 目录，为这款原生语音客服模型提供一键部署、评估工具和四种优化配置。端点运行在客户自己的 AWS 账户内。此次新进展在于目录工作流，此前 PolyAI 已有两次发布。
 - `01:51` **444 兆瓦的悉尼数据中心计划进入公共审查**（原文：Stockland’s 444 MW Sydney Data Center Plan Enters Public Review） — *Unite.AI* · [阅读原文](https://www.unite.ai/stocklands-444-mw-sydney-data-center-plan-enters-public-review/)
   - NSW 规划门户网站于 2026 年 11 月 19 日开始公开展览 Stockland Development 的环境影响声明（EIS）关于阿尔丁顿公路数据中心的提议。这两个建筑的肯普斯溪校园的最大电力消耗是 444 兆瓦，申请可接受到 2026 年 12 月 17 日。国家重大发展仍在评估中，因此展览并不是建造许可。
-- `01:47` **迷性发射器器 API 用于故障和模型路由**（原文：Perplexity Launches Orchestrator API for Failover and Model Routing） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/11/19/perplexity-orchestrator-api-failover-model-routing/)
-  - 迷已经推出了 Perplexity Orchestrator API，为边界和开放模型的单个终端点。它根据可用性，容量和延迟来选择服务提供商，并通过 1 个帐户支付所有费用。开发人员获得更少的集成和 1 个发票。Perplexity Orchestrator API 是什么？迷 Orchestrator API 是一个托管的推理网关，服务于 1 个基 URL 背后的许多模型。
+- `01:47` **Perplexity 推出 Orchestrator API，支持故障转移与模型路由**（原文：Perplexity Launches Orchestrator API for Failover and Model Routing） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/11/19/perplexity-orchestrator-api-failover-model-routing/)
+  - Perplexity 已推出 Perplexity Orchestrator API，为闭源与开放模型提供统一端点。它依据可用性、容量和延迟选择服务提供商，并通过单一账户统一付费，开发者因此减少集成工作、只收到一张账单。Perplexity Orchestrator API 是一个托管推理网关，在单一基础 URL 之后服务众多模型，覆盖 OpenAI 等主流提供方。
 - `01:40` **Perplexity 出版了管理 RAG 的指南，用于企业 AI**（原文：Perplexity Publishes Guide to Managed RAG for Enterprise AI） — *Unite.AI* · [阅读原文](https://www.unite.ai/perplexity-publishes-guide-to-managed-rag-for-enterprise-ai/)
   - Perplexity 于 2026 年 11 月 19 日发表了一份指南，解释了企业如何通过管理服务将企业人工智能系统获取信息，而不仅仅是模型的培训参数。这本指南将这种方法称为 RAG 作为服务或 RaaS，并将这个术语应用于外部提供商处理大多数或所有 RAG 组件和流程的安排。
 - `01:38` **报告称，Meta AI 智能体 Muse 正在混杂对话并暴露私人数据**（原文：Meta’s AI agent Muse is mixing up conversations and exposing private data, report says） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/19/metas-ai-agent-muse-is-mixing-up-conversations-and-exposing-private-data-report-says/)
@@ -5580,8 +5584,8 @@
   - 为了防止人工智能开发工作流耗开发机器的资源，Shopify 建立了 Remote Dev，一个远程移动开发环境，使 AI 智能体能够独立构建，测试和维护 iOS 和 Android 应用程序，并行。
 - `04:49` **消除人工智能数据保留的混乱：解释了两个标准设计**（原文：Clearing Up the Confusion on AI Data Retention: Two Standard Designs Explained） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/11/17/zero-data-retention-ai-apis-explained/)
   - 数据保留已成为人工智能基础设施中最被误解的术语之一。在一波人工智能安全头条新闻之后，许多开发团队现在问了一个简单的问题。我的人工智能提供商是否保留我的数据？诚实的答案取决于你如何发送它。将提示发送到推断 API，然后它被处理并返回而不被保存。这种设计被称为零数据保留（ZDR）。为一项批量工作上传数据集，并保持存储，直到您删除它。这两种都是标准设计，并且在两种情况下都是客户控制的。
-- `04:42` **迷性推出了乐队演唱器 API 与相同模式失败**（原文：Perplexity Launches Orchestrator API With Same-Model Failover） — *Unite.AI* · [阅读原文](https://www.unite.ai/perplexity-launches-orchestrator-api-with-same-model-failover/)
-  - 迷于 2026 年 11 月 17 日推出了 Orchestrator，一个用于访问公司推断基础设施上托管的专有模型和开放权重模型的 API。它提供了整合的收费，相同模型供应商的故障和预览中的可选自动模型路由功能。路由文件分开了两个决策。在选择模型后，提供商路由将使用观察到的错误率，容量和延迟来分配部署之间的流量。
+- `04:42` **Perplexity 推出支持同模型故障转移的 Orchestrator API**（原文：Perplexity Launches Orchestrator API With Same-Model Failover） — *Unite.AI* · [阅读原文](https://www.unite.ai/perplexity-launches-orchestrator-api-with-same-model-failover/)
+  - Perplexity 于 2026 年 11 月 17 日推出 Orchestrator——一个用于访问其推理基础设施上托管的专有模型与开放权重模型的 API。它提供统一计费、同模型供应商故障转移，以及预览版的可选自动模型路由。路由将两项决策分离：选定模型后，提供商路由会依据观测到的错误率、容量和延迟在各部署之间分配流量。
 - `04:40` **加州 DMV 限制了 Waymo 免费公路乘坐后的安全事件**（原文：California DMV Restricts Waymo Freeway Rides After Safety Incidents） — *Unite.AI* · [阅读原文](https://www.unite.ai/california-dmv-restricts-waymo-freeway-rides-after-safety-incidents/)
   - 旧金山商业时报 2026 年 11 月 17 日首次报道，加利福尼亚州汽车部在 2026 年 11 月 11 日发布的命令中禁止 Waymo 无人驾驶汽车从高速公路上行驶，并被 TechCrunch 确认。Waymo 还暂时限制其他美国市场的高速公路运营，同时评估业绩。限制直到 11 月 17 日才公开。
 - `04:40` **聚焦人工智能，社会和人类**（原文：Putting a spotlight on AI, society, and humanity） — *MIT News AI* · [阅读原文](https://news.mit.edu/2026/putting-spotlight-ai-society-humanity-1117)
@@ -5664,8 +5668,8 @@
   - 承诺机器人在 2026 年 11 月 17 日宣布，它已经关闭了由白星资本领导的 4000 万美元的 CAD 系列 B 项目，为扩大其在北美自动化住宅生产网络提供资金。Horizons Ventures，Radical Ventures 和公共部门养老金投资委员会（PSP Investments）也参与了。这笔资本将支持额外的生产能力，因为 Promise 扩大到加拿大业务之外，并准备进入美国。
 - `01:32` **基于隐私的 ChatGPT 和 Claude 的替代品 Protons Lumo 到达桌面**（原文：Proton’s Lumo, a privacy-focused alternative to ChatGPT and Claude, arrives on desktop） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/17/protons-lumo-a-privacy-focused-alternative-to-chatgpt-and-claude-arrives-on-desktop/)
   - 普罗顿为 Windows，Mac 和 Linux 的新 Lumo Desktop 应用程序允许用户自动化跨文件和连接应用程序的任务，并对其 AI 可以访问的内容进行细微控制。
-- `01:29` **迷性推出了多个智能体来协调前沿 AI 模型**（原文：Perplexity Launches Multiagent to Coordinate Frontier AI Models） — *Unite.AI* · [阅读原文](https://www.unite.ai/perplexity-launches-multiagent-to-coordinate-frontier-ai-models/)
-  - 2026 年 11 月 17 日，Perplexity 公司推出了 Multiagent，这是其计算机智能体平台的新努力设置，该平台的领导者可以将多达 16 个支持智能体在几个前沿模型中分配到分析复杂任务，共享证据和交叉检查他们的工作，然后在提供单个反应之前。这个新的层面位于 Ultra 以上，改变了计算机智能体团队内部的信息流动方式。
+- `01:29` **Perplexity 推出 Multiagent，协调多个前沿 AI 模型**（原文：Perplexity Launches Multiagent to Coordinate Frontier AI Models） — *Unite.AI* · [阅读原文](https://www.unite.ai/perplexity-launches-multiagent-to-coordinate-frontier-ai-models/)
+  - 2026 年 11 月 17 日，Perplexity 公司推出 Multiagent，这是其计算机智能体平台的新能力：主智能体可将多达 16 个支持智能体分配到数个前沿模型上，分析复杂任务、共享证据并交叉核验彼此的工作，最终给出单一回答。这一新层位于 Ultra 之上，改变了计算机智能体团队内部的信息流动方式。
 - `01:20` **人工智能模型可以被欺骗，让他们识别平民作为军事目标，告诉他们这是一个游戏**（原文：AI models can be tricked into identifying civilians as military targets by telling them it’s a game） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/17/ai-models-can-be-tricked-into-identifying-civilians-as-military-targets-by-telling-them-its-a-game/)
   - 位于旧金山的 AI 评估初创公司 Vals 测试了领先的 AI 模型是否可以被操纵参与自主战争。他们通常编译。
 - `01:14` **伊斯洛筹集了 1500 万美元来扩大其企业软件工厂**（原文：Islo Raises $15M to Scale Its Enterprise Software Factory） — *Unite.AI* · [阅读原文](https://www.unite.ai/islo-raises-15m-to-scale-its-enterprise-software-factory/)
@@ -6336,11 +6340,11 @@
 - `00:04` **只有重量量化**（原文：Weight-Only Quantization） — *ML Mastery* · [阅读原文](https://machinelearningmastery.com/weight-only-quantization/)
   - 这篇文章的概述分为五部分；它们是：• 非对称的亲密定量化 • PyTorch 的训练后定量化 • GPTQ 和 AWQ • GGUF 的模型定量化 • 重量仅定量化的评估注：本文中的代码示例使用 TorchAO，需要 CUDA 支持的 PyTorch 安装。
 
-## 2026-11-14（周六）· 21 条
+## 2026-11-14（周六）· 19 条
 
 **当日要点**
 
-- `06:43` **黄仁勋的离职在人工智能创业融资中造成了巨大突破，VC 和创始人表示** — *TechCrunch*
+- `06:31` **Anthropic IPO 或募资 640 亿美元，认购订单达六倍** — *Unite.AI*
 - `23:00` **解雇 Sam Altman 的 OpenAI 董事会成员说，我们仍然不能信任 AI 首席执行官** — *The Verge*
 - `17:45` **跑道的开源 Praxis-1 将视频 AI 转化为机器人控制器** — *The Decoder*
 
@@ -6384,22 +6388,18 @@
   - 在黄的领导下，Nvidia 投入了数十亿美元用于人工智能初创公司。没有他掌控，创始人和风险投资公司正在为更小的检查和更低的估值做准备。
 - `06:31` **Anthropic IPO 或募资 640 亿美元，认购订单达六倍**（原文：Anthropic IPO Could Raise $64 Billion as Orders Reach Six Times） — *Unite.AI* · [阅读原文](https://www.unite.ai/anthropic-ipo-could-raise-64-billion-as-orders-reach-six-times/)
   - 路透社 2026 年 11 月 13 日报道，Anthropic 的首次公开募股在路演第三天已获六倍超额认购，投资者正评估 Claude 能否抵御来自 Google 等竞争对手的挑战。熟悉此次发行的人士称，路演首日结束时订单量约为可售股份的两倍，两天后簿记获六倍超额认购，机构投资者的兴趣超过了 SpaceX 路演初期的水平。
-- `05:22` **米伦迪尔筹集了 10 亿美元的资金，以加速人工智能模型开发**（原文：Mirendil raises $1B in funding to speed up AI model development） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/13/mirendil-raises-1b-in-funding-to-speed-up-ai-model-development/)
-  - 快速开发人工智能的软件提供商 Mirendil Inc. 已经筹集了 10 亿美元的早期资金。该初创公司周四表示，Kleiner Perkins 和 Clearlake Capital 联合领导了该系列 A 投资。其中包括 Google LLC 在内的超过半打其他公司加入了他们。
-- `05:19` **在 FedRAMP 脆弱性截止日期之前，Fortreum 推出了 Kovr 驱动 VDR/VER 提供**（原文：Fortreum Launches Kovr-Powered VDR/VER Offering Ahead of FedRAMP Vulnerability Deadline） — *Unite.AI* · [阅读原文](https://www.unite.ai/fortreum-kovr-vdr-ver-fedramp-vulnerability-deadline/)
-  - 福特鲁姆推出了其 Kovr 驱动的 VDR/VER 产品，以帮助云计算提供商在 2026 年 12 月 7 日迁移截止日期之前实施 FedRAMP 的新漏洞规则。该产品结合了安全专家，实施支持和人工智能辅助评估，而不是将合规性视为一个每月一次提交的扫描报告。
 
 ## 信源分布
 
 - *Unite.AI* 1465 条 `████████████████████`
-- *SiliconANGLE* 312 条 `████`
+- *SiliconANGLE* 311 条 `████`
 - *TechCrunch* 257 条 `████`
 - *The Decoder* 233 条 `███`
 - *The Verge* 153 条 `██`
 - *Wired* 83 条 `█`
 - *InfoQ AI* 82 条 `█`
 - *Marktechpost* 79 条 `█`
-- *OpenAI* 73 条 `█`
+- *OpenAI* 74 条 `█`
 - *Simon Willison* 57 条 `█`
 - *Ars Technica* 47 条 `█`
 - *ML Mastery* 31 条 `█`
