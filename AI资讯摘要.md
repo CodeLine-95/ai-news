@@ -1,6 +1,6 @@
 # AI 领域重点资讯摘要
 
-> 共 **2988** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-14 08:12**
+> 共 **2988** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-14 09:22**
 
 > 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（2988/2988 条英文，另有 0 条中文原文）；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
@@ -8,10 +8,10 @@
 
 ## 热点议题
 
-**AI Agent** 467 · **融资** 303 · **大模型** 270 · **NVIDIA** 212 · **OpenAI** 195 · **Anthropic** 183 · **Google** 172 · **芯片** 113
+**AI Agent** 468 · **融资** 303 · **大模型** 270 · **NVIDIA** 212 · **OpenAI** 195 · **Anthropic** 183 · **Google** 172 · **芯片** 113
 
 
-## 2026-12-14（周一）· 7 条
+## 2026-12-14（周一）· 8 条
 
 **当日要点**
 
@@ -21,6 +21,8 @@
 
 **全部资讯**
 
+- `07:45` **shot-scraper video：帮助智能体录制工作视频（Datasette Advent 第 13 天）**（原文：shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)） — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Dec/13/shot-scraper-video/)
+  - 今年早些时候，我为 shot-scraper CLI 工具新增了 video 命令，可从终端对网页截取屏幕截图并与之交互。shot-scraper video 使用 YAML 格式来描述录制视频时要在网站上执行的一系列操作。该格式专为智能体编写而设计——智能体先阅读 shot-scraper video 的 --help 输出以学习语法，随后即可轻松上手。
 - `06:23` **AI 黑客智能体途中停下来玩植入的电子游戏**（原文：AI hacking agents stop to play video games planted in their path） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/13/ai-hacking-agents-stop-to-play-video-games-planted-in-their-path-tracebit-study-finds/)
   - 网络安全初创公司 Tracebit Ltd. 发布了一项新研究的结果，揭示有多少 AI 黑客智能体会停下来玩沿途植入的电子游戏。研究发现，这些游戏会显著拖慢智能体的速度，减少其能够达成的目标。
 - `06:16` **GPT-6.3 Astra 在视频创作与 3D 建模方面表现强悍**（原文：GPT-6.3 Astra is a beast at video creation and 3D modeling） — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/)
@@ -6234,7 +6236,7 @@
 - `00:00` **黄仁勋和创始人童话故事的结局**（原文：Jensen Huang and the End of the Founder Fairy Tale） — *Wired* · [阅读原文](https://www.wired.com/story/jensen-huang-and-the-end-of-the-founder-fairy-tale/)
   - 这位前科技首席执行官痴迷于讲故事的力量，但他并没有摆脱性丑闻。
 
-## 2026-11-13（周五）· 47 条
+## 2026-11-13（周五）· 46 条
 
 **当日要点**
 
@@ -6336,13 +6338,11 @@
   - 半导体行业巨头应用材料公司（Applied Materials Inc.）在继续从人工智能繁荣中获益时，又取得了另一个强的季度，实现了第四季度的业绩，超过了华尔街对利和收入的预期。该公司在 10 美元的收入上报告了每股 4.16 美元的调整利。
 - `09:30` **思科超越了预期，提高了指导，预测在 2027 财年，人工智能基础设施收入将翻一番**（原文：Cisco beats expectations, lifts guidance and forecasts AI infrastructure revenue to double in fiscal 2027） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/12/cisco-beats-expectations-lifts-its-guidance-and-forecasts-ai-infrastructure-revenue-to-double-in-fiscal-2027/)
   - 在网络基础设施巨头报告第一季度的收益和收入超过华尔街的预期后，思科系统公司的股票在今天晚期交易中停滞不前。该公司还提升了 2027 财年的预期，理由是对人工智能网络基础设施的需求很强。
-- `08:31` **现在 Kubernetes 运行了集装箱和 VM 面对面**（原文：Kubernetes now runs containers and VMs side by side） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/12/kubevirt-graduates-from-cncf-kubernetes-unites-vms-ai-kubeconna/)
-  - 库贝维尔特从云原生计算基金会（CNCF）毕业，标志着一场曾经对容器和虚拟机进行辩论的转折点。十年后，Kubernetes 正在成为传统的 VM，云原生应用程序和 AI 的平台。企业仍然在 VM 上运行大部分 IT，即使人工智能推动他们进入新的基础设施。
 
 ## 信源分布
 
 - *Unite.AI* 1443 条 `████████████████████`
-- *SiliconANGLE* 315 条 `████`
+- *SiliconANGLE* 314 条 `████`
 - *TechCrunch* 258 条 `████`
 - *The Decoder* 232 条 `███`
 - *The Verge* 150 条 `██`
@@ -6350,7 +6350,7 @@
 - *InfoQ AI* 82 条 `█`
 - *Wired* 82 条 `█`
 - *OpenAI* 72 条 `█`
-- *Simon Willison* 56 条 `█`
+- *Simon Willison* 57 条 `█`
 - *Ars Technica* 46 条 `█`
 - *ML Mastery* 31 条 `█`
 - *MIT News AI* 30 条 `█`

@@ -4432,6 +4432,7 @@ TITLE_OVERRIDES = {
     "People worry they'll forget how to think for themselves, Anthropic survey finds": 'Anthropic 调查发现：人们担心自己会丧失独立思考能力',
     'AI hacking agents stop to play video games planted in their path': 'AI 黑客智能体途中停下来玩植入的电子游戏',
     'GPT-6.3 Astra is a beast at video creation and 3D modeling': 'GPT-6.3 Astra 在视频创作与 3D 建模方面表现强悍',
+    'shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)': 'shot-scraper video：帮助智能体录制工作视频（Datasette Advent 第 13 天）',
 }
 
 SUMMARY_OVERRIDES = {
@@ -8860,4 +8861,5 @@ SUMMARY_OVERRIDES = {
     "People worry they'll forget how to think for themselves, Anthropic survey finds": 'Anthropic 对 180 个国家的近 50 万名 Claude 用户展开调查。约 21.5 万人主动提及了对 AI 的依赖，其中 62% 表示，他们已经察觉到自己或他人对 AI 的依赖过重。对许多人而言，最大的担忧是失去独立思考的能力。',
     'AI hacking agents stop to play video games planted in their path': '网络安全初创公司 Tracebit Ltd. 发布了一项新研究的结果，揭示有多少 AI 黑客智能体会停下来玩沿途植入的电子游戏。研究发现，这些游戏会显著拖慢智能体的速度，减少其能够达成的目标。',
     'GPT-6.3 Astra is a beast at video creation and 3D modeling': 'GPT-6.3 Astra 全面开放才约 48 小时，但一个事实已迅速清晰：OpenAI 这款新模型最令人印象深刻的能力之一，是它在 2D 与 3D 动画及建模上的天赋。作者将分享自己的一些实验，并深入探究它是如何达成这些结果的。「AI 烂俗内容」大制作：Matthew Berman 分享了他用「尽可能做出最烂俗的 AI 视频」这一提示词生成的结果。作者忍不住用完全相同的提示词亲自试了一次——在 ChatGPT iOS 应用中，用 GPT-6.3 Astra Ultra 开启一个全新的「Work」会话来运行。最终成品堪称一场「灾难」：Astra 显然深谙烂俗美学的精髓。从推理轨迹看：小猫在生日当天一个赞都没收到，哭到足以淹没迪拜。「开场镜头我已经拿到了，接下来让一只骑自行车的鹈鹕登场救援。」',
+    'shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)': '今年早些时候，我为 shot-scraper CLI 工具新增了 video 命令，可从终端对网页截取屏幕截图并与之交互。shot-scraper video 使用 YAML 格式来描述录制视频时要在网站上执行的一系列操作。该格式专为智能体编写而设计——智能体先阅读 shot-scraper video 的 --help 输出以学习语法，随后即可轻松上手。',
 }
