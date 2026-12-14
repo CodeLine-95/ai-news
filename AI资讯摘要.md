@@ -1,17 +1,17 @@
 # AI 领域重点资讯摘要
 
-> 共 **3001** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-14 22:13**
+> 共 **2992** 条 · 覆盖 **31** 天 · 最后更新 **2026-12-15 00:00**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3001/3001 条英文，另有 0 条中文原文）；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（2992/2992 条英文，另有 0 条中文原文）；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 473 · **融资** 303 · **大模型** 270 · **NVIDIA** 210 · **OpenAI** 194 · **Anthropic** 183 · **Google** 168 · **芯片** 113
+**AI Agent** 473 · **融资** 305 · **大模型** 268 · **NVIDIA** 208 · **OpenAI** 189 · **Anthropic** 183 · **Google** 168 · **芯片** 114
 
 
-## 2026-12-14（周一）· 47 条
+## 2026-12-14（周一）· 59 条
 
 **当日要点**
 
@@ -21,8 +21,30 @@
 
 **全部资讯**
 
-- `22:04` **一些黑客现在正在窃取数据，以便以后解锁它。公司正在重新考虑如何保护数据安全**（原文：Some Hackers Are Stealing Data Now to Unlock It Later. Companies Are Rethinking How to Keep It Safe） — *Unite.AI* · [阅读原文](https://www.unite.ai/ntt-ai-cybersecurity-post-quantum-encryption/)
-  - 当新技术出现时，它会带来一系列新的问题。我们经常试图通过延伸旧解决方案来解决这些问题。很快就意识到规则不适合相同。我们必须为一系列新的问题创建一套新的规则。人工智能领域的网络安全是最紧迫的例子之一。多年来，保护内部数据与保护城堡的方法相似。
+- `23:53` **Meta 曾计划购买并扫描多达 2000 万册图书用于 AI 训练**（原文：Meta Planned to Buy and Scan Up to 20 Million Books for AI Training） — *Unite.AI* · [阅读原文](https://www.unite.ai/meta-planned-to-buy-and-scan-up-to-20-million-books-for-ai-training/)
+  - 据 POLITICO 于 2026 年 12 月 14 日援引版权诉讼内部文件报道（The Verge 转载），Meta 曾计划在数月内购买并扫描多达 2000 万册实体书用于 AI 训练。这项名为「Vellum 项目」的行动，是作者诉讼中一项明显的违法理论，与盗版下载指控分开——因为购买实体副本本身并不决定 Meta 能否合法复制它。
+- `23:48` **Suno 推出 V6.1，改善音频保真度与提示词漂移**（原文：Suno Rolls Out V6.1 to Address Audio Fidelity and Prompt Drift） — *Unite.AI* · [阅读原文](https://www.unite.ai/suno-rolls-out-v6-1-to-address-audio-fidelity-and-prompt-drift/)
+  - Suno 正面向订阅用户推出 v6.1，称这一音乐生成模型能带来更清晰的人声，在更长的歌曲中更稳定地保持音质，并更贴合创意指令。2026 年 12 月 14 日的公告还推出 v6.1-wild 变体，它刻意以部分可预测性换取更宽泛的旋律表现。
+- `23:43` **Touring Capital 运营合伙人 Eddie Washington——访谈系列**（原文：Eddie Washington, Operating Partner at Touring Capital – Interview Series） — *Unite.AI* · [阅读原文](https://www.unite.ai/eddie-washington-operating-partner-at-touring-capital-interview-series/)
+  - Eddie Washington 是 Touring Capital 的运营合伙人，专注人才与创始人社区事务。他拥有 14 年为早期初创公司招聘的经验，包括在 Coast 从种子轮到 B 轮搭建人才团队。在 Touring，他致力于创始人尽调、领导者招聘，并在创始人构建和扩展公司时为他们牵线搭桥。
+- `23:30` **AI 智能体引导机器人以更富动态的笔触作画**（原文：AI Agents Guide Robot to Paint With More Dynamic Brushstrokes） — *IEEE Spectrum AI* · [阅读原文](https://spectrum.ieee.org/ai-painting-dynamic-brushstroke)
+  - 本文是与 IEEE Xplore 合作的独家「IEEE 期刊观察」系列文章。文森特·梵高的《星月夜》之所以长期吸引全球观众，很大程度上要归功于画家在画布上运用的动态笔触。长长的旋转笔触构成了标志性的天空，短促的节奏笔触带来舞动般的生命力。在近期一项研究中，研究人员创建了一套 AI 导航的机器人系统，旨在更好地复现类似人类艺术家的动态笔触。
+- `23:27` **出版商称 Meta 曾计划扫描数百万册图书以训练 AI**（原文：Publishers say Meta planned book-scanning operation to train AI on millions of titles） — *The Verge* · [阅读原文](https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning)
+  - 据 Politico 报道，Meta 曾计划购买数百万册实体书并通过工业扫描仪处理，以此规避训练 AI 模型时的盗版问题——这一过程可能将书毁坏。版权诉讼中披露的内部文件显示，这项名为「Vellum 项目」的行动曾计划在数月内购买并扫描多达 2000 万本书。
+- `23:19` **专家称，限制 AI 参与密码学研究或对网络安全适得其反**（原文：Blocking AI from cryptography research could backfire on cybersecurity, expert argues） — *The Decoder* · [阅读原文](https://the-decoder.com/blocking-ai-from-cryptography-research-could-backfire-on-cybersecurity-expert-argues/)
+  - 在 AI 驱动的攻击针对广泛使用的加密手段曝光后，OpenAI 与 Anthropic 在美国国家安全局的压力下，正屏蔽其模型中的密码学相关功能。密码学家 Paul Grubbs 警告称，这些过滤措施也会影响合法研究，并让政府机构获得危险的知识优势。在他看来，这标志着新一轮「加密战争」的开端。
+- `23:00` **Stack Overflow 掌门人坚称平台并未走向没落**（原文：Stack Overflow’s boss insists it isn’t dying） — *The Verge* · [阅读原文](https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex)
+  - 今天我对话 Stack Overflow CEO Prashanth Chandrasekar。这是 Prasanth 第三次做客节目，可以说，我们关于「Stack Overflow 是什么、为谁服务」的每次讨论都大不相同。原因在于 AI：智能体如今编写了大量代码，而 Stack Overflow 最初是一个人们分享编程问题与答案的社区，如今这只是业务的一部分。
+- `22:31` **韩国推出政府支持的免费 AI 服务，对标 ChatGPT**（原文：South Korea launches free, government-backed AI service to rival ChatGPT） — *The Decoder* · [阅读原文](https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/)
+  - 韩国正推出一项政府支持的免费 AI 服务，作为 ChatGPT 等国外服务的替代方案。
+- `22:30` **Stag 融资 1020 万美元，在部署前模拟基础设施变更**（原文：Stag Raises $10.2M to Simulate Infrastructure Changes Before Deployment） — *Unite.AI* · [阅读原文](https://www.unite.ai/stag-raises-10-2m-infrastructure-change-simulation/)
+  - Stag 表示，其模拟技术可以在工程师或 AI 编码智能体部署前，显示拟议的基础设施变更可能会中断哪些服务。
+- `22:25` **Meta 的秘密 AI 图书项目如何让扫描仪成为继 GPU 与内存之后的下一个硬件「牺牲品」**（原文：How Meta's secret AI book project made scanners the next hardware casualty after GPUs and memory） — *The Decoder* · [阅读原文](https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory/)
+  - Meta 曾一度买下全球扫描仪货源，用于一个秘密的 AI 图书项目，尤其看重 STEM 教材。
+- `22:08` **数亿元人民币注入 Daimon Robotics 战略融资轮**（原文：Hundreds of Millions of Yuan Flow to Daimon Robotics in Strategic Round） — *Unite.AI* · [阅读原文](https://www.unite.ai/hundreds-of-millions-of-yuan-flow-to-daimon-robotics-in-strategic-round/)
+  - Daimon Robotics 在一轮战略融资中筹集了数亿元人民币，用于开发基于触觉的机器人交互模型、构建物理 AI 数据基础设施并拓展海外市场。这家总部位于深圳的公司于 2026 年 12 月 14 日宣布近期完成融资，并计划搭建一个新的物理交互模型与精密机器人操控框架。
+- `22:04` **黑客如今先窃取数据、日后再解密解锁，企业正重新思考如何保障数据安全**（原文：Some Hackers Are Stealing Data Now to Unlock It Later. Companies Are Rethinking How to Keep It Safe） — *Unite.AI* · [阅读原文](https://www.unite.ai/ntt-ai-cybersecurity-post-quantum-encryption/)
+  - 当一项新技术出现时，总会带来一系列新问题。我们常试图用旧方案生搬硬套，但很快就会发现问题并不契合，于是不得不为这些新问题制定一套全新规则。AI 领域的网络安全是最紧迫的例子之一。多年来，保护内部数据的方式一直类似于守护一座城堡。
 - `22:00` **Huskeys 推出 Alignment CAPTCHA，阻止 AI 智能体违反网站政策**（原文：Huskeys launches Alignment CAPTCHA to stop AI agents from breaking website policies） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/14/huskeys-launches-alignment-captcha-to-stop-ai-agents-from-breaking-website-policies/)
   - 边缘安全初创公司 Huskeys Security Ltd. 今日推出 Alignment CAPTCHA——一项正在申请专利的技术，部署于其平台，旨在阻止第三方 AI 智能体采取违反网站政策的行动。与传统的验证码相反，这项新挑战设计为只由 AI 智能体来完成。
 - `22:00` **Bloom 发现：AI 智能体现已执行企业终端上超过一半的 shell 命令**（原文：AI agents now run more than half of shell commands on enterprise endpoints, Bloom finds） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/14/ai-agents-now-run-more-than-half-of-shell-commands-on-enterprise-endpoints-bloom-finds/)
@@ -41,6 +63,8 @@
   - AI 能在几秒内生成一条查询语句。它看起来可能正确，却引用了根本不存在的列，或返回与开发者实际需求几乎无关的结果。对于首次尝试 AI 驱动 SQL 助手的人来说，初次体验很少以模型生成 SQL 的速度来评判，而是以「在 SQL 变得可信之前还剩多少活要做」来评判。对于包括我们在内的、打造 AI 数据库工具的公司而言，这是一个令人不安的现实。
 - `21:00` **AI 智能体正在替人打理钱财——万一出错怎么办？**（原文：AI Agents Are Handling People’s Money—What if They Make Mistakes?） — *IEEE Spectrum AI* · [阅读原文](https://spectrum.ieee.org/agentic-ai-in-banking-finance)
   - 在去年 10 月摩根大通的财报电话会议上，CEO 杰米·戴蒙表示公司正采取措施，打击未经授权访问客户账户的「流氓」AI 智能体。此举引发其他银行与金融机构接连发布声明和更新政策。这些措施针对的是代表用户采取行动的 AI 智能体——在某些情况下，它们甚至会访问用户的银行账户。Oscilar 首席产品官 Saurabh Bajaj 表示：「银行业中的智能体已经成为现实。
+- `21:00` **7 种使 AI 智能体更可靠的环境工程技术**（原文：7 Context Engineering Techniques That Make AI Agents More Reliable） — *ML Mastery* · [阅读原文](https://machinelearningmastery.com/7-context-engineering-techniques-that-make-ai-agents-more-reliable/)
+  - 在本文中，您将学习七种实用的语境工程技术，帮助 AI 智能体保持可预测和可靠，每个技术都配合了一个简短的 Python 摘录以及它防止的故障模式。
 - `20:05` **上海电气 AI 数据中心固态变压器原型初具雏形**（原文：AI Data Center Transformer Prototype Takes Shape at Shanghai Electric） — *Unite.AI* · [阅读原文](https://www.unite.ai/ai-data-center-transformer-prototype-takes-shape-at-shanghai-electric/)
   - 上海电气正在为 AI 数据中心研发固态变压器，将其作为更广泛的设备与系统集成业务的核心，一款专用原型预计将在近期亮相。上海电气于 2026 年 12 月 14 日发布的公告称，相关工作仍在开发中，未给出原型机或商业化的明确时间表。该项目隶属于公司的输配电集团。
 - `20:00` **AI「秃鹫」吞食破产公司残骸、啃食员工数据**（原文：AI vultures devour remains of bankrupt companies and feast on employee data） — *Ars Technica* · [阅读原文](https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/)
@@ -6201,7 +6225,7 @@
 - `00:04` **只有重量量化**（原文：Weight-Only Quantization） — *ML Mastery* · [阅读原文](https://machinelearningmastery.com/weight-only-quantization/)
   - 这篇文章的概述分为五部分；它们是：• 非对称的亲密定量化 • PyTorch 的训练后定量化 • GPTQ 和 AWQ • GGUF 的模型定量化 • 重量仅定量化的评估注：本文中的代码示例使用 TorchAO，需要 CUDA 支持的 PyTorch 安装。
 
-## 2026-11-14（周六）· 52 条
+## 2026-11-14（周六）· 50 条
 
 **当日要点**
 
@@ -6311,78 +6335,25 @@
   - 迷已经发布了 pplx-decider-v1.3 和 pplx-decider-flash-v1.3，其开放权重决策模型的最新版本。迷决策者 v1.3 是一个决策模型，返回概率，而不是生成文本。它回答是/不是，多选择和评分有关文本或图像输入的问题。主要的补充是 Locate，它根据类型或指示提取了精确的文本跨度。在 Hugging Face 上的 Apache 2.0 下，重量运行。
 - `00:03` **数据片详细介绍了 OpenAI 工具的三个企业采用途径**（原文：Databricks Details Three Enterprise Adoption Paths for OpenAI Tools） — *Unite.AI* · [阅读原文](https://www.unite.ai/databricks-details-three-enterprise-adoption-paths-for-openai-tools/)
   - 2026 年 11 月 13 日，Databricks 发布了企业采用概述，描述了使用 OpenAI 工具与公司数据的三个方法：通过 Genie 进行 ChatGPT 分析，中央控制的 Codex 部署和作为 Databricks Apps 托管的定制智能体。该指南建立在 2025 年 9 月 25 日宣布的多年合作伙伴关系上。
-- `00:00` **ChatGPT 的新钱包让 AI 智能体购物并为您查看**（原文：ChatGPT’s new Wallet lets AI agents shop and check out for you） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/13/chatgpts-new-wallet-lets-ai-agents-shop-and-check-out-for-you/)
-  - ChatGPT 钱包允许 AI 智能体为用户购物和查询，从一个有限的推广到美国 Pro 订阅者开始。
-- `00:00` **黄仁勋和创始人童话故事的结局**（原文：Jensen Huang and the End of the Founder Fairy Tale） — *Wired* · [阅读原文](https://www.wired.com/story/jensen-huang-and-the-end-of-the-founder-fairy-tale/)
-  - 这位前科技首席执行官痴迷于讲故事的力量，但他并没有摆脱性丑闻。
-
-## 2026-11-13（周五）· 19 条
-
-**当日要点**
-
-- `23:28` **OpenAI 推出了智能体辅助购买的 ChatGPT 钱包** — *Unite.AI*
-- `22:51` **科赫收购了 AISLE 和 Cubic，以添加网络防御和安全编码** — *Unite.AI*
-- `22:56` **GridAI 签署了收购 Wyoming AI Power 的长角交易** — *Unite.AI*
-
-**全部资讯**
-
-- `23:53` **几乎 70%的美国机构使用人工智能，工会终于赶上了护**（原文：Nearly 70 percent of US agencies use generative AI, and unions are finally catching up with guardrails） — *The Decoder* · [阅读原文](https://the-decoder.com/nearly-70-percent-of-us-agencies-use-generative-ai-and-unions-are-finally-catching-up-with-guardrails/)
-  - 美国公共部门工会正在越来越多地推动保护人工智能监控和自动裁员。在奥克兰，罢工投票迫使重新培训计划而不是裁员，俄俄州的交通工会获得了对自动驾驶汽车的否决权。加利福尼亚州禁止所谓的老板软件。所有这些都在发生在美国近 70%的政府机构已经使用生成人工智能时。
-- `23:49` **为什么 LLM 追踪工具现在正在构建人工智能门户**（原文：Why LLM Tracing Tools Are Now Building AI Gateways） — *Unite.AI* · [阅读原文](https://www.unite.ai/llm-observability-tools-ai-gateways/)
-  - 2026 年，LangSmith，Langfuse，Opik 和 Braintrust 都在模型提供商面前添加了一个门户。主要原因是控制：一个追踪工具只能记录一个模型调用，而一个门户可以阻止一个。两个工具做了分离工作。过去两年，许多团队使用两个单独的工具运行了大型语言模型（LLM）应用程序。应用程序和模型供应商之间有一个门口。
-- `23:28` **OpenAI 推出了智能体辅助购买的 ChatGPT 钱包**（原文：OpenAI Launches ChatGPT Wallet for Agent-Assisted Purchases） — *Unite.AI* · [阅读原文](https://www.unite.ai/openai-launches-chatgpt-wallet-for-agent-assisted-purchases/)
-  - OpenAI 于 2026 年 11 月 13 日推出了 ChatGPT 钱包，允许用户批准智能体辅助的购买，而不会向企业或智能体暴露实际的卡片详细信息。与 American Express，Mastercard 和 Visa 建立在一起，该钱包最初将通过点推出给 18 岁及以上的美国 ChatGPT Pro 订户，拥有符合条件的美国发行卡。这次推出将 ChatGPT 从购物研究延伸到交易完成。
-- `23:28` **4RISE 推出了 4RISE 的新生物发射，以验证 AI 设计的蛋白质绑定器**（原文：Sino Biological Launches 4RISE to Validate AI-Designed Protein Binders） — *Unite.AI* · [阅读原文](https://www.unite.ai/sino-biological-launches-4rise-to-validate-ai-designed-protein-binders/)
-  - 2026 年 11 月 13 日，Sino Biological 推出了 4RISE，为 AI 设计的蛋白质结合剂提供了高吞吐量湿实验室验证服务。该公司表示，该服务可以在短短三小时内表达蛋白质无细胞，并在短短三天内提供序列到 AI 准备的结合数据，以实时 API 获取结构化结果。
-- `23:21` **前 OpenAI 研究人员说，他发现了 Nvidia Blackwell 指纹隐藏在六个中国人工智能模型内**（原文：Former OpenAI researcher says he found Nvidia Blackwell fingerprints hidden inside six Chinese AI models） — *The Decoder* · [阅读原文](https://the-decoder.com/former-openai-researcher-says-he-found-nvidia-blackwell-fingerprints-hidden-inside-six-chinese-ai-models/)
-  - 前 OpenAI 研究人员威尔·德普说，他已经产生了第一个技术证据表明 DeepSeek，Moonshot AI，MiniMax 和 Ant Group 正在使用 Nvidia 最新的 BlackwellGPU，尽管美国的出口控制。他的法医方法直接从发布的模型重量中读取特征芯片签名。他估计，这五次训练背后的硬件成本超过 50 亿美元。
-- `23:15` **Anthropic 的 IPO 已被超额订阅 6 倍，并正走向成为历史上最大的公开投资**（原文：Anthropic's IPO is six times oversubscribed and on track to become the largest public offering in history） — *The Decoder* · [阅读原文](https://the-decoder.com/anthropics-ipo-is-six-times-oversubscribed-and-on-track-to-become-the-largest-public-offering-in-history/)
-  - Anthropic 公司正在进行史上最大的 IPO，订单超过可用股票的六倍。
-- `23:12` **现在 Meta 的 Muse 为您打电话，但许多公司可能会关闭 AI**（原文：Meta's Muse now calls businesses for you, but many companies might just hang up on the AI） — *The Decoder* · [阅读原文](https://the-decoder.com/metas-muse-now-calls-businesses-for-you-but-many-companies-might-just-hang-up-on-the-ai/)
-  - 根据 Meta 的 AI 官员亚历山大王的说法，该智能体已经拥有超过 1000 万用户。Google 双胞胎，本能和 xAI 的 Grok Bot 提供了相同的功能，但许多企业在线发现人工智能时关闭。
-- `23:08` **OpenAI 通过两款 Daybreak 产品进入网络安全市场**（原文：OpenAI enters the cybersecurity market with two Daybreak products） — *The Decoder* · [阅读原文](https://the-decoder.com/openai-enters-the-cybersecurity-market-with-two-daybreak-products/)
-  - OpenAI 在 Daybreak 品牌下推出了两个安全产品。
-- `23:07` **OpenAI Codex 评测：我抛给它的每个 Bug 它都修好了**（原文：OpenAI Codex Review: It Fixed Every Bug I Threw at It） — *Unite.AI* · [阅读原文](https://www.unite.ai/openai-codex-review/)
-  - 我搭建了一个简单的工具，想修掉一个一直没顾上的 bug，或者最终整理一张拖了一周的表——这并不难，只是有点繁琐，花了一个下午。如果你不会写代码，这件事根本做不成。这正是 OpenAI 推出 Codex 的意义所在。与一些 AI 编程工具不同，它不只是给出建议：它会写文件、运行代码、做测试，甚至能在后台操作你其他的应用程序来完成工作。
-- `23:00` **Nvidia 首席执行官黄仁勋的突然离开震撼了 AI 行业的基础**（原文：Nvidia CEO Jensen Huang’s abrupt departure shakes AI industry’s foundations） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/13/nvidia-ceo-jensen-huangs-abrupt-departure-shakes-ai-industrys-foundations/)
-  - 森。.。真的吗？蜜蜂还是不，这位中国高管/指控间，Nvidia 首席执行官森·黄本周承认与他有了情侣关系，应该是他闪的红灯。所以应该和你自己的副总裁之一和据报道另一个员工交友！
-- `23:00` **介绍 ChatGPT 钱包**（原文：Introducing ChatGPT Wallet） — *OpenAI* · [阅读原文](https://openai.com/index/introducing-chatgpt-wallet)
-  - 介绍 ChatGPT 钱包，这是 ChatGPT 工作，Codex 和点中的智能体可以通过用户批准和现有卡保护来完成购买的安全方式。
-- `22:56` **GridAI 签署了收购 Wyoming AI Power 的长角交易**（原文：GridAI Signs Deal to Acquire Pronghorn for Wyoming AI Power） — *Unite.AI* · [阅读原文](https://www.unite.ai/gridai-signs-deal-to-acquire-pronghorn-for-wyoming-ai-power/)
-  - 2026 年 11 月 13 日，GridAI Technologies 宣布，已经签署了一项最终的股票交易协议，以收购 Pronghorn Resources，旨在利用怀俄明州天然气生产商的资产为专门的 AI 数据中心发电，最初的交付目标是 2027 年达到 300MW.Pronghorn 在怀俄明州的粉末河流盆地运营。
-- `22:51` **科赫收购了 AISLE 和 Cubic，以添加网络防御和安全编码**（原文：Cohere Acquires AISLE and Cubic to Add Cyber Defense and Secure Coding） — *Unite.AI* · [阅读原文](https://www.unite.ai/cohere-acquires-aisle-and-cubic-to-add-cyber-defense-and-secure-coding/)
-  - 2026 年 11 月 13 日，Cohere 宣布，已完成收购漏洞发现公司 AISLE，并收购了 AI 代码审查公司立方，将网络防御和安全软件开发添加到其主权 AI 平台。这些补充使 Coheres 在 2026 年完成的战略 M&A 交易达到四个。2026 年 11 月 10 日，AISLE 已经透露了其收购于当天早上正式结束，并将从那一天开始作为 Cohere Cyber 服务客户。
-- `22:47` **在黄仁勋传中，真正的风险是什么？**（原文：What’s really at stake in the Jensen Huang saga） — *The Verge* · [阅读原文](https://www.theverge.com/podcast/1032866/jensen-huang-nvidia-china-trump-vergecast)
-  - 关于 Nvidia 首席执行官 Jensen Huang 的一段传说结束了周四，当时 Huang 辞职了 AI 最重要的公司的领导地位。但在未来几周和几个月里，可能会发生更大的故事。一个关于 Nvidia 在中国的交易的故事，关于美国政府愿意为保护一个强大的盟友而闭上眼睛，以及整个人工智能行业的稳定性。这是很多。
-- `22:44` **新的 ElevenLabs 应用程序结合了会议笔记与团队的命令**（原文：ElevenLabs’ new app combines meeting note-taking and dictation for teams） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/13/elevenlabs-new-app-combines-meeting-note-taking-and-dictation-for-teams/)
-  - ElevenAI 是一款针对团队和企业的新型会议记载器和命令应用程序。
-- `22:33` **动物园将目的性建造的机器人车带到亚特兰大进行有限测试**（原文：Zoox Brings Purpose-Built Robotaxi to Atlanta for Limited Testing） — *Unite.AI* · [阅读原文](https://www.unite.ai/zoox-brings-purpose-built-robotaxi-to-atlanta-for-limited-testing/)
-  - 2026 年 11 月 13 日，Zoox 宣布，其专门建造的机动车现在佐治亚州亚特兰大开车。最初的推出覆盖了该市西北地区，只有 Zoox 员工，他们的家人和朋友可乘坐。第一个运营区位于大西洋站，伍德沃德和家庭公园附近。随着测试的进步，Zoox 计划扩大，打开亚特兰大等待名单，然后推出 Zoox Explorer 早期乘客计划。
-- `22:23` **Llama.cpp V1.0.0 设置了当地的 AI 工具的 API 稳定规则**（原文：Llama.cpp V1.0.0 Sets API Stability Rules for Local AI Tools） — *Unite.AI* · [阅读原文](https://www.unite.ai/llama-cpp-v1-0-0-sets-api-stability-rules-for-local-ai-tools/)
-  - 2026 年 11 月 13 日，ggml-org 宣布了 llama.cpp v1.0.0，为 C/C++局部人工智能推理项目提供了下游开发人员的正式兼容合同。底层的 ggml 数库也达到 v1.0.0，该项目报告支持 150 多种模型架构变体和所有主流投机解码方法。
-- `22:22` **智能体因等待人工而闲置，促使 Kubernetes 归还闲置资源**（原文：Agents idling while they wait on humans push Kubernetes to hand back unused resources） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/13/agentic-ai-workloads-push-kubernetes-return-idle-resources-kubeconna/)
-  - 智能体 AI 负载正让 Kubernetes 迎来意想不到的第二春。这个曾被认为可靠但乏味的编排器，如今成为企业规划运行自主软件的核心。
-- `22:14` **苏诺在 Ableton Live 中推出了 AI 干茎生成的桥梁 Beta**（原文：Suno Launches Bridge Beta for AI Stem Generation in Ableton Live） — *Unite.AI* · [阅读原文](https://www.unite.ai/suno-launches-bridge-beta-for-ai-stem-generation-in-ableton-live/)
-  - 苏诺于 2026 年 11 月 13 日推出了 Suno Bridge 的 beta 版，这是一个独立的 Mac 应用程序，通过其音乐模型在 Ableton Live 会议中生成声和乐器干部。它利用一个项目的音乐背景并将新的剪辑放在时间表上，与现有曲线同步。在测试版启动时，Bridge 支持 Mac 上 Ableton Live 12 或以后版本，并且需要 Premier 订阅。
 
 ## 信源分布
 
-- *Unite.AI* 1463 条 `████████████████████`
-- *SiliconANGLE* 312 条 `████`
-- *TechCrunch* 256 条 `███`
-- *The Decoder* 234 条 `███`
-- *The Verge* 148 条 `██`
-- *Wired* 84 条 `█`
+- *Unite.AI* 1459 条 `████████████████████`
+- *SiliconANGLE* 310 条 `████`
+- *TechCrunch* 254 条 `███`
+- *The Decoder* 232 条 `███`
+- *The Verge* 149 条 `██`
+- *Wired* 83 条 `█`
 - *InfoQ AI* 81 条 `█`
 - *Marktechpost* 80 条 `█`
-- *OpenAI* 71 条 `█`
+- *OpenAI* 70 条 `█`
 - *Simon Willison* 57 条 `█`
 - *Ars Technica* 47 条 `█`
-- *ML Mastery* 30 条 `█`
+- *ML Mastery* 31 条 `█`
 - *NVIDIA Blog* 29 条 `█`
 - *MIT News AI* 28 条 `█`
 - *MIT Tech Review* 26 条 `█`
-- *IEEE Spectrum AI* 23 条 `█`
+- *IEEE Spectrum AI* 24 条 `█`
 - *Google Blog* 21 条 `█`
 - *Google DeepMind* 11 条 `█`
 
