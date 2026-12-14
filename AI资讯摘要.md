@@ -1,8 +1,8 @@
 # AI 领域重点资讯摘要
 
-> 共 **2988** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-14 09:22**
+> 共 **2990** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-14 10:09**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（2988/2988 条英文，另有 0 条中文原文）；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（2990/2990 条英文，另有 0 条中文原文）；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
@@ -11,16 +11,22 @@
 **AI Agent** 468 · **融资** 303 · **大模型** 270 · **NVIDIA** 212 · **OpenAI** 195 · **Anthropic** 183 · **Google** 172 · **芯片** 113
 
 
-## 2026-12-14（周一）· 8 条
+## 2026-12-14（周一）· 11 条
 
 **当日要点**
 
 - `03:15` **Anthropic 调查发现：人们担心自己会丧失独立思考能力** — *The Decoder*
 - `03:33` **Claude 用户最大的诉求是 AI 安全** — *TechCrunch*
-- `05:51` **明年，Apple 可能会推出智能眼镜和许多 iPhone** — *TechCrunch*
+- `09:35` **LG 电子工业机器人 AI 获得 UL 安全认证** — *Unite.AI*
 
 **全部资讯**
 
+- `09:45` **微软报告 Azure 存储恢复进展，部分存储集群仍需人工处置**（原文：Microsoft Reports Azure Storage Recovery with Manual Work Outstanding） — *Unite.AI* · [阅读原文](https://www.unite.ai/microsoft-reports-azure-storage-recovery-with-manual-work-outstanding/)
+  - 微软报告称，截至 2026 年 12 月 14 日 UTC 时间 01:31，Azure 存储故障影响的虚拟机中约 80% 已恢复，但部分存储集群仍需进一步排查与手动恢复。此次中断波及多个地区，可能影响到依赖受损存储的 Azure 服务，因此不同产品和地区的恢复进度存在差异。
+- `09:35` **LG 电子工业机器人 AI 获得 UL 安全认证**（原文：LG Electronics Earns UL Safety Certification for Industrial Robot AI） — *Unite.AI* · [阅读原文](https://www.unite.ai/lg-electronics-earns-ul-safety-certification-for-industrial-robot-ai/)
+  - LG 电子于 2026 年 12 月 14 日宣布，其制造流程机器人所采用的视觉-语言-动作（VLA）技术，以及开发与该技术相关的流程，已获得 UL Solutions 的 AI 安全认证。该评估为 LG 的工业物理 AI 走向商业化提供了独立的安全审查，但并不意味着 UL 认证了 LG 的每一款机器人，也不构成产品发布。
+- `09:33` **法拉第未来拟出售汽车业务，聚焦物理 AI**（原文：Faraday Future Plans Auto Business Sale to Focus on Physical AI） — *Unite.AI* · [阅读原文](https://www.unite.ai/faraday-future-plans-auto-business-sale-to-focus-on-physical-ai/)
+  - 法拉第未来正为其汽车业务及相关资产寻找买家，计划退出整车制造，转而专注于机器人价值链、VisiCabin 应用及物理 AI 投资持股中的 AI 技术。这份经董事会批准、于 2026 年 12 月 13 日公布的方案启动了一轮全球竞争性出售流程，但交易尚未完成，能否缓解财务压力仍取决于能否吸引到买家并达成可接受的条件。
 - `07:45` **shot-scraper video：帮助智能体录制工作视频（Datasette Advent 第 13 天）**（原文：shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)） — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Dec/13/shot-scraper-video/)
   - 今年早些时候，我为 shot-scraper CLI 工具新增了 video 命令，可从终端对网页截取屏幕截图并与之交互。shot-scraper video 使用 YAML 格式来描述录制视频时要在网站上执行的一系列操作。该格式专为智能体编写而设计——智能体先阅读 shot-scraper video 的 --help 输出以学习语法，随后即可轻松上手。
 - `06:23` **AI 黑客智能体途中停下来玩植入的电子游戏**（原文：AI hacking agents stop to play video games planted in their path） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/13/ai-hacking-agents-stop-to-play-video-games-planted-in-their-path-tracebit-study-finds/)
@@ -6236,7 +6242,7 @@
 - `00:00` **黄仁勋和创始人童话故事的结局**（原文：Jensen Huang and the End of the Founder Fairy Tale） — *Wired* · [阅读原文](https://www.wired.com/story/jensen-huang-and-the-end-of-the-founder-fairy-tale/)
   - 这位前科技首席执行官痴迷于讲故事的力量，但他并没有摆脱性丑闻。
 
-## 2026-11-13（周五）· 46 条
+## 2026-11-13（周五）· 45 条
 
 **当日要点**
 
@@ -6336,13 +6342,11 @@
   - 思科系统公司在 2027 财年开业季度，该季度应该引发任何疑问，人工智能是否将作为一个巨大的尾风，让它休息。
 - `10:09` **应用材料发布了令人印象深刻的 53%的收入跃升，因为它再次超过了人们的预期**（原文：Applied Materials posts an impressive 53% jump in revenue as it beats expectations again） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/12/applied-materials-posts-an-impressive-53-jump-in-revenue-as-it-beats-expectations-again/)
   - 半导体行业巨头应用材料公司（Applied Materials Inc.）在继续从人工智能繁荣中获益时，又取得了另一个强的季度，实现了第四季度的业绩，超过了华尔街对利和收入的预期。该公司在 10 美元的收入上报告了每股 4.16 美元的调整利。
-- `09:30` **思科超越了预期，提高了指导，预测在 2027 财年，人工智能基础设施收入将翻一番**（原文：Cisco beats expectations, lifts guidance and forecasts AI infrastructure revenue to double in fiscal 2027） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/12/cisco-beats-expectations-lifts-its-guidance-and-forecasts-ai-infrastructure-revenue-to-double-in-fiscal-2027/)
-  - 在网络基础设施巨头报告第一季度的收益和收入超过华尔街的预期后，思科系统公司的股票在今天晚期交易中停滞不前。该公司还提升了 2027 财年的预期，理由是对人工智能网络基础设施的需求很强。
 
 ## 信源分布
 
-- *Unite.AI* 1443 条 `████████████████████`
-- *SiliconANGLE* 314 条 `████`
+- *Unite.AI* 1446 条 `████████████████████`
+- *SiliconANGLE* 313 条 `████`
 - *TechCrunch* 258 条 `████`
 - *The Decoder* 232 条 `███`
 - *The Verge* 150 条 `██`

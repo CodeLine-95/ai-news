@@ -4433,6 +4433,9 @@ TITLE_OVERRIDES = {
     'AI hacking agents stop to play video games planted in their path': 'AI 黑客智能体途中停下来玩植入的电子游戏',
     'GPT-6.3 Astra is a beast at video creation and 3D modeling': 'GPT-6.3 Astra 在视频创作与 3D 建模方面表现强悍',
     'shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)': 'shot-scraper video：帮助智能体录制工作视频（Datasette Advent 第 13 天）',
+    'Microsoft Reports Azure Storage Recovery with Manual Work Outstanding': '微软报告 Azure 存储恢复进展，部分存储集群仍需人工处置',
+    'LG Electronics Earns UL Safety Certification for Industrial Robot AI': 'LG 电子工业机器人 AI 获得 UL 安全认证',
+    'Faraday Future Plans Auto Business Sale to Focus on Physical AI': '法拉第未来拟出售汽车业务，聚焦物理 AI',
 }
 
 SUMMARY_OVERRIDES = {
@@ -8862,4 +8865,7 @@ SUMMARY_OVERRIDES = {
     'AI hacking agents stop to play video games planted in their path': '网络安全初创公司 Tracebit Ltd. 发布了一项新研究的结果，揭示有多少 AI 黑客智能体会停下来玩沿途植入的电子游戏。研究发现，这些游戏会显著拖慢智能体的速度，减少其能够达成的目标。',
     'GPT-6.3 Astra is a beast at video creation and 3D modeling': 'GPT-6.3 Astra 全面开放才约 48 小时，但一个事实已迅速清晰：OpenAI 这款新模型最令人印象深刻的能力之一，是它在 2D 与 3D 动画及建模上的天赋。作者将分享自己的一些实验，并深入探究它是如何达成这些结果的。「AI 烂俗内容」大制作：Matthew Berman 分享了他用「尽可能做出最烂俗的 AI 视频」这一提示词生成的结果。作者忍不住用完全相同的提示词亲自试了一次——在 ChatGPT iOS 应用中，用 GPT-6.3 Astra Ultra 开启一个全新的「Work」会话来运行。最终成品堪称一场「灾难」：Astra 显然深谙烂俗美学的精髓。从推理轨迹看：小猫在生日当天一个赞都没收到，哭到足以淹没迪拜。「开场镜头我已经拿到了，接下来让一只骑自行车的鹈鹕登场救援。」',
     'shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)': '今年早些时候，我为 shot-scraper CLI 工具新增了 video 命令，可从终端对网页截取屏幕截图并与之交互。shot-scraper video 使用 YAML 格式来描述录制视频时要在网站上执行的一系列操作。该格式专为智能体编写而设计——智能体先阅读 shot-scraper video 的 --help 输出以学习语法，随后即可轻松上手。',
+    'Microsoft Reports Azure Storage Recovery with Manual Work Outstanding': '微软报告称，截至 2026 年 12 月 14 日 UTC 时间 01:31，Azure 存储故障影响的虚拟机中约 80% 已恢复，但部分存储集群仍需进一步排查与手动恢复。此次中断波及多个地区，可能影响到依赖受损存储的 Azure 服务，因此不同产品和地区的恢复进度存在差异。',
+    'LG Electronics Earns UL Safety Certification for Industrial Robot AI': 'LG 电子于 2026 年 12 月 14 日宣布，其制造流程机器人所采用的视觉-语言-动作（VLA）技术，以及开发与该技术相关的流程，已获得 UL Solutions 的 AI 安全认证。该评估为 LG 的工业物理 AI 走向商业化提供了独立的安全审查，但并不意味着 UL 认证了 LG 的每一款机器人，也不构成产品发布。',
+    'Faraday Future Plans Auto Business Sale to Focus on Physical AI': '法拉第未来正为其汽车业务及相关资产寻找买家，计划退出整车制造，转而专注于机器人价值链、VisiCabin 应用及物理 AI 投资持股中的 AI 技术。这份经董事会批准、于 2026 年 12 月 13 日公布的方案启动了一轮全球竞争性出售流程，但交易尚未完成，能否缓解财务压力仍取决于能否吸引到买家并达成可接受的条件。',
 }

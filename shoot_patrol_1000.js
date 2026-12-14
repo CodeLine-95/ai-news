@@ -1,7 +1,10 @@
 const { chromium } = require('/root/.nvm/versions/node/v22.13.1/lib/node_modules/playwright');
+
 const LOCAL = 'http://127.0.0.1:8080/?sharecode=YM64NRHD37';
-const OUT = '/workspace/ai-news';
-const STAMP = 'deliverable_1119_1000';
+const ONLINE = 'https://a7888a7e046ffc95b.app.workbuddy.host/?sharecode=YM64NRHD37';
+const OUT = '/workspace/ai-news/screenshots';
+const STAMP = '1000_1214_patrol';
+const EXPECT = 2990;
 
 async function checkStyles(page) {
   return await page.evaluate(() => {
@@ -23,26 +26,35 @@ async function checkStyles(page) {
       res.metrics_padding_all_zero = res.metrics_padding.every(v => parseFloat(v) === 0);
     }
     const btns = Array.from(document.querySelectorAll('button, a'));
-    res.sync_buttons = btns.filter(b => /同步|sync|refresh|刷新/i.test(b.textContent || '')).map(b => (b.textContent || '').trim());
+    res.sync_buttons = btns.filter(b => /同步|sync|刷新|refresh/i.test(b.textContent || '')).map(b => (b.textContent || '').trim());
     res.entries = document.querySelectorAll('.entry').length;
     res.data_theme = document.documentElement.getAttribute('data-theme');
+    res.data_view = document.documentElement.getAttribute('data-view');
+    res.body_bg = getComputedStyle(document.body).backgroundColor;
     return res;
   });
 }
 
-async function shoot(pw, name, opts) {
+async function shoot(pw, url, name, opts) {
   const browser = await pw.launch({ args: ['--no-sandbox'] });
   const ctx = await browser.newContext({
-    viewport: { width: 1440, height: 1100 },
-    device_scale_factor: 2, locale: 'zh-CN',
+    viewport: opts.viewport || { width: 1440, height: 1100 },
+    device_scale_factor: 2,
+    locale: 'zh-CN',
     colorScheme: opts.colorScheme || 'light',
   });
   const page = await ctx.newPage();
-  await page.goto(LOCAL, { waitUntil: 'networkidle', timeout: 90000 });
+  await page.goto(url, { waitUntil: 'networkidle', timeout: 90000 });
   await page.waitForFunction("() => document.querySelectorAll('.entry').length > 3", { timeout: 60000 });
-  await page.waitForTimeout(1500);
-  if (opts.theme) { await page.click(`#themeToggle button[data-theme="${opts.theme}"]`).catch(()=>{}); await page.waitForTimeout(700); }
-  if (opts.mode) { await page.click(`#viewToggle button[data-mode="${opts.mode}"]`).catch(()=>{}); await page.waitForTimeout(900); }
+  await page.waitForTimeout(2000);
+  if (opts.theme) {
+    await page.click(`#themeToggle button[data-theme="${opts.theme}"]`).catch(() => {});
+    await page.waitForTimeout(3000);
+  }
+  if (opts.view) {
+    await page.click(`#viewToggle button[data-view="${opts.view}"]`).catch(() => {});
+    await page.waitForTimeout(1000);
+  }
   const path = `${OUT}/${STAMP}_${name}.png`;
   await page.screenshot({ path, full_page: false });
   const styles = await checkStyles(page);
@@ -53,9 +65,22 @@ async function shoot(pw, name, opts) {
 
 (async () => {
   const r = {};
-  r.light = await shoot(chromium, 'light', { theme: 'light', colorScheme: 'light' });
-  r.dark  = await shoot(chromium, 'dark',  { theme: 'dark',  colorScheme: 'dark' });
-  r.auto  = await shoot(chromium, 'auto',  { theme: 'auto',  colorScheme: 'dark' });
-  r.en    = await shoot(chromium, 'en',    { theme: 'light', mode: 'en', colorScheme: 'light' });
-  console.log('\nDONE', JSON.stringify(r));
+  r.light = await shoot(chromium, LOCAL, 'light', { theme: 'light', colorScheme: 'light' });
+  r.dark = await shoot(chromium, LOCAL, 'dark', { theme: 'dark', colorScheme: 'dark' });
+  r.autoDark = await shoot(chromium, LOCAL, 'auto_dark', { theme: 'auto', colorScheme: 'dark' });
+  r.autoLight = await shoot(chromium, LOCAL, 'auto_light', { theme: 'auto', colorScheme: 'light' });
+  r.en = await shoot(chromium, LOCAL, 'en', { theme: 'light', view: 'en', colorScheme: 'light' });
+  r.mobile = await shoot(chromium, LOCAL, 'mobile', { theme: 'light', colorScheme: 'light', viewport: { width: 390, height: 844 } });
+  try { r.online = await shoot(chromium, ONLINE, 'online', { theme: 'light', colorScheme: 'light' }); }
+  catch (e) { r.online = { error: String(e).slice(0, 200) }; }
+  const allOk = Object.values(r).every(x =>
+    x.entry_before_rules === 0 &&
+    x.entry_before_content === 'none' &&
+    x.metrics_padding_all_zero === true &&
+    x.sync_buttons.length === 0 &&
+    x.entries === EXPECT
+  );
+  console.log('\nALL_OK=' + allOk + ' EXPECT=' + EXPECT);
+  console.log('DONE ' + JSON.stringify(r));
+  require('fs').writeFileSync(`${OUT}/${STAMP}_checks.json`, JSON.stringify({ expect: EXPECT, all_ok: allOk, views: r }, null, 2));
 })();
