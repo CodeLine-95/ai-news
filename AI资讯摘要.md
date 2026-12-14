@@ -1,6 +1,6 @@
 # AI 领域重点资讯摘要
 
-> 共 **2998** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-14 18:03**
+> 共 **2998** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-14 19:00**
 
 > 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（2998/2998 条英文，另有 0 条中文原文）；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
@@ -8,10 +8,10 @@
 
 ## 热点议题
 
-**AI Agent** 470 · **融资** 303 · **大模型** 271 · **NVIDIA** 212 · **OpenAI** 194 · **Anthropic** 184 · **Google** 170 · **芯片** 114
+**AI Agent** 470 · **融资** 303 · **大模型** 270 · **NVIDIA** 212 · **OpenAI** 194 · **Anthropic** 184 · **Google** 169 · **芯片** 114
 
 
-## 2026-12-14（周一）· 26 条
+## 2026-12-14（周一）· 29 条
 
 **当日要点**
 
@@ -21,6 +21,12 @@
 
 **全部资讯**
 
+- `18:40` **AI 开发中伦理与监管的区别**（原文：Differences between Ethics and Regulation in AI Development） — *InfoQ AI* · [阅读原文](https://www.infoq.com/news/2026/12/ethics-regulation-AI-software/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering)
+  - AI 系统的失效会影响到真实的人。在 QCon 伦敦演讲《符合伦理的 AI 是一个工程问题》中，Clara Higuera 建议把伦理当作一种需要贯穿 AI 全生命周期去工程化实现的工具。她建议围绕公平性、可解释性与透明度、隐私、安全、可持续性、监控以及问责等问题提出质询，以便将原则嵌入到你的 AI 系统之中。
+- `18:25` **当上海人工智能行业增长得太快，这场聚会无法跟进时，发生了什么？**（原文：What happened when Shanghai's AI industry grew too fast for the party to keep up） — *The Decoder* · [阅读原文](https://the-decoder.com/what-happened-when-shanghais-ai-industry-grew-too-fast-for-the-party-to-keep-up/)
+  - 中国领导人把政治控制放在首位，让该国的人工智能公司感到不安，并明确表示他们不能自由不受控制地发展。
+- `18:00` **医生每小时获酬 500 美元，打造自己的 AI 分身**（原文：Doctors are getting paid $500 an hour to create AI clones of themselves） — *MIT Tech Review* · [阅读原文](https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/)
+  - 制药公司每年向医生支付数十亿美元用于市场调研，试图弄清他们为何如此开药；但一批初创公司押注一种更便宜、更快的做法：付费采访这些医生的 AI 分身，而非真人。这些初创公司采访不同专科的医生，了解他们如何做决策，例如如何权衡某种疗法的疗效与副作用，然后用这些回答训练 AI 模型，使其反应尽可能贴近每一位医生本人。
 - `17:56` **韩国公布了免费全国性的人工智能服务，可用于日常使用**（原文：South Korea Unveils Free Nationwide AI Services for Everyday Use） — *Unite.AI* · [阅读原文](https://www.unite.ai/south-korea-unveils-free-nationwide-ai-services-for-everyday-use/)
   - 韩国科技和信息通信部和由 SK 电信，卡卡奥和 KT 领导的联盟于 2026 年 12 月 14 日在首尔展示了三项国家人工智能服务，预计将于 2026 年 12 月 14 日在首尔公开推出。韩国时间 12 月 15 日上午 10 点，所有 AI 服务将于 2026 年 12 月 15 日在韩国时间提供，官方程序材料将其描述为整个人口免费。
 - `17:50` **n8n 为预览版智能体新增 Microsoft Teams、WhatsApp 与 API 渠道**（原文：N8n Adds Microsoft Teams, WhatsApp and API Channels to Agents Preview） — *Unite.AI* · [阅读原文](https://www.unite.ai/n8n-adds-microsoft-teams-whatsapp-and-api-channels-to-agents-preview/)
@@ -6274,13 +6280,13 @@
 - `00:00` **黄仁勋和创始人童话故事的结局**（原文：Jensen Huang and the End of the Founder Fairy Tale） — *Wired* · [阅读原文](https://www.wired.com/story/jensen-huang-and-the-end-of-the-founder-fairy-tale/)
   - 这位前科技首席执行官痴迷于讲故事的力量，但他并没有摆脱性丑闻。
 
-## 2026-11-13（周五）· 37 条
+## 2026-11-13（周五）· 34 条
 
 **当日要点**
 
 - `23:28` **OpenAI 推出了智能体辅助购买的 ChatGPT 钱包** — *Unite.AI*
-- `18:32` **Google 发布了 TPU 同步：开源 KV 缓存传输的 TPU** — *Marktechpost*
-- `21:53` **Google 开源环境质量智能体（AQuA）诊断生产 AI 智能体失败** — *InfoQ AI*
+- `22:51` **科赫收购了 AISLE 和 Cubic，以添加网络防御和安全编码** — *Unite.AI*
+- `22:56` **GridAI 签署了收购 Wyoming AI Power 的长角交易** — *Unite.AI*
 
 **全部资讯**
 
@@ -6352,30 +6358,24 @@
   - 翻译公司于 2026 年 11 月 12 日宣布 Lara Mini，发布了从零开始训练 6 万亿 token 的研究模型，包括英语和 44 种其他语言，包括欧盟 24 种官方语言。72 亿参数系统每 token 只激活 6 亿参数。专家组合架构为每个 token 激活了 128 个路由专家中的四个，而一个共享专家仍然活跃。
 - `19:07` **中国人工智能数据中心仍在美国限制下指定 Nvidia 芯片**（原文：Chinese AI Data Centers Still Specify Nvidia Chips Under US Curbs） — *Unite.AI* · [阅读原文](https://www.unite.ai/chinese-ai-data-centers-still-specify-nvidia-chips-under-us-curbs/)
   - 2026 年 11 月 13 日，路透社报道，其审查超过 150 份中国采购通知，投资计划，建筑合同和公司披露的信息，发现了超过 230 亿元（32 亿美元）的计算项目和设备协议，这些项目围绕美国出口管制限制的 Nvidia 处理器设计。总额包括计划投资，签署合同和完成的安装。
-- `19:00` **关于 LLM 评价的完整指南**（原文：The Complete Guide to LLM Evaluation） — *ML Mastery* · [阅读原文](https://machinelearningmastery.com/the-complete-guide-to-llm-evaluation/)
-  - 在本文中，了解 LLM 评估技术，得分方法，LLM 作为法官，偏见测量，RAG 和智能体测试以提高可靠性和捕获回归。
-- `18:32` **Google 发布了 TPU 同步：开源 KV 缓存传输的 TPU**（原文：Google Releases TPU Sync: Open-Source KV Cache Transfer for TPUs） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/11/13/google-tpu-sync-kv-cache-transfer-library/)
-  - Google 云发布了 TPU Sync，一个开源 C++库，用于移动 KV 缓存和云 TPUs 上的模型重量。Google TPU Sync KV 缓存传输库将 TPU HBM，主机 DRAM，共享存储和数据中心网络作为一个内存层次结构。它针对一个越来越大的瓶颈：移动模型状态，而不是计算它。在 235B 到 480B 参数 MoE 模型上，Google 报告了 90%以上的 KV 传输延迟。
-- `18:06` **xFusion 在 ChiNextIPO 中寻求 80 亿人民币；注册仍在待定**（原文：xFusion Seeks RMB 8B in ChiNext IPO; Registration Still Pending） — *Unite.AI* · [阅读原文](https://www.unite.ai/xfusion-seeks-rmb-8b-in-chinext-ipo-registration-still-pending/)
-  - 深证券交易所的上市委员会于 2026 年 11 月 12 日清除了 xFusion Digital Technologies ChiNextIPO 申请，发现 AI 服务器制造商满足了发行，上市和披露要求。拟议的投资目标是计算基础设施，制造，研究和营业资本的 80 亿人民币。这一决定并没有完成 IPO。交易所的项目记录显示，2026 年 5 月 22 日接受，6 月 4 日开始查询，没有登记结果。
 
 ## 信源分布
 
-- *Unite.AI* 1461 条 `████████████████████`
+- *Unite.AI* 1460 条 `████████████████████`
 - *SiliconANGLE* 310 条 `████`
 - *TechCrunch* 258 条 `████`
-- *The Decoder* 232 条 `███`
+- *The Decoder* 233 条 `███`
 - *The Verge* 150 条 `██`
-- *InfoQ AI* 82 条 `█`
+- *InfoQ AI* 83 条 `█`
 - *Wired* 82 条 `█`
-- *Marktechpost* 81 条 `█`
+- *Marktechpost* 80 条 `█`
 - *OpenAI* 71 条 `█`
 - *Simon Willison* 57 条 `█`
 - *Ars Technica* 46 条 `█`
-- *ML Mastery* 31 条 `█`
+- *ML Mastery* 30 条 `█`
 - *NVIDIA Blog* 30 条 `█`
 - *MIT News AI* 28 条 `█`
-- *MIT Tech Review* 25 条 `█`
+- *MIT Tech Review* 26 条 `█`
 - *IEEE Spectrum AI* 22 条 `█`
 - *Google Blog* 21 条 `█`
 - *Google DeepMind* 11 条 `█`
