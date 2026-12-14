@@ -1,17 +1,17 @@
 # AI 领域重点资讯摘要
 
-> 共 **3004** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-14 06:00**
+> 共 **2988** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-14 08:12**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3004/3004 条英文，另有 0 条中文原文，其中 1 条为版本号/技术标识符按原文保留（非漏译））；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（2988/2988 条英文，另有 0 条中文原文）；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 470 · **融资** 303 · **大模型** 272 · **NVIDIA** 216 · **OpenAI** 195 · **Anthropic** 183 · **Google** 173 · **芯片** 117
+**AI Agent** 467 · **融资** 303 · **大模型** 270 · **NVIDIA** 212 · **OpenAI** 195 · **Anthropic** 183 · **Google** 172 · **芯片** 113
 
 
-## 2026-12-14（周一）· 5 条
+## 2026-12-14（周一）· 7 条
 
 **当日要点**
 
@@ -21,6 +21,10 @@
 
 **全部资讯**
 
+- `06:23` **AI 黑客智能体途中停下来玩植入的电子游戏**（原文：AI hacking agents stop to play video games planted in their path） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/13/ai-hacking-agents-stop-to-play-video-games-planted-in-their-path-tracebit-study-finds/)
+  - 网络安全初创公司 Tracebit Ltd. 发布了一项新研究的结果，揭示有多少 AI 黑客智能体会停下来玩沿途植入的电子游戏。研究发现，这些游戏会显著拖慢智能体的速度，减少其能够达成的目标。
+- `06:16` **GPT-6.3 Astra 在视频创作与 3D 建模方面表现强悍**（原文：GPT-6.3 Astra is a beast at video creation and 3D modeling） — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/)
+  - GPT-6.3 Astra 全面开放才约 48 小时，但一个事实已迅速清晰：OpenAI 这款新模型最令人印象深刻的能力之一，是它在 2D 与 3D 动画及建模上的天赋。作者将分享自己的一些实验，并深入探究它是如何达成这些结果的。「AI 烂俗内容」大制作：Matthew Berman 分享了他用「尽可能做出最烂俗的 AI 视频」这一提示词生成的结果。
 - `05:51` **明年，Apple 可能会推出智能眼镜和许多 iPhone**（原文：Next year, Apple could launch smart glasses and so many iPhones） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/)
   - Apple 将以大量新产品来纪念 iPhone20 周年。
 - `03:33` **Claude 用户最大的诉求是 AI 安全**（原文：Claude users’ biggest request is AI safety） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/)
@@ -6230,13 +6234,13 @@
 - `00:00` **黄仁勋和创始人童话故事的结局**（原文：Jensen Huang and the End of the Founder Fairy Tale） — *Wired* · [阅读原文](https://www.wired.com/story/jensen-huang-and-the-end-of-the-founder-fairy-tale/)
   - 这位前科技首席执行官痴迷于讲故事的力量，但他并没有摆脱性丑闻。
 
-## 2026-11-13（周五）· 65 条
+## 2026-11-13（周五）· 47 条
 
 **当日要点**
 
-- `06:42` **民主党人启动了 Nvidia 调查，写了一封关于华盛顿特朗普与特朗普的计划的尖信** — *TechCrunch*
 - `23:28` **OpenAI 推出了智能体辅助购买的 ChatGPT 钱包** — *Unite.AI*
-- `06:50` **Google 发布了 Gemini 4 Hydrogen，这是一个低成本的模型，据说超过了 Argon** — *SiliconANGLE*
+- `13:00` **帮助机器人融入人类工作场所** — *MIT News AI*
+- `17:45` **Google 发布了 Gemini 4 气：比 Gemini 3.8 快 2.5 倍** — *Marktechpost*
 
 **全部资讯**
 
@@ -6334,56 +6338,20 @@
   - 在网络基础设施巨头报告第一季度的收益和收入超过华尔街的预期后，思科系统公司的股票在今天晚期交易中停滞不前。该公司还提升了 2027 财年的预期，理由是对人工智能网络基础设施的需求很强。
 - `08:31` **现在 Kubernetes 运行了集装箱和 VM 面对面**（原文：Kubernetes now runs containers and VMs side by side） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/12/kubevirt-graduates-from-cncf-kubernetes-unites-vms-ai-kubeconna/)
   - 库贝维尔特从云原生计算基金会（CNCF）毕业，标志着一场曾经对容器和虚拟机进行辩论的转折点。十年后，Kubernetes 正在成为传统的 VM，云原生应用程序和 AI 的平台。企业仍然在 VM 上运行大部分 IT，即使人工智能推动他们进入新的基础设施。
-- `07:40` **增长的 AI 芯片收入和 Microsoft 交易将使 Cerebras Systems 股票增长 17%**（原文：Surging AI chip revenue and Microsoft deal boost Cerebras Systems’s stock by 17%） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/12/surging-ai-chip-revenue-and-microsoft-deal-boost-cerebras-systemss-stock-by-17/)
-  - 人工智能芯片制造商 Cerebras Systems Inc. 在今天的最新财务报告中提供了第三季度的收入，在宣布与 Microsoft 的新交易时，它舒适地超过了最新财务报告的预期，使其股票在晚期交易中上升了近 18%。
-- `07:40` **增长的 AI 芯片收入和 Microsoft 交易将使 Cerebras Systems 股票增长 17%**（原文：Surging AI chip revenue and Microsoft deal boost Cerebras Systems stock by 17%） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/12/surging-ai-chip-revenue-and-microsoft-deal-boost-cerebras-systems-stock-by-17/)
-  - 人工智能芯片制造商 Cerebras Systems Inc. 在今天的最新财务报告中提供了第三季度的收入，在宣布与 Microsoft 的新交易时，它舒适地超过了最新财务报告的预期，使其股票在晚期交易中上升了近 18%。
-- `07:24` **提供 AI 智能体工具的 LangChain 获得了 3 亿美元的投资**（原文：AI agent tooling provider LangChain secures $300M investment） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/12/ai-agent-tooling-provider-langchain-secures-300m-investment/)
-  - 兰格链公司（LangChain Inc.），一家推广的开发 AI 智能体开源工具的初创公司，已经筹集了 3 亿美元的资金。华尔街日报今天报道，Alphabet Inc. 的资本 G 基金率先了这一轮。它被 IVP，萨菲尔风险，GIC 和 DFJ 增长所加入。兰格链现在价值 30 亿美元。
-- `07:04` **杜邦与 Microsoft 和 NobleAI 合作，开发了 Agentic AI 用于研发**（原文：DuPont Partners with Microsoft and NobleAI on Agentic AI for R&D） — *Unite.AI* · [阅读原文](https://www.unite.ai/dupont-partners-with-microsoft-and-nobleai-on-agentic-ai-for-r-and-d/)
-  - 2026 年 11 月 12 日，杜邦宣布与 Microsoft 和 NobleAI 进行研究合作，将为其科学家和工程师扩大人工智能和机器学习工具的访问量，以减少提供客户解决方案的时间。每个公司都贡献着不同的组件。
-- `07:01` **尼尔和怀登打开探测器进入 Nvidia 的中国芯片销售**（原文：Neal and Wyden Open Probe Into Nvidia’s China Chip Sales） — *Unite.AI* · [阅读原文](https://www.unite.ai/neal-and-wyden-open-probe-into-nvidias-china-chip-sales/)
-  - 众议院路径和手段排名成员 Richard E. Neal 和参议院财务排名成员 Ron Wyden 于 2026 年 11 月 12 日对特朗普政府批准和纳税向中国公司销售 Nvidia H200AI 芯片的调查，包括 25%的关税，并要求保留相关记录。
-- `06:55` **llm-gemini 0.37** — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Nov/12/llm-gemini/)
-  - 发布时间：llm-gemini 0.37 Google 今天推出了 Gemini 4 Hydrogen——这是 Gemini 4 家族中成本最低的成员。它实际上并不远离其更大的兄弟姐妹 Carbon 和 Argon 的价格。我发现 Gemini 4 的定价确实令人困惑。
-- `06:54` **CNCF 数据显示：云原生是通向 AI 的入口，而维护者正在为此付出代价**（原文：CNCF data shows cloud native is the on-ramp to AI, and maintainers are paying the price） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/12/cloud-native-developers-top-21-million-lead-ai-adoption-kubeconna/)
-  - 全球云原生开发者数量已突破 2100 万，但人数只能说明问题的一部分。人工智能正在改变这些开发者构建的内容，以及开源项目如何吸纳他们的贡献。最新研究正用数据量化这一转变。
-- `06:53` **失业实验室报告了中国人工智能模型中的黑模式**（原文：Unemployment Labs Reports Blackwell Patterns in Chinese AI Models） — *Unite.AI* · [阅读原文](https://www.unite.ai/unemployment-labs-reports-blackwell-patterns-in-chinese-ai-models/)
-  - 2026 年 11 月 12 日发布的 Will DePue 的失业实验室分析发现，来自 DeepSeek，Moonshot AI，MiniMax 和 Ant Group 的六个开放权重模型中，NVIDIA 的出口控制黑 GPU 与初始化模式一致。
-- `06:50` **Google 发布了 Gemini 4 Hydrogen，这是一个低成本的模型，据说超过了 Argon**（原文：Google releases Gemini 4 Hydrogen, a lower-cost model said to outscore Argon） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/12/google-releases-gemini-4-hydrogen-a-lower-cost-model-said-to-outscore-argon/)
-  - Google 公司今天发布了 Gemini 4 Hydrogen，其 Gemini 4 人工智能家族中的低成本模型，据称在独立的智能排名上超过 Google 的 Gemini 4 Argon 模型。根据 Google 的默认高思维水平的人工分析智能指数，Hydrogen 获得了 51 到 Argons50 的分数。
-- `06:46` **随着 AI 智能体掌握控制权，Nvidia 重新考虑了安全游戏手册**（原文：As AI agents take control, Nvidia rethinks the security playbook） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/12/ai-networking-nvidia-scalein-security-agentic-aifactoriesdatacenters/)
-  - 最近，Nvidia Corp. 通过推出 Scale-In 增加了其人工智能网络基础设施的新支柱。Scale-In 带来了安全，管理和运营智能体人工智能工厂的目的性加速。
-- `06:43` **Liquid AI 发布 LiquidCodec：7400 万参数的流式音频编解码器**（原文：Liquid AI Releases LiquidCodec, a 74M-Parameter Streaming Audio Codec） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/11/12/liquid-ai-liquidcodec-streaming-audio-codec/)
-  - Liquid AI 发布了 LiquidCodec——其 LFM3-Audio-2B 与 LFM3-Omni-2B 模型背后的音频编解码器。LiquidCodec 是一个约 7400 万参数的流式语音分词器：先把语音转成语言模型可预测的 token，再将这些 token 还原为音频。Liquid AI 的目标有两个：让 token 易于预测、让还原为语音的速度足够快。
-- `06:42` **民主党人启动了 Nvidia 调查，写了一封关于华盛顿特朗普与特朗普的计划的尖信**（原文：Democrats launch Nvidia investigation, write scathing letter on Huang’s ‘scheme’ with Trump） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/12/democrats-launch-nvidia-investigation-write-scathing-letter-on-huangs-scheme-with-trump/)
-  - 美国国会对 Nvidia 在中国的销售和与特朗普的交易的调查是迄今为止第二次，因为据称间事件的消息已经传出。
-- `06:29` **硅谷仍在捍卫黄仁勋**（原文：Silicon Valley Is Still Defending Jensen Huang） — *Wired* · [阅读原文](https://www.wired.com/story/silicon-valley-is-still-defending-jensen-huang/)
-  - Nvidia 的员工和技术内部人士从来没有想过这位芯片王会失去工作。尽管他突然辞职，但他们中的许多人仍然否认。
-- `06:28` **美国航空管理局扩大了人工智能咨询，以管理整个美国空域的空中交通拥堵**（原文：FAA expands AI advice to manage air traffic congestion across entire US airspace） — *Ars Technica* · [阅读原文](https://arstechnica.com/ai/2026/11/faa-expands-ai-advice-to-manage-air-traffic-congestion-across-entire-us-airspace/)
-  - 美国政府已经扩大了人工智能工具的使用，为空中交通管制员提供建议，以帮助在整个国家空域系统中管理空中交通。航空公司高管们表示支持这项推广，但代表空中交通管制员的美国工会表示，它没有参与设计或测试人工智能驱动的系统。联邦航空管理局（FAA）表示，8.75 亿美元的 SMART 系统自 9 月 21 日在华盛顿特区空域实施以来，已帮助重定向 180 次航班。
-- `06:22` **穆斯现在可以给美国企业打电话，如果你付钱**（原文：Muse can now place calls to U.S. businesses — if you pay） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/12/muse-can-now-place-calls-to-u-s-businesses-if-you-pay/)
-  - 穆斯的人工智能现在可以向美国企业拨打出口电话，但这不是免费的。
-- `06:14` **黄仁勋已经出门了。Nvidia 的竞争对手将收到现金吗？**（原文：Jensen Huang Is Out. Will Nvidia’s Rivals Cash In?） — *Wired* · [阅读原文](https://www.wired.com/story/uncanny-valley-podcast-jensen-huang-is-out-will-nvidias-rivals-cash-in/)
-  - 在「Uncanny Valley」的一个特别节目中，我们打破了 Jensen Huang 从 Nvidia 辞职，公司接下来将会发生什么，以及 AI 行业从哪里开始。
-- `06:13` **在 SC26 期间有什么期待：加入 CUBE 11 月 17 日 19 日**（原文：What to expect during SC26: Join theCUBE Nov. 17–19） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/12/high-performance-computing-ai-thecube-sc26/)
-  - 高性能计算和人工智能正在融合，由超级计算，加快系统，数据存储和高速网络方面的进步推动。这些技术的融合是本月在芝加哥的 SC26 期间的主要讨论主题。像戴尔科技公司，Google 公司和 Nvidia Corp. 等主要行业参与者。
-- `06:13` **IBM 获得了监控 AI 代理认证使用的 AuthMind**（原文：IBM Acquires AuthMind to Monitor AI Agent Credential Use） — *Unite.AI* · [阅读原文](https://www.unite.ai/ibm-acquires-authmind-to-monitor-ai-agent-credential-use/)
-  - 2026 年 11 月 12 日，IBM 宣布收购了 AuthMind，一个专注于观察身份活动和发现威胁的身份安全公司。IBM 计划将 AuthMind 更深入地集成到 HashiCorp Vault 中，以便组织在发行时可以保护凭证和机密，而 AI 智能体在应用程序，工具和数据中使用它们。交易解决了验证后出现的盲点。
 
 ## 信源分布
 
-- *Unite.AI* 1447 条 `████████████████████`
-- *SiliconANGLE* 321 条 `████`
-- *TechCrunch* 260 条 `████`
+- *Unite.AI* 1443 条 `████████████████████`
+- *SiliconANGLE* 315 条 `████`
+- *TechCrunch* 258 条 `████`
 - *The Decoder* 232 条 `███`
 - *The Verge* 150 条 `██`
-- *Wired* 84 条 `█`
-- *Marktechpost* 83 条 `█`
+- *Marktechpost* 82 条 `█`
 - *InfoQ AI* 82 条 `█`
+- *Wired* 82 条 `█`
 - *OpenAI* 72 条 `█`
 - *Simon Willison* 56 条 `█`
-- *Ars Technica* 47 条 `█`
+- *Ars Technica* 46 条 `█`
 - *ML Mastery* 31 条 `█`
 - *MIT News AI* 30 条 `█`
 - *NVIDIA Blog* 30 条 `█`

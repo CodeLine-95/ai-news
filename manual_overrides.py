@@ -4430,6 +4430,8 @@ TITLE_OVERRIDES = {
     'There’s more to the AI viking slop that’s circulating the internet': '网上流传的「AI 维京垃圾内容」远不止表面那么简单',
     'Claude users’ biggest request is AI safety': 'Claude 用户最大的诉求是 AI 安全',
     "People worry they'll forget how to think for themselves, Anthropic survey finds": 'Anthropic 调查发现：人们担心自己会丧失独立思考能力',
+    'AI hacking agents stop to play video games planted in their path': 'AI 黑客智能体途中停下来玩植入的电子游戏',
+    'GPT-6.3 Astra is a beast at video creation and 3D modeling': 'GPT-6.3 Astra 在视频创作与 3D 建模方面表现强悍',
 }
 
 SUMMARY_OVERRIDES = {
@@ -8856,4 +8858,6 @@ SUMMARY_OVERRIDES = {
     'There’s more to the AI viking slop that’s circulating the internet': '这些视频呼应了在极右翼政治运动周围挥之不去的维京风格意象。',
     'Claude users’ biggest request is AI safety': 'Anthropic 向 490,074 名 Claude 和 Claude Code 用户发起调研，了解 AI 如何改变了他们的生活，以及他们希望这家公司提供什么。',
     "People worry they'll forget how to think for themselves, Anthropic survey finds": 'Anthropic 对 180 个国家的近 50 万名 Claude 用户展开调查。约 21.5 万人主动提及了对 AI 的依赖，其中 62% 表示，他们已经察觉到自己或他人对 AI 的依赖过重。对许多人而言，最大的担忧是失去独立思考的能力。',
+    'AI hacking agents stop to play video games planted in their path': '网络安全初创公司 Tracebit Ltd. 发布了一项新研究的结果，揭示有多少 AI 黑客智能体会停下来玩沿途植入的电子游戏。研究发现，这些游戏会显著拖慢智能体的速度，减少其能够达成的目标。',
+    'GPT-6.3 Astra is a beast at video creation and 3D modeling': 'GPT-6.3 Astra 全面开放才约 48 小时，但一个事实已迅速清晰：OpenAI 这款新模型最令人印象深刻的能力之一，是它在 2D 与 3D 动画及建模上的天赋。作者将分享自己的一些实验，并深入探究它是如何达成这些结果的。「AI 烂俗内容」大制作：Matthew Berman 分享了他用「尽可能做出最烂俗的 AI 视频」这一提示词生成的结果。作者忍不住用完全相同的提示词亲自试了一次——在 ChatGPT iOS 应用中，用 GPT-6.3 Astra Ultra 开启一个全新的「Work」会话来运行。最终成品堪称一场「灾难」：Astra 显然深谙烂俗美学的精髓。从推理轨迹看：小猫在生日当天一个赞都没收到，哭到足以淹没迪拜。「开场镜头我已经拿到了，接下来让一只骑自行车的鹈鹕登场救援。」',
 }
