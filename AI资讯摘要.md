@@ -1,26 +1,34 @@
 # AI 领域重点资讯摘要
 
-> 共 **2990** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-14 12:01**
+> 共 **2991** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-14 14:05**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（2990/2990 条英文，另有 0 条中文原文）；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（2991/2991 条英文，另有 0 条中文原文）；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 468 · **融资** 303 · **大模型** 270 · **NVIDIA** 212 · **OpenAI** 195 · **Anthropic** 183 · **Google** 172 · **芯片** 113
+**AI Agent** 469 · **融资** 303 · **大模型** 271 · **NVIDIA** 212 · **OpenAI** 195 · **Anthropic** 184 · **Google** 172 · **芯片** 114
 
 
-## 2026-12-14（周一）· 12 条
+## 2026-12-14（周一）· 16 条
 
 **当日要点**
 
 - `03:15` **Anthropic 调查发现：人们担心自己会丧失独立思考能力** — *The Decoder*
+- `12:03` **阿莫迪称 Anthropic 没有任何模型危险到不能发布** — *Unite.AI*
 - `03:33` **Claude 用户最大的诉求是 AI 安全** — *TechCrunch*
-- `09:35` **LG 电子工业机器人 AI 获得 UL 安全认证** — *Unite.AI*
 
 **全部资讯**
 
+- `13:40` **Kakao 推出 Toktok Baksa AI 智能体，可在 KakaoTalk 与 PC 网页版中使用**（原文：Kakao Unveils Toktok Baksa AI Agent for KakaoTalk and PC Web） — *Unite.AI* · [阅读原文](https://www.unite.ai/kakao-unveils-toktok-baksa-ai-agent-for-kakaotalk-and-pc-web/)
+  - Kakao 及其联盟于 2026 年 12 月 14 日推出 Toktok Baksa——一款可在 KakaoTalk 内部、以及通过 PC 网页版运行的 AI 智能体，无需单独安装应用。韩国科学技术信息部的一份公告显示，发布活动于当天韩国时间下午 2 点举行，公众可于 2026 年 12 月 15 日上午 10 点（韩国时间）开始使用。
+- `13:35` **韩国进出口银行拟向 AI 芯片企业 DEEPX 直接投资 200 亿韩元**（原文：Korea Eximbank Plans ₩20B Direct Investment in DEEPX for AI Chips） — *Unite.AI* · [阅读原文](https://www.unite.ai/korea-eximbank-plans-20b-direct-investment-in-deepx-for-ai-chips/)
+  - 韩国进出口银行于 2026 年 12 月 14 日表示，将向 DEEPX 直接投资 200 亿韩元，用于开发下一代端侧 AI 半导体并扩大出口。这笔投资使该行的 AI 融资从数据中心芯片与云服务，延伸至面向机器人和工业设备的低功耗元器件。DEEPX 的低功耗芯片业务主打端侧 AI——计算在设备本地完成，而非将工作负载发往外部服务器或云端。
+- `12:25` **布拉德·史密斯敦促联邦政府采取人工智能保护措施来维持公众信任**（原文：Brad Smith Urges Federal AI Safeguards to Sustain Public Trust） — *Unite.AI* · [阅读原文](https://www.unite.ai/brad-smith-urges-federal-ai-safeguards-to-sustain-public-trust/)
+  - Microsoft 总裁兼副主席布拉德·史密斯敦促即将到来的美国国会加快联邦人工智能安全立法，认为弱的公众信心可能会限制该技术的好处，CNBC 在 2026 年 12 月 14 日报道。这些言论是在 2026 年 12 月 13 日在福克斯新闻发布会「星期日简报」中发表的，该报告侧重于人工智能安全和联邦保障措施。
+- `12:03` **阿莫迪称 Anthropic 没有任何模型危险到不能发布**（原文：Amodei Says No Anthropic Model Is Too Dangerous to Release） — *Unite.AI* · [阅读原文](https://www.unite.ai/amodei-says-no-anthropic-model-is-too-dangerous-to-release/)
+  - 在 CBS News 于 2026 年 12 月 13 日播出的《60 分钟》访谈中，被问及 Anthropic 是否造出过危险或不可预测到不宜发布的模型时，CEO 达里奥·阿莫迪回答「没有」。这一回答把焦点转向 Anthropic 对尚未发布系统的判断——此前该公司曾披露，对评估「模型 7」（Model 7）的把握有所下降。
 - `11:19` **人类投票将 HappyWan 放在六个人工分析视频板上**（原文：Human Votes Put HappyWan First on Six Artificial Analysis Video Boards） — *Unite.AI* · [阅读原文](https://www.unite.ai/human-votes-put-happywan-first-on-six-artificial-analysis-video-boards/)
   - Alibaba 的 HappyWan 现在排名第一的六个人工分析视频排行榜，涵盖文本到视频，图像到视频和视频编辑，每个人都有音频和无音频。人工分析于 2026 年 12 月 14 日宣布了结果；排名使用人为偏好投票，而不是 Alibaba 提供的绩效数据，在生成类别中进行了盲对比，而不是 Alibaba 提供的绩效数据。
 - `09:45` **微软报告 Azure 存储恢复进展，部分存储集群仍需人工处置**（原文：Microsoft Reports Azure Storage Recovery with Manual Work Outstanding） — *Unite.AI* · [阅读原文](https://www.unite.ai/microsoft-reports-azure-storage-recovery-with-manual-work-outstanding/)
@@ -6244,13 +6252,13 @@
 - `00:00` **黄仁勋和创始人童话故事的结局**（原文：Jensen Huang and the End of the Founder Fairy Tale） — *Wired* · [阅读原文](https://www.wired.com/story/jensen-huang-and-the-end-of-the-founder-fairy-tale/)
   - 这位前科技首席执行官痴迷于讲故事的力量，但他并没有摆脱性丑闻。
 
-## 2026-11-13（周五）· 44 条
+## 2026-11-13（周五）· 41 条
 
 **当日要点**
 
 - `23:28` **OpenAI 推出了智能体辅助购买的 ChatGPT 钱包** — *Unite.AI*
-- `13:00` **帮助机器人融入人类工作场所** — *MIT News AI*
 - `17:45` **Google 发布了 Gemini 4 气：比 Gemini 3.8 快 2.5 倍** — *Marktechpost*
+- `18:32` **Google 发布了 TPU 同步：开源 KV 缓存传输的 TPU** — *Marktechpost*
 
 **全部资讯**
 
@@ -6336,17 +6344,11 @@
   - OpenAI 开始与 Apollo Research，METR，Transluce 和 Goodfire 进行嵌入式评估，以独立评估模型配合，保障和监控系统。
 - `15:42` **Google 云是为了维持在 Kubernetes 上运行的空虚 AI 智能体的代价**（原文：Google Cloud takes aim at the cost of keeping idle AI agents running on Kubernetes） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/13/distributed-training-inference-google-s-agent-projects-kubeconna/)
   - 库伯尼特斯已经成为分布式培训和推断的平台，但当它运行 AI 智能体大部分时间都在等待时，计算账单会发生什么呢？当智能体的容器或虚拟机保持配置时，客户支付等待以及工作。
-- `13:00` **新的人工智能助力工程师设计更好的结构**（原文：New AI “copilot” helps engineers design better structures） — *MIT News AI* · [阅读原文](https://news.mit.edu/2026/new-ai-copilot-helps-engineers-design-better-structures-1113)
-  - 使用算法来设计结构导致了针对超轻型飞机，高带宽天线和 F1 赛车优化的新零件。但最好的算法设计技术仍然需要大量的计算和时间：用户只看到最终设计完成后才会看到最终设计，然后他们经常必须重新启动设计过程才能进行更改。这种过程也使得更难相信最终设计的结构性质。麻省理工学院的研究人员正在使算法设计更加与一种类似人工智能副飞行员的系统合作。因为算法正在生成结构，它会向人类设计师提供区域来反。
-- `13:00` **帮助机器人融入人类工作场所**（原文：Helping robots fit into the human workplace） — *MIT News AI* · [阅读原文](https://news.mit.edu/2026/helping-robots-fit-into-human-workplace-1113)
-  - 尽管人们担心机器人将在工作中取代人类，但人类仍然可以做得比机器更好的很多事情。这与 Robust AI 很好，这是一个创业公司建立机器人，旨在补充人类最擅长的东西。该公司的移动机器人，名为卡特，类似于轮子上的公用车，并且旨在快速变化的仓库和工厂环境中与人类无地搭配。卡特具有易于指导的强力敏感操纵器，人工智能驱动的视觉系统和全态轮子，可以立即移动到任何方向。
-- `12:06` **2027 财年第一季度思科的五个想法**（原文：Five thoughts from Cisco’s first quarter of fiscal 2027） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/12/five-thoughts-from-ciscos-first-quarter-of-fiscal-2027/)
-  - 思科系统公司在 2027 财年开业季度，该季度应该引发任何疑问，人工智能是否将作为一个巨大的尾风，让它休息。
 
 ## 信源分布
 
-- *Unite.AI* 1447 条 `████████████████████`
-- *SiliconANGLE* 312 条 `████`
+- *Unite.AI* 1451 条 `████████████████████`
+- *SiliconANGLE* 311 条 `████`
 - *TechCrunch* 258 条 `████`
 - *The Decoder* 232 条 `███`
 - *The Verge* 150 条 `██`
@@ -6357,8 +6359,8 @@
 - *Simon Willison* 57 条 `█`
 - *Ars Technica* 46 条 `█`
 - *ML Mastery* 31 条 `█`
-- *MIT News AI* 30 条 `█`
 - *NVIDIA Blog* 30 条 `█`
+- *MIT News AI* 28 条 `█`
 - *MIT Tech Review* 25 条 `█`
 - *IEEE Spectrum AI* 22 条 `█`
 - *Google Blog* 21 条 `█`

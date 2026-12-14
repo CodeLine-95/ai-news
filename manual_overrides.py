@@ -4436,6 +4436,9 @@ TITLE_OVERRIDES = {
     'Microsoft Reports Azure Storage Recovery with Manual Work Outstanding': '微软报告 Azure 存储恢复进展，部分存储集群仍需人工处置',
     'LG Electronics Earns UL Safety Certification for Industrial Robot AI': 'LG 电子工业机器人 AI 获得 UL 安全认证',
     'Faraday Future Plans Auto Business Sale to Focus on Physical AI': '法拉第未来拟出售汽车业务，聚焦物理 AI',
+    'Kakao Unveils Toktok Baksa AI Agent for KakaoTalk and PC Web': 'Kakao 推出 Toktok Baksa AI 智能体，可在 KakaoTalk 与 PC 网页版中使用',
+    'Korea Eximbank Plans ₩20B Direct Investment in DEEPX for AI Chips': '韩国进出口银行拟向 AI 芯片企业 DEEPX 直接投资 200 亿韩元',
+    'Amodei Says No Anthropic Model Is Too Dangerous to Release': '阿莫迪称 Anthropic 没有任何模型危险到不能发布',
 }
 
 SUMMARY_OVERRIDES = {
@@ -8868,4 +8871,7 @@ SUMMARY_OVERRIDES = {
     'Microsoft Reports Azure Storage Recovery with Manual Work Outstanding': '微软报告称，截至 2026 年 12 月 14 日 UTC 时间 01:31，Azure 存储故障影响的虚拟机中约 80% 已恢复，但部分存储集群仍需进一步排查与手动恢复。此次中断波及多个地区，可能影响到依赖受损存储的 Azure 服务，因此不同产品和地区的恢复进度存在差异。',
     'LG Electronics Earns UL Safety Certification for Industrial Robot AI': 'LG 电子于 2026 年 12 月 14 日宣布，其制造流程机器人所采用的视觉-语言-动作（VLA）技术，以及开发与该技术相关的流程，已获得 UL Solutions 的 AI 安全认证。该评估为 LG 的工业物理 AI 走向商业化提供了独立的安全审查，但并不意味着 UL 认证了 LG 的每一款机器人，也不构成产品发布。',
     'Faraday Future Plans Auto Business Sale to Focus on Physical AI': '法拉第未来正为其汽车业务及相关资产寻找买家，计划退出整车制造，转而专注于机器人价值链、VisiCabin 应用及物理 AI 投资持股中的 AI 技术。这份经董事会批准、于 2026 年 12 月 13 日公布的方案启动了一轮全球竞争性出售流程，但交易尚未完成，能否缓解财务压力仍取决于能否吸引到买家并达成可接受的条件。',
+    'Kakao Unveils Toktok Baksa AI Agent for KakaoTalk and PC Web': 'Kakao 及其联盟于 2026 年 12 月 14 日推出 Toktok Baksa——一款可在 KakaoTalk 内部、以及通过 PC 网页版运行的 AI 智能体，无需单独安装应用。韩国科学技术信息部的一份公告显示，发布活动于当天韩国时间下午 2 点举行，公众可于 2026 年 12 月 15 日上午 10 点（韩国时间）开始使用。Toktok Baksa 是 Kakao 参与政府支持的 Moduui AI 计划的项目，同期还有 SKT 与 KT 的服务。',
+    'Korea Eximbank Plans ₩20B Direct Investment in DEEPX for AI Chips': '韩国进出口银行于 2026 年 12 月 14 日表示，将向 DEEPX 直接投资 200 亿韩元，用于开发下一代端侧 AI 半导体并扩大出口。这笔投资使该行的 AI 融资从数据中心芯片与云服务，延伸至面向机器人和工业设备的低功耗元器件。DEEPX 的低功耗芯片业务主打端侧 AI——计算在设备本地完成，而非将工作负载发往外部服务器或云端。',
+    'Amodei Says No Anthropic Model Is Too Dangerous to Release': '在 CBS News 于 2026 年 12 月 13 日播出的《60 分钟》访谈中，被问及 Anthropic 是否造出过危险或不可预测到不宜发布的模型时，CEO 达里奥·阿莫迪回答「没有」。这一回答把焦点转向 Anthropic 对尚未发布系统的判断——此前该公司曾披露，对评估「模型 7」（Model 7）的把握有所下降。阿莫迪表示，发布决策既考量模型能力，也考量 Anthropic 所能掌握的关于其行为的全部信息。',
 }
