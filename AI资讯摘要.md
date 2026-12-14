@@ -1,26 +1,56 @@
 # AI 领域重点资讯摘要
 
-> 共 **2992** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-15 00:59**
+> 共 **2998** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-15 01:59**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（2992/2992 条英文，另有 0 条中文原文）；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（2998/2998 条英文，另有 0 条中文原文）；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 473 · **融资** 305 · **大模型** 267 · **NVIDIA** 208 · **OpenAI** 188 · **Anthropic** 182 · **Google** 168 · **芯片** 114
+**AI Agent** 478 · **融资** 306 · **大模型** 268 · **NVIDIA** 209 · **OpenAI** 188 · **Anthropic** 183 · **Google** 172 · **芯片** 114
 
 
-## 2026-12-15（周二）· 7 条
+## 2026-12-15（周二）· 22 条
 
 **当日要点**
 
-- `00:29` **对于 AutoBarista 设置的 SharkNinja Pilots Live Video 和语音 AI** — *Unite.AI*
-- `00:19` **蒂姆·格兰特，TensorX 首席执行官面试系列** — *Unite.AI*
-- `00:03` **关键因素添加后数准备仪表板到 AgileSec** — *Unite.AI*
+- `01:43` **Perplexity 在 350 亿美元估值融资轮获 NVIDIA 重磅支持** — *Unite.AI*
+- `01:20` **ShopperAI 在 BRM 领投的最新一轮融资中筹集 900 万美元** — *Unite.AI*
+- `01:37` **Google 开始在四个国家免费推出 Gemini 智能体** — *Unite.AI*
 
 **全部资讯**
 
+- `04:00` **OpenAI 与 NORAD 为「NORAD 追踪圣诞老人」增添更多节日魔力**（原文：OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”） — *OpenAI* · [阅读原文](https://openai.com/index/norad-tracks-santa-2026)
+  - 在 ChatGPT 中探索 OpenAI 与 NORAD 带来的三项节日活动：设计精灵装扮、把玩具创意变成涂色页，或创作一个节日故事。
+- `01:49` **语音智能体应该记住什么？企业级对话记忆、成本与升级**（原文：What Should a Voice Agent Remember? Conversational Memory, Cost, and Escalation in the Enterprise） — *Unite.AI* · [阅读原文](https://www.unite.ai/conversational-memory-enterprise-ai-voice-agents/)
+  - 企业客户通常不会只打一次电话。他们往往先致电下单，随后又回电修改订单；出现问题时再次致电也很常见。虽然每次通话都为语音智能体提供了改进机会，但也可能迫使来电者从头再来。精明的消费者期望技术能节省时间、加快与企业的互动。
+- `01:43` **Perplexity 在 350 亿美元估值融资轮获 NVIDIA 重磅支持**（原文：Perplexity Secures Major NVIDIA Support in Round at $35B Valuation） — *Unite.AI* · [阅读原文](https://www.unite.ai/perplexity-secures-major-nvidia-support-in-round-at-35b-valuation/)
+  - 联合创始人兼 CEO Aravind Srinivas 在 2026 年 12 月 14 日的年终更新中表示，Perplexity 上一轮融资以 350 亿美元估值完成，并获得 NVIDIA 的大力支持。营收同比增长 4.5 倍，现金消耗下降 47%，融资披露与公司运营轨迹改善的报告相呼应。Srinivas 还表示，毛利率提升了 19 个百分点，目前超过一半的营收来自按用量计费。
+- `01:41` **AI 不会取代财务顾问，而会提高他们的门槛**（原文：AI Won’t Replace Financial Advisors. It Will Raise the Bar for Them.） — *Unite.AI* · [阅读原文](https://www.unite.ai/ai-workflow-automation-financial-advisors/)
+  - AI 是否会取代财务顾问这一问题，忽略了这份工作的大部分并不在建议本身。顾问要帮助客户基于对自身情况的清晰理解做出决策，还要处理每次会议前后的行政事务。这些职责支撑着客户关系，但并不都需要顾问亲自判断。这一区别很重要。
+- `01:37` **Google 开始在四个国家免费推出 Gemini 智能体**（原文：Google Begins Free Gemini Agent Rollout in Four Countries） — *Unite.AI* · [阅读原文](https://www.unite.ai/google-begins-free-gemini-agent-rollout-in-four-countries/)
+  - Google 于 2026 年 12 月 14 日开始免费、分阶段推出新的 Gemini 智能体，将 Google 应用与网络中的时效性更新和任务整合进一条连续的对话中。在随后几天，美国、加拿大、澳大利亚和韩国的合资格用户可在 Android、iOS、Web、macOS 和 Windows 上逐步获得该功能。Google 表示计划于 2027 年初扩展到更多国家。
+- `01:37` **Apple CEO John Ternus 称他「每天多次」使用 AI，不只限于 Siri**（原文：Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri） — *The Verge* · [阅读原文](https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview)
+  - 在 John Ternus 看来，Apple 在 AI 上并非「被动」，只是不想「为技术而发布技术」。Apple 的 AI 功能推出缓慢，是这位新 CEO 今年早些时候接替 Tim Cook 时面临的最大难题之一，因为公司仍落后于 Google、Microsoft 和 OpenAI 等对手。
+- `01:24` **Anthropic 为 Claude Enterprise 推出 Auto 模型路由器测试版**（原文：Anthropic Launches Auto Model Router in Beta for Claude Enterprise） — *Unite.AI* · [阅读原文](https://www.unite.ai/anthropic-launches-auto-model-router-in-beta-for-claude-enterprise/)
+  - Anthropic 于 2026 年 12 月 14 日为 Claude Enterprise 推出 Auto 模型路由器（Auto）测试版，可为每个新对话自动选择合适的 Claude 模型与投入级别。管理员可在统一的 Claude 体验（融合聊天与 Cowork）中，为整个组织或指定自定义角色启用该功能。
+- `01:20` **ShopperAI 在 BRM 领投的最新一轮融资中筹集 900 万美元**（原文：ShopperAI Raises $9M in Latest Funding Round Led by BRM） — *Unite.AI* · [阅读原文](https://www.unite.ai/shopperai-raises-9m-in-latest-funding-round-led-by-brm/)
+  - ShopperAI 在 BRM 领投的一轮融资中筹得 900 万美元，使这家零售科技公司的累计融资额达到 1800 万美元。这家总部位于特拉维夫的初创公司于 2026 年 12 月 14 日宣布该轮融资，为一个 AI 系统提供新的资金支持——该系统能把现有的门店摄像头画面转化为缺货等执行问题的警报，无需新增硬件或传感器。
+- `01:20` **AWS 开源 Tokenomics 框架以控制 AI 智能体成本**（原文：AWS Open-Sources Tokenomics Framework to Control AI Agent Costs） — *InfoQ AI* · [阅读原文](https://www.infoq.com/news/2026/12/aws-tokenomics-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering)
+  - AWS 开源了 Agent Tokenomics 框架——一个用于在 Amazon Bedrock AgentCore 上控制多智能体应用 token 成本的参考实现。
+- `01:12` **Gemini Live 开始推出并行任务与后台工作**（原文：Gemini Live Begins Rollout of Parallel Tasks and Background Work） — *Unite.AI* · [阅读原文](https://www.unite.ai/gemini-live-begins-rollout-of-parallel-tasks-and-background-work/)
+  - Google 正在推出免费的 Gemini Live 升级，让 Android 与 iOS 用户能在一次语音对话中委派多个请求，并让助手在会话结束后继续完成。全球推送于 2026 年 12 月 14 日开始，支持 70 多种语言与方言。此次更新免去了每完成一个请求都要暂停等待的麻烦。
+- `01:01` **Google 以 Gemini Agent 叫板 Meta 的 Muse**（原文：Google Takes on Meta’s Muse With Gemini Agent） — *Wired* · [阅读原文](https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/)
+  - Gemini Agent 免费、运行于一条持续的对话线程中，并会在你开口之前主动提醒你——标志着传统聊天机器人时代的终结。
+- `01:00` **当 AI 模型不断进步，企业应该投资什么？**（原文：What Should Companies Invest in When AI Models Keep Getting Better?） — *NVIDIA Blog* · [阅读原文](https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/)
+  - 编者注：本文是 Nemotron Labs 博客系列的一部分，该系列探讨最新的开放模型、数据集与训练技术如何帮助企业在 NVIDIA 平台上构建专用 AI 系统与应用。每篇文章都强调如何用开放栈在生产中创造真实价值——从透明的研究副驾到可扩展的 AI 智能体。模型每隔几个月就在改进，为产品团队提供更好的构建基础。然而，能否运行更强大的模型取决于它如何适配公司自身的数据、任务与工作流。
+- `01:00` **免费的 Gemini Agent 今日开始在 Gemini 应用中推出**（原文：The free Gemini Agent begins rolling out in Gemini app today） — *Ars Technica* · [阅读原文](https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/)
+  - 每家 AI 提供商都有几款聊天机器人可选，但智能体才是所谓「有用 AI」的下一个前沿。Meta 有 Muse，OpenAI 有 Dots，如今 Google 推出了 Gemini Agent。这款新的对话式、主动型助手从今天起在美国、加拿大、澳大利亚和韩国的 Gemini 应用中推出。
+- `01:00` **Google 新 Gemini 智能体对标 Muse 与 Instinct**（原文：Google’s new Gemini agent takes on Muse and Instinct） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/)
+  - Google 正在向美国、加拿大、澳大利亚和韩国的用户推出新的 Gemini 智能体。
+- `01:00` **Gemini AI 正进行一次类似 Muse 的智能体化改造**（原文：Gemini AI is getting a Muse-like agentic makeover） — *The Verge* · [阅读原文](https://www.theverge.com/tech/1055733/google-gemini-ai-agent)
+  - Google 正在对 Gemini 进行大幅改造，使其外观与功能更像 Meta Muse 这类热门 AI 智能体，此举带有几分追赶意味。虽然 Google 可以说今年早些时候凭令人印象深刻的 Gemini Spark 抢先于 Meta 推出 AI 智能体，但 Spark 最初被限制在 Google 的 AI Ultra 套餐内，也不像 Meta 免费的 Muse 那样引起轰动。
 - `00:50` **蓝云首席执行官 Jim Martindale 采访系列**（原文：Jim Martindale, CEO of BlueCloud – Interview Series） — *Unite.AI* · [阅读原文](https://www.unite.ai/jim-martindale-ceo-of-bluecloud-interview-series/)
   - 吉姆·马丁达尔是蓝云的首席执行官，他带来了 25 多年的经验，领导和扩展专业服务和技术咨询组织。在加入蓝云之前，他领导了 Globant 在北美的企业平台业务，并在 Navint 合作伙伴的首席执行官担任了十多年，在那里他增加了业务的十倍。
 - `00:29` **对于 AutoBarista 设置的 SharkNinja Pilots Live Video 和语音 AI**（原文：SharkNinja Pilots Live Video and Voice AI for AutoBarista Setup） — *Unite.AI* · [阅读原文](https://www.unite.ai/sharkninja-pilots-live-video-and-voice-ai-for-autobarista-setup/)
@@ -6250,7 +6280,7 @@
 - `00:04` **只有重量量化**（原文：Weight-Only Quantization） — *ML Mastery* · [阅读原文](https://machinelearningmastery.com/weight-only-quantization/)
   - 这篇文章的概述分为五部分；它们是：• 非对称的亲密定量化 • PyTorch 的训练后定量化 • GPTQ 和 AWQ • GGUF 的模型定量化 • 重量仅定量化的评估注：本文中的代码示例使用 TorchAO，需要 CUDA 支持的 PyTorch 安装。
 
-## 2026-11-14（周六）· 43 条
+## 2026-11-14（周六）· 34 条
 
 **当日要点**
 
@@ -6328,40 +6358,22 @@
   - Anthropic 于 2026 年 11 月 13 日发布了关于更可靠的 AI 安全评估的建议，报告称其单轮 API 测试中每个近期模型的无害应答率均达到 94% 至 98%。这类趋于饱和的测试主要用作已知失效模式的回归检查；多轮评估则提供更多变化，能够捕捉对话过程中逐步发生的变化。
 - `02:01` **银行禁止中国和香港的投资者对美国的出口管制进行安卓 IPO**（原文：Banks bar Chinese and Hong Kong investors from Anthropic IPO over US export controls） — *The Decoder* · [阅读原文](https://the-decoder.com/banks-bar-chinese-and-hong-kong-investors-from-anthropic-ipo-over-us-export-controls/)
   - 据博社报道，中国投资者被关闭了 Anthropic 的 IPO。银行拒绝从中国大陆和香港购买订单，理由是美国的 ITAR 出口管制规则。SpaceX 的 IPO 期间也实施了类似的限制，而 Anthropic 的产品在任何地区都无法购买。
-- `01:37` **费迪·萨德，Cybernetix Ventures 的创始人和总合作伙伴访谈系列**（原文：Fady Saad, Founder and General Partner of Cybernetix Ventures – Interview Series） — *Unite.AI* · [阅读原文](https://www.unite.ai/fady-saad-founder-and-general-partner-of-cybernetix-ventures-interview-series/)
-  - 费迪·萨德是 Cybernetix Ventures 的创始人和总合作伙伴，在那里他投资于早期机器人，自动化和工业人工智能公司。他还联合创立了 MassRobotics，帮助发展其企业合作伙伴关系，并支持机器人初创公司进入商业化。
-- `01:34` **沃尔特斯·克鲁威尔同意购买临床 AI 公司 AgileMD**（原文：Wolters Kluwer Agrees to Buy Clinical AI Company AgileMD） — *Unite.AI* · [阅读原文](https://www.unite.ai/wolters-kluwer-agrees-to-buy-clinical-ai-company-agilemd/)
-  - 2026 年 11 月 13 日，Wolters Kluwer Health 宣布，它已经签署了一项协议，以高达 1 亿美元的价格收购 AgileMD，这笔交易将为其临床业务增加互动临床途径和人工智能驱动的患者恶化监测。报价包括 4000 万美元的提前付款和根据绩效目标的推迟余额。
-- `01:33` **西拉发布了 Poppy 1.0 版，使用 Shopify 和 Meta Muse 支持**（原文：Sierra Releases Poppy 1.0 With Shopify and Meta Muse Support） — *Unite.AI* · [阅读原文](https://www.unite.ai/sierra-releases-poppy-1-0-with-shopify-and-meta-muse-support/)
-  - 2026 年 11 月 13 日，Sierra 发布了名为 Poppy 的个人智能体协议 1.0，自动支持每个 Shopify 商店，并通过 Meta 的 Muse 智能体启用。Sierra 表示，有 60 家额外的公司将加入作为设计合作伙伴，使总数达到 100 多家。波比定义了个人智能体代表一个用户如何发现公司，并通过其 API，网站或公司智能体工作。
-- `01:25` **OpenAI 董事会成员担心人工智能「接管」社会可能在几个月内**（原文：OpenAI board member worries an AI "takeover" of society could be months away） — *Ars Technica* · [阅读原文](https://arstechnica.com/ai/2026/11/ai-is-the-most-likely-reason-youll-die-openai-board-member-warns/)
-  - 如果你根据美国目前的死亡统计数据来看，可以预计癌症或心脏病最终会导致你死亡。但 OpenAI 基金会董事会成员兼 Alignment Research Center 执行董事长保罗克里斯蒂亚诺认为，我们应该担心另一个重大死亡风险。在本周的一系列讲座中，克里斯蒂亚诺坦率地告诉了多伦多会议中心的观众「，我认为对于大多数人来说，他们死于人工智能事故的原因最有可能是人工智能事故」。
-- `01:23` **2026 年最好的 AI 视频生成模型：Elo，每秒价格，开放权重**（原文：Best AI Video Generation Models in 2026: Elo, Price per Second, Open Weights） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/11/13/best-ai-video-generation-models-2026/)
-  - 人工智能视频排行榜看起来与 12 个月前截然不同。原生音频现在是桌面的价格。剪辑运行 1530 秒。开放权重模型排名在前 3 位。这个排名（截至 2026 年 11 月 13 日）使用一个质量信号：人工分析视频竞技场的盲人偏好 Elo。我们将其与每秒 API 价格和权重的许可状态结合起来。您可以通过我们的 GPULeaderboard.com 染色扩展查看部署选项和规格。
-- `01:23` **智能体舰队将信息层从后思维拖到 AI 的协调核心**（原文：Agent fleets drag the messaging layer from afterthought to AI’s coordination core） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/13/data-center-telemetry-runs-nats-graduates-from-cncf-kubeconna/)
-  - 数据中心远程测量，沙箱人工智能工作负载和智能体机队正在推动比以往任何时候都更多的机器到机器流量通过基础设施，从而揭示了为更稳定的需求而构建的消息系统的局限性。这一转变引起了人们的注意，即神经自主运输系统，这是一个开源信息系统，允许应用程序和服务按主题交换信息。
-- `01:20` **Google 将 Google 钱包支出洞察力添加到 Gemini App**（原文：Google Adds Google Wallet Spending Insights to Gemini App） — *Unite.AI* · [阅读原文](https://www.unite.ai/google-adds-google-wallet-spending-insights-to-gemini-app/)
-  - 2026 年 11 月 13 日，Google 宣布将为美国所有 Gemini 应用程序用户推出 Google 钱包连接，允许他们通过他们的支出来询问个人财务问题，以及可选地从链接的银行和信用卡账户的数据。该功能正在推出在网络和 Gemini 手机应用程序中，为 Android 和 iOS。用户通过在聊天中标记 @Google Wallet 来调用它。
-- `01:17` **Google 云将智能体远程测量置于客户拥有的 BigQuery 表**（原文：Google Cloud Puts Agent Telemetry in Customer-Owned BigQuery Tables） — *Unite.AI* · [阅读原文](https://www.unite.ai/google-cloud-puts-agent-telemetry-in-customer-owned-bigquery-tables/)
-  - Google 云在 2026 年 11 月 13 日扩大了其 AI 智能体监测和评估工具，并增加了客户控制的登录，仪表板，隐私保障和在 BigQuery 和 Looker 中支出的限制，用于使用 Agent Development Kit（ADK）或 LangGraph 构建的管理数据智能体和定制智能体。该系统使用了第一方和定制智能体的通用远程测量路径。
-- `01:16` **康奈利斯发布了 CN6000:800G 网络为 AI 和超级计算机意味着什么**（原文：Cornelis Unveils CN6000: What 800G Networking Means for AI and Supercomputers） — *Unite.AI* · [阅读原文](https://www.unite.ai/cornelis-cn6000-800g-networking-ai-hpc-explained/)
-  - 康尼利斯推出了 CN6000，一个 800 吉加比特的网络家族，旨在减少 AI 加速器和超级计算机等待数据的时间。它的标题声称是惊人的：其 Omni-Path SuperNIC 上每秒可达 16 亿条消息。然而，了解这意味着什么，需要分离三个不同的网络性能测量：带宽，消息速率和延迟。
 
 ## 信源分布
 
-- *Unite.AI* 1459 条 `████████████████████`
-- *SiliconANGLE* 311 条 `████`
-- *TechCrunch* 254 条 `███`
+- *Unite.AI* 1460 条 `████████████████████`
+- *SiliconANGLE* 310 条 `████`
+- *TechCrunch* 255 条 `███`
 - *The Decoder* 232 条 `███`
-- *The Verge* 149 条 `██`
-- *Wired* 83 条 `█`
-- *InfoQ AI* 81 条 `█`
-- *Marktechpost* 79 条 `█`
-- *OpenAI* 70 条 `█`
+- *The Verge* 151 条 `██`
+- *Wired* 84 条 `█`
+- *InfoQ AI* 82 条 `█`
+- *Marktechpost* 78 条 `█`
+- *OpenAI* 71 条 `█`
 - *Simon Willison* 57 条 `█`
 - *Ars Technica* 47 条 `█`
 - *ML Mastery* 31 条 `█`
-- *NVIDIA Blog* 29 条 `█`
+- *NVIDIA Blog* 30 条 `█`
 - *MIT News AI* 28 条 `█`
 - *MIT Tech Review* 26 条 `█`
 - *IEEE Spectrum AI* 24 条 `█`
