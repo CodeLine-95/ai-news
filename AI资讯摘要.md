@@ -1,8 +1,8 @@
 # AI 领域重点资讯摘要
 
-> 共 **2989** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-14 11:00**
+> 共 **2990** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-14 12:01**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（2989/2989 条英文，另有 0 条中文原文）；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（2990/2990 条英文，另有 0 条中文原文）；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
@@ -11,7 +11,7 @@
 **AI Agent** 468 · **融资** 303 · **大模型** 270 · **NVIDIA** 212 · **OpenAI** 195 · **Anthropic** 183 · **Google** 172 · **芯片** 113
 
 
-## 2026-12-14（周一）· 11 条
+## 2026-12-14（周一）· 12 条
 
 **当日要点**
 
@@ -21,6 +21,8 @@
 
 **全部资讯**
 
+- `11:19` **人类投票将 HappyWan 放在六个人工分析视频板上**（原文：Human Votes Put HappyWan First on Six Artificial Analysis Video Boards） — *Unite.AI* · [阅读原文](https://www.unite.ai/human-votes-put-happywan-first-on-six-artificial-analysis-video-boards/)
+  - Alibaba 的 HappyWan 现在排名第一的六个人工分析视频排行榜，涵盖文本到视频，图像到视频和视频编辑，每个人都有音频和无音频。人工分析于 2026 年 12 月 14 日宣布了结果；排名使用人为偏好投票，而不是 Alibaba 提供的绩效数据，在生成类别中进行了盲对比，而不是 Alibaba 提供的绩效数据。
 - `09:45` **微软报告 Azure 存储恢复进展，部分存储集群仍需人工处置**（原文：Microsoft Reports Azure Storage Recovery with Manual Work Outstanding） — *Unite.AI* · [阅读原文](https://www.unite.ai/microsoft-reports-azure-storage-recovery-with-manual-work-outstanding/)
   - 微软报告称，截至 2026 年 12 月 14 日 UTC 时间 01:31，Azure 存储故障影响的虚拟机中约 80% 已恢复，但部分存储集群仍需进一步排查与手动恢复。此次中断波及多个地区，可能影响到依赖受损存储的 Azure 服务，因此不同产品和地区的恢复进度存在差异。
 - `09:35` **LG 电子工业机器人 AI 获得 UL 安全认证**（原文：LG Electronics Earns UL Safety Certification for Industrial Robot AI） — *Unite.AI* · [阅读原文](https://www.unite.ai/lg-electronics-earns-ul-safety-certification-for-industrial-robot-ai/)
@@ -6343,7 +6345,7 @@
 
 ## 信源分布
 
-- *Unite.AI* 1446 条 `████████████████████`
+- *Unite.AI* 1447 条 `████████████████████`
 - *SiliconANGLE* 312 条 `████`
 - *TechCrunch* 258 条 `████`
 - *The Decoder* 232 条 `███`
