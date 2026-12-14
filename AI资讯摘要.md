@@ -1,26 +1,36 @@
 # AI 领域重点资讯摘要
 
-> 共 **2998** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-14 19:00**
+> 共 **3000** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-14 20:01**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（2998/2998 条英文，另有 0 条中文原文）；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3000/3000 条英文，另有 0 条中文原文）；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 470 · **融资** 303 · **大模型** 270 · **NVIDIA** 212 · **OpenAI** 194 · **Anthropic** 184 · **Google** 169 · **芯片** 114
+**AI Agent** 472 · **融资** 303 · **大模型** 270 · **NVIDIA** 211 · **OpenAI** 194 · **Anthropic** 184 · **Google** 169 · **芯片** 113
 
 
-## 2026-12-14（周一）· 29 条
+## 2026-12-14（周一）· 36 条
 
 **当日要点**
 
 - `03:15` **Anthropic 调查发现：人们担心自己会丧失独立思考能力** — *The Decoder*
 - `12:03` **阿莫迪称 Anthropic 没有任何模型危险到不能发布** — *Unite.AI*
-- `14:42` **Constl 获得约 6000 万美元股权融资，扩建 AI 就绪网络** — *Unite.AI*
+- `20:00` **AI「秃鹫」吞食破产公司残骸、啃食员工数据** — *Ars Technica*
 
 **全部资讯**
 
+- `19:30` **你的 AI 员工状态不佳？试着对它说「我爱你」**（原文：Is Your AI Employee Struggling? Try Saying ‘I Love You’） — *Wired* · [阅读原文](https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/)
+  - 在职场中，当需要给予肯定时，AI 智能体可能比人类员工更需要鼓励的话语。
+- `19:28` **Napster 的 Louise AI 智能体在法国精品协会 Comité Colbert 官网亮相**（原文：Napster’s Louise AI Agent Debuts on Comité Colbert’s Luxury Website） — *Unite.AI* · [阅读原文](https://www.unite.ai/napsters-louise-ai-agent-debuts-on-comite-colberts-luxury-website/)
+  - 访问 Comité Colbert 改版后网站的访客，现在可以与由 Napster 开发的实时 AI 智能体 Louise 对话，了解这家法国精品协会的会员品牌及其工艺。Napster 于 2026 年 12 月 14 日宣布上线，Louise 支持 60 种语言，并能将用户对接给协会成员以解答进一步的问题。
+- `19:25` **电子游戏陷阱能拖延自主 AI 黑客，不过更新的模型已在设法绕过它们**（原文：Video game traps can delay autonomous AI hackers, though newer models are already finding ways around them） — *The Decoder* · [阅读原文](https://the-decoder.com/video-game-traps-can-delay-autonomous-ai-hackers-though-newer-models-are-already-finding-ways-around-them/)
+  - 数字类的「时间消耗」手段可以拖慢自主 AI 黑客的攻击节奏，但更强的模型已经能够绕过其中一些诱饵。
+- `19:10` **谁来核实赞助式 AI 智能体告诉你的内容？**（原文：Who Checks What a Sponsored AI Agent Tells You?） — *Unite.AI* · [阅读原文](https://www.unite.ai/chatgpt-sponsored-agents-advertiser-accountability/)
+  - ChatGPT 中的广告现在可以回答后续提问。OpenAI 于 9 月 16 日开始与部分美国广告主测试这一名为「赞助智能体」的形式。11 月 10 日，它向更多企业开放：符合条件的美国电商与在线服务企业现在可以创建商业智能体，并将其作为自家 ChatGPT 广告的落地页进行赞助。《广告管理器指南》称，赞助版本将在未来几周陆续面向符合条件的广告主推出。广告销售也正在铺开。
+- `19:00` **黄仁勋丑闻已经发生了多年，没有特朗普就不可能发生**（原文：The Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump） — *Wired* · [阅读原文](https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/)
+  - 以下是 Nvidia 和特朗普政府如何构建中国的非法芯片管道并提现的步骤指南。
 - `18:40` **AI 开发中伦理与监管的区别**（原文：Differences between Ethics and Regulation in AI Development） — *InfoQ AI* · [阅读原文](https://www.infoq.com/news/2026/12/ethics-regulation-AI-software/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering)
   - AI 系统的失效会影响到真实的人。在 QCon 伦敦演讲《符合伦理的 AI 是一个工程问题》中，Clara Higuera 建议把伦理当作一种需要贯穿 AI 全生命周期去工程化实现的工具。她建议围绕公平性、可解释性与透明度、隐私、安全、可持续性、监控以及问责等问题提出质询，以便将原则嵌入到你的 AI 系统之中。
 - `18:25` **当上海人工智能行业增长得太快，这场聚会无法跟进时，发生了什么？**（原文：What happened when Shanghai's AI industry grew too fast for the party to keep up） — *The Decoder* · [阅读原文](https://the-decoder.com/what-happened-when-shanghais-ai-industry-grew-too-fast-for-the-party-to-keep-up/)
@@ -79,6 +89,10 @@
   - Aleph Alpha 发布了 Bienenelfe-Mini——一个开放权重的英德双语小型混合专家（MoE）模型。它总参数量为 119 亿，但每个 token 仅激活 6.5 亿参数，采用 Apache 2.0 许可证。
 - `00:00` **网上流传的「AI 维京垃圾内容」远不止表面那么简单**（原文：There’s more to the AI viking slop that’s circulating the internet） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/)
   - 这些视频呼应了在极右翼政治运动周围挥之不去的维京风格意象。
+- `20:00` **病毒的反特朗普 AI 帐户由反犹太商业商店运营。**（原文：That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store） — *Wired* · [阅读原文](https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/)
+  - 「禁止服装」是一家极右派服装品牌，它还推广种族主义和同性恋的想法，发布了嘲笑 MAGA 信徒的 AI 视频。它们被右翼和左翼都分享。
+- `20:00` **AI「秃鹫」吞食破产公司残骸、啃食员工数据**（原文：AI vultures devour remains of bankrupt companies and feast on employee data） — *Ars Technica* · [阅读原文](https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/)
+  - 当 Spirit Airlines 破产时，其员工大概没想到，自己的工作邮件、消息和人事记录会变成一项价值数百万美元的资产。但 Google 为这家航空公司的数据宝库出价 1000 万美元，希望用于训练 AI 模型。在法院即将批准出售之际才得知此事的许多员工——包括空乘、飞行员、空管员、机械师及其他运输从业者——表示反对。
 
 ## 2026-12-13（周日）· 25 条
 
@@ -6280,7 +6294,7 @@
 - `00:00` **黄仁勋和创始人童话故事的结局**（原文：Jensen Huang and the End of the Founder Fairy Tale） — *Wired* · [阅读原文](https://www.wired.com/story/jensen-huang-and-the-end-of-the-founder-fairy-tale/)
   - 这位前科技首席执行官痴迷于讲故事的力量，但他并没有摆脱性丑闻。
 
-## 2026-11-13（周五）· 34 条
+## 2026-11-13（周五）· 29 条
 
 **当日要点**
 
@@ -6348,30 +6362,20 @@
   - 黄描述克雷斯作为一个夏季会议期间的「头灯中的鹿」。
 - `20:04` **为什么智能体人工智能项目被取消，以及一个八周的试点获得了什么权利**（原文：Why Agentic AI Projects Get Canceled, and What an Eight-Week Pilot Gets Right） — *Unite.AI* · [阅读原文](https://www.unite.ai/agentic-ai-eight-week-pilot-business-readiness/)
   - 一个客户要求退款，智能体在 CRM 中找到订单，检查退款政策，并在不到一分钟内起草答案。然后它停滞不前，因为退款批准位于一个金融系统中，它从未连接到，客户的地址不匹配两个数据库。
-- `20:00` **让我们谈谈 Jensen Huang 的许多事务！**（原文：Let’s talk about Jensen Huang’s many affairs!） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1032339/lets-talk-about-the-nvidia-shitshow)
-  - 通常，我们会提供回答您关于新闻事件的问题，但坦率地说，我们对 Nvidia 上正在发生什么事并没有任何答案。我不能代表 Nilay，但随着 Jensen Huang 的新情人减少的速度，我担心我们正在接近事件的奇异性。如果事情不快速放缓，我们可能会面临存在风险。也许人工智能的未来真的取决于詹森的性生活，但不是我在想的那样！
-- `20:00` **Netflix 将运营数据转化为人工智能驱动的观察性知识图**（原文：Netflix Turns Operational Data Into a Knowledge Graph for AI-Driven Observability） — *InfoQ AI* · [阅读原文](https://www.infoq.com/news/2026/11/netflix-ai-driven-observability/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering)
-  - Netflix 正在开发一个基于 ontology 的知识图表，以加速生产调查，并为 AI 智能体提供对其运营环境的共享理解。
-- `19:45` **这个初创公司正在投注人工智能微戏剧，以获得更多的黑人故事在好莱**（原文：This Startup Is Betting on AI Microdramas to Get More Black Stories in Hollywood） — *Wired* · [阅读原文](https://www.wired.com/story/black-roles-are-disappearing-in-hollywood-this-startup-is-using-ai-microdramas-to-fight-back/)
-  - 曼萨说，其人工智能微剧可以作为黑人观众想要的概念证明。批评者说，该工作室正在销售。
-- `19:42` **翻译发布了 Lara Mini，这是一款 45 种语言研究模型**（原文：Translated Releases Lara Mini, a 45-Language Research Model） — *Unite.AI* · [阅读原文](https://www.unite.ai/translated-releases-lara-mini-a-45-language-research-model/)
-  - 翻译公司于 2026 年 11 月 12 日宣布 Lara Mini，发布了从零开始训练 6 万亿 token 的研究模型，包括英语和 44 种其他语言，包括欧盟 24 种官方语言。72 亿参数系统每 token 只激活 6 亿参数。专家组合架构为每个 token 激活了 128 个路由专家中的四个，而一个共享专家仍然活跃。
-- `19:07` **中国人工智能数据中心仍在美国限制下指定 Nvidia 芯片**（原文：Chinese AI Data Centers Still Specify Nvidia Chips Under US Curbs） — *Unite.AI* · [阅读原文](https://www.unite.ai/chinese-ai-data-centers-still-specify-nvidia-chips-under-us-curbs/)
-  - 2026 年 11 月 13 日，路透社报道，其审查超过 150 份中国采购通知，投资计划，建筑合同和公司披露的信息，发现了超过 230 亿元（32 亿美元）的计算项目和设备协议，这些项目围绕美国出口管制限制的 Nvidia 处理器设计。总额包括计划投资，签署合同和完成的安装。
 
 ## 信源分布
 
 - *Unite.AI* 1460 条 `████████████████████`
 - *SiliconANGLE* 310 条 `████`
 - *TechCrunch* 258 条 `████`
-- *The Decoder* 233 条 `███`
-- *The Verge* 150 条 `██`
-- *InfoQ AI* 83 条 `█`
-- *Wired* 82 条 `█`
+- *The Decoder* 234 条 `███`
+- *The Verge* 149 条 `██`
+- *Wired* 84 条 `█`
+- *InfoQ AI* 82 条 `█`
 - *Marktechpost* 80 条 `█`
 - *OpenAI* 71 条 `█`
 - *Simon Willison* 57 条 `█`
-- *Ars Technica* 46 条 `█`
+- *Ars Technica* 47 条 `█`
 - *ML Mastery* 30 条 `█`
 - *NVIDIA Blog* 30 条 `█`
 - *MIT News AI* 28 条 `█`

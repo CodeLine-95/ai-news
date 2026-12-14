@@ -4450,6 +4450,11 @@ TITLE_OVERRIDES = {
     'Huawei Details Stellar AI Automation for Enterprise Networks': '华为详解面向企业网络的 Stellar AI 自动化方案',
     'Differences between Ethics and Regulation in AI Development': 'AI 开发中伦理与监管的区别',
     'Doctors are getting paid $500 an hour to create AI clones of themselves': '医生每小时获酬 500 美元，打造自己的 AI 分身',
+    'Is Your AI Employee Struggling? Try Saying ‘I Love You’': '你的 AI 员工状态不佳？试着对它说「我爱你」',
+    'Video game traps can delay autonomous AI hackers, though newer models are already finding ways around them': '电子游戏陷阱能拖延自主 AI 黑客，不过更新的模型已在设法绕过它们',
+    'Napster’s Louise AI Agent Debuts on Comité Colbert’s Luxury Website': 'Napster 的 Louise AI 智能体在法国精品协会 Comité Colbert 官网亮相',
+    'Who Checks What a Sponsored AI Agent Tells You?': '谁来核实赞助式 AI 智能体告诉你的内容？',
+    'AI vultures devour remains of bankrupt companies and feast on employee data': 'AI「秃鹫」吞食破产公司残骸、啃食员工数据',
 }
 
 SUMMARY_OVERRIDES = {
@@ -8896,4 +8901,9 @@ SUMMARY_OVERRIDES = {
     'Huawei Details Stellar AI Automation for Enterprise Networks': '华为详细介绍了其 Stellar AI 自动驾驶网络（ADN）——一种企业网络架构，随着客户将智能体引入办公与生产环境，该架构使用 AI 智能体进行监控、安全与维护。在 2026 年 12 月 14 日发布的一份新闻稿中，该公司称其故障自愈覆盖了 95% 的场景，处理准确率达 95%，并由全天候网络智能体监控软硬件协同提供支持。',
     'Differences between Ethics and Regulation in AI Development': 'AI 系统的失效会影响到真实的人。在 QCon 伦敦演讲《符合伦理的 AI 是一个工程问题》中，Clara Higuera 建议把伦理当作一种需要贯穿 AI 全生命周期去工程化实现的工具。她建议围绕公平性、可解释性与透明度、隐私、安全、可持续性、监控以及问责等问题提出质询，以便将原则嵌入到你的 AI 系统之中。',
     'Doctors are getting paid $500 an hour to create AI clones of themselves': '制药公司每年向医生支付数十亿美元用于市场调研，试图弄清他们为何如此开药；但一批初创公司押注一种更便宜、更快的做法：付费采访这些医生的 AI 分身，而非真人。这些初创公司采访不同专科的医生，了解他们如何做决策，例如如何权衡某种疗法的疗效与副作用，然后用这些回答训练 AI 模型，使其反应尽可能贴近每一位医生本人。制药公司因此可以付费向这些分身提问——它们比医生本人成本更低、也更容易接触到——从偏好的癌症疗法到 GLP-1 类药物的开药习惯，无所不包。',
+    'Is Your AI Employee Struggling? Try Saying ‘I Love You’': '在职场中，当需要给予肯定时，AI 智能体可能比人类员工更需要鼓励的话语。',
+    'Video game traps can delay autonomous AI hackers, though newer models are already finding ways around them': '数字类的「时间消耗」手段可以拖慢自主 AI 黑客的攻击节奏，但更强的模型已经能够绕过其中一些诱饵。',
+    'Napster’s Louise AI Agent Debuts on Comité Colbert’s Luxury Website': '访问 Comité Colbert 改版后网站的访客，现在可以与由 Napster 开发的实时 AI 智能体 Louise 对话，了解这家法国精品协会的会员品牌及其工艺。Napster 于 2026 年 12 月 14 日宣布上线，Louise 支持 60 种语言，并能将用户对接给协会成员以解答进一步的问题。',
+    'Who Checks What a Sponsored AI Agent Tells You?': 'ChatGPT 中的广告现在可以回答后续提问。OpenAI 于 9 月 16 日开始与部分美国广告主测试这一名为「赞助智能体」的形式。11 月 10 日，它向更多企业开放：符合条件的美国电商与在线服务企业现在可以创建商业智能体，并将其作为自家 ChatGPT 广告的落地页进行赞助。《广告管理器指南》称，赞助版本将在未来几周陆续面向符合条件的广告主推出。广告销售也正在铺开。',
+    'AI vultures devour remains of bankrupt companies and feast on employee data': '当 Spirit Airlines 破产时，其员工大概没想到，自己的工作邮件、消息和人事记录会变成一项价值数百万美元的资产。但 Google 为这家航空公司的数据宝库出价 1000 万美元，希望用于训练 AI 模型。在法院即将批准出售之际才得知此事的许多员工——包括空乘、飞行员、空管员、机械师及其他运输从业者——表示反对。他们认为，出售这些记录会在未经同意的情况下暴露薪酬记录、健康信息、纪律处分记录、事故报告等机密数据。一些劳工代表警告，其影响将超出个人隐私范畴。',
 }
