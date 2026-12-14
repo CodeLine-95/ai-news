@@ -1,8 +1,8 @@
 # AI 领域重点资讯摘要
 
-> 共 **2990** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-14 10:09**
+> 共 **2989** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-14 11:00**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（2990/2990 条英文，另有 0 条中文原文）；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（2989/2989 条英文，另有 0 条中文原文）；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
@@ -6242,7 +6242,7 @@
 - `00:00` **黄仁勋和创始人童话故事的结局**（原文：Jensen Huang and the End of the Founder Fairy Tale） — *Wired* · [阅读原文](https://www.wired.com/story/jensen-huang-and-the-end-of-the-founder-fairy-tale/)
   - 这位前科技首席执行官痴迷于讲故事的力量，但他并没有摆脱性丑闻。
 
-## 2026-11-13（周五）· 45 条
+## 2026-11-13（周五）· 44 条
 
 **当日要点**
 
@@ -6340,13 +6340,11 @@
   - 尽管人们担心机器人将在工作中取代人类，但人类仍然可以做得比机器更好的很多事情。这与 Robust AI 很好，这是一个创业公司建立机器人，旨在补充人类最擅长的东西。该公司的移动机器人，名为卡特，类似于轮子上的公用车，并且旨在快速变化的仓库和工厂环境中与人类无地搭配。卡特具有易于指导的强力敏感操纵器，人工智能驱动的视觉系统和全态轮子，可以立即移动到任何方向。
 - `12:06` **2027 财年第一季度思科的五个想法**（原文：Five thoughts from Cisco’s first quarter of fiscal 2027） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/12/five-thoughts-from-ciscos-first-quarter-of-fiscal-2027/)
   - 思科系统公司在 2027 财年开业季度，该季度应该引发任何疑问，人工智能是否将作为一个巨大的尾风，让它休息。
-- `10:09` **应用材料发布了令人印象深刻的 53%的收入跃升，因为它再次超过了人们的预期**（原文：Applied Materials posts an impressive 53% jump in revenue as it beats expectations again） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/12/applied-materials-posts-an-impressive-53-jump-in-revenue-as-it-beats-expectations-again/)
-  - 半导体行业巨头应用材料公司（Applied Materials Inc.）在继续从人工智能繁荣中获益时，又取得了另一个强的季度，实现了第四季度的业绩，超过了华尔街对利和收入的预期。该公司在 10 美元的收入上报告了每股 4.16 美元的调整利。
 
 ## 信源分布
 
 - *Unite.AI* 1446 条 `████████████████████`
-- *SiliconANGLE* 313 条 `████`
+- *SiliconANGLE* 312 条 `████`
 - *TechCrunch* 258 条 `████`
 - *The Decoder* 232 条 `███`
 - *The Verge* 150 条 `██`
