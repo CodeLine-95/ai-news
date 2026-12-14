@@ -4513,5 +4513,9 @@
   "OpenAI’s Skydive offers high-speed voice-controlled computer use": "Skydive 让你通过语音向 OpenAI 的模型下达指令，从而操控电脑。",
   "Elastic’s SPARK program bets AI will push security partners up the value chain": "在科技新闻里，人人都爱闪亮的新玩具，合作伙伴计划的调整很少成为头条，但它们恰恰是判断一家厂商增长预期来自何处的最可靠信号之一。",
   "Zoomlogi Raises $28 Million to Keep Critical Medical Shipments on Track": "一批基因疗法药物原本计划空运。当飓风威胁航线时，物流团队在航班取消前改用地面快递。药物虽尚未启运，但一个本可能来不及做出的决定已经下达。这正是 Zoomlogi 希望变成常态的干预。这家旧金山初创公司于 12 月 10 日结束隐身状态，完成种子轮与 A 轮共计 2800 万美元融资。",
-  "OpenAI is folding ChatGPT's \"Work\" agent mode into regular chat": "OpenAI 取消了独立的「工作」模式，把更强大的智能体功能直接引入常规 ChatGPT 对话。面对复杂任务，ChatGPT 会自动切换到更高的推理层级，或建议使用更高推理层级。ChatGPT 与 Codex 现在共享同一份 token 额度。「即时」模式下的纯文本对话仍然不限量，但更高的推理层级会消耗共享额度。"
+  "OpenAI is folding ChatGPT's \"Work\" agent mode into regular chat": "OpenAI 取消了独立的「工作」模式，把更强大的智能体功能直接引入常规 ChatGPT 对话。面对复杂任务，ChatGPT 会自动切换到更高的推理层级，或建议使用更高推理层级。ChatGPT 与 Codex 现在共享同一份 token 额度。「即时」模式下的纯文本对话仍然不限量，但更高的推理层级会消耗共享额度。",
+  "OpenAI launches Skydive to let ChatGPT control computers via live video": "OpenAI 新推出的「Skydive」为 macOS 版 ChatGPT 应用带来快得多的电脑操控能力。它不再一次分析一张屏幕截图，而是观看屏幕的实时画面流。",
+  "Perplexity raises at $35 billion valuation with participation from Nvidia": "Perplexity 向企业 AI 的转型正在见效。",
+  "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing": "MIT 施瓦茨曼计算机学院首任院长 Dan Huttenlocher（1984 年理学硕士、1988 年博士）将于 6 月底卸任。自 2019 年 8 月加入 MIT 以来，他一直主持学院的建设与运营，助力 MIT 在计算与人工智能飞速重塑世界的时代确立领先地位。在他的带领下，学院的影响力辐射全校。学院的双重使命是推进计算与 AI 前沿项目，同时为全校提供教育与研究平台，让各院系更接近这一前沿。他表示：「我坚信，计算领域的进步——近期以 AI 的迅速变革为代表——将继续带来影响整个世界的机遇与挑战。」",
+  "Aspen Digital Finds Businesses Are Underestimating the Post-Quantum Transition": "企业领导者低估了向后量子密码学迁移所需的工作量，一些人则在等待供应商替他们完成。这是 Aspen Digital 于 12 月 14 日发布、基于对 50 多位领导者与专家访谈得出的反复出现的结论。一些组织内部人士明白风险，但告诉 Aspen Digital 他们缺乏预算或管理层支持来采取行动。"
 }

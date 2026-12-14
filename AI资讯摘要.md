@@ -1,26 +1,32 @@
 # AI 领域重点资讯摘要
 
-> 共 **3014** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-15 03:59**
+> 共 **3013** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-15 04:59**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3014/3014 条英文，另有 0 条中文原文）；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3013/3013 条英文，另有 0 条中文原文）；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 479 · **融资** 307 · **大模型** 267 · **NVIDIA** 208 · **OpenAI** 191 · **Anthropic** 182 · **Google** 173 · **芯片** 113
+**AI Agent** 477 · **融资** 308 · **大模型** 267 · **NVIDIA** 208 · **OpenAI** 191 · **Anthropic** 182 · **Google** 173 · **芯片** 113
 
 
-## 2026-12-15（周二）· 44 条
+## 2026-12-15（周二）· 48 条
 
 **当日要点**
 
 - `01:59` **Kara 融资 820 万美元种子轮，自建钻石热扩散器产线** — *Unite.AI*
 - `01:43` **Perplexity 在 350 亿美元估值融资轮获 NVIDIA 重磅支持** — *Unite.AI*
-- `01:20` **ShopperAI 在 BRM 领投的最新一轮融资中筹集 900 万美元** — *Unite.AI*
+- `04:41` **Perplexity 以 350 亿美元估值融资，Nvidia 参与投资** — *TechCrunch*
 
 **全部资讯**
 
+- `04:41` **Perplexity 以 350 亿美元估值融资，Nvidia 参与投资**（原文：Perplexity raises at $35 billion valuation with participation from Nvidia） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/)
+  - Perplexity 向企业 AI 的转型正在见效。
+- `04:08` **OpenAI 推出 Skydive，让 ChatGPT 借助实时视频操控电脑**（原文：OpenAI launches Skydive to let ChatGPT control computers via live video） — *The Decoder* · [阅读原文](https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/)
+  - OpenAI 新推出的「Skydive」为 macOS 版 ChatGPT 应用带来快得多的电脑操控能力。它不再一次分析一张屏幕截图，而是观看屏幕的实时画面流。
+- `04:04` **Aspen Digital 发现企业低估了后量子转型**（原文：Aspen Digital Finds Businesses Are Underestimating the Post-Quantum Transition） — *Unite.AI* · [阅读原文](https://www.unite.ai/aspen-digital-q-day-cryptography-emergency-playbook/)
+  - 企业领导者低估了向后量子密码学迁移所需的工作量，一些人则在等待供应商替他们完成。这是 Aspen Digital 于 12 月 14 日发布、基于对 50 多位领导者与专家访谈得出的反复出现的结论。一些组织内部人士明白风险，但告诉 Aspen Digital 他们缺乏预算或管理层支持来采取行动。
 - `04:00` **OpenAI 与 NORAD 为「NORAD 追踪圣诞老人」增添更多节日魔力**（原文：OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”） — *OpenAI* · [阅读原文](https://openai.com/index/norad-tracks-santa-2026)
   - 在 ChatGPT 中探索 OpenAI 与 NORAD 带来的三项节日活动：设计精灵装扮、把玩具创意变成涂色页，或创作一个节日故事。
 - `03:48` **OpenAI 正把 ChatGPT 的「工作」智能体模式并入常规对话**（原文：OpenAI is folding ChatGPT's "Work" agent mode into regular chat） — *The Decoder* · [阅读原文](https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/)
@@ -63,6 +69,8 @@
   - 10 月，我与 Brian Michel 通了一次愉快却令人不安的电话。他是一位半退休的肾脏病学家（即治疗肾脏疾病的医生），当时人在新泽西州家中。我向他了解自己被付费训练成 AI 克隆体的经历。付钱给 Michel 的是一家名为 Brox 的初创公司，已招募一千多名像他这样的医生。
 - `02:00` **认识 Skydive**（原文：Meet Skydive） — *OpenAI* · [阅读原文](https://openai.com/index/meet-skydive)
   - Skydive 让 ChatGPT 能够实时查看并操作你的 Mac。你可以用打字或语音下达指令，并在它工作时随时引导。
+- `02:00` **Dan Huttenlocher 将卸任 MIT 施瓦茨曼计算机学院院长**（原文：Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing） — *MIT News AI* · [阅读原文](https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214)
+  - MIT 施瓦茨曼计算机学院首任院长 Dan Huttenlocher（1984 年理学硕士、1988 年博士）将于 6 月底卸任。自 2019 年 8 月加入 MIT 以来，他一直主持学院的建设与运营，助力 MIT 在计算与人工智能飞速重塑世界的时代确立领先地位。在他的带领下，学院的影响力辐射全校。学院的双重使命是推进计算与 AI 前沿项目，同时为全校提供教育与研究平台，让各院系更接近这一前沿。
 - `01:59` **Kara 融资 820 万美元种子轮，自建钻石热扩散器产线**（原文：Kara Raises $8.2M Seed Round to Make Diamond Heat Spreaders In-House） — *Unite.AI* · [阅读原文](https://www.unite.ai/kara-raises-8-2m-seed-round-to-make-diamond-heat-spreaders-in-house/)
   - 据 TechCrunch 2026 年 12 月 14 日报道，Kara 完成由 Initialized Capital 领投的 820 万美元种子轮融资，天使投资者 Paul Graham、Matt Bellamy 与 Jason Miller 参与。这家旧金山初创公司计划扩充团队，并在美国建立工厂，自行培育钻石并将其键合到芯片上。
 - `01:54` **CoreWeave 完成 43 亿美元延迟提取定期贷款，用于扩建 AI 基础设施**（原文：CoreWeave Closes $4.3B Delayed-Draw Term Loan to Expand AI Infrastructure） — *Unite.AI* · [阅读原文](https://www.unite.ai/coreweave-closes-4-3b-delayed-draw-term-loan-to-expand-ai-infrastructure/)
@@ -6328,13 +6336,13 @@
 - `00:04` **只有重量量化**（原文：Weight-Only Quantization） — *ML Mastery* · [阅读原文](https://machinelearningmastery.com/weight-only-quantization/)
   - 这篇文章的概述分为五部分；它们是：• 非对称的亲密定量化 • PyTorch 的训练后定量化 • GPTQ 和 AWQ • GGUF 的模型定量化 • 重量仅定量化的评估注：本文中的代码示例使用 TorchAO，需要 CUDA 支持的 PyTorch 安装。
 
-## 2026-11-14（周六）· 26 条
+## 2026-11-14（周六）· 21 条
 
 **当日要点**
 
 - `06:43` **黄仁勋的离职在人工智能创业融资中造成了巨大突破，VC 和创始人表示** — *TechCrunch*
 - `23:00` **解雇 Sam Altman 的 OpenAI 董事会成员说，我们仍然不能信任 AI 首席执行官** — *The Verge*
-- `04:45` **ChatGPT 钱包允许 OpenAI 的点智能体为您购买** — *The Verge*
+- `17:45` **跑道的开源 Praxis-1 将视频 AI 转化为机器人控制器** — *The Decoder*
 
 **全部资讯**
 
@@ -6380,24 +6388,14 @@
   - 快速开发人工智能的软件提供商 Mirendil Inc. 已经筹集了 10 亿美元的早期资金。该初创公司周四表示，Kleiner Perkins 和 Clearlake Capital 联合领导了该系列 A 投资。其中包括 Google LLC 在内的超过半打其他公司加入了他们。
 - `05:19` **在 FedRAMP 脆弱性截止日期之前，Fortreum 推出了 Kovr 驱动 VDR/VER 提供**（原文：Fortreum Launches Kovr-Powered VDR/VER Offering Ahead of FedRAMP Vulnerability Deadline） — *Unite.AI* · [阅读原文](https://www.unite.ai/fortreum-kovr-vdr-ver-fedramp-vulnerability-deadline/)
   - 福特鲁姆推出了其 Kovr 驱动的 VDR/VER 产品，以帮助云计算提供商在 2026 年 12 月 7 日迁移截止日期之前实施 FedRAMP 的新漏洞规则。该产品结合了安全专家，实施支持和人工智能辅助评估，而不是将合规性视为一个每月一次提交的扫描报告。
-- `04:57` **NVIDIA 表示，永久首席执行官搜索仍在搜索公司阶段**（原文：NVIDIA Says Permanent CEO Search Remains at Search-Firm Stage） — *Unite.AI* · [阅读原文](https://www.unite.ai/nvidia-says-permanent-ceo-search-remains-at-search-firm-stage/)
-  - 据 CNBC 报道，NVIDIA 董事会于 2026 年 11 月 13 日表示，它仍在选择搜索公司寻找永久首席执行官，并没有正式聘请任何潜在候选人，回应了关于黄仁勋继任者的猜测。董事会表示，任何关于个人候选人的猜测，无论是内部还是外部，都是过早的。它的措辞特别针对正式的参与，使得该阶段和任何非正式的方法有区别。
-- `04:45` **ChatGPT 钱包允许 OpenAI 的点智能体为您购买**（原文：ChatGPT Wallet lets OpenAI’s Dots agents make purchases for you） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1033425/openai-chatgpt-wallet)
-  - 今年早些时候，OpenAI 推出了其 Dots AI 智能体平台，并推出了一个为智能体提供钱包。ChatGPT 钱包从今天开始推出，用于 18 岁及以上的美国 ChatGPT Pro 订户，使用美国发票地址和「符合美国期货的美国快递，切斯，卡和维萨卡」。在将卡添加到钱包后，您的点智能体可以使用它来回应您的提示购买东西，但在退货之前，他们会每次与您查询。
-- `04:38` **对于 AI 智能体而言，Cloudflare 开源 Kitesurf 浏览器引擎**（原文：Cloudflare Open-Sources Kitesurf Browser Engine for AI Agents） — *Unite.AI* · [阅读原文](https://www.unite.ai/cloudflare-open-sources-kitesurf-browser-engine-for-ai-agents/)
-  - 2026 年 11 月 13 日，Cloudflare 宣布，Kitesurf，其 AI 智能体的实验性浏览器引擎，现在可以在 Apache 2.0 许可证下作为开源。开发人员可以检查和修改代码，在本地运行它，或在 Cloudflare Workers 上部署自己的实例。公共存储库让开发人员可以在自己的 Cloudflare 帐户中运行和修改引擎，而不是仅仅依赖于其管理的浏览器运行 API。
-- `04:28` **对于 Hertz 到 Pilot Decagon Gateway 的 Muse 预留变更**（原文：Hertz to Pilot Decagon Gateway for Muse Reservation Changes） — *Unite.AI* · [阅读原文](https://www.unite.ai/hertz-to-pilot-decagon-gateway-for-muse-reservation-changes/)
-  - 2026 年 11 月 13 日，Decagon 宣布，Hertz 将加入其个人智能体门户端的试点项目，该项目将允许租户要求 Meta 的 Muse 更改或延长现有预订，并在同一个对话中获得确认结果。连接将使用 Poppy，Meta 的实现开放的个人智能体协议，将 Muse 与 Hertzs 的人工智能预订和客户支持平台联系起来。
-- `04:07` **黄仁勋的推翻可能可以追溯到 Nvidia 的风险性商业行为，而不是他的个人生活**（原文：Jensen Huang's ouster likely traces back to Nvidia's risky business practices more than his personal life） — *The Decoder* · [阅读原文](https://the-decoder.com/jensen-huangs-ouster-likely-traces-back-to-nvidias-risky-business-practices-more-than-his-personal-life/)
-  - 据华尔街日报报报道，黄仁勋（Jensen Huang）很可能因为风险性商业行为而离开了 Nvidia，而不是因为其他任何事情。至少，这些做法使他成为内部敌人。该公司为云计算提供商提供了数十亿美元的财务保障，包括计划与 OpenAI 达成 2500 亿美元的交易。临时首席执行官兼当时的首席财务官 Colette Kress 试图控制风险，据报道 Huang 不喜欢这一点。
 
 ## 信源分布
 
-- *Unite.AI* 1467 条 `████████████████████`
+- *Unite.AI* 1465 条 `████████████████████`
 - *SiliconANGLE* 312 条 `████`
-- *TechCrunch* 256 条 `███`
+- *TechCrunch* 257 条 `████`
 - *The Decoder* 233 条 `███`
-- *The Verge* 154 条 `██`
+- *The Verge* 153 条 `██`
 - *Wired* 83 条 `█`
 - *InfoQ AI* 82 条 `█`
 - *Marktechpost* 79 条 `█`
@@ -6406,7 +6404,7 @@
 - *Ars Technica* 47 条 `█`
 - *ML Mastery* 31 条 `█`
 - *NVIDIA Blog* 30 条 `█`
-- *MIT News AI* 28 条 `█`
+- *MIT News AI* 29 条 `█`
 - *MIT Tech Review* 27 条 `█`
 - *IEEE Spectrum AI* 23 条 `█`
 - *Google Blog* 21 条 `█`
