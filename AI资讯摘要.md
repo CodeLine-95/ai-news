@@ -1,17 +1,17 @@
 # AI 领域重点资讯摘要
 
-> 共 **3044** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-15 20:01**
+> 共 **3057** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-15 21:01**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3044/3044 条英文，另有 0 条中文原文）；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3057/3057 条英文，另有 0 条中文原文）；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 482 · **融资** 311 · **大模型** 267 · **NVIDIA** 211 · **OpenAI** 193 · **Anthropic** 183 · **Google** 176 · **芯片** 118
+**AI Agent** 484 · **融资** 312 · **大模型** 269 · **NVIDIA** 213 · **OpenAI** 194 · **Anthropic** 184 · **Google** 176 · **芯片** 120
 
 
-## 2026-12-15（周二）· 94 条
+## 2026-12-15（周二）· 109 条
 
 **当日要点**
 
@@ -21,14 +21,44 @@
 
 **全部资讯**
 
+- `21:00` **独家：Creatio 引入 AI 智能体，加速企业软件实施**（原文：Exclusive: Creatio enlists AI agents to accelerate enterprise software implementations） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/15/exclusive-creatio-enlists-ai-agents-to-accelerate-enterprise-software-implementations/)
+  - Creatio Inc. 是一家基于低代码／无代码开发理念打造客户关系管理与工作流自动化平台的厂商，该公司今日推出一组人工智能智能体，旨在自动化企业软件实施过程中的大部分工作。
+- `21:00` **中国初创公司打造 AI 微型模型，面向 2G 手机与小型机器人**（原文：Chinese Startup Builds AI Micro-Models for 2G Phones, Small Robots） — *IEEE Spectrum AI* · [阅读原文](https://spectrum.ieee.org/tiny-ai-models-china-startup)
+  - 据移动通信行业组织 GSM 协会估算，2025 年仍有 34 亿人无法使用移动互联网。其中许多人生活在低收入国家，在那里，一部入门级手机的花费可能高达某些人月收入的 44%。斯坦福大学工程学院副院长 Thomas Kenny 表示，对这些人而言，首个能运行 AI 模型的设备不会是售价 1000 美元的手机——用药提醒、导航之类的大多数日常任务并不需要大型 AI 模型，廉价而有限的硬件即可胜任。
+- `20:51` **据 FT 报道，英伟达给予亚马逊 364 天账期支付 AI GPU 款项**（原文：NVIDIA Gave Amazon 364 Days to Pay for AI GPUs, FT Reports） — *Unite.AI* · [阅读原文](https://www.unite.ai/nvidia-gave-amazon-364-days-to-pay-for-ai-gpus-ft-reports/)
+  - 据《金融时报》2026 年 12 月 15 日报道（路透社转载），援引多位知情人士消息，亚马逊依据 2026 年初签署的一份合同，获得长达 364 天的账期，以支付价值数百亿美元的英伟达最先进 AI GPU。根据另一项安排，Meta 获得了 90 天账期。FT 表示，这些合同仍允许英伟达将芯片销售计入 2026 日历年营收，尽管相应的现金回款被延后。
+- `20:41` **英国 CMA 要求 WhatsApp 允许其他 AI 智能体，此前其封禁了 Instinct**（原文：UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/)
+  - 英国竞争与市场管理局（CMA）表示，在调查持续期间，Meta 必须允许竞争者的智能体进入 WhatsApp。
+- `20:34` **为何招聘无法解决企业 AI 部署难题**（原文：Why Hiring Can’t Fix the Enterprise AI Deployment Problem） — *Unite.AI* · [阅读原文](https://www.unite.ai/forward-deployed-engineers-ai-in-distribution/)
+  - 我在 NAW 工作的 14 年间，常与分销行业高管坐在会议室里，听他们谈论技术。无论公司规模大小、处于中型市场还是大型企业，总会有人向我提起那套没能坚持用下去的系统。他们通常买的是为另一个行业打造的东西，比如为软件销售设计的 CRM、为零售配置的仓储平台，或是为制造商设计的定价引擎。
+- `20:30` **Genmo 推出 Mochi 2：面向机器人控制的 450 亿参数世界模型**（原文：Genmo Introduces Mochi 2: A 45B World Model for Robot Control） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/12/15/genmo-mochi-2-world-model-robot-control/)
+  - Genmo 推出了 Mochi 2——一个 450 亿参数的世界模型，既能模拟机器人，也能对其进行控制。Mochi 2 从 70 多个人类与机器人形态的视频中学习。对开发者而言，这意味着单一主干模型就能预判机器人的未来状态并据此行动。Genmo 报告称，该模型实现了对双臂机器人和人形机器人的零样本控制。
+- `20:30` **Neuralwatt 融资 700 万美元种子轮，扩大 AI 电力软件部署**（原文：Neuralwatt Raises $7M Seed to Expand AI Power Software Deployment） — *Unite.AI* · [阅读原文](https://www.unite.ai/neuralwatt-raises-7m-seed-to-expand-ai-power-software-deployment/)
+  - Neuralwatt 已完成 700 万美元种子轮融资，将其 AI 能源优化软件从试点验证推向企业部署，旨在帮助数据中心在现有电力供应下运行更多计算负载。这家总部位于西雅图的公司于 2026 年 12 月 15 日宣布本轮融资，称这笔资金将用于扩充其工程与部署团队。
+- `20:24` **Claude 现支持在 iOS 和 Android 上创建小组件**（原文：Claude now lets you create widgets on iOS and Android） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/)
+  - Claude 现在支持用户为 iOS 和 Android 设备创建自定义小组件——本质上是运行在设备上的迷你应用，无需提交到应用商店。
+- `20:23` **RADCOM 将 Neura 的 AI 根因分析扩展至数据包级别**（原文：RADCOM Extends Neura’s AI Root Cause Analysis to Packet Level） — *Unite.AI* · [阅读原文](https://www.unite.ai/radcom-extends-neuras-ai-root-cause-analysis-to-packet-level/)
+  - 电信运营商可为 RADCOM Neura 增添自动化根因分析能力，AI 智能体可将调查从告警和关键性能指标（KPI）深入到用户记录与单个数据包。RADCOM 于 2026 年 12 月 15 日表示，这一名为「自动化端到端根因分析（RCA）」的可选模块即日起可用，每次调查都会给出可解释的原因及建议的处置措施。
+- `20:11` **Claude 的新小组件预示了一个用提示词定制手机操作系统的未来**（原文：Claude's new widgets hint at a future where you prompt your own phone OS） — *The Decoder* · [阅读原文](https://the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os/)
+  - Anthropic 的 Claude 应用现在可以将文本提示词转化为适用于 iPhone、iPad 或 Android 的自定义主屏幕小组件。
+- `20:10` **英伟达停止向中国发运四款符合美国规定的 AI 芯片**（原文：Nvidia halts shipments of four US-compliant AI chips to China） — *The Decoder* · [阅读原文](https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china/)
+  - 尽管这些芯片符合美国出口规定，英伟达仍已停止向中国发运若干款 AI 芯片。
+- `20:06` **OpenAI 提议设立美国 AI 机构及配套国际机构**（原文：OpenAI Pitches US AI Agency and Companion International Body） — *Unite.AI* · [阅读原文](https://www.unite.ai/openai-pitches-us-ai-agency-and-companion-international-body/)
+  - 据 Axios 于 2026 年 12 月 15 日报道，OpenAI 首席执行官 Sam Altman 与总裁 Greg Brockman 计划当天在华盛顿向国会和特朗普政府提议，创建一个专注人工智能的联邦机构，并配套设立一个国际机构。其拟议权力包括能力限制、安全检查点与检查权；该架构仍在考虑之中，尚未成立任何机构。
+- `20:01` **边缘侧的物理 AI：模型更小，信任更多**（原文：Physical AI at the Edge: Less Model, More Trust） — *Unite.AI* · [阅读原文](https://www.unite.ai/physical-ai-at-the-edge/)
+  - 关于视觉与 AI 在物理操作中的应用，已有大量讨论。如果你已在商用车上安装了摄像头，那么你就已经跨过了物理 AI 部署中最难的一道门槛。传感器装上车后，剩下的便是鲜少被谈及的工程挑战——利用该传感器的数据，在边缘侧可靠、低成本且诚实地进行推理。
+- `20:00` **Neuralwatt 称无需新建发电厂即可将推理容量翻倍——这是如何做到的**（原文：Neuralwatt says it can double inference capacity without new power plants — here’s how） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/)
+  - Neuralwatt 开发了一套软件，据称能让当今的数据中心在不增加电力需求的情况下，处理两倍的推理负载。
+- `20:00` **2026 年，AI 娱乐仍因粗制滥造而难成大器**（原文：In 2026, AI entertainment was still too sloppy for its own good） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky)
+  - 去年，关于生成式 AI 将如何改变好莱坞的讨论，远远多于用这项技术实际制作的影视作品。但在 2026 年，多家不同的制片厂和科技公司发布了一批项目，展示了当今 AI 在银幕上的能力。尽管其中许多作品让人再次见识到生成式「艺术」有多糟糕，但也有少数精品展示了这项技术如何能用来创造超越平庸粗制之物。虽然它们都不太可能在今年的颁奖季掀起波澜，但每一个都像是娱乐行业正在变革的标志。
 - `19:55` **厚重的工厂手册总是过时，如今 AI 只需通过头戴摄像头观察工人**（原文：Thick factory manuals were always out of date, so now AI just watches workers through head-mounted cameras） — *The Decoder* · [阅读原文](https://the-decoder.com/thick-factory-manuals-were-always-out-of-date-so-now-ai-just-watches-workers-through-head-mounted-cameras/)
-  - Squint 等 AI 初创公司能在几分钟内把资深工厂工人的操作录像转化为交互式培训指南，解决制造商多年难题。在通风设备制造商 Nailor Industries，仅靠 AI 指导的生产流程调整就把日产量从 35 台提升到 60 台。与此同时，特斯拉与 Figure 已在专门收集此类数据用于训练人形机器人。
+  - Squint 等 AI 初创公司能在几分钟内把资深工厂工人的操作录像转化为交互式培训指南，解决制造商多年难题。在通风设备制造商 Nailor Industries，仅靠 AI 指导的生产流程调整就把日产量从 35 台提升到 60 台。与此同时，Tesla 与 Figure 已在专门收集此类数据用于训练人形机器人。
 - `19:45` **Perplexity 称，强弱模型搭配在智能体任务上胜过自动模型路由器**（原文：Perplexity says pairing a strong AI with a cheap one beats automatic model routers on agent tasks） — *The Decoder* · [阅读原文](https://the-decoder.com/perplexity-says-pairing-a-strong-ai-with-a-cheap-one-beats-automatic-model-routers-on-agent-tasks/)
   - Perplexity 表示，在智能体任务中，让强大模型把子任务分派给更廉价模型的组合，表现优于两种自动模型路由器。
 - `19:45` **SLF 在整个专业网络全面采用 Harvey 法律 AI**（原文：SLF Adopts Harvey Legal AI Across Its Entire Professional Network） — *Unite.AI* · [阅读原文](https://www.unite.ai/slf-adopts-harvey-legal-ai-across-its-entire-professional-network/)
   - 意大利税务律所 SLF – Studio Legale e Fiscale 与同一网络内的 SLF Advisory，正在整个 SLF 网络部署 Harvey 法律 AI 平台，把税务咨询、税务诉讼、税务控制框架与顾问工作整合到同一环境。Harvey 于 2026 年 12 月 15 日宣布，此次采用源于一次联合试点，意在重构流程与组织结构，而非简单增加一款应用。
 - `19:42` **邵舒伟在英伟达芯片指控后辞任 Lettall 董事长**（原文：Shuwei Shao Resigns as Lettall Chairman After Nvidia Chip Indictment） — *Unite.AI* · [阅读原文](https://www.unite.ai/shuwei-shao-resigns-as-lettall-chairman-after-nvidia-chip-indictment/)
-  - 根据 2026 年 12 月 15 日披露的公司文件，邵舒伟（Sam Shao）已辞去江苏莱特阿尔电子（Jiangsu Lettall Electronic）董事长及董事职务，放弃在该公司及其子公司的全部职位，但仍是其实际控制人之一。辞任于 12 月 14 日生效，此前数日美国检察官解封一份替代起诉书，指控他协助将装有英伟达图形处理器（GPU）的服务器转运至中国。
+  - 根据 2026 年 12 月 15 日披露的公司文件，邵舒伟（Sam Shao）已辞去江苏莱特阿尔电子（Jiangsu Lettall Electronic）董事长及董事职务，放弃在该公司及其子公司的全部职位，但仍是其实际控制人之一。辞任于 12 月 14 日生效，此前数日美国检察官解封一份替代起诉书，指控他协助将装有 Nvidia 图形处理器（GPU）的服务器转运至中国。
 - `19:37` **一名开发者拿下真实大学文凭，课程与考试全由 AI 智能体代劳**（原文：This developer got a real college diploma while an AI agent handled his coursework and exams） — *The Decoder* · [阅读原文](https://the-decoder.com/this-developer-got-a-real-college-diploma-while-an-ai-agent-handled-his-coursework-and-exams/)
   - 莱利·沃尔茨（Riley Walz）把一名 AI 智能体注册进获认证的 Newlane 大学，在修完 22 门课程和视频考试后拿到毕业文凭，自己却从未学习。该智能体刻意提交平平的作业，并在口头考试中实时给他递答案。现成的作弊工具和 Muse 之类的智能体让其他人更容易照搬。
 - `19:34` **Cognizant 收购 Ohpen，在欧洲推出 AI 抵押贷款服务平台**（原文：Cognizant Buys Ohpen to Launch AI Mortgage Utility in Europe） — *Unite.AI* · [阅读原文](https://www.unite.ai/cognizant-buys-ohpen-to-launch-ai-mortgage-utility-in-europe/)
@@ -6434,33 +6464,27 @@
 - `00:04` **只有重量量化**（原文：Weight-Only Quantization） — *ML Mastery* · [阅读原文](https://machinelearningmastery.com/weight-only-quantization/)
   - 这篇文章的概述分为五部分；它们是：• 非对称的亲密定量化 • PyTorch 的训练后定量化 • GPTQ 和 AWQ • GGUF 的模型定量化 • 重量仅定量化的评估注：本文中的代码示例使用 TorchAO，需要 CUDA 支持的 PyTorch 安装。
 
-## 2026-11-14（周六）· 3 条
+## 2026-11-14（周六）· 1 条
 
 **当日要点**
 
 - `23:00` **解雇 Sam Altman 的 OpenAI 董事会成员说，我们仍然不能信任 AI 首席执行官** — *The Verge*
-- `21:00` **尼斯特人工智能风险管理框架是什么？人工智能团队的指南** — *Unite.AI*
-- `21:00` **警新型人工智能驱动的 Ransomware 繁荣** — *Wired*
 
 **全部资讯**
 
 - `23:00` **解雇 Sam Altman 的 OpenAI 董事会成员说，我们仍然不能信任 AI 首席执行官**（原文：The OpenAI board member who fired Sam Altman says we still can’t trust AI CEOs） — *The Verge* · [阅读原文](https://www.theverge.com/podcast/1032907/helen-toner-openai-cset-ai-safety-policy-interview)
   - 今天，我和乔治敦大学安全和新兴技术中心执行董事 Helen Toner 交谈。这一集是我们关于 AI 在现实生活中的系列的第二部分。赫伦是人工智能安全和政策界的知名人物，虽然她也许最为知名的是她曾担任 OpenAI 董事会的成员，当时她是投票解雇 Sam Altman 的四名董事会成员之一。这次事件，现在有时被称为 the blip，结束了 Sam 作为首席执行官回来，赫伦辞职，以及新的董事会。
-- `21:00` **警新型人工智能驱动的 Ransomware 繁荣**（原文：Beware the New AI-Fueled Ransomware Boom） — *Wired* · [阅读原文](https://www.wired.com/story/beware-the-new-ai-fueled-ransomware-boom/)
-  - 完全自动化的勒索软件还没有到来。但看似不复杂的攻击者正在使用人工智能工具破坏。
-- `21:00` **尼斯特人工智能风险管理框架是什么？人工智能团队的指南**（原文：What Is the NIST AI Risk Management Framework? A Guide for AI Teams） — *Unite.AI* · [阅读原文](https://www.unite.ai/what-is-the-nist-ai-risk-management-framework-a-guide-for-ai-teams/)
-  - 尼斯特人工智能风险管理框架是一个自愿的，使用情况-不认可的框架，用于整合 AI 生命周期中可信度和风险管理。本指南解释了实践中重要的机制，权衡，评估和控制。
 
 ## 信源分布
 
-- *Unite.AI* 1485 条 `████████████████████`
-- *SiliconANGLE* 314 条 `████`
-- *TechCrunch* 258 条 `███`
-- *The Decoder* 233 条 `███`
-- *The Verge* 152 条 `██`
-- *Wired* 83 条 `█`
+- *Unite.AI* 1490 条 `████████████████████`
+- *SiliconANGLE* 315 条 `████`
+- *TechCrunch* 261 条 `████`
+- *The Decoder* 235 条 `███`
+- *The Verge* 153 条 `██`
+- *Wired* 82 条 `█`
 - *InfoQ AI* 82 条 `█`
-- *Marktechpost* 79 条 `█`
+- *Marktechpost* 80 条 `█`
 - *OpenAI* 77 条 `█`
 - *Simon Willison* 59 条 `█`
 - *Ars Technica* 47 条 `█`
@@ -6468,7 +6492,7 @@
 - *NVIDIA Blog* 30 条 `█`
 - *MIT News AI* 29 条 `█`
 - *MIT Tech Review* 28 条 `█`
-- *IEEE Spectrum AI* 24 条 `█`
+- *IEEE Spectrum AI* 25 条 `█`
 - *Google Blog* 21 条 `█`
 - *Google DeepMind* 11 条 `█`
 
