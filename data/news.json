@@ -1,6 +1,96 @@
 {
   "items": [
     {
+      "id": "c13243d16cb52fcf43f10598126926fc",
+      "source": "Unite.AI",
+      "link": "https://www.unite.ai/cisco-invests-9-million-cad-in-edmonton-agentic-ai-research-center/",
+      "lang": "en",
+      "date": "2026-12-16",
+      "time": "06:55",
+      "iso": "2026-12-16T06:55:04+08:00",
+      "title": "Cisco Invests $9 Million CAD in Edmonton Agentic AI Research Center",
+      "summary": "Cisco is funding a new Edmonton research center for AI systems that pursue goals and adapt as conditions change, appointing reinforcement-learning pioneer Richard Sutton as its first director. The December 15, 2026 announcement pairs a $9 million CAD investment with a second role for Sutton: Chief AI Advisor for Cisco’s AI Software and Platform organization, linking the company’s IT-operations plans to long-term academic research.",
+      "title_zh": "西斯科投资了 900 万美元的 CAD 在埃德蒙顿智能体 AI 研究中心",
+      "summary_zh": "思科正在资助一个新的埃德蒙顿研究中心，用于实现目标和适应条件变化的人工智能系统，任命强化学习先驱理查德·萨顿为其第一任总监。2026 年 12 月 15 日的公告将 900 万美元的 CAD 投资与 Sutton 的第二个角色结合在一起：Cisco 的 AI 软件和平台组织首席人工智能顾问，将公司的 IT 运营计划与长期学术研究联系起来。",
+      "translated": true,
+      "method": "nllb"
+    },
+    {
+      "id": "f67330a69d4655c19a5d1841599ccca2",
+      "source": "SiliconANGLE",
+      "link": "https://siliconangle.com/2026/12/15/doppel-raises-150m-at-1-25b-valuation-to-protect-people-and-ai-agents-from-phishing/",
+      "lang": "en",
+      "date": "2026-12-16",
+      "time": "06:51",
+      "iso": "2026-12-16T06:51:35+08:00",
+      "title": "Doppel raises $150M at $1.25B valuation to protect people and AI agents from phishing",
+      "summary": "Social engineering defense startup Doppel Inc. today announced that it has raised $150 million in new funding at a $1.25 billion valuation to expand its platform for protecting people and artificial intelligence agents from phishing, impersonation and fraud.",
+      "title_zh": "杜佩尔在 1.25 亿美元的估值上筹集了 1.5 亿美元，以保护人们和 AI 智能体免受鱼的影响",
+      "summary_zh": "社会工程防务初创公司 Doppel Inc. 今天宣布，它已经筹集了 1.5 亿美元的新资金，估值为 12.5 亿美元，以扩大其保护人员和 AI 智能体免受鱼，伪装和欺诈的平台。",
+      "translated": true,
+      "method": "nllb"
+    },
+    {
+      "id": "c10d0dedd78796bcf83391557fcbee00",
+      "source": "Unite.AI",
+      "link": "https://www.unite.ai/trace-act-ai-model-downloads/",
+      "lang": "en",
+      "date": "2026-12-16",
+      "time": "06:42",
+      "iso": "2026-12-16T06:42:37+08:00",
+      "title": "TRACE Act Would Require Registration for Some AI Model Downloads",
+      "summary": "A bill introduced in the U.S. House would make repositories collect personal information before letting people upload or download certain AI models, agents and tools. A researcher downloading covered model weights could have to provide a verified phone number and email address. An individual uploading the same weights would have to provide a government ID. The platform would also keep records linking the transfer to the user, the model and an IP address. Reps. Josh Gottheimer (D-N.J.)",
+      "title_zh": "根据 TRACE 法案，一些 AI 模型下载需要注册",
+      "summary_zh": "在美国众议院提出的一项法案将使存储库收集个人信息，然后让人们上传或下载某些人工智能模型，智能体和工具。下载覆盖模型权重的研究人员可能需要提供验证的电话号码和电子邮件地址。上传相同权重的个人必须提供政府身份证。该平台还将记录将转移与用户，模型和 IP 地址联系在一起。代表 Josh Gottheimer (D-N.J.)",
+      "translated": true,
+      "method": "nllb"
+    },
+    {
+      "id": "d39f460fee1f85d4bc344d150324e20f",
+      "source": "Unite.AI",
+      "link": "https://www.unite.ai/google-releases-gemini-decision-2-for-probability-based-ai-decisions/",
+      "lang": "en",
+      "date": "2026-12-16",
+      "time": "06:28",
+      "iso": "2026-12-16T06:28:04+08:00",
+      "title": "Google Releases Gemini Decision 2 for Probability-Based AI Decisions",
+      "summary": "Developers can now use Google’s Gemini Decision 2 to turn text, images, audio, video, and PDFs into probability-based answers for routing requests, applying policy checks, or scoring content. Google released the model on December 15, 2026, making it available through the Gemini Decisions API in Google AI Studio and in public preview through Gemini for business on Google Cloud. A no-cost tier supports prototyping, while paid developer usage remains $0.10 per 1 million input tokens.",
+      "title_zh": "Google 发布了基于概率的 AI 决策的 Gemini 决策 2",
+      "summary_zh": "开发人员现在可以使用 Google Gemini Decision 2 将文本，图像，音频，视频和 PDF 转化为基于概率的答案，用于路由请求，执行政策检查或评分内容。Google 于 2026 年 12 月 15 日发布了该模型，通过 Google AI 工作室的 Gemini 决策 API，并在 Google 云上通过 Gemini 为了商业进行公共预览。无成本层次支持原型设计，而付费开发者使用仍然为 100 万输入 token 的 0.10 美元。",
+      "translated": true,
+      "method": "nllb"
+    },
+    {
+      "id": "02cdf390dd777a950fe7dba4a29097c0",
+      "source": "SiliconANGLE",
+      "link": "https://siliconangle.com/2026/12/15/google-launches-lyria-4-an-ai-music-model-that-plans-a-song-before-producing-any-audio/",
+      "lang": "en",
+      "date": "2026-12-16",
+      "time": "06:24",
+      "iso": "2026-12-16T06:24:50+08:00",
+      "title": "Google launches Lyria 4, an AI music model that plans a song before producing any audio",
+      "summary": "Google LLC today launched Lyria 4, a new version of its artificial intelligence music generation model designed to plan out an entire song before producing any audio.",
+      "title_zh": "Google 推出了 Lyria 4，这是一个人工智能音乐模型，在制作任何音频之前，它会计划一首歌曲",
+      "summary_zh": "Google 公司今天推出了 Lyria 4，其人工智能音乐生成模型的新版本，旨在制作任何音频之前规划一首完整的歌曲。",
+      "translated": true,
+      "method": "nllb"
+    },
+    {
+      "id": "a960c197fc2592fdc9dd74c3487ec19b",
+      "source": "Unite.AI",
+      "link": "https://www.unite.ai/scooberlabs-opens-invite-only-beta-for-galileo-ai-chat-app/",
+      "lang": "en",
+      "date": "2026-12-16",
+      "time": "06:02",
+      "iso": "2026-12-16T06:02:02+08:00",
+      "title": "ScooberLabs Opens Invite-Only Beta for Galileo AI Chat App",
+      "summary": "People with large AI chat histories can now request access to Galileo, an invite-only app from ScooberLabs that groups conversations into topics, preserves useful material, and supports collaboration and agent actions. The father-son team of Joe Belfiore, a former Microsoft product leader, and his son Alexander is scaling desktop and mobile access slowly. The beta is free subject to account usage allowances, but it does not include unlimited free AI-model use.",
+      "title_zh": "ScooberLabs 打开了为 Galileo AI 聊天应用程序的仅供邀请测试",
+      "summary_zh": "拥有大量人工智能聊天历史的人现在可以请求访问 ScooberLabs 的 Galileo，这是一款只邀请应用程序，将对话分为主题，保存有用的材料，并支持协作和智能体行动。前 Microsoft 产品领导者 Joe Belfiore 和他的儿子 Alexander 的父亲-儿子团队正在缓慢扩大桌面和移动访问量。测试版免费使用，但不包括无限的免费使用 AI 模型。",
+      "translated": true,
+      "method": "nllb"
+    },
+    {
       "id": "381fdf7f8f15eed7921facf68b9afc84",
       "source": "Unite.AI",
       "link": "https://www.unite.ai/anthropic-urges-laws-requiring-embedded-independent-ai-evaluators/",
@@ -47387,9 +47477,9 @@
       "method": "manual"
     }
   ],
-  "last_update": "2026-12-16T06:00:20.349892+08:00",
-  "next_update": "2026-12-16T07:00:00+08:00",
-  "total_fetched": 826,
+  "last_update": "2026-12-16T07:01:18.824689+08:00",
+  "next_update": "2026-12-16T08:00:00+08:00",
+  "total_fetched": 832,
   "source_health": {
     "TechCrunch": 20,
     "The Verge": 10,
@@ -47406,7 +47496,7 @@
     "NVIDIA Blog": 13,
     "IEEE Spectrum AI": 25,
     "Unite.AI": 25,
-    "MIT News AI": 29,
+    "MIT News AI": 0,
     "The Decoder": 10,
     "Simon Willison": 18,
     "SiliconANGLE": 23
@@ -47417,7 +47507,7 @@
     "Google DeepMind": 0,
     "IEEE Spectrum AI": 0,
     "InfoQ AI": 0,
-    "MIT News AI": 0,
+    "MIT News AI": 1,
     "MIT Tech Review": 0,
     "ML Mastery": 0,
     "Marktechpost": 0,
@@ -47430,6 +47520,6 @@
     "The Verge": 0,
     "Unite.AI": 0,
     "Wired": 0,
-    "VentureBeat": 205
+    "VentureBeat": 206
   }
 }

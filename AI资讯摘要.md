@@ -1,26 +1,38 @@
 # AI 领域重点资讯摘要
 
-> 共 **3159** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-16 06:00**
+> 共 **3165** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-16 07:01**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3159/3159 条英文，另有 0 条中文原文）；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3165/3165 条英文，另有 0 条中文原文）；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 499 · **融资** 333 · **大模型** 280 · **NVIDIA** 215 · **OpenAI** 196 · **Google** 188 · **Anthropic** 187 · **芯片** 121
+**AI Agent** 501 · **融资** 334 · **大模型** 282 · **NVIDIA** 215 · **OpenAI** 196 · **Google** 190 · **Anthropic** 187 · **芯片** 121
 
 
-## 2026-12-16（周三）· 67 条
+## 2026-12-16（周三）· 73 条
 
 **当日要点**
 
+- `06:28` **Google 发布了基于概率的 AI 决策的 Gemini 决策 2** — *Unite.AI*
 - `02:00` **Google 宣布 Lyria 4 音乐 AI 具有更多的「创造性控制」** — *Ars Technica*
-- `01:45` **NVIDIA 发布了为结构化智能体选择的 Nemotron 3.5 决策** — *Unite.AI*
 - `03:40` **Google 在四个国家向 Mac 用户推出免费 Gemini Computer Use** — *Unite.AI*
 
 **全部资讯**
 
+- `06:55` **西斯科投资了 900 万美元的 CAD 在埃德蒙顿智能体 AI 研究中心**（原文：Cisco Invests $9 Million CAD in Edmonton Agentic AI Research Center） — *Unite.AI* · [阅读原文](https://www.unite.ai/cisco-invests-9-million-cad-in-edmonton-agentic-ai-research-center/)
+  - 思科正在资助一个新的埃德蒙顿研究中心，用于实现目标和适应条件变化的人工智能系统，任命强化学习先驱理查德·萨顿为其第一任总监。2026 年 12 月 15 日的公告将 900 万美元的 CAD 投资与 Sutton 的第二个角色结合在一起：Cisco 的 AI 软件和平台组织首席人工智能顾问，将公司的 IT 运营计划与长期学术研究联系起来。
+- `06:51` **杜佩尔在 1.25 亿美元的估值上筹集了 1.5 亿美元，以保护人们和 AI 智能体免受鱼的影响**（原文：Doppel raises $150M at $1.25B valuation to protect people and AI agents from phishing） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/15/doppel-raises-150m-at-1-25b-valuation-to-protect-people-and-ai-agents-from-phishing/)
+  - 社会工程防务初创公司 Doppel Inc. 今天宣布，它已经筹集了 1.5 亿美元的新资金，估值为 12.5 亿美元，以扩大其保护人员和 AI 智能体免受鱼，伪装和欺诈的平台。
+- `06:42` **根据 TRACE 法案，一些 AI 模型下载需要注册**（原文：TRACE Act Would Require Registration for Some AI Model Downloads） — *Unite.AI* · [阅读原文](https://www.unite.ai/trace-act-ai-model-downloads/)
+  - 在美国众议院提出的一项法案将使存储库收集个人信息，然后让人们上传或下载某些人工智能模型，智能体和工具。下载覆盖模型权重的研究人员可能需要提供验证的电话号码和电子邮件地址。上传相同权重的个人必须提供政府身份证。该平台还将记录将转移与用户，模型和 IP 地址联系在一起。代表 Josh Gottheimer (D-N.J.)
+- `06:28` **Google 发布了基于概率的 AI 决策的 Gemini 决策 2**（原文：Google Releases Gemini Decision 2 for Probability-Based AI Decisions） — *Unite.AI* · [阅读原文](https://www.unite.ai/google-releases-gemini-decision-2-for-probability-based-ai-decisions/)
+  - 开发人员现在可以使用 Google Gemini Decision 2 将文本，图像，音频，视频和 PDF 转化为基于概率的答案，用于路由请求，执行政策检查或评分内容。Google 于 2026 年 12 月 15 日发布了该模型，通过 Google AI 工作室的 Gemini 决策 API，并在 Google 云上通过 Gemini 为了商业进行公共预览。
+- `06:24` **Google 推出了 Lyria 4，这是一个人工智能音乐模型，在制作任何音频之前，它会计划一首歌曲**（原文：Google launches Lyria 4, an AI music model that plans a song before producing any audio） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/15/google-launches-lyria-4-an-ai-music-model-that-plans-a-song-before-producing-any-audio/)
+  - Google 公司今天推出了 Lyria 4，其人工智能音乐生成模型的新版本，旨在制作任何音频之前规划一首完整的歌曲。
+- `06:02` **ScooberLabs 打开了为 Galileo AI 聊天应用程序的仅供邀请测试**（原文：ScooberLabs Opens Invite-Only Beta for Galileo AI Chat App） — *Unite.AI* · [阅读原文](https://www.unite.ai/scooberlabs-opens-invite-only-beta-for-galileo-ai-chat-app/)
+  - 拥有大量人工智能聊天历史的人现在可以请求访问 ScooberLabs 的 Galileo，这是一款只邀请应用程序，将对话分为主题，保存有用的材料，并支持协作和智能体行动。前 Microsoft 产品领导者 Joe Belfiore 和他的儿子 Alexander 的父亲-儿子团队正在缓慢扩大桌面和移动访问量。测试版免费使用，但不包括无限的免费使用 AI 模型。
 - `05:51` **人类需求法律要求嵌入式独立的 AI 评价者**（原文：Anthropic Urges Laws Requiring Embedded Independent AI Evaluators） — *Unite.AI* · [阅读原文](https://www.unite.ai/anthropic-urges-laws-requiring-embedded-independent-ai-evaluators/)
   - Anthropic 希望制定法律，将独立评估人员置于前沿 AI 开发人员内部，并赋予各国政府在评估提供灾难风险的强有力的证据时采取行动。2026 年 12 月 15 日公布的七项原则要求在 2027 年制定立法，同时承认监督模式仍然是实验性的，合格的评估人员很少。
 - `05:45` **Gemini 的电脑使用现在 Mac 上是免费的**（原文：Gemini’s computer use is now free on Mac） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free)
@@ -6683,8 +6695,8 @@
 
 ## 信源分布
 
-- *Unite.AI* 1559 条 `████████████████████`
-- *SiliconANGLE* 322 条 `████`
+- *Unite.AI* 1563 条 `████████████████████`
+- *SiliconANGLE* 324 条 `████`
 - *TechCrunch* 264 条 `███`
 - *The Decoder* 238 条 `███`
 - *The Verge* 160 条 `██`
