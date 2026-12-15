@@ -1,26 +1,56 @@
 # AI 领域重点资讯摘要
 
-> 共 **3144** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-16 04:00**
+> 共 **3159** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-16 06:00**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3144/3144 条英文，另有 0 条中文原文）；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3159/3159 条英文，另有 0 条中文原文）；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 495 · **融资** 329 · **大模型** 277 · **NVIDIA** 215 · **OpenAI** 196 · **Anthropic** 186 · **Google** 185 · **芯片** 121
+**AI Agent** 499 · **融资** 333 · **大模型** 280 · **NVIDIA** 215 · **OpenAI** 196 · **Google** 188 · **Anthropic** 187 · **芯片** 121
 
 
-## 2026-12-16（周三）· 52 条
+## 2026-12-16（周三）· 67 条
 
 **当日要点**
 
 - `02:00` **Google 宣布 Lyria 4 音乐 AI 具有更多的「创造性控制」** — *Ars Technica*
+- `01:45` **NVIDIA 发布了为结构化智能体选择的 Nemotron 3.5 决策** — *Unite.AI*
 - `03:40` **Google 在四个国家向 Mac 用户推出免费 Gemini Computer Use** — *Unite.AI*
-- `02:18` **Google DeepMind 推出了 Lyria 4 与多转音乐编辑** — *Unite.AI*
 
 **全部资讯**
 
+- `05:51` **人类需求法律要求嵌入式独立的 AI 评价者**（原文：Anthropic Urges Laws Requiring Embedded Independent AI Evaluators） — *Unite.AI* · [阅读原文](https://www.unite.ai/anthropic-urges-laws-requiring-embedded-independent-ai-evaluators/)
+  - Anthropic 希望制定法律，将独立评估人员置于前沿 AI 开发人员内部，并赋予各国政府在评估提供灾难风险的强有力的证据时采取行动。2026 年 12 月 15 日公布的七项原则要求在 2027 年制定立法，同时承认监督模式仍然是实验性的，合格的评估人员很少。
+- `05:45` **Gemini 的电脑使用现在 Mac 上是免费的**（原文：Gemini’s computer use is now free on Mac） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free)
+  - Google 表示，现在 macOS Gemini 应用程序中可以免费使用计算机，你可以让 Gemini 在桌面上处理乏味或重复的任务。它在背景窗口中运行，可以从聊天中观看现场预览，例如「从 PDF 中抽取规格，填写网页表格并比较运输报价，在您的照片编辑器中批量编辑肖像图，或者从照片文件中查看价格和排序重新销售列表。」
+- `05:34` **Nvidia 是最新的挑战 Jev 的开放权重决策模型**（原文：Nvidia is latest to challenge Jev with its first open weight decision model） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/)
+  - 虽然大部分世界仍在考虑 Nvidia 首席执行官失败，但其员工仍在工作，运输产品，包括其首个决策模式。
+- `05:29` **人工智能不是竞争优势。专业知识是。解锁和扩展它，看你的业务成长**（原文：AI Isn’t a Competitive Advantage. Expertise Is. Unlock and Scale it and Watch Your Business Grow.） — *Unite.AI* · [阅读原文](https://www.unite.ai/ai-knowledge-management-professional-services/)
+  - 当专业服务公司失去了经验丰富的员工时，他们失去了不仅仅是人才。他们失去了多年的知识和专业知识，他们的业务依赖于它。他们如何解决困难的客户关系或识别一个即将失败的项目？他们如何以有利可图的价格定位参与，以及在数据显示之前知道哪个方法会有效？这些知识的部分已被记录下来。
+- `05:13` **阿贾克斯筹集了 1300 万美元用于扩大人工智能计时和公司智能**（原文：Ajax Raises $13M to Expand AI Timekeeping and Firm Intelligence） — *Unite.AI* · [阅读原文](https://www.unite.ai/ajax-raises-13m-to-expand-ai-timekeeping-and-firm-intelligence/)
+  - 阿贾克斯已经筹集了 1300 万美元，以扩大一个人工智能平台，该平台编写律师账单入口，并将其结果数据转化为定价，人员和利性决策的运营智能。Fika Ventures 率先融资，Bloomberg Beta，MXV Capital 和 14 名客户个人投资，阿贾克斯于 2026 年 12 月 15 日宣布。
+- `05:09` **纽约时报与 Google 达成了人工智能许可协议**（原文：The New York Times reaches AI licensing deal with Google） — *The Verge* · [阅读原文](https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal)
+  - 纽约时报周二宣布与 Google 达成了一项人工智能内容许可协议。根据该多年协议，Google 可以在纽约时报的文章上培训其人工智能模型，并在其人工智能产品中包括摘要和摘录。这标志着纽约时报的第二次人工智能许可协议，该公司去年与 Amazon 达成了一项人工智能内容和培训协议。
+- `05:06` **泰卢斯数字发现，安全主管们对保护 AI 智能体的信心不太大**（原文：TELUS Digital Finds Security Chiefs Are Less Confident Securing AI Agents） — *Unite.AI* · [阅读原文](https://www.unite.ai/telus-ciso-survey-ai-agent-security-confidence/)
+  - 安全负责人不太相信他们可以保护 AI 智能体，而不是生成 AI 应用，这些应用程序主要回答问题或草稿内容。在 TELUS Digital 和 CISO 执行网络周二发布的一项调查中，32%的受访者表示他们至少有某种程度的信心，而生成 AI 应用则为 47%。这是一个 15 个百分点的信任差距，而不是衡量任何一种系统的失败频率。
+- `05:06` **所有目 AI 智能体群创业公司从知名投资者那里筹集了 1.8 亿美元**（原文：AI agent swarm startup All Purpose raises $180M from prominent investors） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/15/ai-agent-swarm-startup-all-purpose-raises-180m-from-prominent-investors/)
+  - 人工智能创业公司 All Purpose Inc. 今天宣布，它已经获得了 1.8 亿美元的资金，估值超过 10 亿美元。华尔街日报报报道，该公司在三轮上了资本。最近的 A 轮上是由 NEA 领导的。
+- `05:01` **循环回顾：我测试过的最精确的人工智能笔记**（原文：Circleback Review: The Most Accurate AI Notes I’ve Tested） — *Unite.AI* · [阅读原文](https://www.unite.ai/circleback-review/)
+  - 你留下了一个电话，三个决定，两个截止日期，以及一个模糊的记忆，有人承诺在周一之前发送一些东西。到周四，没有人记得谁。人工智能注册记者应该解决这一问题，但我测试过的大多数都有相同的弱点：他们会做出一个体面的摘要，然后把名字掉，将任务分配给错误的人，或者写出你从来没有发送的后续电子邮件。Circleback 承诺「难忘的会议笔记」。
+- `04:58` **维普罗发现大多数企业 AI 变化在部门线停留**（原文：Wipro Finds Most Enterprise AI Changes Stop at Department Lines） — *Unite.AI* · [阅读原文](https://www.unite.ai/wipro-ai-proof-enterprise-workflow-transformation/)
+  - 人工智能正在改变企业团队的工作方式。它不太经常改变他们一起工作的方式。在 Wipro 最新的调查中，59%的企业领导人表示，人工智能在一个业务功能中改变了一个或多个工作流程，而另有 25%的人报告了业务功能之间的端到端变化。其余的人报告了仅限于团队内任务的变化（14%）或没有变化（2%）。维普罗的人工智能证明研究采用了来自九个市场和九个行业的 1,241 名企业领导人的回答。
+- `04:49` **一种新的网络攻击是针对编码智能体**（原文：A new kind of cyberattack is targeting coding agents） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/)
+  - 该病毒通过改变一个目标配置文件来工作，这些文件每次 AI 智能体开始会议时都会被读取。
+- `04:44` **汇聚筹集 2500 万美元的 B 系列，以扩大 AI 网络风险模型**（原文：Converge Raises $25M Series B to Expand AI Cyber Risk Models） — *Unite.AI* · [阅读原文](https://www.unite.ai/converge-raises-25m-series-b-to-expand-ai-cyber-risk-models/)
+  - 网络保险承包商 Coverge 已经完成了 2500 万美元的 B 轮，以扩大人工智能辅助承包，降低每个保险处理成本，扩大其美国经纪人网络。QBE Ventures 和 Forgepoint Capital 参与了融资，该公司在 2026 年 12 月 15 日的公告中详细说明了这一融资。
+- `04:28` **一个更可爱的机器人能更快地将物理 AI 进入家园吗？**（原文：Will a cuter robot get physical AI into homes faster?） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/)
+  - 星期二实验室认为一个可爱和可亲的机器人比看起来像终结者一样的东西更快地进入家园。
+- `04:03` **Comma.ai 在 Openpilot 1.0 中制定了端到端速度控制标准**（原文：Comma.ai Makes End-to-End Speed Control Standard in Openpilot 1.0） — *Unite.AI* · [阅读原文](https://www.unite.ai/comma-ai-makes-end-to-end-speed-control-standard-in-openpilot-1-0/)
+  - comma.ai 发布了对兼容汽车的开放驾驶员 1.0，使其端到端自动驾驶功能成为标准，并默认启用它，而不是在测试中放弃它。系统可以选择前面的道路的速度，慢于曲线，并在开放驾驶员启动的任何地方停止红灯，而驾驶员必须继续观察道路并保持准备重新控制。这款软件将于 2026 年 12 月 15 日发布，但仍然是免费的使用，叉和运输。
+- `04:02` **快速飞行器筹集了 570 万美元的种子，以扩大电子领域的 AI 智能体**（原文：Rapidflare Raises $5.7M Seed to Expand AI Agents in Electronics） — *Unite.AI* · [阅读原文](https://www.unite.ai/rapidflare-raises-5-7m-seed-to-expand-ai-agents-in-electronics/)
+  - 雷皮德弗莱尔已经筹集了 570 万美元的种子资金，以扩大其技术销售和支持智能体的部署，在电子产品制造和分销方面，同时为工程师和 AI 智能体提供了公共产品目录。穆克资本领先了这一轮，现有的支持者 Struck Capital 和 z21 Ventures 增加了他们的投资，Rapidflare 在 2026 年 12 月 15 日的公告中表示。目前总资金为 820 万美元。
 - `03:56` **Anthropic 拒绝英国议会第二次索取未删节的 AI 安全报告**（原文：Anthropic rejects UK Parliament's second request for unredacted AI safety report） — *The Decoder* · [阅读原文](https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/)
   - Anthropic 两次拒绝向英国议会提供 METR 安全报告的未删节版本，甚至拒绝让立法者在保密条件下审阅，而是提出以会议替代。METR 表示，被删节的段落涉及其最重要的发现——Anthropic 实际取得了多少进展。
 - `03:50` **AWS 为 Bedrock AgentCore 策略编写新增 Guardrails 控制**（原文：AWS Adds Guardrails Controls to Bedrock AgentCore Policy Authoring） — *Unite.AI* · [阅读原文](https://www.unite.ai/aws-adds-guardrails-controls-to-bedrock-agentcore-policy-authoring/)
@@ -126,7 +156,7 @@
 - `00:03` **公众的新交易平台围绕人工智能构建**（原文：Public’s new trading platform is built around AI） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform)
   - 数字经纪商公众正在推出一个新的交易平台的等待名单，其内置 AI 功能。该平台，称为 Public Pro，允许交易员与 AI 助理交谈，以拉上股票和表面趋势指标，以及创建定制交易工具。在一个由公众分享的例子中，交易者可以要求其人工智能助理「为 Tesla 创建一个现场选项热地图，标记不寻常的体积和公开兴趣的大跳跃」，它将构建一个显示在一个完全可定制的交易仪表板上的模块。
 
-## 2026-12-15（周二）· 154 条
+## 2026-12-15（周二）· 155 条
 
 **当日要点**
 
@@ -280,6 +310,8 @@
   - Amazon 已经推出了 Amazon Aurora PostgreSQL 和 Amazon S3 Tables 之间的完全管理集成，目前正在预览中。它在开放的 Apache Iceberg 格式中连续复制从 Aurora PostgreSQL 到 S3 Tables 的数据，消除开发人员建立和维护自己的数据管道的必要性。
 - `17:56` **85 亿美元夏普工厂交易助力瑞萨电子的 AI 电源芯片计划**（原文：¥85 Billion Sharp Factory Deal Backs Renesas’ AI Power Chip Plans） — *Unite.AI* · [阅读原文](https://www.unite.ai/85-billion-sharp-factory-deal-backs-renesas-ai-power-chip-plans/)
   - 根据两家公司 2026 年 12 月 15 日宣布的协议，瑞萨电子将以 850 亿日元收购夏普位于野山的第二工厂，计划把这座原液晶面板厂改造为生产电能转换与控制芯片的工厂。AI 数据中心是其初始目标市场，收购范围涵盖日本三重县龟山市的土地、建筑及相关设施。该厂区目前尚未成为半导体工厂。
+- `17:55` **Gemini 决策 2：一个边境决策模式**（原文：Gemini Decision 2: A frontier decision model） — *Google DeepMind* · [阅读原文](https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/)
+  - Google 发布了 Gemini Decision 2，提供更快的多模态路由，更低的延迟和 256K 上下文支持。查看什么是新的。
 - `17:35` **门提奥拉确保了 1200 万欧元的政策管理服务智能体的种子融资**（原文：Mentiora Secures €12M Seed Financing For Policy-Governed Service Agents） — *Unite.AI* · [阅读原文](https://www.unite.ai/mentiora-secures-12m-seed-financing-for-policy-governed-service-agents/)
   - 门提奥拉已经筹集了由 OneTarget 领导的 1200 万欧元的种子轮，以开发一个客户背景引擎，该引擎可以为企业 AI 智能体提供分布在公司系统中的信息的共享，不断更新的视图。客户服务智能体是第一个应用程序，该软件旨在解决请求而不是仅仅编写答案。OneTarget 于 2026 年 12 月 15 日宣布融资，并将支持苏黎世的初创公司在下一阶段的增长中。
 - `17:23` **OpenAI 发布由模型生成的比尔猜想证明**（原文：OpenAI Releases Model-Generated Proof of Beal’s Conjecture） — *Unite.AI* · [阅读原文](https://www.unite.ai/openai-releases-model-generated-proof-of-beals-conjecture/)
@@ -6606,7 +6638,7 @@
 - `00:20` **贝森特给了 Nvidia 10 天的时间来解决出口控制问题**（原文：Bessent Gives Nvidia 10 Days to Address Export-Control Questions） — *Unite.AI* · [阅读原文](https://www.unite.ai/bessent-gives-nvidia-10-days-to-address-export-control-questions/)
   - 据路透社报道，美国财政部长斯科特·贝森特于 2026 年 11 月 15 日表示，Nvidia 应从公司外部招聘其下一个首席执行官，其董事会和外部顾问应在 10 天内回答有关对出口控制的遵守问题的问题。在福克斯新闻周日早晨期货上，贝森特表示董事会需要一个戏剧性的变革，因为它正在寻找一个替代 Jensen Huang。
 
-## 2026-11-15（周日）· 17 条
+## 2026-11-15（周日）· 16 条
 
 **当日要点**
 
@@ -6648,16 +6680,14 @@
   - 在 8 月份，Nvidia 公司的安全负责人安静离开了，现在首席执行官 Jensen Huang 已经辞职了他的关系，包括一个与一个公司的高管涉嫌向中国运送芯片的关系，一位前情报官说，这是日常对话的泄漏，大多数企业安全团队都没有足够的能力来捕获。
 - `07:59` **数据组-llm 0.1a11**（原文：datasette-llm 0.1a11） — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Nov/14/datasette-llm/)
   - 发布：datasette-llm 0.1a11 datasette-llm 是 Datasette 的中间插件，支持配置 LLM 用于其他 Datasette 插件的使用。本版本增加了支持 OpenAI 兼容的终端点的支持，因此您可以配置 Datasette 以使用任何地方托管的 LLM 来使用 OpenAI 伪标准的网络协议。
-- `05:41` **埃隆·马斯克和其他科技高管签署了请愿书，要求 Nvidia 重新安置 Jensen Huang**（原文：Elon Musk, other tech execs sign petition calling on Nvidia to reinstate Jensen Huang） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/14/elon-musk-other-tech-execs-sign-petition-calling-on-nvidia-to-reinstate-jensen-huang/)
-  - 截至周六下午，请愿书吸引了超过 115,000 名签名。
 
 ## 信源分布
 
-- *Unite.AI* 1550 条 `████████████████████`
-- *SiliconANGLE* 321 条 `████`
-- *TechCrunch* 262 条 `███`
+- *Unite.AI* 1559 条 `████████████████████`
+- *SiliconANGLE* 322 条 `████`
+- *TechCrunch* 264 条 `███`
 - *The Decoder* 238 条 `███`
-- *The Verge* 158 条 `██`
+- *The Verge* 160 条 `██`
 - *Wired* 83 条 `█`
 - *InfoQ AI* 82 条 `█`
 - *OpenAI* 81 条 `█`
@@ -6670,5 +6700,5 @@
 - *MIT Tech Review* 28 条 `█`
 - *Google Blog* 25 条 `█`
 - *IEEE Spectrum AI* 25 条 `█`
-- *Google DeepMind* 12 条 `█`
+- *Google DeepMind* 13 条 `█`
 
