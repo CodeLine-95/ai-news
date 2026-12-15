@@ -4518,5 +4518,6 @@
   "Perplexity raises at $35 billion valuation with participation from Nvidia": "Perplexity 向企业 AI 的转型正在见效。",
   "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing": "MIT 施瓦茨曼计算机学院首任院长 Dan Huttenlocher（1984 年理学硕士、1988 年博士）将于 6 月底卸任。自 2019 年 8 月加入 MIT 以来，他一直主持学院的建设与运营，助力 MIT 在计算与人工智能飞速重塑世界的时代确立领先地位。在他的带领下，学院的影响力辐射全校。学院的双重使命是推进计算与 AI 前沿项目，同时为全校提供教育与研究平台，让各院系更接近这一前沿。他表示：「我坚信，计算领域的进步——近期以 AI 的迅速变革为代表——将继续带来影响整个世界的机遇与挑战。」",
   "Aspen Digital Finds Businesses Are Underestimating the Post-Quantum Transition": "企业领导者低估了向后量子密码学迁移所需的工作量，一些人则在等待供应商替他们完成。这是 Aspen Digital 于 12 月 14 日发布、基于对 50 多位领导者与专家访谈得出的反复出现的结论。一些组织内部人士明白风险，但告诉 Aspen Digital 他们缺乏预算或管理层支持来采取行动。",
-  "Battery Ventures Puts Cloud Backlog at $1.8 Trillion as AI Spending Climbs": "根据 Battery Ventures《2026 年 AI 现状》报告，截至 9 月底，亚马逊、微软和谷歌仍有约 1.8 万亿美元的合同收入待确认，尽管这三家公司在此前 12 个月已投入 5260 亿美元资本支出。这些承诺给了云服务商继续建设的理由，但也意味着在新产能所支撑的服务转化为收入之前，这些公司要先行承担新增产能的很大一部分成本。"
+  "Battery Ventures Puts Cloud Backlog at $1.8 Trillion as AI Spending Climbs": "根据 Battery Ventures《2026 年 AI 现状》报告，截至 9 月底，亚马逊、微软和谷歌仍有约 1.8 万亿美元的合同收入待确认，尽管这三家公司在此前 12 个月已投入 5260 亿美元资本支出。这些承诺给了云服务商继续建设的理由，但也意味着在新产能所支撑的服务转化为收入之前，这些公司要先行承担新增产能的很大一部分成本。",
+  "sqlite-utils 4.4": "sqlite-utils 4.4 发布：table.transform() 与 table.extract() 现支持 before_swap= 回调。借助该回调，你可以在数据行复制完成后、替换表取代原表之前检查或修改替换表（#1064）。该功能由 GPT-6.3 Astra 提出，用于解决 Datasette 列提取实现中的一个边界情况。"
 }

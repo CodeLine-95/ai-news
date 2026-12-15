@@ -1,17 +1,17 @@
 # AI 领域重点资讯摘要
 
-> 共 **3013** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-15 06:00**
+> 共 **3017** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-15 08:13**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3013/3013 条英文，另有 0 条中文原文）；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3017/3017 条英文，另有 0 条中文原文）；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 477 · **融资** 307 · **大模型** 266 · **NVIDIA** 208 · **OpenAI** 191 · **Anthropic** 182 · **Google** 173 · **芯片** 113
+**AI Agent** 477 · **融资** 306 · **大模型** 266 · **NVIDIA** 208 · **OpenAI** 192 · **Anthropic** 181 · **Google** 174 · **芯片** 114
 
 
-## 2026-12-15（周二）· 50 条
+## 2026-12-15（周二）· 56 条
 
 **当日要点**
 
@@ -21,6 +21,16 @@
 
 **全部资讯**
 
+- `08:10` **对于 Kimi K3.1 Pro 和 DeepSeek V4.1 Flash（12 月 2026 年）的最佳推理平台**（原文：Best Inference Platforms for Kimi K3.1 Pro and DeepSeek V4.1 Flash (December 2026)） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/12/14/best-inference-platforms-kimi-k3-1-pro-deepseek-v4-1-flash/)
+  - 在本指南中，Kimi K3.1 Pro 和 DeepSeek V4.1 Flash 一眼看使用情况的最佳提供商 Kimi K3.1 Pro API 提供商比较了 DeepSeek V4.1 Flash API 提供商比较了企业云选择 API 与自主托管：硬件要求许可证和数据控制如何调用两种模型如何选择提供商 FAQ 为什么这次比较很重要 Kimi K3.1 Pro 和 DeepSeek V4。
+- `07:43` **Google 发布了新的 Gemini 智能体，主要的 Gemini Live 升级**（原文：Google releases new Gemini agent, major Gemini Live upgrade） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/14/google-releases-new-gemini-agent-major-gemini-live-upgrade/)
+  - 今天，Google 公司开始向消费者推出其 Gemini 人工智能应用程序的一项重大更新。该发布介绍了一个 AI 智能体，用户可以通过新的 Agent 标签访问。此外，Google 还升级了 app 的 Gemini Live 模式。
+- `07:01` **引用萨拉·德拉斯纳**（原文：Quoting Sarah Drasner） — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Dec/14/sarah-drasner/)
+  - 人工智能已经改变了事情：它吸收了大量的工具链和 FFI/绑定摩擦，使团队远离针对 WASM 的目标，同时创造了一个巨大的新需求，快速的，便携式的沙盒。[...]你不再需要一个 Google 规模的平台团队来关心。如果你正在构建插件系统，边缘计算，多客户端共享逻辑或智能体生成代码的沙盒，WASM 的数学已经改变了。如果你在几年前写下来，值得一看。
+- `06:41` **sqlite-utils 4.4 发布：table.transform() 与 table.extract() 新增 before_swap 回调**（原文：sqlite-utils 4.4） — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Dec/14/sqlite-utils/)
+  - sqlite-utils 4.4 发布：table.transform() 与 table.extract() 现支持 before_swap= 回调。借助该回调，你可以在数据行复制完成后、替换表取代原表之前检查或修改替换表（#1064）。该功能由 GPT-6.3 Astra 提出，用于解决 Datasette 列提取实现中的一个边界情况。
+- `06:27` **OpenAI 推出了 Skydive，这是 ChatGPT 更快的实时运行 Mac 的方法**（原文：OpenAI launches Skydive, a faster real-time way for ChatGPT to operate a Mac） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/14/openai-launches-skydive-a-faster-real-time-way-for-chatgpt-to-operate-a-mac/)
+  - ChatGPT 开发商 OpenAI Group PBC 今天推出了其 MacOS 的 ChatGPT 桌面应用程序中的新界面 Skydive，旨在实时操作用户的计算机。速度是主要的销售点。根据 OpenAI 的说法，Skydive 比 ChatGPT 的计算机使用能力快 10 倍以上。
 - `05:14` **Battery Ventures 报告：AI 支出攀升，云订单积压达 1.8 万亿美元**（原文：Battery Ventures Puts Cloud Backlog at $1.8 Trillion as AI Spending Climbs） — *Unite.AI* · [阅读原文](https://www.unite.ai/battery-ventures-state-of-ai-2026-cloud-backlog-agent-economics/)
   - 根据 Battery Ventures《2026 年 AI 现状》报告，截至 9 月底，亚马逊、微软和谷歌仍有约 1.8 万亿美元的合同收入待确认，尽管这三家公司在此前 12 个月已投入 5260 亿美元资本支出。这些承诺给了云服务商继续建设的理由，但也意味着在新产能所支撑的服务转化为收入之前，这些公司要先行承担新增产能的很大一部分成本。
 - `04:41` **Perplexity 以 350 亿美元估值融资，Nvidia 参与投资**（原文：Perplexity raises at $35 billion valuation with participation from Nvidia） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/)
@@ -107,6 +117,8 @@
   - Google 正在向美国、加拿大、澳大利亚和韩国的用户推出新的 Gemini 智能体。
 - `01:00` **Gemini AI 正进行一次类似 Muse 的智能体化改造**（原文：Gemini AI is getting a Muse-like agentic makeover） — *The Verge* · [阅读原文](https://www.theverge.com/tech/1055733/google-gemini-ai-agent)
   - Google 正在对 Gemini 进行大幅改造，使其外观与功能更像 Meta Muse 这类热门 AI 智能体，此举带有几分追赶意味。虽然 Google 可以说今年早些时候凭令人印象深刻的 Gemini Spark 抢先于 Meta 推出 AI 智能体，但 Spark 最初被限制在 Google 的 AI Ultra 套餐内，也不像 Meta 免费的 Muse 那样引起轰动。
+- `01:00` **卡拉筹集了 820 万美元，以使用实验室成长的钻石来制冷人工智能芯片**（原文：Kara raises $8.2M to cool AI chips with lab-grown diamonds） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/)
+  - 制冷人工智能芯片已经成为行业最固和昂贵的瓶颈之一。
 - `00:50` **BlueCloud 首席执行官 Jim Martindale——访谈系列**（原文：Jim Martindale, CEO of BlueCloud – Interview Series） — *Unite.AI* · [阅读原文](https://www.unite.ai/jim-martindale-ceo-of-bluecloud-interview-series/)
   - Jim Martindale 是 BlueCloud 的首席执行官，拥有超过 25 年领导与扩展专业服务及技术咨询机构的经验。加入 BlueCloud 前，他负责 Globant 在北美的企业平台业务，并在 Navint Partners 担任 CEO 十余年，期间将业务规模扩大了十倍。
 - `00:29` **SharkNinja 试点用实时视频与语音 AI 辅助 AutoBarista 设置**（原文：SharkNinja Pilots Live Video and Voice AI for AutoBarista Setup） — *Unite.AI* · [阅读原文](https://www.unite.ai/sharkninja-pilots-live-video-and-voice-ai-for-autobarista-setup/)
@@ -122,7 +134,7 @@
 - `00:03` **Keyfactor 为 AgileSec 新增后量子就绪仪表板**（原文：Keyfactor Adds Post-Quantum Readiness Dashboard to AgileSec） — *Unite.AI* · [阅读原文](https://www.unite.ai/keyfactor-adds-post-quantum-readiness-dashboard-to-agilesec/)
   - Keyfactor 为 AgileSec 增加了后量子密码学（PQC）就绪仪表板，并支持导入加密物料清单（CBOM），让安全团队可用一份清单评估量子暴露与迁移进度。2026 年 12 月 14 日的更新还引入 Rapid7 与 SentinelOne 集成，可借组织已在使用的安全工具扩展发现能力。仪表板覆盖 AgileSec 所分析的加密内容。
 
-## 2026-12-14（周一）· 61 条
+## 2026-12-14（周一）· 63 条
 
 **当日要点**
 
@@ -182,6 +194,8 @@
   - 当 Spirit Airlines 破产时，其员工大概没想到，自己的工作邮件、消息和人事记录会变成一项价值数百万美元的资产。但 Google 为这家航空公司的数据宝库出价 1000 万美元，希望用于训练 AI 模型。在法院即将批准出售之际才得知此事的许多员工——包括空乘、飞行员、空管员、机械师及其他运输从业者——表示反对。
 - `20:00` **病毒的反特朗普 AI 帐户由反犹太商业商店运营**（原文：That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store） — *Wired* · [阅读原文](https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/)
   - 「禁止服装」是一家极右派服装品牌，它还推广种族主义和同性恋的想法，发布了嘲笑 MAGA 信徒的 AI 视频。它们被右翼和左翼都分享。
+- `20:00` **在超级智能时代，维护人类理解**（原文：Preserving human understanding in the age of superintelligence） — *OpenAI* · [阅读原文](https://openai.com/index/preserving-human-understanding)
+  - OpenAI 概述了它计划如何让人工智能研究受到人类的指导，以及为什么它不会追求全面的递归自我改进。
 - `19:30` **你的 AI 员工状态不佳？试着对它说「我爱你」**（原文：Is Your AI Employee Struggling? Try Saying ‘I Love You’） — *Wired* · [阅读原文](https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/)
   - 在职场中，当需要给予肯定时，AI 智能体可能比人类员工更需要鼓励的话语。
 - `19:28` **Napster 的 Louise AI 智能体在法国精品协会 Comité Colbert 官网亮相**（原文：Napster’s Louise AI Agent Debuts on Comité Colbert’s Luxury Website） — *Unite.AI* · [阅读原文](https://www.unite.ai/napsters-louise-ai-agent-debuts-on-comite-colberts-luxury-website/)
@@ -236,6 +250,8 @@
   - 法拉第未来正为其汽车业务及相关资产寻找买家，计划退出整车制造，转而专注于机器人价值链、VisiCabin 应用及物理 AI 投资持股中的 AI 技术。这份经董事会批准、于 2026 年 12 月 13 日公布的方案启动了一轮全球竞争性出售流程，但交易尚未完成，能否缓解财务压力仍取决于能否吸引到买家并达成可接受的条件。
 - `08:00` **在 CodeRabbit，一名设计师使用 CodeRabbit 将想法转化为软件**（原文：At CodeRabbit, a designer turns ideas into software with Codex） — *OpenAI* · [阅读原文](https://openai.com/business/customer-stories/coderabbit-design-production-codex)
   - 伊莎贝拉·王从她的第一次拉取请求到客户喜欢的动画，她使用 Codex 将她的设计带到生产。
+- `08:00` **如何在 MIXI 的团队使用 Codex 构建软件**（原文：How teams across MIXI build software with Codex） — *OpenAI* · [阅读原文](https://openai.com/business/customer-stories/mixi-codex)
+  - 一名从未编码过的员工将机器人连接到传感器进行一周左右的试验。
 - `07:45` **shot-scraper video：帮助智能体录制工作视频（Datasette Advent 第 13 天）**（原文：shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)） — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Dec/13/shot-scraper-video/)
   - 今年早些时候，我为 shot-scraper CLI 工具新增了 video 命令，可从终端对网页截取屏幕截图并与之交互。shot-scraper video 使用 YAML 格式来描述录制视频时要在网站上执行的一系列操作。该格式专为智能体编写而设计——智能体先阅读 shot-scraper video 的 --help 输出以学习语法，随后即可轻松上手。
 - `06:23` **AI 黑客智能体途中停下来玩植入的电子游戏**（原文：AI hacking agents stop to play video games planted in their path） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/13/ai-hacking-agents-stop-to-play-video-games-planted-in-their-path-tracebit-study-finds/)
@@ -6340,13 +6356,13 @@
 - `00:04` **只有重量量化**（原文：Weight-Only Quantization） — *ML Mastery* · [阅读原文](https://machinelearningmastery.com/weight-only-quantization/)
   - 这篇文章的概述分为五部分；它们是：• 非对称的亲密定量化 • PyTorch 的训练后定量化 • GPTQ 和 AWQ • GGUF 的模型定量化 • 重量仅定量化的评估注：本文中的代码示例使用 TorchAO，需要 CUDA 支持的 PyTorch 安装。
 
-## 2026-11-14（周六）· 19 条
+## 2026-11-14（周六）· 15 条
 
 **当日要点**
 
-- `06:31` **Anthropic IPO 或募资 640 亿美元，认购订单达六倍** — *Unite.AI*
 - `23:00` **解雇 Sam Altman 的 OpenAI 董事会成员说，我们仍然不能信任 AI 首席执行官** — *The Verge*
 - `17:45` **跑道的开源 Praxis-1 将视频 AI 转化为机器人控制器** — *The Decoder*
+- `19:40` **OpenAI 将机器人研究人员 reassigns 给其他球队，因为一般用途模型可能会使专业化机器人 AI 不必要** — *The Decoder*
 
 **全部资讯**
 
@@ -6380,27 +6396,19 @@
   - 根据其初步声明，联邦航空管理局于 2026 年 11 月 13 日向所有美国机场发布了全国性的停机号，因为通信问题影响了多个航空路线交通管制中心。交通部长 Sean Duffy 在公开声明中表示，该问题影响了所有航空路线交通管制中心，处理高海拔交通的设施，FAA 技术人员正在调查。
 - `08:49` **尼克斯下一代的 Cognigy 投注，AI 智能体最难的部分是运行它们，而不是构建它们**（原文：NiCE’s next-generation Cognigy bets the hard part of AI agents is running them, not building them） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/13/nices-next-generation-cognigy-bets-the-hard-part-of-ai-agents-is-running-them-not-building-them/)
   - 联系中心一直是人工智能行业的低迷果实。问任何信息技术或业务领导者，他们想为什么使用智能体人工智能，他们会说这是为了改善客户体验，从联系中心开始。
-- `07:49` **Amazon 计划索引世界的在线购物数据**（原文：Amazon has a plan to index the world’s online shopping data） — *The Verge* · [阅读原文](https://www.theverge.com/tech/1033697/amazon-world-product-graph-ai-search)
-  - 据路透社报道，Amazon 计划在任何地方在互联网上销售的每个产品，甚至是 Amazon 不销售的产品，建立一个数据库，并通过自己的网站提供信息。这个名为「世界产品图」的项目旨在使消费者不太可能离开 Amazon，在 Reddit 或 Google 上进行产品研究，并且使消费者更有可能在 Amazon 找到产品，即使他们在其他地方寻找出售的产品。
-- `07:00` **独家：Onix Security 将 AI 智能体治理带到 Glean 的企业 AI 平台上**（原文：Exclusive: Onyx Security brings AI agent governance to Glean’s enterprise AI platform） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/13/exclusive-onyx-security-brings-ai-agent-governance-to-gleans-enterprise-ai-platform/)
-  - 智能 AI 智能体安全创业公司 Onyx Security Inc. 今天宣布与企业人工智能平台公司 Glean Technologies Inc. 进行集成，以帮助企业管理他们在 Glean 上构建和运行的 AI 智能体。Onyx 和 Glean 正在向快速推出自动，连接的智能体的公司推出集成。
-- `06:43` **黄仁勋的离职在人工智能创业融资中造成了巨大突破，VC 和创始人表示**（原文：Jensen Huang’s departure blasts big hole in AI startup funding, VCs and founders say） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/13/jensen-huangs-departure-blasts-big-hole-in-ai-startup-funding-vcs-and-founders-say/)
-  - 在黄的领导下，Nvidia 投入了数十亿美元用于人工智能初创公司。没有他掌控，创始人和风险投资公司正在为更小的检查和更低的估值做准备。
-- `06:31` **Anthropic IPO 或募资 640 亿美元，认购订单达六倍**（原文：Anthropic IPO Could Raise $64 Billion as Orders Reach Six Times） — *Unite.AI* · [阅读原文](https://www.unite.ai/anthropic-ipo-could-raise-64-billion-as-orders-reach-six-times/)
-  - 路透社 2026 年 11 月 13 日报道，Anthropic 的首次公开募股在路演第三天已获六倍超额认购，投资者正评估 Claude 能否抵御来自 Google 等竞争对手的挑战。熟悉此次发行的人士称，路演首日结束时订单量约为可售股份的两倍，两天后簿记获六倍超额认购，机构投资者的兴趣超过了 SpaceX 路演初期的水平。
 
 ## 信源分布
 
-- *Unite.AI* 1465 条 `████████████████████`
-- *SiliconANGLE* 311 条 `████`
+- *Unite.AI* 1464 条 `████████████████████`
+- *SiliconANGLE* 312 条 `████`
 - *TechCrunch* 257 条 `████`
 - *The Decoder* 233 条 `███`
-- *The Verge* 153 条 `██`
+- *The Verge* 152 条 `██`
 - *Wired* 83 条 `█`
 - *InfoQ AI* 82 条 `█`
-- *Marktechpost* 79 条 `█`
-- *OpenAI* 74 条 `█`
-- *Simon Willison* 57 条 `█`
+- *Marktechpost* 80 条 `█`
+- *OpenAI* 76 条 `█`
+- *Simon Willison* 59 条 `█`
 - *Ars Technica* 47 条 `█`
 - *ML Mastery* 31 条 `█`
 - *NVIDIA Blog* 30 条 `█`

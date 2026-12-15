@@ -4514,5 +4514,6 @@
   "Perplexity raises at $35 billion valuation with participation from Nvidia": "Perplexity 以 350 亿美元估值融资，Nvidia 参与投资",
   "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing": "Dan Huttenlocher 将卸任 MIT 施瓦茨曼计算机学院院长",
   "Aspen Digital Finds Businesses Are Underestimating the Post-Quantum Transition": "Aspen Digital 发现企业低估了后量子转型",
-  "Battery Ventures Puts Cloud Backlog at $1.8 Trillion as AI Spending Climbs": "Battery Ventures 报告：AI 支出攀升，云订单积压达 1.8 万亿美元"
+  "Battery Ventures Puts Cloud Backlog at $1.8 Trillion as AI Spending Climbs": "Battery Ventures 报告：AI 支出攀升，云订单积压达 1.8 万亿美元",
+  "sqlite-utils 4.4": "sqlite-utils 4.4 发布：table.transform() 与 table.extract() 新增 before_swap 回调"
 }
