@@ -1,17 +1,56 @@
 # AI 领域重点资讯摘要
 
-> 共 **3090** 条 · 覆盖 **31** 天 · 最后更新 **2026-12-15 23:15**
+> 共 **3107** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-16 01:00**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3090/3090 条英文，另有 0 条中文原文）；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3107/3107 条英文，另有 0 条中文原文）；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 487 · **融资** 323 · **大模型** 273 · **NVIDIA** 214 · **OpenAI** 193 · **Anthropic** 185 · **Google** 177 · **芯片** 121
+**AI Agent** 490 · **融资** 327 · **大模型** 274 · **NVIDIA** 213 · **OpenAI** 194 · **Anthropic** 184 · **Google** 177 · **芯片** 121
 
 
-## 2026-12-15（周二）· 143 条
+## 2026-12-16（周三）· 14 条
+
+**当日要点**
+
+- `00:46` **维基百科表示，其硬件成本已经 tripled，而人工智能机器人流量没有帮助** — *The Verge*
+- `00:38` **格里特的太阳能机器人从 1 兆瓦试点到 200 兆瓦的 SOLV 能源部署** — *Unite.AI*
+- `00:06` **所有目的都筹集了 1.8 亿美元的早期资金，以建立 AI 智能体团队** — *Unite.AI*
+
+**全部资讯**
+
+- `00:54` **博里斯·C。桑切斯，REIDY.AI 的创始人和总裁访谈系列**（原文：Boris C. Sanchez, Founder and President of REIDY.AI – Interview Series） — *Unite.AI* · [阅读原文](https://www.unite.ai/boris-c-sanchez-founder-and-president-of-reidy-ai-interview-series/)
+  - 博里斯·桑切斯（Boris C. Sanchez）,MBA，是 REIDY.AI 的创始人和总裁。他的商业房地产经验涵盖了经纪，融资和房地产所有权，参与了超过 10 亿美元的交易。他创立了该公司，以将房地产估值，交易分析和融资整合为投资者的工作流程。REIDY.AI 是一个人工智能驱动的房地产平台，帮助投资者发现房地产，评估投资策略，并找到融资选择。
+- `00:51` **皮纳科恩添加了早期访问开放知识格式支持到 Nexus**（原文：Pinecone Adds Early-Access Open Knowledge Format Support to Nexus） — *Unite.AI* · [阅读原文](https://www.unite.ai/pinecone-adds-early-access-open-knowledge-format-support-to-nexus/)
+  - 在 Pinecone 的 Nexus 知识引擎上构建 AI 智能体的团队现在可以作为开放知识格式（OKF）捆绑进口和出口精选知识，使他们能够在 Nexus 部署和其他兼容工具中重复使用审查材料。Pinecone 于 2026 年 12 月 15 日推出了该功能，进口和出口可在早期访问中提供。
+- `00:46` **维基百科表示，其硬件成本已经 tripled，而人工智能机器人流量没有帮助**（原文：Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots)
+  - 维基百科基金会，维基百科的非营利组织，在一个博客文章中表示，由于 RAM 和其他组件的持续短缺，价格上使其硬件成本在过去一年增加了三倍。其硬件购买现在每年花费 1300 万美元，从前几年花费了 400 万美元到 500 万美元，除了其他运营成本之外。人工智能机器人（AI）的流量增加使情况变得更加糟糕：「同时，昂贵的机器人和机器人流量正在压力我们的基础设施。」
+- `00:42` **Good 为了她：Ros 首席执行官说明迪卡林应该被付钱来谈论 GLP-1s**（原文：‘Good for Her’: Ro’s CEO Says Mindy Kaling Should Get Paid to Talk About GLP-1s） — *Wired* · [阅读原文](https://www.wired.com/story/the-big-interview-podcast-zach-reitano-ro-ceo/)
+  - 这位演员因最近在医疗保健公司的广告引起了反响，此前她将减肥归功于饮食和运动。首席执行官 Zach Reitano 说，她很勇敢。
+- `00:39` **艾维亚特里克斯使后量子密钥交换成为云门户之间的默认关键**（原文：Aviatrix Makes Post-Quantum Key Exchange the Default Between Cloud Gateways） — *Unite.AI* · [阅读原文](https://www.unite.ai/aviatrix-post-quantum-key-exchange-cloud-gateways/)
+  - 当其云原生安全布料版本 10.212 月 22 日上市时，Aviatrix 将默认地启动其云网络网关之间的后量子密钥交换，对于在多个云中运行工作负载的客户来说，这将部分迁移从单个应用程序发布周期中转移到网络升级中。
+- `00:38` **格里特的太阳能机器人从 1 兆瓦试点到 200 兆瓦的 SOLV 能源部署**（原文：Gritt’s Solar Robots Go From 1 MW Pilot to 200 MW of Deployment With SOLV Energy） — *Unite.AI* · [阅读原文](https://www.unite.ai/gritt-solv-energy-robotic-solar-installation-200-mw/)
+  - 索尔夫能源表示，其使用 Gritt 的太阳能电池板安装机器人已经扩大到 200 兆瓦的现场部署，在三个逐渐更大的项目中。这两家公司于 2024 年开始使用一个机器安装约 1300 个模块，占 170 兆瓦工作的约 1 兆瓦。最新数据，由 SOLV 能源披露，表明太阳能工厂最重复的工作已经超越了试点阶段。这些公司没有宣布新合同。
+- `00:38` **公众开放了公众 Pro 的等待名单，其 AI 原生交易平台**（原文：Public Opens Waitlist for Public Pro, Its AI-Native Trading Platform） — *Unite.AI* · [阅读原文](https://www.unite.ai/public-opens-waitlist-for-public-pro-its-ai-native-trading-platform/)
+  - 公共 Pro 的等待名单于 2026 年 12 月 15 日开放，预览了一个未发布的人工智能原生交易平台，旨在让用户通过自然语言提示构建分析工具和交易智能体。它是针对 Mac，Windows 和网络的。注册并不能保证到某个特定日期的访问或访问。官方规则规定，公众决定谁和何时邀请，并表示注册时间和推总数不会影响邀请。
+- `00:37` **跑狗图将定制和管理模型推理放在一个平台上**（原文：Runpod Puts Custom and Managed Model Inference on One Platform） — *Unite.AI* · [阅读原文](https://www.unite.ai/runpod-puts-custom-and-managed-model-inference-on-one-platform/)
+  - 人工智能团队可以通过 Runpod 的定制推理平台调用现成模型，部署自己的服务堆或运行整个服务堆。2026 年 12 月 15 日推出的定制推理提供，让客户将所有三个方法结合成一个产品，并随着需求的发展改变 Runpod 管理的基础设施。模型 API 提供了无需部署的 Ready-to-use 模型，以及每次请求的发票。
+- `00:30` **前 Microsoft 高管乔·贝尔菲奥尔（Joe Belfiore）带来了新的人工智能应用**（原文：Former Microsoft exec Joe Belfiore is back with a new AI app） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch)
+  - 现场出现了一个新的人工智能聊天应用程序——但它并不是试图完全取代 ChatGPT，Claude，Copilot 或 Gemini。相反，由前 Microsoft 高管 Joe Belfiore 和他的儿子 Alexander 开发的 Galileo 是一款实验应用程序，旨在连接分散在平台上的聊天，从而创建了一个可以从中获取或询问的信息数据库。
+- `00:25` **约翰尼·哈利菲（Johnny Halife），南方工业公司的首席技术官，面试系列**（原文：Johnny Halife, CTO at Southworks – Interview Series） — *Unite.AI* · [阅读原文](https://www.unite.ai/johnny-halife-cto-at-southworks-interview-series/)
+  - 约翰尼·哈利菲（Johnny Halife）是 Southworks 的首席技术官，在那里他带来了 20 多年的软件工程和技术领导经验。他的职业生涯包括在 Microsoft 和作为 MURAL 的创始人和首席技术官的工作。在 Southworks，他专注于构建可靠的软件，开发工程团队，并将人工智能应用到交付中，同时保持建筑判断，审查所有权和对人们的问责。
+- `00:22` **多元计算显示了实力技能，只有在模拟中才学会**（原文：Multiverse Computing Shows Real-Arm Skills Learned Only in Simulation） — *Unite.AI* · [阅读原文](https://www.unite.ai/multiverse-computing-shows-real-arm-skills-learned-only-in-simulation/)
+  - 多元计算的 Ash-Droid 模型控制了一个低成本，开源的 SO-101 机器人臂，从一个 8 GB 的 Jetson Orin Nano Super，没有云连接，独立的 GPU 服务器或任何控制手臂。在 2026 年 12 月 15 日的演示中，手臂将笔放在杯子里，并向一个人递交一条零食棒，使用从模拟中训练的任务特定技能，而不是在现实手臂上的远程演示。
+- `00:12` **纽约时报在 Google 合作伙伴关系中增加了人工智能内容许可**（原文：New York Times Adds AI Content Licensing to Google Partnership） — *Unite.AI* · [阅读原文](https://www.unite.ai/new-york-times-adds-ai-content-licensing-to-google-partnership/)
+  - 纽约时报公司正在通过扩大公司的现有商业合作伙伴关系，授权「时报」内容用于 Google 的 AI 产品和服务。2026 年 12 月 15 日的「时报」公告增加了「AI 内容授权」的关系，以此之前以分销，订阅，营销和广告工具为中心。
+- `00:06` **所有目的都筹集了 1.8 亿美元的早期资金，以建立 AI 智能体团队**（原文：All Purpose Raises $180M Early-Stage Funding to Build AI Agent Teams） — *Unite.AI* · [阅读原文](https://www.unite.ai/all-purpose-raises-180m-early-stage-funding-to-build-ai-agent-teams/)
+  - 所有目的已经筹集了 1.8 亿美元的早期资金，用于建立系统，以协调企业和政府组织的 AI 智能体团队的系统。该公司 2026 年 12 月 15 日公布的消息称，NEA 领导了这项融资，这将支持更大的研究和部署团队，扩大计算能力，学术合作，并与一组精选的设计合作伙伴合作。Menlo Ventures，第一轮资本和 Sequoia Capital 是其他投资者。
+- `00:03` **公众的新交易平台围绕人工智能构建**（原文：Public’s new trading platform is built around AI） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform)
+  - 数字经纪商公众正在推出一个新的交易平台的等待名单，其内置 AI 功能。该平台，称为 Public Pro，允许交易员与 AI 助理交谈，以拉上股票和表面趋势指标，以及创建定制交易工具。在一个由公众分享的例子中，交易者可以要求其人工智能助理「为 Tesla 创建一个现场选项热地图，标记不寻常的体积和公开兴趣的大跳跃」，它将构建一个显示在一个完全可定制的交易仪表板上的模块。
+
+## 2026-12-15（周二）· 151 条
 
 **当日要点**
 
@@ -21,8 +60,22 @@
 
 **全部资讯**
 
+- `23:53` **敏捷性计划在拉斯维加斯 2027 年 CES5 个原型演示现场**（原文：Agility Plans Live Digit 5 Prototype Demos at CES 2027 in Las Vegas） — *Unite.AI* · [阅读原文](https://www.unite.ai/agility-plans-live-digit-5-prototype-demos-at-ces-2027-in-las-vegas/)
+  - 敏捷机器人将在 2027 年 CES 上展示一个数字 5 原型，为企业提供一个对重复性，身体要求的工作设计的人形的早期看法。在 2027 年 1 月 6 日 9 日拉斯维加斯展览期间，计划进行现场演示，预计将于 2027 年上半年获得早期访问，并将于该年底实现通用可用性。
+- `23:52` **Qualcomm 关闭 aiMotive Deal，增加驾驶 AI 和模拟**（原文：Qualcomm Closes aiMotive Deal to Add Driving AI and Simulation） — *Unite.AI* · [阅读原文](https://www.unite.ai/qualcomm-closes-aimotive-deal-to-add-driving-ai-and-simulation/)
+  - Qualcomm 技术已经完成了从斯泰兰蒂斯收购 aiMotive，将自动驾驶软件，模拟和人工智能专业知识添加到 Snapdragon Ride，其驾驶辅助和自动驾驶系统平台。Qualcomm 2026 年 12 月 15 日的公告还保留了 Stellantis 的接入 aiMotive 的工具来开发下一代车辆，即使 aiMotive 及其工程团队加入 Qualcomm。
+- `23:43` **真正的 AI 安全风险是智能体行为，而不是阴影 AI**（原文：The Real AI Security Risk Is Agent Behaviour And Not Shadow AI） — *Unite.AI* · [阅读原文](https://www.unite.ai/ai-agent-security-beyond-shadow-ai/)
+  - 多年来，组织一直致力于员工使用未经批准的 AI 来完成他们的工作。一个更大的风险正在出现：人工智能代表员工自主行动。智能体可以打开支持门票，查询数据库和发送电子邮件，通常是安全团队无法看到的。根据 Gartner 的估计，到 2026 年底，40%的企业应用程序将使用自主 AI 智能体，而 2025 年的比例则为 5%。影子人工智能仍然是一个问题，但下一波风险将来自于智能体的行为。
+- `23:40` **埃斯和 HKUST 建立了工业物理 AI 联合实验室**（原文：Estun and HKUST Establish Industrial Physical AI Joint Laboratory） — *Unite.AI* · [阅读原文](https://www.unite.ai/estun-and-hkust-establish-industrial-physical-ai-joint-laboratory/)
+  - 埃斯自动化和香港科学与技术大学（HKUST）已经同意建立一个工业物理人工智能联合实验室，使用人工智能帮助机器人在工厂环境中感知，推理和行动。合作伙伴打算将大学研究转移到工业应用中，并通过实际生产线验证结果。这项协议于 2026 年 12 月 15 日在香港 UST 签署。
+- `23:37` **IBM 研究适应了 Kumo 的价值依赖缺失数据**（原文：IBM Research Adapts Kumo to Value-Dependent Missing Data） — *Unite.AI* · [阅读原文](https://www.unite.ai/ibm-research-adapts-kumo-to-value-dependent-missing-data/)
+  - 通过对合成和现实世界表进行控制实验，IBM Research 利用 NVIDIA 的 Kumo 大表格基础模型识别和减少缺失数据弱点。当一个值缺失的可能性强烈依赖于价值本身时，问题就会出现，使一个空细胞成为潜在的信息，而不是简单的缺失。
+- `23:25` **Google 领导的研究报告称，AI 节省时间和验证瓶**（原文：Google-Led Study Reports AI Time Savings and Verification Bottlenecks） — *Unite.AI* · [阅读原文](https://www.unite.ai/google-led-study-reports-ai-time-savings-and-verification-bottlenecks/)
+  - 使用人工智能的科学家报告平均每周节省 7.8 小时，检查结果和验证想法仍然是将节省时间转化为新发现的重大限制。2026 年 12 月 15 日，Google 在「科学中的人工智能：早期见解」,v2 中发布了这些发现，这是与 Google DeepMind 和 MIT FutureTech 合作的实验论文，该论文将产品使用记录与 1,647 名活跃科学家的调查结合在一起。
 - `23:11` **据报道，Nvidia 暂停了向中国的 AI 芯片运输**（原文：Nvidia reportedly pauses AI chip shipments to China） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/)
   - Nvidia 正在暂停向中国运送一些人工智能芯片，尽管根据美国目前的出口管制法律，技术上允许销售这些芯片。
+- `23:08` **据 OpenAI 报告，企业 AI 使用差距随着智能体使用增长而扩大**（原文：OpenAI Reports Enterprise AI Usage Gap Widening as Agent Use Grows） — *Unite.AI* · [阅读原文](https://www.unite.ai/openai-reports-enterprise-ai-usage-gap-widening-as-agent-use-grows/)
+  - 2026 年 12 月 15 日公布的 OpenAI 的企业信号调查结果显示，普通 ChatGPT 企业客户的 AI 使用量在过去一年中增加了一倍以上，即使最重的用户进一步推进。选择的 ChatGPT 企业用户现在可以第一次将他们的组织与边境公司基准进行比较，只要他们的管理员批准了企业信号访问。
 - `23:08` **帕兰蒂尔工厂向合格客户提供 Tealium 数据链接**（原文：Palantir Foundry Offers Tealium Data Links to Eligible Customers） — *Unite.AI* · [阅读原文](https://www.unite.ai/palantir-foundry-offers-tealium-data-links-to-eligible-customers/)
   - 有资格的帕兰蒂尔炼厂客户可以选择将 Tealium 的客户数据基础设施连接到他们的炼厂环境中，在 Zeta Global 和 Palantir Technologies 之间的扩大合作伙伴关系下。2026 年 12 月 15 日的公告将可用的数据连接与单独的计划区分开来让客户调整他们拥有的 AI 模型。Tealium 从企业的客户互动中收集实时信息，包括浏览和购买活动。
 - `23:00` **AI 初创公司 Aesona 融资 620 万美元，试图避免一个「不再有分歧」的世界**（原文：AI startup Aesona raises $6.2M to try to prevent a world where disagreement doesn’t exist） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/15/ai-startup-aesona-raises-6-2m-to-try-and-prevent-a-world-where-disagreement-doesnt-exist/)
@@ -51,6 +104,8 @@
   - 废物分拣机器人初创公司 Grip Robotics Sàrl 今日宣布完成 300 万美元新融资。该公司制造的 AI 驱动机器人，可从有机废物中把塑料污染物分拣出来。
 - `22:00` **几近倒闭后，Freebuff 获 1330 万美元资金重获新生**（原文：After almost folding, Freebuff gets a second lease of life with $13.3M in funding） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/15/after-almost-folding-freebuff-gets-a-second-lease-of-life-with-13-3m-in-funding/)
   - 如今仍在自己写代码的开发者已寥寥无几。随着 Claude Code 与 Cursor 等 AI 编程工具的出现，大多数开发者干脆用「氛围编程」（vibe coding）来完成应用。
+- `22:00` **几乎收缩后，Freebuff 获得了第二次终身租合同，获得了 1330 万美元的资金**（原文：After almost folding, Freebuff gets a second lease on life with $13.3M in funding） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/15/after-almost-folding-freebuff-gets-a-second-lease-on-life-with-13-3m-in-funding/)
+  - 随着人工智能编码工具的到来，如 Claude Code 和 Cursor，大多数开发人员只是将他们的应用程序编码。
 - `22:00` **Freebuff 融资 1500 万美元，押注广告可为免费 AI 工具买单**（原文：Freebuff raises $15M as it bets ads can pay for free AI tools） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/)
   - 这家获 Y Combinator 支持的初创公司称，其拥有 100 万用户，年经常性收入达 750 万美元。
 - `22:00` **Canva 将 22 个图像、视频与音频模型引入 Dream Lab**（原文：Canva Brings 22 Image, Video and Audio Models Into Dream Lab） — *Unite.AI* · [阅读原文](https://www.unite.ai/canva-dream-lab-22-image-video-audio-ai-models/)
@@ -6469,7 +6524,7 @@
 - `00:20` **贝森特给了 Nvidia 10 天的时间来解决出口控制问题**（原文：Bessent Gives Nvidia 10 Days to Address Export-Control Questions） — *Unite.AI* · [阅读原文](https://www.unite.ai/bessent-gives-nvidia-10-days-to-address-export-control-questions/)
   - 据路透社报道，美国财政部长斯科特·贝森特于 2026 年 11 月 15 日表示，Nvidia 应从公司外部招聘其下一个首席执行官，其董事会和外部顾问应在 10 天内回答有关对出口控制的遵守问题的问题。在福克斯新闻周日早晨期货上，贝森特表示董事会需要一个戏剧性的变革，因为它正在寻找一个替代 Jensen Huang。
 
-## 2026-11-15（周日）· 26 条
+## 2026-11-15（周日）· 21 条
 
 **当日要点**
 
@@ -6521,31 +6576,21 @@
   - 在可能是历史上规模最大的 IPO 前几天，Anthropic 首席执行官 Dario Amodei 称购买计算是他公司面临的「最深层次的商业困境」。Anthropic 的承诺目前总计近 9010 亿美元，目前尚不清楚未来的收入是否会证明这些成本合理。计划的 IPO 主要是作为对这种不确定性的金融缓冲。
 - `01:30` **人工智能墓地：一个没有成功的项目和初创企业的清单**（原文：The AI graveyard: a running list of projects and startups that didn’t make it） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/14/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/)
   - 从果多次推迟的 Siri AI 到 OpenAI 的混乱的「超级应用程序」发布，这里看看关闭或错过预期的 AI 项目。
-- `00:48` **Gemini 4 Carbon 获得了 MathArena 冠军，但成本是 GPT-6.1 Sol 的 15 倍**（原文：Gemini 4 Carbon takes the MathArena crown but costs 15 times more than GPT-6.1 Sol） — *The Decoder* · [阅读原文](https://the-decoder.com/gemini-4-carbon-takes-the-matharena-crown-but-costs-15-times-more-than-gpt-6-1-sol/)
-  - 在一段时间内，首次没有 OpenAI 模型领先了 MathArena AI 数学基准。Google 的 Gemini 4Carbon 和人类的 Fable 5.2 从顶部击败了 GPT-6.1 Sol，尽管两者都成本更高。Gemini 忽略了测试时间限制，几乎从来没有放弃任务。文章 Gemini 4Carbon 夺取了 MathArena 冠军，但成本高于 GPT-15 倍。
-- `00:45` **Cmpnd Releases dspy-wsp：重量空间编程到达 DSpy**（原文：Cmpnd Releases dspy-wsp: Weight-Space Programming Comes to DSPy） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/11/14/cmpnd-dspy-wsp-weight-space-programming/)
-  - Cmpnd 发布了 dspy-wsp，一个原型优化器，将权力空间编程带到 DSPy。权力空间编程是一种技术，在其中一个边界 LLM 读取另一个模型的权重并直接编辑它们。没有梯度，没有训练循环和没有细调数据集。在 Cmpnds 测试中，大约 5 美元至 10 美元的 GPT-6-Astra 电话每次尝试的决策模式都得到了改进。
-- `00:42` **Anthropic 说过时的提示习惯正在减缓 Claude Opus 5.5**（原文：Anthropic says outdated prompting habits are slowing down Claude Opus 5.5） — *The Decoder* · [阅读原文](https://the-decoder.com/anthropic-says-outdated-prompting-habits-are-slowing-down-claude-opus-5-5/)
-  - Anthropic 已将 Claude Opus 5.5 作为所有付费计划的默认模型，并发布了一份消除旧的提示习惯的指南。主要的举措是放弃「努力思考」并从中小努力开始。Anthropic 的文章说，过时的提示习惯正在减慢 Claude Opus 5。
-- `00:34` **亚洲政府对 Nvidia 首席执行官 Jensen Huang 的退出反应**（原文：Asian governments react to Nvidia CEO Jensen Huang’s exit） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/14/asian-governments-react-to-nvidia-ceo-jensen-huangs-exit/)
-  - 一些政府采取行动确认芯片供应承诺，而另一些政府正在监测对当地项目的影响或处理正在进行的调查。
-- `00:04` **只有重量量化**（原文：Weight-Only Quantization） — *ML Mastery* · [阅读原文](https://machinelearningmastery.com/weight-only-quantization/)
-  - 这篇文章的概述分为五部分；它们是：• 非对称的亲密定量化 • PyTorch 的训练后定量化 • GPTQ 和 AWQ • GGUF 的模型定量化 • 重量仅定量化的评估注：本文中的代码示例使用 TorchAO，需要 CUDA 支持的 PyTorch 安装。
 
 ## 信源分布
 
-- *Unite.AI* 1513 条 `████████████████████`
-- *SiliconANGLE* 319 条 `████`
-- *TechCrunch* 263 条 `███`
-- *The Decoder* 236 条 `███`
-- *The Verge* 152 条 `██`
-- *Wired* 82 条 `█`
+- *Unite.AI* 1530 条 `████████████████████`
+- *SiliconANGLE* 320 条 `████`
+- *TechCrunch* 262 条 `███`
+- *The Decoder* 234 条 `███`
+- *The Verge* 155 条 `██`
+- *Wired* 83 条 `█`
 - *InfoQ AI* 82 条 `█`
-- *Marktechpost* 80 条 `█`
+- *Marktechpost* 79 条 `█`
 - *OpenAI* 78 条 `█`
 - *Simon Willison* 59 条 `█`
 - *Ars Technica* 47 条 `█`
-- *ML Mastery* 33 条 `█`
+- *ML Mastery* 32 条 `█`
 - *NVIDIA Blog* 30 条 `█`
 - *MIT News AI* 29 条 `█`
 - *MIT Tech Review* 28 条 `█`
