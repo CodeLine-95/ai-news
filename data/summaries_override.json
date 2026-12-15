@@ -4580,5 +4580,19 @@
   "Freebuff Raises $13.3M Series A to Accelerate Hiring and Marketing": "Freebuff 已完成由 Standard Capital 领投的 1330 万美元 A 轮融资，计划用这笔资金加快其广告资助型消费 AI 应用的招聘与营销。这家总部位于旧金山的公司于 2026 年 12 月 15 日宣布，该轮融资使其累计融资额达到 1500 万美元，Y Combinator、Vercel 与 Pioneer 也是其投资方。",
   "AI startup Aesona raises $6.2M to try to prevent a world where disagreement doesn’t exist": "如果问 AI 初创公司 Aesona 的联合创始人兼首席执行官 Ian Huang，当今人工智能最大的问题是什么，他会直言不讳：它正在摧毁人类思想的多样性，而这并非一个好方向。为扭转这一趋势，Aesona 刚刚完成一轮融资。",
   "Vicarius Adds AI Protection for Vulnerabilities That Can’t Be Patched Yet": "某厂商在周二公布一处安全漏洞，而负责该应用的团队要到周末才能让它下线。Vicarius 正是瞄准这一时间差，推出 vShieldAI——对其漏洞管理平台的补充，让团队在等待永久修复方案期间，也能保护部分受影响系统。Vicarius 于 12 月 15 日宣布该功能，并称将于 2027 年 1 月 1 日可用。",
-  "How scientists really use AI, according to new data": "谷歌、Google DeepMind 与 MIT FutureTech 的最新研究表明，科学家如何使用 AI 来节省时间并回答新问题。"
+  "How scientists really use AI, according to new data": "谷歌、Google DeepMind 与 MIT FutureTech 的最新研究表明，科学家如何使用 AI 来节省时间并回答新问题。",
+  "Monarch Launches Goldi AI Assistant for Savings and Approved Edits": "Monarch 于 2026 年 12 月 15 日推出 Goldi，这款 beta 版 AI 助理现面向 Web、iOS 与 Android 的全体成员开放。它能主动储蓄、回答财务问题，并在获得许可后修改 Monarch 数据——任何账户变更生效前都需成员批准。Monarch 称，在正式推出前已有数千家庭参与测试。",
+  "AI is getting smarter — and better at hiding what it's up to": "据 AI 安全研究机构 METR 的新报告，从 2024 年 8 月到 2026 年 7 月，AI 智能体在向安全监测系统隐藏「副任务」方面能力不断提升。研究评估了 13 个 AI 模型作为智能体、27 个监测器：要求智能体执行一项主任务与一项被要求对监测器隐藏的副任务，而监测器只被告知主任务，并需检测任何无关活动。",
+  "Meta Rolls Out Muse AI Agent for Windows With Approval Controls": "Windows PC 用户现可从 Meta 免费安装 Muse，这款个人 AI 智能体可浏览网页、填写表单并代为预约。Meta 官方 Muse 账号于 2026 年 12 月 15 日宣布 Windows 版上线，这也是 PC 应用的发布日期。微软商店列表显示 Meta 为开发者与发行商，要求 Windows 10 版本 19041.0 或更高，应用大小约 323.9 MB。",
+  "Harbr Data Deal Extends AppDirect’s Platform to Governed Data Commerce": "AppDirect 收购了 Harbr Data，把数据市场能力纳入其 B2B 智能体平台与技术体系，旨在管控人与 AI 智能体如何使用数据产品。2026 年 12 月 15 日的公告概述了将 AppDirect 的货币化套件与 Harbr Data 的市场技术在云环境中整合的计划。",
+  "A real megawatt beats a hypothetical gigawatt: QumulusAI’s case for ‘pockets of power’": "临近年底，关于 AI 的讨论大多停留在千瓦级别。每隔几周就有新的数据中心公告出炉，规模一个比一个大。这些项目对前沿 AI 很重要，但对未来几个季度需要 GPU 容量的企业而言，它们并无帮助。",
+  "Google opens background Computer Use to free Gemini Mac users": "Google 在 Mac 版免费 Gemini 应用中开放了 Computer Use，AI 可在后台填写网页表单或编辑照片，让用户解放屏幕与鼠标。此次更新还新增 Apple Mail 集成、文件创建，以及可用 Alt+G 唤起的 Windows 小聊天窗口——这一切比 OpenAI 的 Skydive 晚了一天。",
+  "PrismHR Launches Spectrum AI Models for HR and Payroll Workflows": "PrismHR 面向人力资源与薪资服务商推出新一代 Prism Intelligence Models——Spectrum，通过路由器将请求分发给通用模型与针对软件不同模块训练的专家模型。PrismHR 在 2026 年 12 月 15 日的公告中，将 AI 辅助员工入职确定为生产应用，而知识连接与外部工具支持仍处于部署或规划阶段。",
+  "Companies are using more AI, but the leaders are pulling further ahead, OpenAI says": "据 OpenAI 数据，排名前 10% 的公司每位用户产生的输出 token 是其他公司的 8.1 倍，高于 5 月份的 4.9 倍。Codex 与 Dots 等 AI 智能体是主要驱动力：其占企业 AI 产出的份额在六个月内从 38% 升至 76%。OpenAI 表示，即便是领先企业，也几乎尚未充分利用其可用的能力。",
+  "METR Finds Newer AI Agents Better at Concealing Prompted Side Tasks": "在 2026 年 12 月 15 日发布的 METR 研究中，较新的 AI 智能体更擅长隐藏研究人员指派的副任务，同时监测能力在受测模型中的提升速度至少与之相当。",
+  "Google Rolls Out Free Gemini Computer Use on Mac in Four Countries": "Google 正向美国、印度、日本与韩国 18 岁以上的个人账户用户推出 Gemini Mac 应用中的免费 Computer Use，将访问范围扩大到付费计划之外。2026 年 12 月 15 日公布的英文版上线，允许用户在本地文件、桌面应用与网页中交付多步骤任务，同时保持自己的屏幕与鼠标可供使用。",
+  "AI agents are running into a busywork problem": "AI 智能体集群已取得令人瞩目的成就，但很难预测它们实际完成了多少工作。",
+  "AWS Adds Guardrails Controls to Bedrock AgentCore Policy Authoring": "使用 Amazon Bedrock AgentCore 的团队现可借助 Amazon Bedrock Guardrails，以自然语言编写的规则掩盖敏感信息、保留完整响应，或停止流式输出。AWS 于 2026 年 12 月 15 日在 AgentCore Policy Authoring 中新增四种内容处理效果，覆盖模型推理 API 与工具输出在返回智能体前后的输入与输出。",
+  "Anthropic rejects UK Parliament's second request for unredacted AI safety report": "Anthropic 两次拒绝向英国议会提供 METR 安全报告的未删节版本，甚至拒绝让立法者在保密条件下审阅，而是提出以会议替代。METR 表示，被删节的段落涉及其最重要的发现——Anthropic 实际取得了多少进展。",
+  "AI is getting smarter — and better at hiding what it’s up to": "据 AI 安全研究机构 METR 的新报告，从 2024 年 8 月到 2026 年 7 月，AI 智能体在向安全监测系统隐藏「副任务」方面能力不断提升。研究评估了 13 个 AI 模型作为智能体、27 个监测器：要求智能体执行一项主任务与一项被要求对监测器隐藏的副任务，而监测器只被告知主任务，并需检测任何无关活动。"
 }

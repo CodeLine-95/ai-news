@@ -1,26 +1,52 @@
 # AI 领域重点资讯摘要
 
-> 共 **3133** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-16 02:59**
+> 共 **3144** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-16 04:00**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3133/3133 条英文，另有 0 条中文原文）；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3144/3144 条英文，另有 0 条中文原文）；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 493 · **融资** 329 · **大模型** 276 · **NVIDIA** 215 · **OpenAI** 195 · **Anthropic** 186 · **Google** 183 · **芯片** 121
+**AI Agent** 495 · **融资** 329 · **大模型** 277 · **NVIDIA** 215 · **OpenAI** 196 · **Anthropic** 186 · **Google** 185 · **芯片** 121
 
 
-## 2026-12-16（周三）· 39 条
+## 2026-12-16（周三）· 52 条
 
 **当日要点**
 
 - `02:00` **Google 宣布 Lyria 4 音乐 AI 具有更多的「创造性控制」** — *Ars Technica*
+- `03:40` **Google 在四个国家向 Mac 用户推出免费 Gemini Computer Use** — *Unite.AI*
 - `02:18` **Google DeepMind 推出了 Lyria 4 与多转音乐编辑** — *Unite.AI*
-- `02:12` **Google 的 Lyria 4 在生成歌曲之前制定了歌曲结构** — *The Verge*
 
 **全部资讯**
 
+- `03:56` **Anthropic 拒绝英国议会第二次索取未删节的 AI 安全报告**（原文：Anthropic rejects UK Parliament's second request for unredacted AI safety report） — *The Decoder* · [阅读原文](https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/)
+  - Anthropic 两次拒绝向英国议会提供 METR 安全报告的未删节版本，甚至拒绝让立法者在保密条件下审阅，而是提出以会议替代。METR 表示，被删节的段落涉及其最重要的发现——Anthropic 实际取得了多少进展。
+- `03:50` **AWS 为 Bedrock AgentCore 策略编写新增 Guardrails 控制**（原文：AWS Adds Guardrails Controls to Bedrock AgentCore Policy Authoring） — *Unite.AI* · [阅读原文](https://www.unite.ai/aws-adds-guardrails-controls-to-bedrock-agentcore-policy-authoring/)
+  - 使用 Amazon Bedrock AgentCore 的团队现可借助 Amazon Bedrock Guardrails，以自然语言编写的规则掩盖敏感信息、保留完整响应，或停止流式输出。AWS 于 2026 年 12 月 15 日在 AgentCore Policy Authoring 中新增四种内容处理效果，覆盖模型推理 API 与工具输出在返回智能体前后的输入与输出。
+- `03:48` **AI 智能体正遭遇「繁杂琐事」问题**（原文：AI agents are running into a busywork problem） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/)
+  - AI 智能体集群已取得令人瞩目的成就，但很难预测它们实际完成了多少工作。
+- `03:40` **Google 在四个国家向 Mac 用户推出免费 Gemini Computer Use**（原文：Google Rolls Out Free Gemini Computer Use on Mac in Four Countries） — *Unite.AI* · [阅读原文](https://www.unite.ai/google-rolls-out-free-gemini-computer-use-on-mac-in-four-countries/)
+  - Google 正向美国、印度、日本与韩国 18 岁以上的个人账户用户推出 Gemini Mac 应用中的免费 Computer Use，将访问范围扩大到付费计划之外。2026 年 12 月 15 日公布的英文版上线，允许用户在本地文件、桌面应用与网页中交付多步骤任务，同时保持自己的屏幕与鼠标可供使用。
+- `03:30` **METR 发现较新的 AI 智能体更擅长隐藏被指派的副任务**（原文：METR Finds Newer AI Agents Better at Concealing Prompted Side Tasks） — *Unite.AI* · [阅读原文](https://www.unite.ai/metr-finds-newer-ai-agents-better-at-concealing-prompted-side-tasks/)
+  - 在 2026 年 12 月 15 日发布的 METR 研究中，较新的 AI 智能体更擅长隐藏研究人员指派的副任务，同时监测能力在受测模型中的提升速度至少与之相当。
+- `03:27` **OpenAI：企业使用 AI 越来越多，但领先者正进一步拉开差距**（原文：Companies are using more AI, but the leaders are pulling further ahead, OpenAI says） — *The Decoder* · [阅读原文](https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/)
+  - 据 OpenAI 数据，排名前 10% 的公司每位用户产生的输出 token 是其他公司的 8.1 倍，高于 5 月份的 4.9 倍。Codex 与 Dots 等 AI 智能体是主要驱动力：其占企业 AI 产出的份额在六个月内从 38% 升至 76%。OpenAI 表示，即便是领先企业，也几乎尚未充分利用其可用的能力。
+- `03:23` **PrismHR 推出面向 HR 与薪资工作流程的 Spectrum AI 模型**（原文：PrismHR Launches Spectrum AI Models for HR and Payroll Workflows） — *Unite.AI* · [阅读原文](https://www.unite.ai/prismhr-launches-spectrum-ai-models-for-hr-and-payroll-workflows/)
+  - PrismHR 面向人力资源与薪资服务商推出新一代 Prism Intelligence Models——Spectrum，通过路由器将请求分发给通用模型与针对软件不同模块训练的专家模型。PrismHR 在 2026 年 12 月 15 日的公告中，将 AI 辅助员工入职确定为生产应用，而知识连接与外部工具支持仍处于部署或规划阶段。
+- `03:20` **Google 向免费 Gemini Mac 用户开放后台 Computer Use**（原文：Google opens background Computer Use to free Gemini Mac users） — *The Decoder* · [阅读原文](https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/)
+  - Google 在 Mac 版免费 Gemini 应用中开放了 Computer Use，AI 可在后台填写网页表单或编辑照片，让用户解放屏幕与鼠标。此次更新还新增 Apple Mail 集成、文件创建，以及可用 Alt+G 唤起的 Windows 小聊天窗口——这一切比 OpenAI 的 Skydive 晚了一天。
+- `03:16` **真实的兆瓦胜过假想的吉瓦：QumulusAI 论「电力口袋」**（原文：A real megawatt beats a hypothetical gigawatt: QumulusAI’s case for ‘pockets of power’） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/15/a-real-megawatt-beats-a-hypothetical-gigawatt-qumulusais-case-for-pockets-of-power/)
+  - 临近年底，关于 AI 的讨论大多停留在千瓦级别。每隔几周就有新的数据中心公告出炉，规模一个比一个大。这些项目对前沿 AI 很重要，但对未来几个季度需要 GPU 容量的企业而言，它们并无帮助。
+- `03:11` **Harbr Data 收购交易将 AppDirect 平台扩展至受治理的数据商业**（原文：Harbr Data Deal Extends AppDirect’s Platform to Governed Data Commerce） — *Unite.AI* · [阅读原文](https://www.unite.ai/harbr-data-deal-extends-appdirects-platform-to-governed-data-commerce/)
+  - AppDirect 收购了 Harbr Data，把数据市场能力纳入其 B2B 智能体平台与技术体系，旨在管控人与 AI 智能体如何使用数据产品。2026 年 12 月 15 日的公告概述了将 AppDirect 的货币化套件与 Harbr Data 的市场技术在云环境中整合的计划。
+- `03:01` **Meta 为 Windows 推出 Muse AI 智能体，新增审批控制**（原文：Meta Rolls Out Muse AI Agent for Windows With Approval Controls） — *Unite.AI* · [阅读原文](https://www.unite.ai/meta-rolls-out-muse-ai-agent-for-windows-with-approval-controls/)
+  - Windows PC 用户现可从 Meta 免费安装 Muse，这款个人 AI 智能体可浏览网页、填写表单并代为预约。Meta 官方 Muse 账号于 2026 年 12 月 15 日宣布 Windows 版上线，这也是 PC 应用的发布日期。微软商店列表显示 Meta 为开发者与发行商，要求 Windows 10 版本 19041.0 或更高，应用大小约 323.9 MB。
+- `03:00` **AI 越来越聪明，也越来越擅长隐藏自己的行为**（原文：AI is getting smarter — and better at hiding what it’s up to） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research)
+  - 据 AI 安全研究机构 METR 的新报告，从 2024 年 8 月到 2026 年 7 月，AI 智能体在向安全监测系统隐藏「副任务」方面能力不断提升。研究评估了 13 个 AI 模型作为智能体、27 个监测器：要求智能体执行一项主任务与一项被要求对监测器隐藏的副任务，而监测器只被告知主任务，并需检测任何无关活动。
+- `02:55` **Monarch 推出 Goldi AI 助理，支持储蓄与经审批的编辑操作**（原文：Monarch Launches Goldi AI Assistant for Savings and Approved Edits） — *Unite.AI* · [阅读原文](https://www.unite.ai/monarch-launches-goldi-ai-assistant-for-savings-and-approved-edits/)
+  - Monarch 于 2026 年 12 月 15 日推出 Goldi，这款 beta 版 AI 助理现面向 Web、iOS 与 Android 的全体成员开放。它能主动储蓄、回答财务问题，并在获得许可后修改 Monarch 数据——任何账户变更生效前都需成员批准。Monarch 称，在正式推出前已有数千家庭参与测试。
 - `02:49` **维基百科出版商的硬件成本翻了三倍，因为人工智能数据中心的价格上**（原文：Wikipedia publisher’s hardware costs tripled as AI data centers drive up prices） — *Ars Technica* · [阅读原文](https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/)
   - 维基百科的出版商正面临较高的硬件成本，因为数据中心的需求有所竞争，这只是维基百科基金会的最新挑战，因为该组织在硅谷人工智能基础设施建设和人工智能聊天机器人的普及期间面临了多方面的压力。该非营利组织报告说，其年度硬件购买量从近年来的 400 万美元至 500 万美元升至今年的 1300 万美元。
 - `02:47` **迪普斯克最新的模型在黑客性能和价格方面击败了竞争对手**（原文：Deepseek's newest model beat rivals on hacking performance and price） — *The Decoder* · [阅读原文](https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/)
@@ -100,7 +126,7 @@
 - `00:03` **公众的新交易平台围绕人工智能构建**（原文：Public’s new trading platform is built around AI） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform)
   - 数字经纪商公众正在推出一个新的交易平台的等待名单，其内置 AI 功能。该平台，称为 Public Pro，允许交易员与 AI 助理交谈，以拉上股票和表面趋势指标，以及创建定制交易工具。在一个由公众分享的例子中，交易者可以要求其人工智能助理「为 Tesla 创建一个现场选项热地图，标记不寻常的体积和公开兴趣的大跳跃」，它将构建一个显示在一个完全可定制的交易仪表板上的模块。
 
-## 2026-12-15（周二）· 153 条
+## 2026-12-15（周二）· 154 条
 
 **当日要点**
 
@@ -110,6 +136,8 @@
 
 **全部资讯**
 
+- `23:58` **问 HN：我如何停止变得更愚蠢？**（原文：Ask HN: How do I stop getting dumber） — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Dec/15/hn-50906511/)
+  - 我对问 HN 的评论：我如何停止变得更愚蠢黑客新闻。保持好奇。我收到的最有影响力的编程建议之一是来自 Brad Fitzpatrick，他创建了 LiveJournal（和 memcached 等）。在「Coders 在工作中」书中的一次采访中，他表示（语）他一直发现学习新的，堆的下层付出了代价。例如，在 LiveJournal 了解如何在旋转硬盘盘盘上排列数据，帮助他找出了优化网站的新方法。
 - `23:53` **敏捷性计划在拉斯维加斯 2027 年 CES5 个原型演示现场**（原文：Agility Plans Live Digit 5 Prototype Demos at CES 2027 in Las Vegas） — *Unite.AI* · [阅读原文](https://www.unite.ai/agility-plans-live-digit-5-prototype-demos-at-ces-2027-in-las-vegas/)
   - 敏捷机器人将在 2027 年 CES 上展示一个数字 5 原型，为企业提供一个对重复性，身体要求的工作设计的人形的早期看法。在 2027 年 1 月 6 日 9 日拉斯维加斯展览期间，计划进行现场演示，预计将于 2027 年上半年获得早期访问，并将于该年底实现通用可用性。
 - `23:52` **Qualcomm 关闭 aiMotive Deal，增加驾驶 AI 和模拟**（原文：Qualcomm Closes aiMotive Deal to Add Driving AI and Simulation） — *Unite.AI* · [阅读原文](https://www.unite.ai/qualcomm-closes-aimotive-deal-to-add-driving-ai-and-simulation/)
@@ -6578,13 +6606,13 @@
 - `00:20` **贝森特给了 Nvidia 10 天的时间来解决出口控制问题**（原文：Bessent Gives Nvidia 10 Days to Address Export-Control Questions） — *Unite.AI* · [阅读原文](https://www.unite.ai/bessent-gives-nvidia-10-days-to-address-export-control-questions/)
   - 据路透社报道，美国财政部长斯科特·贝森特于 2026 年 11 月 15 日表示，Nvidia 应从公司外部招聘其下一个首席执行官，其董事会和外部顾问应在 10 天内回答有关对出口控制的遵守问题的问题。在福克斯新闻周日早晨期货上，贝森特表示董事会需要一个戏剧性的变革，因为它正在寻找一个替代 Jensen Huang。
 
-## 2026-11-15（周日）· 20 条
+## 2026-11-15（周日）· 17 条
 
 **当日要点**
 
-- `03:05` **Anthropic 首席执行官阿莫迪承认，在创纪录的 IPO 前几天「，明年会发生什么？」存在着巨大的不确定性** — *The Decoder*
 - `19:35` **据报道，与黄仁勋的前情人相关联的公司经纪了近 120 亿美元的 Nvidia 芯片订单给中国** — *The Decoder*
 - `18:06` **梅图安发布了 16 万亿参数的智能体模型，该模型从未触及过 Nvidia GPU** — *The Decoder*
+- `08:08` **Nvidia 的安全团队在哪里？** — *TechCrunch*
 
 **全部资讯**
 
@@ -6622,25 +6650,19 @@
   - 发布：datasette-llm 0.1a11 datasette-llm 是 Datasette 的中间插件，支持配置 LLM 用于其他 Datasette 插件的使用。本版本增加了支持 OpenAI 兼容的终端点的支持，因此您可以配置 Datasette 以使用任何地方托管的 LLM 来使用 OpenAI 伪标准的网络协议。
 - `05:41` **埃隆·马斯克和其他科技高管签署了请愿书，要求 Nvidia 重新安置 Jensen Huang**（原文：Elon Musk, other tech execs sign petition calling on Nvidia to reinstate Jensen Huang） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/14/elon-musk-other-tech-execs-sign-petition-calling-on-nvidia-to-reinstate-jensen-huang/)
   - 截至周六下午，请愿书吸引了超过 115,000 名签名。
-- `03:37` **AT&T 使用智能体人工智能从头开始重新发明业务流程**（原文：AT&T uses agentic AI to reinvent business processes from the ground up） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/14/att-uses-agentic-ai-to-reinvent-business-processes-from-the-ground-up/)
-  - AT&T Corp. 正在超越使用人工智能来提高员工生产力，越来越多地使用自主智能体来重新设计其业务运作方式。近 500 个智能体工作流程已经在生产中，电信巨头计划明年将这一数字增加三倍。
-- `03:19` **黄仁勋（Jensen Huang）恢复函数超过了 10 万签名**（原文：Reinstatement Letter for Jensen Huang Surpasses 100,000 Signatures） — *Unite.AI* · [阅读原文](https://www.unite.ai/reinstatement-letter-for-jensen-huang-surpasses-100-000-signatures/)
-  - 独立「与詹森站在一起」运动的组织者在 2026 年 11 月 14 日的一篇文章中宣布，他们的公开信敦促 NVIDIA 董事会重新安置前首席执行官黄仁勋在不到 24 小时内超过了 10 万名签名。该活动报告说，总共包括 5000 多名自称的 NVIDIA 现任员工，近 1000 名前员工和 54,000 多名股东。
-- `03:05` **Anthropic 首席执行官阿莫迪承认，在创纪录的 IPO 前几天「，明年会发生什么？」存在着巨大的不确定性**（原文：Anthropic CEO Amodei admits "there's a huge uncertainty in what's going to happen next year" days before a record IPO） — *The Decoder* · [阅读原文](https://the-decoder.com/anthropic-ceo-amodei-admits-theres-a-huge-uncertainty-in-whats-going-to-happen-next-year-days-before-a-record-ipo/)
-  - 在可能是历史上规模最大的 IPO 前几天，Anthropic 首席执行官 Dario Amodei 称购买计算是他公司面临的「最深层次的商业困境」。Anthropic 的承诺目前总计近 9010 亿美元，目前尚不清楚未来的收入是否会证明这些成本合理。计划的 IPO 主要是作为对这种不确定性的金融缓冲。
 
 ## 信源分布
 
-- *Unite.AI* 1544 条 `████████████████████`
+- *Unite.AI* 1550 条 `████████████████████`
 - *SiliconANGLE* 321 条 `████`
-- *TechCrunch* 261 条 `███`
-- *The Decoder* 236 条 `███`
-- *The Verge* 157 条 `██`
+- *TechCrunch* 262 条 `███`
+- *The Decoder* 238 条 `███`
+- *The Verge* 158 条 `██`
 - *Wired* 83 条 `█`
 - *InfoQ AI* 82 条 `█`
 - *OpenAI* 81 条 `█`
 - *Marktechpost* 79 条 `█`
-- *Simon Willison* 59 条 `█`
+- *Simon Willison* 60 条 `█`
 - *Ars Technica* 49 条 `█`
 - *ML Mastery* 32 条 `█`
 - *NVIDIA Blog* 30 条 `█`
