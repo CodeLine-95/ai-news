@@ -1,26 +1,60 @@
 # AI 领域重点资讯摘要
 
-> 共 **3116** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-16 02:00**
+> 共 **3133** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-16 02:59**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3116/3116 条英文，另有 0 条中文原文）；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3133/3133 条英文，另有 0 条中文原文）；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 491 · **融资** 329 · **大模型** 274 · **NVIDIA** 214 · **OpenAI** 194 · **Anthropic** 185 · **Google** 178 · **芯片** 121
+**AI Agent** 493 · **融资** 329 · **大模型** 276 · **NVIDIA** 215 · **OpenAI** 195 · **Anthropic** 186 · **Google** 183 · **芯片** 121
 
 
-## 2026-12-16（周三）· 22 条
+## 2026-12-16（周三）· 39 条
 
 **当日要点**
 
-- `01:45` **NVIDIA 发布了为结构化智能体选择的 Nemotron 3.5 决策** — *Unite.AI*
-- `00:06` **所有目的都筹集了 1.8 亿美元的早期资金，以建立 AI 智能体团队** — *Unite.AI*
-- `00:30` **前 Microsoft 高管乔·贝尔菲奥尔（Joe Belfiore）带来了新的人工智能应用** — *The Verge*
+- `02:00` **Google 宣布 Lyria 4 音乐 AI 具有更多的「创造性控制」** — *Ars Technica*
+- `02:18` **Google DeepMind 推出了 Lyria 4 与多转音乐编辑** — *Unite.AI*
+- `02:12` **Google 的 Lyria 4 在生成歌曲之前制定了歌曲结构** — *The Verge*
 
 **全部资讯**
 
+- `02:49` **维基百科出版商的硬件成本翻了三倍，因为人工智能数据中心的价格上**（原文：Wikipedia publisher’s hardware costs tripled as AI data centers drive up prices） — *Ars Technica* · [阅读原文](https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/)
+  - 维基百科的出版商正面临较高的硬件成本，因为数据中心的需求有所竞争，这只是维基百科基金会的最新挑战，因为该组织在硅谷人工智能基础设施建设和人工智能聊天机器人的普及期间面临了多方面的压力。该非营利组织报告说，其年度硬件购买量从近年来的 400 万美元至 500 万美元升至今年的 1300 万美元。
+- `02:47` **迪普斯克最新的模型在黑客性能和价格方面击败了竞争对手**（原文：Deepseek's newest model beat rivals on hacking performance and price） — *The Decoder* · [阅读原文](https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/)
+  - Deepseek V4.1 Flash 1214 领先了 Blackbox Arena 排名榜。开放权重的模型解决了 100 项黑客任务中的 37 项，击败了 Amazon 的 Ergo 1.0 和 Anthropic 的 Claude Opus 5。每项解决方案的 1.08 美元，也是排名中最便宜的模型。它没有拒绝任何安全要求。
+- `02:46` **斯 AI 现在有一个 Windows 应用程序**（原文：Muse AI now has a Windows app） — *The Verge* · [阅读原文](https://www.theverge.com/games/1056824/meta-muse-windows-app)
+  - 现在 Meta 正在推出一个 Windows 应用程序为 Muse，其的 AI 智能体，你可以从 Microsoft 商店下载该应用程序。Meta 最初在 10 月份承诺 Windows 的 Muse 应用程序即将推出，正式推出是在 Meta 9 月发布 Mac 的 Muse 应用程序几个月后。（Mac 推出后，Muse 本身发布了一周左右。
+- `02:41` **OpenAI 显示了 GPT-6 网络在运行时适应 NGINX 利用的网络**（原文：OpenAI Shows GPT-6 Cyber Adapting an NGINX Exploit at Runtime） — *Unite.AI* · [阅读原文](https://www.unite.ai/openai-shows-gpt-6-cyber-adapting-an-nginx-exploit-at-runtime/)
+  - OpenAI 已经证明了 GPT-6 网络在运行时调整了大量腐败的漏洞，使用来自现场 NGINX 服务器的反，而不是仅仅依赖于预写的攻击计划。在 2026 年 12 月 15 日发表的研究中，OpenAI 报告说，该模型在一个负载重的 Rocky Linux 测试服务器上在每次观察的运行中都实现了代码执行，而其传统的硬码利用相同的缺陷在相同的条件下每次都停止了。
+- `02:39` **阿尔帕卡插件 Adds Live 为了使 Grok 建立，我们必须进行纸张交易**（原文：Alpaca Plugin Adds Live and Paper Trading to Grok Build） — *Unite.AI* · [阅读原文](https://www.unite.ai/alpaca-plugin-adds-live-and-paper-trading-to-grok-build/)
+  - 阿尔帕卡的新交易 API 插件允许账户持有人提交现场和模拟订单，检查购买能力和位置，并从 Grok Build 的编码聊天中获取市场数据。2026 年 12 月 15 日启动，该集成将代码编辑器旁边的面板转化为经纪界面，同时让用户负责确认帐户细节以及订单是否实际执行。
+- `02:29` **Google 流量智能体提供多步视频制作的早期访问**（原文：Google Flow Agent Enters Early Access for Multi-Step Video Production） — *Unite.AI* · [阅读原文](https://www.unite.ai/google-flow-agent-enters-early-access-for-multi-step-video-production/)
+  - 2026 年 12 月 15 日，Google 在 Google 流程中推出了一种重新设计的智能体，使得有资格的 Google AI 超用户在桌面网上能够早期访问一个可计划，生成，分数和编辑高达 60 秒的多拍视频的工具。生产工作在一个连续的聊天线程中进行，个人创意决策留给用户。
+- `02:28` **Claude 的人类带来了 Salesforce 到通用可用性**（原文：Anthropic Brings Salesforce in Claude to General Availability） — *Unite.AI* · [阅读原文](https://www.unite.ai/anthropic-brings-salesforce-in-claude-to-general-availability/)
+  - Anthropic 在 Claude 中的 Salesforce 在 Claude 的团队和企业计划上提供了一般的服务，为销售用户提供了研究账户，准备通话，审查管道和更新 Salesforce 的方法，而不需要离开 Claude.2026 年 12 月 15 日的发布会将营销，收入云和 B2B 商业技能添加到 Salesforce 建立的销售技能中。
+- `02:19` **获胜者是谁，无论 LLM 听说过谁**（原文：And the Winner Is… Whoever the LLM Has Heard Of） — *Unite.AI* · [阅读原文](https://www.unite.ai/fintech-founders-ai-search-visibility/)
+  - 但答案的质量和准确性有所不同，而且往往是错误的。我认为创始人更有可能影响这些答案，而不是他们目前意识到的。Fractl 的研究发现，在 2026 年，金融科技在任何行业的互联网搜索量下降最大。下降近 40%。买家已经停止使用 Google，开始更喜欢 ChatGPT 或 Claude。
+- `02:18` **Google DeepMind 推出了 Lyria 4 与多转音乐编辑**（原文：Google DeepMind Launches Lyria 4 with Multi-Turn Music Editing） — *Unite.AI* · [阅读原文](https://www.unite.ai/google-deepmind-launches-lyria-4-with-multi-turn-music-editing/)
+  - DeepMinds Lyria 4 允许音乐家在 2026 年 12 月 15 日推出，该模型最初在 Google Flow Music，Gemini API，Google AI Studio 和早期的 Gemini 应用预览中推出。Gemini 商业访问通过 API 进行私人预览。
+- `02:16` **NVIDIA 发布了 Kumo-Labs TLP 用于语言指导表预测**（原文：NVIDIA Releases Kumo-Labs TLP for Language-Guided Table Prediction） — *Unite.AI* · [阅读原文](https://www.unite.ai/nvidia-releases-kumo-labs-tlp-for-language-guided-table-prediction/)
+  - NVIDIA 发布了 Kumo-Labs Tabular Language Prediction (TLP)，这是一个公开可用的研究模型，允许开发人员使用标签示例和数据和预测任务的书面描述来分类新的表列。2026 年 12 月 15 日发布的版本将公司的 Kumo Tabular 编码器与 Nemotron 3 Nano 结合起来，使语言文本能够引导预测，而无需将整个表串列成 LLM 提示。
+- `02:12` **Google 的 Lyria 4 在生成歌曲之前制定了歌曲结构**（原文：Google’s Lyria 4 lays out a song’s structure before generating it） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music)
+  - Google 最新版本的音乐制作人工智能 Lyria4 将在创建歌曲之前从一个轮开始，包括「从引入和构建到诗歌，合唱，桥梁和 outro 的部分，以及 BPM，仪器，风格和歌词」。这些部分是时刻印记的，所以你可以告诉人工智能修改特定的部分，仪器，。没有改变或再生整个歌曲的歌词。
+- `02:02` **Meesho 使用人工智能来批准合格的低风险拉取请求**（原文：Meesho Uses AI to Approve Qualifying Low-Risk Pull Requests） — *Unite.AI* · [阅读原文](https://www.unite.ai/meesho-uses-ai-to-approve-qualifying-low-risk-pull-requests/)
+  - 梅 esho 正在使用人工智能清除常规代码审查，同时向工程师发送不确定或更高风险的更改。其 mReview 系统，详细介绍在 2026 年 12 月 15 日发布的 OpenAI 客户故事中，只有当被评为低风险，并且每个评论都已得到解决时，才会自动批准拉取请求。印度电子商务市场用 GPT-6.1 Sol 和 Codex SDK 构建了 mReview。
+- `02:01` **丽亚 4：将音乐生成转化为联合制作**（原文：Lyria 4: Evolving music generation into co-production） — *Google DeepMind* · [阅读原文](https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/)
+  - Google 推出了 Lyria 4，这是一个新的音乐 AI 模型，提供干编辑和工作室级音频进行联合制作。查看什么是新的。
+- `02:00` **Google 宣布 Lyria 4 音乐 AI 具有更多的「创造性控制」**（原文：Google announces Lyria 4 music AI with more "creative control"） — *Ars Technica* · [阅读原文](https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/)
+  - Google 今天继续发布 AI 模型，Lyria 4 是音乐生成模型，可以创建高达五分钟的音频，一些人会认为是音乐。虽然对 AI 音乐的反应是，好说，不利的，但 Google 似乎正在寻求 Lyria 4 的尊重。DeepMind 团队将 Lyria 4 与最近的 Nano Banana 3 图像模型进行了比较。
+- `02:00` **在 Google 流动中，一个更有帮助的创意智能体**（原文：A more helpful creative agent in Google Flow） — *Google Blog* · [阅读原文](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/)
+  - Google 流程智能体进入 AI Ultra 的实验预览，帮助将简介转化为一个工作空间中的完成的多镜头视频。
+- `02:00` **判断泡**（原文：The judgement bubble） — *OpenAI* · [阅读原文](https://openai.com/index/the-judgement-bubble)
+  - 赫曼特·阿西尔瓦坦和埃利奥特·莫克斯基探讨了为什么接受建议的成本会让人判断，即使有超级智能的人工智能。
+- `02:00` **动态奇怪机器编程**（原文：Dynamic Weird Machine Programming） — *OpenAI* · [阅读原文](https://openai.com/index/dynamic-weird-machine-programming)
+  - 为了评估 NGINX HTTP/2 漏洞，OpenAI 使用了 GPT-6 网络和动态奇怪机器编程。一些漏洞可能比以前想象的更可靠地利用。
 - `01:45` **NVIDIA 发布了为结构化智能体选择的 Nemotron 3.5 决策**（原文：NVIDIA Releases Nemotron 3.5 Decision for Structured Agent Choices） — *Unite.AI* · [阅读原文](https://www.unite.ai/nvidia-releases-nemotron-3-5-decision-for-structured-agent-choices/)
   - NVIDIA 发布了 Nemotron 3.5 决策作为开放可下载权重和通过其 API 目录，为智能体开发人员提供了 84.9 亿参数的模型，它可以返回结构化的决策，而不是生成散文。2026 年 12 月 15 日发布的版本包括 BF16 和 NVFP4 检查站，用于处理频繁的，有限的决策，如路由请求，选择工具和审查拟议的行动，让复杂的案例留给更大的模型或人。
 - `01:44` **阿格托诺米保证了从摩尔顿森（Mortenson）获得建设人工智能战略投资**（原文：Agtonomy Secures Strategic Investment From Mortenson for Construction AI） — *Unite.AI* · [阅读原文](https://www.unite.ai/agtonomy-secures-strategic-investment-from-mortenson-for-construction-ai/)
@@ -6597,22 +6631,22 @@
 
 ## 信源分布
 
-- *Unite.AI* 1536 条 `████████████████████`
+- *Unite.AI* 1544 条 `████████████████████`
 - *SiliconANGLE* 321 条 `████`
 - *TechCrunch* 261 条 `███`
-- *The Decoder* 235 条 `███`
-- *The Verge* 155 条 `██`
+- *The Decoder* 236 条 `███`
+- *The Verge* 157 条 `██`
 - *Wired* 83 条 `█`
 - *InfoQ AI* 82 条 `█`
+- *OpenAI* 81 条 `█`
 - *Marktechpost* 79 条 `█`
-- *OpenAI* 79 条 `█`
 - *Simon Willison* 59 条 `█`
-- *Ars Technica* 47 条 `█`
+- *Ars Technica* 49 条 `█`
 - *ML Mastery* 32 条 `█`
 - *NVIDIA Blog* 30 条 `█`
 - *MIT News AI* 29 条 `█`
 - *MIT Tech Review* 28 条 `█`
+- *Google Blog* 25 条 `█`
 - *IEEE Spectrum AI* 25 条 `█`
-- *Google Blog* 24 条 `█`
-- *Google DeepMind* 11 条 `█`
+- *Google DeepMind* 12 条 `█`
 
