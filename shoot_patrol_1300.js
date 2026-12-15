@@ -1,9 +1,9 @@
-// 13:00 例行巡检交付截图：浅色 / 暗黑 / 系统自动(暗) / 系统自动(浅) / 英文原文 / 线上域名
+// 13:00 例行巡检交付截图：浅色 / 暗黑 / 系统自动(暗) / 系统自动(浅) / 英文原文 / 移动端 / 线上域名
 const { chromium } = require('/root/.nvm/versions/node/v22.13.1/lib/node_modules/playwright');
 const LOCAL = 'http://127.0.0.1:8080/?sharecode=YM64NRHD37';
 const ONLINE = 'https://a7888a7e046ffc95b.app.workbuddy.host/?sharecode=YM64NRHD37';
 const OUT = '/workspace/ai-news';
-const STAMP = "1300_1213_patrol";
+const STAMP = "1300_1215_patrol";
 async function checkStyles(page) {
   return await page.evaluate(() => {
     const res = {};
@@ -32,7 +32,7 @@ async function checkStyles(page) {
 }
 async function shoot(pw, name, opts, url) {
   const browser = await pw.launch({ args: ['--no-sandbox'] });
-  const ctx = await browser.newContext({ viewport: { width: 1440, height: 1100 }, device_scale_factor: 2, locale: 'zh-CN', colorScheme: opts.colorScheme || 'light' });
+  const ctx = await browser.newContext({ viewport: opts.viewport || { width: 1440, height: 1100 }, device_scale_factor: 2, locale: 'zh-CN', colorScheme: opts.colorScheme || 'light' });
   const page = await ctx.newPage();
   await page.goto(url || LOCAL, { waitUntil: 'networkidle', timeout: 90000 });
   await page.waitForFunction("() => document.querySelectorAll('.entry').length > 3", { timeout: 60000 });
@@ -52,7 +52,7 @@ async function shoot(pw, name, opts, url) {
   r.auto_dark = await shoot(chromium, 'auto_dark', { theme: 'auto', colorScheme: 'dark' });
   r.auto_light = await shoot(chromium, 'auto_light', { theme: 'auto', colorScheme: 'light' });
   r.en = await shoot(chromium, 'en', { theme: 'light', mode: 'en', colorScheme: 'light' });
-  r.mobile = await shoot(chromium, 'mobile', { theme: 'light', colorScheme: 'light' });
+  r.mobile = await shoot(chromium, 'mobile', { theme: 'light', colorScheme: 'light', viewport: { width: 390, height: 844 } });
   r.online = await shoot(chromium, 'online', {}, ONLINE);
   require('fs').writeFileSync(`${OUT}/assert_1300.json`, JSON.stringify(r, null, 2));
   console.log('\nDONE');

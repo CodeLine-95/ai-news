@@ -1,30 +1,96 @@
 # AI 领域重点资讯摘要
 
-> 共 **3057** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-15 21:01**
+> 共 **3090** 条 · 覆盖 **31** 天 · 最后更新 **2026-12-15 23:15**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3057/3057 条英文，另有 0 条中文原文）；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3090/3090 条英文，另有 0 条中文原文）；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 484 · **融资** 312 · **大模型** 269 · **NVIDIA** 213 · **OpenAI** 194 · **Anthropic** 184 · **Google** 176 · **芯片** 120
+**AI Agent** 487 · **融资** 323 · **大模型** 273 · **NVIDIA** 214 · **OpenAI** 193 · **Anthropic** 185 · **Google** 177 · **芯片** 121
 
 
-## 2026-12-15（周二）· 109 条
+## 2026-12-15（周二）· 143 条
 
 **当日要点**
 
-- `01:59` **Kara 融资 820 万美元种子轮，自建钻石热扩散器产线** — *Unite.AI*
-- `01:43` **Perplexity 在 350 亿美元估值融资轮获 NVIDIA 重磅支持** — *Unite.AI*
-- `18:31` **格蕾丝 X 筹集了超过 700 万欧元的种子前轮融资，以扩大其私人人工智能平台** — *Unite.AI*
+- `21:59` **Irregular 以 15 亿美元估值融资 2 亿美元，扩展 AI 模型测试业务** — *Unite.AI*
+- `21:51` **Sibill 完成 2560 万欧元 B 轮融资，扩展 AI 会计平台** — *Unite.AI*
+- `22:48` **BVIO 融资 2200 万美元种子轮，扩大 Violoop 的生产与交付** — *Unite.AI*
 
 **全部资讯**
 
+- `23:11` **据报道，Nvidia 暂停了向中国的 AI 芯片运输**（原文：Nvidia reportedly pauses AI chip shipments to China） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/)
+  - Nvidia 正在暂停向中国运送一些人工智能芯片，尽管根据美国目前的出口管制法律，技术上允许销售这些芯片。
+- `23:08` **帕兰蒂尔工厂向合格客户提供 Tealium 数据链接**（原文：Palantir Foundry Offers Tealium Data Links to Eligible Customers） — *Unite.AI* · [阅读原文](https://www.unite.ai/palantir-foundry-offers-tealium-data-links-to-eligible-customers/)
+  - 有资格的帕兰蒂尔炼厂客户可以选择将 Tealium 的客户数据基础设施连接到他们的炼厂环境中，在 Zeta Global 和 Palantir Technologies 之间的扩大合作伙伴关系下。2026 年 12 月 15 日的公告将可用的数据连接与单独的计划区分开来让客户调整他们拥有的 AI 模型。Tealium 从企业的客户互动中收集实时信息，包括浏览和购买活动。
+- `23:00` **AI 初创公司 Aesona 融资 620 万美元，试图避免一个「不再有分歧」的世界**（原文：AI startup Aesona raises $6.2M to try to prevent a world where disagreement doesn’t exist） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/15/ai-startup-aesona-raises-6-2m-to-try-and-prevent-a-world-where-disagreement-doesnt-exist/)
+  - 如果问 AI 初创公司 Aesona 的联合创始人兼首席执行官 Ian Huang，当今人工智能最大的问题是什么，他会直言不讳：它正在摧毁人类思想的多样性，而这并非一个好方向。为扭转这一趋势，Aesona 刚刚完成一轮融资。
+- `23:00` **Vicarius 为暂无法修补的漏洞增添 AI 防护**（原文：Vicarius Adds AI Protection for Vulnerabilities That Can’t Be Patched Yet） — *Unite.AI* · [阅读原文](https://www.unite.ai/vicarius-vshieldai-protection-before-patching/)
+  - 某厂商在周二公布一处安全漏洞，而负责该应用的团队要到周末才能让它下线。Vicarius 正是瞄准这一时间差，推出 vShieldAI——对其漏洞管理平台的补充，让团队在等待永久修复方案期间，也能保护部分受影响系统。Vicarius 于 12 月 15 日宣布该功能，并称将于 2027 年 1 月 1 日可用。
+- `23:00` **新数据揭示：科学家究竟如何使用 AI**（原文：How scientists really use AI, according to new data） — *Google Blog* · [阅读原文](https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/)
+  - 谷歌、Google DeepMind 与 MIT FutureTech 的最新研究表明，科学家如何使用 AI 来节省时间并回答新问题。
+- `22:54` **Freebuff 完成 1330 万美元 A 轮融资，加速招聘与营销**（原文：Freebuff Raises $13.3M Series A to Accelerate Hiring and Marketing） — *Unite.AI* · [阅读原文](https://www.unite.ai/freebuff-raises-13-3m-series-a-to-accelerate-hiring-and-marketing/)
+  - Freebuff 已完成由 Standard Capital 领投的 1330 万美元 A 轮融资，计划用这笔资金加快其广告资助型消费 AI 应用的招聘与营销。这家总部位于旧金山的公司于 2026 年 12 月 15 日宣布，该轮融资使其累计融资额达到 1500 万美元，Y Combinator、Vercel 与 Pioneer 也是其投资方。
+- `22:48` **BVIO 融资 2200 万美元种子轮，扩大 Violoop 的生产与交付**（原文：BVIO Raises $22M Seed to Scale Violoop Production and Delivery） — *Unite.AI* · [阅读原文](https://www.unite.ai/bvio-raises-22m-seed-to-scale-violoop-production-and-delivery/)
+  - BVIO Technology 已完成 2200 万美元种子融资，用于扩大 Violoop 的生产与交付。Violoop 是该公司推出的一款巴掌大小的设备，可在现有电脑上跑 AI 任务。BVIO 表示，2026 年 12 月 15 日的这轮融资还将加速其 Personal Agentic Computing 平台的开发——这是一套横跨 AI 模型、软件与专用硬件的架构，让人与智能体能够并肩协作。
+- `22:35` **Halter 完成 2.55 亿美元 F 轮融资，投后估值达 53 亿美元**（原文：US$5.3B Post-Money Valuation Follows Halter’s US$255M Series F Raise） — *Unite.AI* · [阅读原文](https://www.unite.ai/us-5-3b-post-money-valuation-follows-halters-us-255m-series-f-raise/)
+  - Halter 已完成 2.55 亿美元 F 轮融资，投后估值 53 亿美元。这家总部位于奥克兰的公司于 2026 年 12 月 15 日宣布，这笔资金将加速产品开发并支持国际扩张。Blackbird 领投，ICONIQ 与 DST Global 作为新投资方加入，Skip Capital、BOND、Founders Fund 与 Icehouse Ventures 亦参与其中。
+- `22:30` **谷歌研究：AI 使用覆盖大多数工作，但程度仍较浅**（原文：Google Study Finds AI Use Spans Most Jobs but Remains Shallow） — *Unite.AI* · [阅读原文](https://www.unite.ai/google-study-finds-ai-use-spans-most-jobs-but-remains-shallow/)
+  - 根据谷歌 2026 年 12 月 15 日发布的 ATLAS 2.0 分析（基于 6000 万条去标识化交互），对话式 AI 已渗透到占全球就业 90% 以上的职业，但工作场景中的使用仍集中在一小组共性活动上。其结果是「广泛覆盖而非整体改变」：AI 出现在大多数工作中，却很少占据工作的大部分内容。
+- `22:19` **群核科技把真实世界空间变成机器人训练环境**（原文：Manycore Tech Turns Real-World Spaces Into Robot Training Environments） — *Unite.AI* · [阅读原文](https://www.unite.ai/manycore-tech-turns-real-world-spaces-into-robot-training-environments/)
+  - 群核科技（Manycore Tech）推出基础设施，可把在物理空间采集的数据转化为用于机器人训练的交互式仿真。该公司于 2026 年 12 月 15 日在杭州举办的年度空间智能峰会上发布了基于 SpatialVerse 的系统。其重建与资产生成工作流旨在减少人工 3D 建模，同时提供任务设计、机器人策略训练等工具。
+- `22:17` **Ice Miller 选定 Harvey，在全所推广法律 AI**（原文：Ice Miller Selects Harvey for Firmwide Legal AI Rollout） — *Unite.AI* · [阅读原文](https://www.unite.ai/ice-miller-selects-harvey-for-firmwide-legal-ai-rollout/)
+  - Ice Miller 在覆盖四个业务领域的试点与评估后，选定 Harvey 供全所使用，将这一法律 AI 平台纳入该律所已批准使用的 AI 工具组合。2026 年 12 月 15 日的决定标志着该系统从评估阶段走出，律所希望在保留律师复核与验证的前提下，加快处理复杂信息的工作。评估涵盖公司业务、诉讼等领域。
+- `22:04` **AI 初创公司 Kaldune 推出 Laura，交付完工的专业服务成果**（原文：AI startup Kaldune launches Laura to deliver finished professional services work） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/15/ai-startup-kaldune-launches-laura-to-deliver-finished-professional-services-work/)
+  - AI 初创公司 Kaldune 今日推出 Laura——一位 AI 创意总监，与一支专家智能体团队协作，为任何规模的企业交付完工的专业服务成果。客户只需用通俗语言描述需求，Laura 的团队便会从头到尾完成工作。
+- `22:04` **圣母大学训练 AI，更早识别针对运动员的言语攻击**（原文：Notre Dame Trains AI to Flag Abuse Against Athletes Earlier） — *Unite.AI* · [阅读原文](https://www.unite.ai/notre-dame-trains-ai-to-flag-abuse-against-athletes-earlier/)
+  - 圣母大学于 2026 年 12 月 15 日表示，该校研究人员正在训练 AI 模型，以更早识别针对运动员的攻击性言论，包括隐藏在隐语中的敌意。该平台仍在开发中；在运动员看到有害帖子前对其进行过滤的服务，目前仍属较长期的设想，而非已可用工具。圣母大学 Lucy 家族捐赠讲席教授 Nitesh Chawla 参与了该项目。
+- `22:00` **Grip Robotics 融资 300 万美元，开发从有机废物中分拣塑料的 AI 机器人**（原文：Grip Robotics raises $3M for AI-powered robots that pull plastic out of organic waste） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/15/grip-robotics-raises-3m-for-ai-powered-robots-that-pull-plastic-out-of-organic-waste/)
+  - 废物分拣机器人初创公司 Grip Robotics Sàrl 今日宣布完成 300 万美元新融资。该公司制造的 AI 驱动机器人，可从有机废物中把塑料污染物分拣出来。
+- `22:00` **几近倒闭后，Freebuff 获 1330 万美元资金重获新生**（原文：After almost folding, Freebuff gets a second lease of life with $13.3M in funding） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/15/after-almost-folding-freebuff-gets-a-second-lease-of-life-with-13-3m-in-funding/)
+  - 如今仍在自己写代码的开发者已寥寥无几。随着 Claude Code 与 Cursor 等 AI 编程工具的出现，大多数开发者干脆用「氛围编程」（vibe coding）来完成应用。
+- `22:00` **Freebuff 融资 1500 万美元，押注广告可为免费 AI 工具买单**（原文：Freebuff raises $15M as it bets ads can pay for free AI tools） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/)
+  - 这家获 Y Combinator 支持的初创公司称，其拥有 100 万用户，年经常性收入达 750 万美元。
+- `22:00` **Canva 将 22 个图像、视频与音频模型引入 Dream Lab**（原文：Canva Brings 22 Image, Video and Audio Models Into Dream Lab） — *Unite.AI* · [阅读原文](https://www.unite.ai/canva-dream-lab-22-image-video-audio-ai-models/)
+  - Canva 正重新推出 Dream Lab，把 22 个图像、视频与音频模型整合进同一个工作区。创作者可让 Kling、Seedance 与 MiniMax 处理同一个镜头、对比结果，并直接在 Canva 的视频编辑器中打开想要的成片。此前 Canva 往往是团队为别处制作的素材做收尾的地方，而 Dream Lab 让他们也有理由从这里开始创作。当第一条成片就是关键时，这种转变尤为重要。
+- `22:00` **Cyolo 发现五分之一的在野利用漏洞已公开至少一年**（原文：Cyolo Finds One in Five Exploited Flaws Had Been Public for at Least a Year） — *Unite.AI* · [阅读原文](https://www.unite.ai/cyolo-industrial-cybersecurity-patching-paradox-cisa/)
+  - Cyolo 发现，被列入 CISA 已知利用漏洞清单的漏洞中，有五分之一在列入清单前至少已公开披露一年。对只能在计划停机期间打补丁的工厂而言，这意味着即便新漏洞不断出现，也应把老漏洞继续留在优先处理清单上。
+- `22:00` **云存储漏洞让 AI 团队重新审视补丁责任归属**（原文：Cloud Storage Flaw Puts Patch Ownership in Focus for AI Teams） — *Unite.AI* · [阅读原文](https://www.unite.ai/cloud-object-storage-security-act-research/)
+  - Act Security 称其在 30 多种对象存储实现中发现一处漏洞。本文梳理了 AI 团队应向其供应商或维护者核实哪些事项。
+- `22:00` **Aurascape 融资 5500 万美元，统一 AI 应用与智能体的安全能力**（原文：Aurascape Raises $55 Million to Unify Security for AI Apps and Agents） — *Unite.AI* · [阅读原文](https://www.unite.ai/aurascape-55-million-series-b-ai-agent-security/)
+  - Aurascape 的 B 轮融资支持一个将设备、网络与云端管控统一到同一策略之下的平台，面向 AI 应用与智能体提供安全防护。
+- `22:00` **FaceSign 融资 370 万美元，为高风险交易引入人工核验**（原文：FaceSign Raises $3.7 Million to Add Human Checks to High-Risk Transactions） — *Unite.AI* · [阅读原文](https://www.unite.ai/facesign-raises-3-7-million-human-checks-high-risk-transactions/)
+  - FaceSign 表示，其 370 万美元种子轮融资将用于在高风险数字交易中引入人工审批核验机制。
+- `22:00` **2027 年电信 AI：网络将在客户察觉之前修复更多故障**（原文：Telecom AI in 2027: Networks Will Repair More Faults Before Customers Notice） — *Unite.AI* · [阅读原文](https://www.unite.ai/telecom-ai-in-2027-networks-will-repair-more-faults-before-customers-notice/)
+  - 最好的网络修复，或许是客户从未察觉的那一次。要做到这一点，仅检测异常还不够：运营商必须理解成因、选择处置动作，并避免在别处引发新问题。这一链条往往横跨多代供应商的设备与软件。到 2027 年，电信 AI 将越来越多地以这整个闭环来衡量。
+- `22:00` **从 6000 万次 AI 交互中我们学到的 3 件事**（原文：3 things we learned from 60 million AI interactions） — *Google Blog* · [阅读原文](https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/)
+  - AI 如今已触及近五分之四的职业，但九成对话发生在工作场景之外。以下是我们最新的 ATLAS 数据揭示的其他发现。
+- `21:59` **Irregular 以 15 亿美元估值融资 2 亿美元，扩展 AI 模型测试业务**（原文：Irregular Raises $200M at $1.5B Valuation to Expand AI Model Testing） — *Unite.AI* · [阅读原文](https://www.unite.ai/irregular-raises-200m-at-1-5b-valuation-to-expand-ai-model-testing/)
+  - Irregular 已融资 2 亿美元，估值达 15 亿美元，用于扩展其 AI 模型测试业务。Greenoaks 领投了 2026 年 12 月 15 日宣布的这轮融资，Thrive Capital、红杉资本（Sequoia）与 Redpoint Ventures 亦参与其中。这家总部位于特拉维夫的公司计划把目前约 60 人的团队扩大，并改进其测试环境及其他 AI 训练基础设施。
+- `21:51` **Sibill 完成 2560 万欧元 B 轮融资，扩展 AI 会计平台**（原文：Sibill Raises €25.6M Series B to Expand AI Accounting Platform） — *Unite.AI* · [阅读原文](https://www.unite.ai/sibill-raises-25-6m-series-b-to-expand-ai-accounting-platform/)
+  - Sibill 已完成 2560 万欧元 B 轮融资，用于扩展其面向中小企业（SME）与会计师事务所的 AI 会计与财务管理平台，把新资金投入更深度的自动化与产品开发。联合领投方 CDP Venture Capital SGR 于 2026 年 12 月 15 日宣布该轮融资，通过其 Large Ventures 基金与总部位于马德里的 Kfund 共同投资，现有投资方 Creandum 与…
+- `21:49` **企业应如何应对 12 月的密码学警告**（原文：What Businesses Should Do About the December Cryptography Warnings） — *Unite.AI* · [阅读原文](https://www.unite.ai/post-quantum-cryptography-migration-planning/)
+  - 12 月的密码学警告既不必引发恐慌，也不应让人掉以轻心，但它确实给企业领导者一个加快加密升级规划的理由。从何入手？从需要长期保密的信息，以及改造耗时最长的系统开始。这能让团队有时间核实每项升级究竟保护了什么，并在正式上线前演练如何回滚。
+- `21:39` **Wipfli 将建筑行业 AI 智能体带给美国 Sage Intacct 用户**（原文：Wipfli Brings Construction AI Agent to U.S. Sage Intacct Users） — *Unite.AI* · [阅读原文](https://www.unite.ai/wipfli-brings-construction-ai-agent-to-u-s-sage-intacct-users/)
+  - 使用 Sage Intacct 的建筑公司现在可通过 Wipfli 的 Job Insights Agent，用自然语言查询实际成本、挣值与项目财务健康状况。Wipfli 于 2026 年 12 月 15 日宣布，该 AI 智能体已在美国 Sage Agent Marketplace 上架，通过 Sage Copilot 在 Sage Intacct 内运行…
+- `21:29` **Salt Labs 绕过 20 个大品牌的对话安全护栏**（原文：Salt Labs Bypasses Conversational Guardrails at 20 Major Brands） — *Unite.AI* · [阅读原文](https://www.unite.ai/salt-labs-bypasses-conversational-guardrails-at-20-major-brands/)
+  - Salt Labs 在 2026 年 12 月 15 日发布的研究中表示，在为期七天的挑战中，其测试的 20 个公开可访问的大品牌聊天机器人全部可被诱导偏离预设角色。没有一个机器人泄露个人或敏感信息，也未允许任何潜在恶意操作，但研究人员获取了系统提示词与内部智能体指令，并将这些机器人用于通用模型交互。
+- `21:26` **Creatio 推出面向企业软件交付的 AI 加速器**（原文：Creatio Introduces AI Accelerator for Enterprise Software Delivery） — *Unite.AI* · [阅读原文](https://www.unite.ai/creatio-introduces-ai-accelerator-for-enterprise-software-delivery/)
+  - Creatio 客户可借助新的 AI Accelerator 把业务文档转化为可运行的应用程序，由专门的 AI 智能体承担交付工作，而由人来把控关键决策。该产品于 2026 年 12 月 15 日作为公司 Winter 2027 版本的一部分推出，为独立产品，通过 Creatio 销售团队销售，覆盖企业软件全生命周期。
+- `21:15` **Oversight 让支出审计 AI 智能体正式可用**（原文：Oversight Makes Spend-Audit AI Agents Generally Available） — *Unite.AI* · [阅读原文](https://www.unite.ai/oversight-makes-spend-audit-ai-agents-generally-available/)
+  - Oversight 于 2026 年 12 月 15 日宣布其 Actions AI 智能体正式商用（GA），新老客户均可将该产品作为附加授权能力引入。据正式可用公告，在受支持的工作流内，该软件可将被标记的支出异常依次完成证据收集与授权跟进，然后予以解决或上报，而由财务团队始终掌握重要决策的控制权。
+- `21:13` **Claude Enterprise 上线自动模型路由器，可在 Haiku、Sonnet 与 Opus 之间选择**（原文：Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus） — *The Decoder* · [阅读原文](https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/)
+  - Claude Enterprise 客户现在可以让自动路由器为每次对话选择合适的模型来处理。
 - `21:00` **独家：Creatio 引入 AI 智能体，加速企业软件实施**（原文：Exclusive: Creatio enlists AI agents to accelerate enterprise software implementations） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/15/exclusive-creatio-enlists-ai-agents-to-accelerate-enterprise-software-implementations/)
   - Creatio Inc. 是一家基于低代码／无代码开发理念打造客户关系管理与工作流自动化平台的厂商，该公司今日推出一组人工智能智能体，旨在自动化企业软件实施过程中的大部分工作。
 - `21:00` **中国初创公司打造 AI 微型模型，面向 2G 手机与小型机器人**（原文：Chinese Startup Builds AI Micro-Models for 2G Phones, Small Robots） — *IEEE Spectrum AI* · [阅读原文](https://spectrum.ieee.org/tiny-ai-models-china-startup)
   - 据移动通信行业组织 GSM 协会估算，2025 年仍有 34 亿人无法使用移动互联网。其中许多人生活在低收入国家，在那里，一部入门级手机的花费可能高达某些人月收入的 44%。斯坦福大学工程学院副院长 Thomas Kenny 表示，对这些人而言，首个能运行 AI 模型的设备不会是售价 1000 美元的手机——用药提醒、导航之类的大多数日常任务并不需要大型 AI 模型，廉价而有限的硬件即可胜任。
+- `21:00` **监测数据漂移的生产模式，使用明显和简单的学习：报告可以告诉你什么，不能告诉你什么**（原文：Monitoring a Production Model for Data Drift with Evidently and scikit-learn: What the Report Can and Can’t Tell You） — *ML Mastery* · [阅读原文](https://machinelearningmastery.com/monitoring-a-production-ml-model-for-data-drift-with-evidently-and-scikit-learn/)
+  - 表 1 是显示器可以产生的每个结果的读数顺序，包括那些不漂移的结果。
+- `20:56` **DEXIS 计划在 FDA 批准后为 DTX 工作室提供全景牙科 AI**（原文：DEXIS Plans Panoramic Dental AI for DTX Studio After FDA Clearance） — *Unite.AI* · [阅读原文](https://www.unite.ai/dexis-plans-panoramic-dental-ai-for-dtx-studio-after-fda-clearance/)
+  - DEXIS 正在扩展其牙科成像 AI 到临床医生全景 X 射线，使用识别牙和数码工具，细分解剖，并在 DTX 工作室检测现有的恢复。该公司于 2026 年 12 月 15 日宣布了 Panoramic AI Findings，并预计将在 2027 年初推出下一个 DTX 工作室临床更新。计划的工具旨在支持图像审查，文档化和患者沟通。
 - `20:51` **据 FT 报道，英伟达给予亚马逊 364 天账期支付 AI GPU 款项**（原文：NVIDIA Gave Amazon 364 Days to Pay for AI GPUs, FT Reports） — *Unite.AI* · [阅读原文](https://www.unite.ai/nvidia-gave-amazon-364-days-to-pay-for-ai-gpus-ft-reports/)
   - 据《金融时报》2026 年 12 月 15 日报道（路透社转载），援引多位知情人士消息，亚马逊依据 2026 年初签署的一份合同，获得长达 364 天的账期，以支付价值数百亿美元的英伟达最先进 AI GPU。根据另一项安排，Meta 获得了 90 天账期。FT 表示，这些合同仍允许英伟达将芯片销售计入 2026 日历年营收，尽管相应的现金回款被延后。
 - `20:41` **英国 CMA 要求 WhatsApp 允许其他 AI 智能体，此前其封禁了 Instinct**（原文：UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/)
@@ -115,6 +181,8 @@
   - 企业学习管理系统提供商 360Learning SA 今天宣布，它已以未公布的资金收购巴黎培训管理初创公司 Simbel SAS。成立于 2021 年，Simbel 提供了人工智能原生培训管理系统，旨在处理亲身企业培训背后的管理。
 - `14:56` **它将在新兴市场的新智能手机上预装 Gemini**（原文：Itel to Preload Gemini on New Smartphones for Emerging Markets） — *Unite.AI* · [阅读原文](https://www.unite.ai/itel-to-preload-gemini-on-new-smartphones-for-emerging-markets/)
   - 它的新智能手机将配备预装的 Google Gemini 应用程序，让新兴市场的首次购买者从首个开关即可访问人工智能助理，而不需要单独下载或设置。它的 2026 年 12 月 14 日公告涵盖了即将到来的手机，并将 Gemini 视为平价手机上的日常工具，而不是仅为高端功能。它在 2025 年扩展到 80 多个新兴市场，并排名为 No。
+- `14:00` **人工智能使用正在加快，公司之间的差距也在加快**（原文：AI use is accelerating. So is the gap between companies.） — *OpenAI* · [阅读原文](https://openai.com/index/enterprise-ai-in-2027)
+  - 2026 年，企业人工智能使用量翻了一番，智能体遍布各行业。看看边界公司如何与人工智能合作，以及如何在 2027 年为智能体企业做好准备。
 - `13:58` **可爱的添加数据用于人工智能构建应用程序的工作空间部署**（原文：Lovable Adds Databricks Workspace Deployment for AI-Built Apps） — *Unite.AI* · [阅读原文](https://www.unite.ai/lovable-adds-databricks-workspace-deployment-for-ai-built-apps/)
   - 在 Lovables 商业和企业计划的客户现在可以将使用 Lovables 人工智能构建的应用程序作为 Databricks 应用程序发布，这些应用程序在自己的 Databricks 工作空间内运行。Lovables2026 年 12 月 14 日公告增加了部署到现有的数据连接，允许团队在现有的 Unity Catalog 许可模式下分发现场仪表板和内部工具。
 - `12:13` **亚博机器人公司开放了 OmniCore 机器人到 AI 控制和模型培训**（原文：ABB Robotics Opens OmniCore Robots to AI Control and Model Training） — *Unite.AI* · [阅读原文](https://www.unite.ai/abb-robotics-opens-omnicore-robots-to-ai-control-and-model-training/)
@@ -6464,35 +6532,24 @@
 - `00:04` **只有重量量化**（原文：Weight-Only Quantization） — *ML Mastery* · [阅读原文](https://machinelearningmastery.com/weight-only-quantization/)
   - 这篇文章的概述分为五部分；它们是：• 非对称的亲密定量化 • PyTorch 的训练后定量化 • GPTQ 和 AWQ • GGUF 的模型定量化 • 重量仅定量化的评估注：本文中的代码示例使用 TorchAO，需要 CUDA 支持的 PyTorch 安装。
 
-## 2026-11-14（周六）· 1 条
-
-**当日要点**
-
-- `23:00` **解雇 Sam Altman 的 OpenAI 董事会成员说，我们仍然不能信任 AI 首席执行官** — *The Verge*
-
-**全部资讯**
-
-- `23:00` **解雇 Sam Altman 的 OpenAI 董事会成员说，我们仍然不能信任 AI 首席执行官**（原文：The OpenAI board member who fired Sam Altman says we still can’t trust AI CEOs） — *The Verge* · [阅读原文](https://www.theverge.com/podcast/1032907/helen-toner-openai-cset-ai-safety-policy-interview)
-  - 今天，我和乔治敦大学安全和新兴技术中心执行董事 Helen Toner 交谈。这一集是我们关于 AI 在现实生活中的系列的第二部分。赫伦是人工智能安全和政策界的知名人物，虽然她也许最为知名的是她曾担任 OpenAI 董事会的成员，当时她是投票解雇 Sam Altman 的四名董事会成员之一。这次事件，现在有时被称为 the blip，结束了 Sam 作为首席执行官回来，赫伦辞职，以及新的董事会。
-
 ## 信源分布
 
-- *Unite.AI* 1490 条 `████████████████████`
-- *SiliconANGLE* 315 条 `████`
-- *TechCrunch* 261 条 `████`
-- *The Decoder* 235 条 `███`
-- *The Verge* 153 条 `██`
+- *Unite.AI* 1513 条 `████████████████████`
+- *SiliconANGLE* 319 条 `████`
+- *TechCrunch* 263 条 `███`
+- *The Decoder* 236 条 `███`
+- *The Verge* 152 条 `██`
 - *Wired* 82 条 `█`
 - *InfoQ AI* 82 条 `█`
 - *Marktechpost* 80 条 `█`
-- *OpenAI* 77 条 `█`
+- *OpenAI* 78 条 `█`
 - *Simon Willison* 59 条 `█`
 - *Ars Technica* 47 条 `█`
-- *ML Mastery* 32 条 `█`
+- *ML Mastery* 33 条 `█`
 - *NVIDIA Blog* 30 条 `█`
 - *MIT News AI* 29 条 `█`
 - *MIT Tech Review* 28 条 `█`
 - *IEEE Spectrum AI* 25 条 `█`
-- *Google Blog* 21 条 `█`
+- *Google Blog* 23 条 `█`
 - *Google DeepMind* 11 条 `█`
 
