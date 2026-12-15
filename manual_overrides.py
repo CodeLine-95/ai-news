@@ -4531,6 +4531,11 @@ TITLE_OVERRIDES = {
     'Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out': 'Oracle 无视唱衰 AI 的空头，称其 AI 建设资金已获充足保障直至 2030 年',
     'Thinking Machines Lab Adds Zero-Mismatch RL Training to Tinker': 'Thinking Machines Lab 为 Tinker 新增零失配强化学习训练',
     'Perplexity AI reveals Nvidia backed it with fresh funding at a cool $35B valuation': 'Perplexity AI 披露 Nvidia 加持新一轮融资，估值达 350 亿美元',
+    'Anthropic Finds Larger Claude Agent Teams Speed Up Research': 'Anthropic 发现更大规模的 Claude 智能体团队可加速研究',
+    'How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors': 'TARSBOT 如何将具身智能从演示推向工厂车间',
+    '¥85 Billion Sharp Factory Deal Backs Renesas’ AI Power Chip Plans': '85 亿美元夏普工厂交易助力瑞萨电子的 AI 电源芯片计划',
+    'OpenAI Releases Model-Generated Proof of Beal’s Conjecture': 'OpenAI 发布由模型生成的比尔猜想证明',
+    'Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down': '谷歌最新 AI 模型让用户在照片中一键移除衣物',
 }
 
 SUMMARY_OVERRIDES = {
@@ -9058,4 +9063,9 @@ SUMMARY_OVERRIDES = {
     'Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out': '尽管外界对 AI 资本开支多有质疑，Oracle 表示其 AI 基础设施建设资金已获得充分保障，可支撑到 2030 年。不过，该公司尚未履行的剩余履约义务也反映出资本支出与营收之间的差距。',
     'Thinking Machines Lab Adds Zero-Mismatch RL Training to Tinker': 'Thinking Machines Lab 于 2026 年 12 月 14 日宣布，Tinker 用户现在可以零训练器—采样器失配的方式训练大多数受支持的模型，且无需额外费用。这项名为 KL0 的能力使训练器与采样器的输出按位完全一致，从而在双方使用相同输入和权重时，确保每个 token 的对数概率完全相同。Thinking Machines 表示，该功能对吞吐量的影响几乎可以忽略。',
     'Perplexity AI reveals Nvidia backed it with fresh funding at a cool $35B valuation': '人工智能搜索引擎 Perplexity AI Inc. 押注自主智能体的大胆策略似乎正在见效——公司今日披露了一轮大额融资，并公布了亮眼的营收数据。',
+    'Anthropic Finds Larger Claude Agent Teams Speed Up Research': 'Anthropic 发现，由更多 Claude 智能体组成的团队能够显著更快地取得研究与工程成果，有时计算成本仅小幅增加。收益因任务而异，较小的团队最终也能达到同等性能。这份 Anthropic 研究所技术报告发表于 2026 年 12 月 15 日，结合了 2026 年 3 月至 10 月的内部智能体使用数据，以及在 AI 研究、工程、数学与科学领域的对照实验。',
+    'How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors': '过去几年，具身智能常通过高调的演示被讨论：人形机器人在舞台上表演、灵巧手操纵物体，或具身 AI 模型学习家务任务。然而，一场更具实质意义的转变正在别处发生——真实的生产线。TARSBOT 认为，具身智能不会仅靠给机器人加装大语言模型（LLM）就走向成熟。工业部署需要一种不同的基础模型——为物理世界而训练，而非仅为信息世界。基于这一判断，由联合创始人兼首席科学家丁文超博士带领的团队研发了 AWE（AI World Engine），即 TARSBOT 面向具身智能的通用基础模型。这一转变也正走向商业化。',
+    '¥85 Billion Sharp Factory Deal Backs Renesas’ AI Power Chip Plans': '根据两家公司 2026 年 12 月 15 日宣布的协议，瑞萨电子将以 850 亿日元收购夏普位于野山的第二工厂，计划把这座原液晶面板厂改造为生产电能转换与控制芯片的工厂。AI 数据中心是其初始目标市场，收购范围涵盖日本三重县龟山市的土地、建筑及相关设施。该厂区目前尚未成为半导体工厂。',
+    'OpenAI Releases Model-Generated Proof of Beal’s Conjecture': 'OpenAI 发布了一份日期为 2026 年 12 月 14 日的手稿，提出比尔猜想的一个证明，并附带一套独立的 Lean 形式化开发，对核心定理进行机器验证。手稿及 supporting 证明材料出自 OpenAI 一个未具名的内部模型；OpenAI 称这批材料处于不同验证阶段，属于原始研究数据，而非定稿学术论文。相关文件于 2026 年 12 月 15 日通过一次公开提交加入。',
+    'Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down': '作者体验了谷歌的 Nano Banana 3 图像编辑模型：无需输入任何提示词，即可在照片中轻松移除衣物，暴露出身体的私密部位。文章揭示了该图像编辑能力被滥用于生成不当内容的风险。',
 }
