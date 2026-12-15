@@ -1,17 +1,17 @@
 # AI 领域重点资讯摘要
 
-> 共 **3019** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-15 12:01**
+> 共 **3020** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-15 15:00**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3019/3019 条英文，另有 0 条中文原文）；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3020/3020 条英文，另有 0 条中文原文）；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 477 · **融资** 307 · **大模型** 266 · **NVIDIA** 209 · **OpenAI** 192 · **Anthropic** 181 · **Google** 174 · **芯片** 114
+**AI Agent** 476 · **融资** 307 · **大模型** 267 · **NVIDIA** 209 · **OpenAI** 192 · **Anthropic** 181 · **Google** 174 · **芯片** 114
 
 
-## 2026-12-15（周二）· 60 条
+## 2026-12-15（周二）· 63 条
 
 **当日要点**
 
@@ -21,6 +21,12 @@
 
 **全部资讯**
 
+- `15:00` **360Learning 收购了 Simbel，以自动化个人培训的管理**（原文：360Learning acquires Simbel to automate the administration of in-person training） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/15/360learning-acquires-simbel-to-automate-the-administration-of-in-person-training/)
+  - 企业学习管理系统提供商 360Learning SA 今天宣布，它已以未公布的资金收购巴黎培训管理初创公司 Simbel SAS。成立于 2021 年，Simbel 提供了人工智能原生培训管理系统，旨在处理亲身企业培训背后的管理。
+- `13:58` **可爱的添加数据用于人工智能构建应用程序的工作空间部署**（原文：Lovable Adds Databricks Workspace Deployment for AI-Built Apps） — *Unite.AI* · [阅读原文](https://www.unite.ai/lovable-adds-databricks-workspace-deployment-for-ai-built-apps/)
+  - 在 Lovables 商业和企业计划的客户现在可以将使用 Lovables 人工智能构建的应用程序作为 Databricks 应用程序发布，这些应用程序在自己的 Databricks 工作空间内运行。Lovables2026 年 12 月 14 日公告增加了部署到现有的数据连接，允许团队在现有的 Unity Catalog 许可模式下分发现场仪表板和内部工具。
+- `12:13` **亚博机器人公司开放了 OmniCore 机器人到 AI 控制和模型培训**（原文：ABB Robotics Opens OmniCore Robots to AI Control and Model Training） — *Unite.AI* · [阅读原文](https://www.unite.ai/abb-robotics-opens-omnicore-robots-to-ai-control-and-model-training/)
+  - ABB 机器人公司推出了 OmniCore RobotDriver，这是一家客户端库，允许外部软件控制支持 OmniCore 的工业机器人和机器人，并记录人工智能模型训练的运动数据。该产品于 2026 年 12 月 15 日在苏黎世宣布，为物理人工智能开发人员提供原生 C++和 Python 接口以及官方 ROS2 驱动程序，机器人控制器继续执行运动并提供工业控制功能。
 - `09:34` **Perplexity AI 披露 Nvidia 加持新一轮融资，估值达 350 亿美元**（原文：Perplexity AI reveals Nvidia backed it with fresh funding at a cool $35B valuation） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/14/perplexity-ai-reveals-nvidia-backed-it-with-fresh-funding-at-a-cool-35b-valuation/)
   - 人工智能搜索引擎 Perplexity AI Inc. 押注自主智能体的大胆策略似乎正在见效——公司今日披露了一轮大额融资，并公布了亮眼的营收数据。
 - `09:14` **Thinking Machines Lab 为 Tinker 新增零失配强化学习训练**（原文：Thinking Machines Lab Adds Zero-Mismatch RL Training to Tinker） — *Unite.AI* · [阅读原文](https://www.unite.ai/thinking-machines-lab-adds-zero-mismatch-rl-training-to-tinker/)
@@ -6366,7 +6372,7 @@
 - `00:04` **只有重量量化**（原文：Weight-Only Quantization） — *ML Mastery* · [阅读原文](https://machinelearningmastery.com/weight-only-quantization/)
   - 这篇文章的概述分为五部分；它们是：• 非对称的亲密定量化 • PyTorch 的训练后定量化 • GPTQ 和 AWQ • GGUF 的模型定量化 • 重量仅定量化的评估注：本文中的代码示例使用 TorchAO，需要 CUDA 支持的 PyTorch 安装。
 
-## 2026-11-14（周六）· 12 条
+## 2026-11-14（周六）· 10 条
 
 **当日要点**
 
@@ -6396,21 +6402,17 @@
   - 斯坦福研究人员发布了 Memorilla，这是一款为 LLMs 提供开源内存系统。Memorilla 内存系统阅读了整个文档集合，并只交给了一个结的 LLM16 个内存 token。在 FactKG 上，一个结的 Qwen 3-8B 与 Memorilla 获得了 84.33%的分数，而每个文档都在文本中获得了 80.43%的分数。它用了 108 倍少的文档 token。
 - `17:45` **跑道的开源 Praxis-1 将视频 AI 转化为机器人控制器**（原文：Runway's open-source Praxis-1 turns video AI into a robot controller） — *The Decoder* · [阅读原文](https://the-decoder.com/runways-open-source-praxis-1-turns-video-ai-into-a-robot-controller/)
   - 跑道在 Apache 2.0 许可证下发布了其机器人模型 Praxis-1，其开放权重和源代码。该模型利用视频训练的知识来控制机器人，并在 Nvidia 的 RoboLab-120 基准上领先世界行动模型类别。它还不能独自计划复杂的行动序列。
-- `14:38` **维尔塞发布了 UI SDK:AI 编码智能体的 50 多个 UI 行为**（原文：Vercel Releases UI SDK: 50+ UI Behaviors for AI Coding Agents） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/11/13/vercel-ui-sdk-agent-ui-behaviors/)
-  - Vercel 实验室发布了 UI SDK，这是一个为编码智能体构建的开源贝塔界面行为库。Vercel UI SDK 是一个无头的库，它运送行为，而不是完成的组件。智能体将这些行为结合到 React，Vue，Svelte，Solid 和 Web Components 的可访问组件中。您可以通过我们的 GPULeaderboard.com Chrome 扩展查看部署选项和规格。
-- `14:37` **开源文档 DB 1.0 达到通用可用性**（原文：Open Source DocumentDB 1.0 Reaches General Availability） — *InfoQ AI* · [阅读原文](https://www.infoq.com/news/2026/11/mongodb-compatible-documentdb/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering)
-  - 文档 DB 1.0 是第一个开源，MIT 授权的文档数据库，基于 PostgreSQL 构建，兼容 MongoDB 线程协议的首个公开版本。大多数 MongoDB 驱动程序，工具和查询都没有变化。
 
 ## 信源分布
 
-- *Unite.AI* 1463 条 `████████████████████`
-- *SiliconANGLE* 312 条 `████`
+- *Unite.AI* 1465 条 `████████████████████`
+- *SiliconANGLE* 313 条 `████`
 - *TechCrunch* 258 条 `████`
 - *The Decoder* 233 条 `███`
 - *The Verge* 152 条 `██`
 - *Wired* 83 条 `█`
-- *InfoQ AI* 82 条 `█`
-- *Marktechpost* 80 条 `█`
+- *InfoQ AI* 81 条 `█`
+- *Marktechpost* 79 条 `█`
 - *OpenAI* 77 条 `█`
 - *Simon Willison* 59 条 `█`
 - *Ars Technica* 47 条 `█`
