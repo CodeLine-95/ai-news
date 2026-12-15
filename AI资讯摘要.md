@@ -1,28 +1,64 @@
 # AI 领域重点资讯摘要
 
-> 共 **3033** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-15 17:06**
+> 共 **3044** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-15 20:01**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3033/3033 条英文，另有 0 条中文原文）；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3044/3044 条英文，另有 0 条中文原文）；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 478 · **融资** 309 · **大模型** 267 · **NVIDIA** 210 · **OpenAI** 192 · **Anthropic** 182 · **Google** 175 · **芯片** 116
+**AI Agent** 482 · **融资** 311 · **大模型** 267 · **NVIDIA** 211 · **OpenAI** 193 · **Anthropic** 183 · **Google** 176 · **芯片** 118
 
 
-## 2026-12-15（周二）· 76 条
+## 2026-12-15（周二）· 94 条
 
 **当日要点**
 
 - `01:59` **Kara 融资 820 万美元种子轮，自建钻石热扩散器产线** — *Unite.AI*
 - `01:43` **Perplexity 在 350 亿美元估值融资轮获 NVIDIA 重磅支持** — *Unite.AI*
-- `04:41` **Perplexity 以 350 亿美元估值融资，Nvidia 参与投资** — *TechCrunch*
+- `18:31` **格蕾丝 X 筹集了超过 700 万欧元的种子前轮融资，以扩大其私人人工智能平台** — *Unite.AI*
 
 **全部资讯**
 
-- `17:00` **塔尔斯波特如何将体现的 AI 从示威活动转移到工厂楼层**（原文：How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors） — *IEEE Spectrum AI* · [阅读原文](https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots)
-  - 在过去几年里，具身智能的常常被讨论的都是通过高调演示：在舞台上表演的人类型的机器人，巧妙的手操纵物体，或体现的人工智能模型学习家庭任务。然而，现在其他地方正在进行更有意义的转型：在实际生产线上。TARSBOT 认为，体内智能不会仅仅通过将一个大型语言模型（LLM）附加到机器人上而成长。工业部署需要一种不同的基础模型，训练用于物理世界，而不仅仅是信息世界。基于这种信念，由 Dr。
+- `19:55` **厚重的工厂手册总是过时，如今 AI 只需通过头戴摄像头观察工人**（原文：Thick factory manuals were always out of date, so now AI just watches workers through head-mounted cameras） — *The Decoder* · [阅读原文](https://the-decoder.com/thick-factory-manuals-were-always-out-of-date-so-now-ai-just-watches-workers-through-head-mounted-cameras/)
+  - Squint 等 AI 初创公司能在几分钟内把资深工厂工人的操作录像转化为交互式培训指南，解决制造商多年难题。在通风设备制造商 Nailor Industries，仅靠 AI 指导的生产流程调整就把日产量从 35 台提升到 60 台。与此同时，特斯拉与 Figure 已在专门收集此类数据用于训练人形机器人。
+- `19:45` **Perplexity 称，强弱模型搭配在智能体任务上胜过自动模型路由器**（原文：Perplexity says pairing a strong AI with a cheap one beats automatic model routers on agent tasks） — *The Decoder* · [阅读原文](https://the-decoder.com/perplexity-says-pairing-a-strong-ai-with-a-cheap-one-beats-automatic-model-routers-on-agent-tasks/)
+  - Perplexity 表示，在智能体任务中，让强大模型把子任务分派给更廉价模型的组合，表现优于两种自动模型路由器。
+- `19:45` **SLF 在整个专业网络全面采用 Harvey 法律 AI**（原文：SLF Adopts Harvey Legal AI Across Its Entire Professional Network） — *Unite.AI* · [阅读原文](https://www.unite.ai/slf-adopts-harvey-legal-ai-across-its-entire-professional-network/)
+  - 意大利税务律所 SLF – Studio Legale e Fiscale 与同一网络内的 SLF Advisory，正在整个 SLF 网络部署 Harvey 法律 AI 平台，把税务咨询、税务诉讼、税务控制框架与顾问工作整合到同一环境。Harvey 于 2026 年 12 月 15 日宣布，此次采用源于一次联合试点，意在重构流程与组织结构，而非简单增加一款应用。
+- `19:42` **邵舒伟在英伟达芯片指控后辞任 Lettall 董事长**（原文：Shuwei Shao Resigns as Lettall Chairman After Nvidia Chip Indictment） — *Unite.AI* · [阅读原文](https://www.unite.ai/shuwei-shao-resigns-as-lettall-chairman-after-nvidia-chip-indictment/)
+  - 根据 2026 年 12 月 15 日披露的公司文件，邵舒伟（Sam Shao）已辞去江苏莱特阿尔电子（Jiangsu Lettall Electronic）董事长及董事职务，放弃在该公司及其子公司的全部职位，但仍是其实际控制人之一。辞任于 12 月 14 日生效，此前数日美国检察官解封一份替代起诉书，指控他协助将装有英伟达图形处理器（GPU）的服务器转运至中国。
+- `19:37` **一名开发者拿下真实大学文凭，课程与考试全由 AI 智能体代劳**（原文：This developer got a real college diploma while an AI agent handled his coursework and exams） — *The Decoder* · [阅读原文](https://the-decoder.com/this-developer-got-a-real-college-diploma-while-an-ai-agent-handled-his-coursework-and-exams/)
+  - 莱利·沃尔茨（Riley Walz）把一名 AI 智能体注册进获认证的 Newlane 大学，在修完 22 门课程和视频考试后拿到毕业文凭，自己却从未学习。该智能体刻意提交平平的作业，并在口头考试中实时给他递答案。现成的作弊工具和 Muse 之类的智能体让其他人更容易照搬。
+- `19:34` **Cognizant 收购 Ohpen，在欧洲推出 AI 抵押贷款服务平台**（原文：Cognizant Buys Ohpen to Launch AI Mortgage Utility in Europe） — *Unite.AI* · [阅读原文](https://www.unite.ai/cognizant-buys-ohpen-to-launch-ai-mortgage-utility-in-europe/)
+  - Cognizant 面向欧洲金融机构推出共享抵押贷款服务，把 AI、运营交付与自动化同 Ohpen 的云原生软件结合，用于处理新贷款和管理存量贷款。2026 年 12 月 15 日的公告同时确认，Cognizant 已完成对总部位于荷兰的 Ohpen 的收购，后者的贷款平台构成这一新抵押贷款服务的基础。
+- `19:30` **AI 氛围编程固件走红，富士胶片发出警告**（原文：Fujifilm issues warning as vibe-coded firmware goes viral） — *The Verge* · [阅读原文](https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software)
+  - 随着易用的 AI 编程工具出现，定制相机固件大受欢迎，但富士胶片正劝阻摄影师别跟风。在周一发布的声明中，富士警告称，用户若修改规格，或在其数码相机上安装「正品软件」以外的任何东西，可能「损坏」设备或使保修失效。
+- `19:13` **Oracle 提前完成吉瓦级 Abilene AI 园区**（原文：Oracle Completes Gigawatt-Scale Abilene AI Campus Ahead of Schedule） — *Unite.AI* · [阅读原文](https://www.unite.ai/oracle-completes-gigawatt-scale-abilene-ai-campus-ahead-of-schedule/)
+  - Oracle 称其位于得州 Abilene 的 AI 数据中心园区已提前完工，标志其首个吉瓦级园区全面交付。在 2026 年 12 月 14 日的业绩公告中，Oracle 表示包括 Abilene 在内的云容量提前交付推动了云收入快速增长，而加速的资本支出使季度自由现金流为负。
+- `19:01` **OpenAI 发布 Skydive，为 Mac 版 ChatGPT 带来实时语音操控电脑能力**（原文：OpenAI Skydive Brings Real-Time Voice Computer Use to ChatGPT on Mac） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/12/15/openai-skydive-brings-real-time-voice-computer-use-to-chatgpt-on-mac/)
+  - OpenAI 发布 Skydive，这是 macOS 版 ChatGPT 桌面应用中的新界面。Skydive 让用户说话或打字时，ChatGPT 能观看屏幕并操控 Mac，用桌面实时视频流取代截图循环。对开发者而言，这押注的是延迟而非准确率才是制约电脑操作智能体的瓶颈。
+- `18:31` **格蕾丝 X 筹集了超过 700 万欧元的种子前轮融资，以扩大其私人人工智能平台**（原文：GraceX Raises Over €7M Pre-Seed to Expand Its Private AI Platform） — *Unite.AI* · [阅读原文](https://www.unite.ai/gracex-raises-over-7m-pre-seed-to-expand-its-private-ai-platform/)
+  - 2026 年 12 月 15 日，GraceX 走出隐身模式出现，超过 700 万欧元的种子前轮融资用于开发一个私人人工智能平台，使企业知识保持在客户的控制下。这款位于罗马的创业公司软件让员工和 AI 智能体共享公司信息的记忆，同时掩盖了外部模型看到它们之前的敏感价值观。融资包括一个 570 万欧元的轮流，在关闭时关闭了超额订阅和一个 200 万欧元的延长。
+- `18:30` **人工智能健康独角兽 Huma 转向物理 AI 与机器人创业公司 Narvo**（原文：AI health unicorn Huma pivots to physical AI with robotics startup Narvo） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/15/ai-health-unicorn-huma-pivots-to-physical-ai-with-robotics-startup-narvo/)
+  - 基于英国的数字健康独角兽 Huma Therapeutics Ltd. 正在构建人工智能医疗工具的受监管操作系统，在对阿联物理人工智能创业公司 Narvo Inc. 进行大量投资后，转向机器人技术。
+- `18:16` **Anthropic 将其经济指数移动到每月发布的数据**（原文：Anthropic Moves Its Economic Index to Monthly Data Releases） — *Unite.AI* · [阅读原文](https://www.unite.ai/anthropic-moves-its-economic-index-to-monthly-data-releases/)
+  - Anthropic 正在将其经济指数转移到每月发布的数据，让研究人员和决策者更频繁地了解 Claude 如何在各个工作和国家中使用。2026 年 12 月 15 日发布的数据涵盖了 2026 年 10 月的数据，并引入了重新构建的方法，因此新的数据形成了新的基准，而不是直接延续了之前的报告。
+- `18:00` **谷歌最新 AI 模型让用户在照片中一键移除衣物**（原文：Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down） — *Wired* · [阅读原文](https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/)
+  - 作者体验了谷歌的 Nano Banana 3 图像编辑模型：无需输入任何提示词，即可在照片中轻松移除衣物，暴露出身体的私密部位。文章揭示了该图像编辑能力被滥用于生成不当内容的风险。
+- `18:00` **AWS 预览 Aurora PostgreSQL 与 S3 表集成**（原文：AWS Previews Aurora PostgreSQL Integration with S3 Tables） — *InfoQ AI* · [阅读原文](https://www.infoq.com/news/2026/12/postgresql-s3-tables-integration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering)
+  - Amazon 已经推出了 Amazon Aurora PostgreSQL 和 Amazon S3 Tables 之间的完全管理集成，目前正在预览中。它在开放的 Apache Iceberg 格式中连续复制从 Aurora PostgreSQL 到 S3 Tables 的数据，消除开发人员建立和维护自己的数据管道的必要性。
+- `17:56` **85 亿美元夏普工厂交易助力瑞萨电子的 AI 电源芯片计划**（原文：¥85 Billion Sharp Factory Deal Backs Renesas’ AI Power Chip Plans） — *Unite.AI* · [阅读原文](https://www.unite.ai/85-billion-sharp-factory-deal-backs-renesas-ai-power-chip-plans/)
+  - 根据两家公司 2026 年 12 月 15 日宣布的协议，瑞萨电子将以 850 亿日元收购夏普位于野山的第二工厂，计划把这座原液晶面板厂改造为生产电能转换与控制芯片的工厂。AI 数据中心是其初始目标市场，收购范围涵盖日本三重县龟山市的土地、建筑及相关设施。该厂区目前尚未成为半导体工厂。
+- `17:35` **门提奥拉确保了 1200 万欧元的政策管理服务智能体的种子融资**（原文：Mentiora Secures €12M Seed Financing For Policy-Governed Service Agents） — *Unite.AI* · [阅读原文](https://www.unite.ai/mentiora-secures-12m-seed-financing-for-policy-governed-service-agents/)
+  - 门提奥拉已经筹集了由 OneTarget 领导的 1200 万欧元的种子轮，以开发一个客户背景引擎，该引擎可以为企业 AI 智能体提供分布在公司系统中的信息的共享，不断更新的视图。客户服务智能体是第一个应用程序，该软件旨在解决请求而不是仅仅编写答案。OneTarget 于 2026 年 12 月 15 日宣布融资，并将支持苏黎世的初创公司在下一阶段的增长中。
+- `17:23` **OpenAI 发布由模型生成的比尔猜想证明**（原文：OpenAI Releases Model-Generated Proof of Beal’s Conjecture） — *Unite.AI* · [阅读原文](https://www.unite.ai/openai-releases-model-generated-proof-of-beals-conjecture/)
+  - OpenAI 发布了一份日期为 2026 年 12 月 14 日的手稿，提出比尔猜想的一个证明，并附带一套独立的 Lean 形式化开发，对核心定理进行机器验证。手稿及 supporting 证明材料出自 OpenAI 一个未具名的内部模型；OpenAI 称这批材料处于不同验证阶段，属于原始研究数据，而非定稿学术论文。相关文件于 2026 年 12 月 15 日通过一次公开提交加入。
+- `17:18` **Anthropic 发现更大规模的 Claude 智能体团队可加速研究**（原文：Anthropic Finds Larger Claude Agent Teams Speed Up Research） — *Unite.AI* · [阅读原文](https://www.unite.ai/anthropic-finds-larger-claude-agent-teams-speed-up-research/)
+  - Anthropic 发现，由更多 Claude 智能体组成的团队能够显著更快地取得研究与工程成果，有时计算成本仅小幅增加。收益因任务而异，较小的团队最终也能达到同等性能。这份 Anthropic 研究所技术报告发表于 2026 年 12 月 15 日，结合了 2026 年 3 月至 10 月的内部智能体使用数据，以及在 AI 研究、工程、数学与科学领域的对照实验。
+- `17:00` **TARSBOT 如何将具身智能从演示推向工厂车间**（原文：How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors） — *IEEE Spectrum AI* · [阅读原文](https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots)
+  - 过去几年，具身智能常通过高调的演示被讨论：人形机器人在舞台上表演、灵巧手操纵物体，或具身 AI 模型学习家务任务。然而，一场更具实质意义的转变正在别处发生——真实的生产线。TARSBOT 认为，具身智能不会仅靠给机器人加装大语言模型（LLM）就走向成熟。工业部署需要一种不同的基础模型——为物理世界而训练，而非仅为信息世界。
 - `16:34` **尼乌拉机器人技术开始医院现场测试，用床运输**（原文：NEURA Robotics Begins Hospital Field Tests with Bed Transport） — *Unite.AI* · [阅读原文](https://www.unite.ai/neura-robotics-begins-hospital-field-tests-with-bed-transport/)
   - 尼乌拉机器人公司正在与雷特林根地区医院进行医院现场测试，从一个自主平台开始，旨在使护理人员免于在病房和楼层之间移动空床。其 2026 年 12 月 15 日的公告设定了逐步扩展到病房服务和病房辅助，这些后期任务仍在计划或培训中。尼乌拉医疗保健平台是一个平坦自动移动机器人，可以朝任何方向移动。
 - `16:24` **人工智能教导了机器人思考，现在它们需要学习如何移动**（原文：AI taught robots to think. Now they need to learn to move.） — *MIT Tech Review* · [阅读原文](https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/)
@@ -6398,13 +6434,13 @@
 - `00:04` **只有重量量化**（原文：Weight-Only Quantization） — *ML Mastery* · [阅读原文](https://machinelearningmastery.com/weight-only-quantization/)
   - 这篇文章的概述分为五部分；它们是：• 非对称的亲密定量化 • PyTorch 的训练后定量化 • GPTQ 和 AWQ • GGUF 的模型定量化 • 重量仅定量化的评估注：本文中的代码示例使用 TorchAO，需要 CUDA 支持的 PyTorch 安装。
 
-## 2026-11-14（周六）· 10 条
+## 2026-11-14（周六）· 3 条
 
 **当日要点**
 
 - `23:00` **解雇 Sam Altman 的 OpenAI 董事会成员说，我们仍然不能信任 AI 首席执行官** — *The Verge*
-- `17:45` **跑道的开源 Praxis-1 将视频 AI 转化为机器人控制器** — *The Decoder*
-- `19:21` **前研究员科克森称：Anthropic 如今只需「原始算力的一小部分」即可重新训练 Mythos** — *The Decoder*
+- `21:00` **尼斯特人工智能风险管理框架是什么？人工智能团队的指南** — *Unite.AI*
+- `21:00` **警新型人工智能驱动的 Ransomware 繁荣** — *Wired*
 
 **全部资讯**
 
@@ -6414,30 +6450,16 @@
   - 完全自动化的勒索软件还没有到来。但看似不复杂的攻击者正在使用人工智能工具破坏。
 - `21:00` **尼斯特人工智能风险管理框架是什么？人工智能团队的指南**（原文：What Is the NIST AI Risk Management Framework? A Guide for AI Teams） — *Unite.AI* · [阅读原文](https://www.unite.ai/what-is-the-nist-ai-risk-management-framework-a-guide-for-ai-teams/)
   - 尼斯特人工智能风险管理框架是一个自愿的，使用情况-不认可的框架，用于整合 AI 生命周期中可信度和风险管理。本指南解释了实践中重要的机制，权衡，评估和控制。
-- `20:00` **黄仁勋（Jensen Huang）和富有远见的秀人创始人首席执行官的衰落**（原文：Jensen Huang and the decline of the visionary showman founder CEO） — *The Verge* · [阅读原文](https://www.theverge.com/tech/1033781/nvidia-jensen-huang-last-visionary-showman-founder-ceo)
-  - 在 2025 年 1 月 6 日，Nvidia 首席执行官 Jensen Huang 在 2025 年 1 月 6 日在内华达州拉斯维加斯举行的 CES 上展出。他 triumphantly 走上舞台，手抬高，拍手和欢呼的 14000 人的竞技场绝对充满影响者和粉丝，他们的脸充满蓝色光，当他穿着黑色皮革克进入，闪在体育场的灯光。很少有人现在欢呼 Jensen Huang。
-- `19:40` **OpenAI 将机器人研究人员 reassigns 给其他球队，因为一般用途模型可能会使专业化机器人 AI 不必要**（原文：OpenAI reassigns robotics researchers to other teams as general-purpose models might make specialized robotics AI unnecessary） — *The Decoder* · [阅读原文](https://the-decoder.com/openai-reassigns-robotics-researchers-to-other-teams-as-general-purpose-models-might-make-specialized-robotics-ai-unnecessary/)
-  - OpenAI 第二次解散了独立机器人团队，但不是因为缺乏数据。像 GPT-6 Astra 这样的通用模型显然可以直接控制机器人，使专用单元不必要。研究人员正在被重新分配到其他团队中，该公司将其作为加快机器人工作的方法。
-- `19:21` **前研究员科克森称：Anthropic 如今只需「原始算力的一小部分」即可重新训练 Mythos**（原文：Anthropic can already retrain Mythos with "a fraction of the compute originally needed," says former researcher Coxon） — *The Decoder* · [阅读原文](https://the-decoder.com/anthropic-can-already-retrain-mythos-with-a-fraction-of-the-compute-originally-needed-says-former-researcher-coxon/)
-  - 前 OpenAI 与 Anthropic 研究员雅各布·科克森（Jacob Coxon）指出，Anthropic 上市路演中的一张幻灯片是他离职的原因之一，称其表明公司的算法不仅在快速改进，而且改进速度还在加快。科克森继续呼吁暂停前沿模型研发，以便竞争对手迎头赶上，并让达到人类水平的 AI 成为一种普及的商品。
-- `19:17` **安卡帕利谅解备忘录地图 400 兆瓦和 1,400 兆瓦的 AirTrunk 校园提案**（原文：Anakapalli MoU Maps 400 MW And 1,400 MW AirTrunk Campus Proposals） — *Unite.AI* · [阅读原文](https://www.unite.ai/anakapalli-mou-maps-400-mw-and-1-400-mw-airtrunk-campus-proposals/)
-  - 2026 年 11 月 13 日，AirTrunk 在官方的 LinkedIn 公告中表示，它已经与安德拉邦首席部长奈拉·查德拉巴布鲁·奈杜签署了一份谅解备忘录，为印度的安卡帕利地区两个拟议的数据中心园区：Rambilli 的 400 兆瓦和 Tootipala 的 1,400 兆瓦。该协议为该公司在印度扩张的下一阶段提供命名地点和容量，他们的总容量为 1800 兆瓦，根据公告中的两个数字计算。
-- `19:00` **没有飞行员，很少有空中交通管制员，什么可能会发生错误？**（原文：No Pilots. Few Air Traffic Controllers. What Could Go Wrong?） — *Wired* · [阅读原文](https://www.wired.com/story/no-pilots-few-air-traffic-controllers-what-could-go-wrong/)
-  - 通常情况下，航空技术采用新技术很慢，但人工智能已经进入天空。
-- `18:21` **斯坦福研究开源备忘录，一个冷的 LLMs 的潜伏记忆模块**（原文：Stanford Research Open-Sources Memorilla, a Latent Memory Module for Frozen LLMs） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/11/14/stanford-memorilla-memory-system-16-memory-tokens/)
-  - 斯坦福研究人员发布了 Memorilla，这是一款为 LLMs 提供开源内存系统。Memorilla 内存系统阅读了整个文档集合，并只交给了一个结的 LLM16 个内存 token。在 FactKG 上，一个结的 Qwen 3-8B 与 Memorilla 获得了 84.33%的分数，而每个文档都在文本中获得了 80.43%的分数。它用了 108 倍少的文档 token。
-- `17:45` **跑道的开源 Praxis-1 将视频 AI 转化为机器人控制器**（原文：Runway's open-source Praxis-1 turns video AI into a robot controller） — *The Decoder* · [阅读原文](https://the-decoder.com/runways-open-source-praxis-1-turns-video-ai-into-a-robot-controller/)
-  - 跑道在 Apache 2.0 许可证下发布了其机器人模型 Praxis-1，其开放权重和源代码。该模型利用视频训练的知识来控制机器人，并在 Nvidia 的 RoboLab-120 基准上领先世界行动模型类别。它还不能独自计划复杂的行动序列。
 
 ## 信源分布
 
-- *Unite.AI* 1476 条 `████████████████████`
-- *SiliconANGLE* 313 条 `████`
+- *Unite.AI* 1485 条 `████████████████████`
+- *SiliconANGLE* 314 条 `████`
 - *TechCrunch* 258 条 `███`
 - *The Decoder* 233 条 `███`
 - *The Verge* 152 条 `██`
 - *Wired* 83 条 `█`
-- *InfoQ AI* 81 条 `█`
+- *InfoQ AI* 82 条 `█`
 - *Marktechpost* 79 条 `█`
 - *OpenAI* 77 条 `█`
 - *Simon Willison* 59 条 `█`
