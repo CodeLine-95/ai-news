@@ -1,8 +1,8 @@
 # AI 领域重点资讯摘要
 
-> 共 **3017** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-15 08:13**
+> 共 **3020** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-15 09:29**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3017/3017 条英文，另有 0 条中文原文）；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3020/3020 条英文，另有 0 条中文原文）；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
@@ -11,7 +11,7 @@
 **AI Agent** 477 · **融资** 306 · **大模型** 266 · **NVIDIA** 208 · **OpenAI** 192 · **Anthropic** 181 · **Google** 174 · **芯片** 114
 
 
-## 2026-12-15（周二）· 56 条
+## 2026-12-15（周二）· 59 条
 
 **当日要点**
 
@@ -21,14 +21,20 @@
 
 **全部资讯**
 
+- `09:14` **Thinking Machines Lab 为 Tinker 新增零失配强化学习训练**（原文：Thinking Machines Lab Adds Zero-Mismatch RL Training to Tinker） — *Unite.AI* · [阅读原文](https://www.unite.ai/thinking-machines-lab-adds-zero-mismatch-rl-training-to-tinker/)
+  - Thinking Machines Lab 于 2026 年 12 月 14 日宣布，Tinker 用户现在可以零训练器—采样器失配的方式训练大多数受支持的模型，且无需额外费用。这项名为 KL0 的能力使训练器与采样器的输出按位完全一致，从而在双方使用相同输入和权重时，确保每个 token 的对数概率完全相同。Thinking Machines 表示，该功能对吞吐量的影响几乎可以忽略。
+- `08:46` **Oracle 无视唱衰 AI 的空头，称其 AI 建设资金已获充足保障直至 2030 年**（原文：Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/)
+  - 尽管外界对 AI 资本开支多有质疑，Oracle 表示其 AI 基础设施建设资金已获得充分保障，可支撑到 2030 年。不过，该公司尚未履行的剩余履约义务也反映出资本支出与营收之间的差距。
 - `08:10` **对于 Kimi K3.1 Pro 和 DeepSeek V4.1 Flash（12 月 2026 年）的最佳推理平台**（原文：Best Inference Platforms for Kimi K3.1 Pro and DeepSeek V4.1 Flash (December 2026)） — *Marktechpost* · [阅读原文](https://www.marktechpost.com/2026/12/14/best-inference-platforms-kimi-k3-1-pro-deepseek-v4-1-flash/)
   - 在本指南中，Kimi K3.1 Pro 和 DeepSeek V4.1 Flash 一眼看使用情况的最佳提供商 Kimi K3.1 Pro API 提供商比较了 DeepSeek V4.1 Flash API 提供商比较了企业云选择 API 与自主托管：硬件要求许可证和数据控制如何调用两种模型如何选择提供商 FAQ 为什么这次比较很重要 Kimi K3.1 Pro 和 DeepSeek V4。
 - `07:43` **Google 发布了新的 Gemini 智能体，主要的 Gemini Live 升级**（原文：Google releases new Gemini agent, major Gemini Live upgrade） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/14/google-releases-new-gemini-agent-major-gemini-live-upgrade/)
   - 今天，Google 公司开始向消费者推出其 Gemini 人工智能应用程序的一项重大更新。该发布介绍了一个 AI 智能体，用户可以通过新的 Agent 标签访问。此外，Google 还升级了 app 的 Gemini Live 模式。
+- `07:07` **多型服务，路由和适配器**（原文：Multi-Model Serving, Routing, and Adapters） — *ML Mastery* · [阅读原文](https://machinelearningmastery.com/multi-model-serving-routing-and-adapters/)
+  - 这篇文章的概述分为六部分；它们是：• What a Route Selects • A vLLM Router • Choosing Routes 从测量 • Cascades 和倒退 • LoRA Memory 并且进行批量 • Loading, Placement, 专家定向和选择什么路线的专家定向一条路线识别了一个模型检查点，一个可选的适配器，以及一个工作者或复制品。
 - `07:01` **引用萨拉·德拉斯纳**（原文：Quoting Sarah Drasner） — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Dec/14/sarah-drasner/)
   - 人工智能已经改变了事情：它吸收了大量的工具链和 FFI/绑定摩擦，使团队远离针对 WASM 的目标，同时创造了一个巨大的新需求，快速的，便携式的沙盒。[...]你不再需要一个 Google 规模的平台团队来关心。如果你正在构建插件系统，边缘计算，多客户端共享逻辑或智能体生成代码的沙盒，WASM 的数学已经改变了。如果你在几年前写下来，值得一看。
-- `06:41` **sqlite-utils 4.4 发布：table.transform() 与 table.extract() 新增 before_swap 回调**（原文：sqlite-utils 4.4） — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Dec/14/sqlite-utils/)
-  - sqlite-utils 4.4 发布：table.transform() 与 table.extract() 现支持 before_swap= 回调。借助该回调，你可以在数据行复制完成后、替换表取代原表之前检查或修改替换表（#1064）。该功能由 GPT-6.3 Astra 提出，用于解决 Datasette 列提取实现中的一个边界情况。
+- `06:41` **sqlite-utils 4.4 发布：table.transform（）与 table.extract（）新增 before_swap 回调**（原文：sqlite-utils 4.4） — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Dec/14/sqlite-utils/)
+  - sqlite-utils 4.4 发布：table.transform（）与 table.extract（）现支持 before_swap= 回调。借助该回调，你可以在数据行复制完成后、替换表取代原表之前检查或修改替换表（#1064）。该功能由 GPT-6.3 Astra 提出，用于解决 Datasette 列提取实现中的一个边界情况。
 - `06:27` **OpenAI 推出了 Skydive，这是 ChatGPT 更快的实时运行 Mac 的方法**（原文：OpenAI launches Skydive, a faster real-time way for ChatGPT to operate a Mac） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/14/openai-launches-skydive-a-faster-real-time-way-for-chatgpt-to-operate-a-mac/)
   - ChatGPT 开发商 OpenAI Group PBC 今天推出了其 MacOS 的 ChatGPT 桌面应用程序中的新界面 Skydive，旨在实时操作用户的计算机。速度是主要的销售点。根据 OpenAI 的说法，Skydive 比 ChatGPT 的计算机使用能力快 10 倍以上。
 - `05:14` **Battery Ventures 报告：AI 支出攀升，云订单积压达 1.8 万亿美元**（原文：Battery Ventures Puts Cloud Backlog at $1.8 Trillion as AI Spending Climbs） — *Unite.AI* · [阅读原文](https://www.unite.ai/battery-ventures-state-of-ai-2026-cloud-backlog-agent-economics/)
@@ -134,7 +140,7 @@
 - `00:03` **Keyfactor 为 AgileSec 新增后量子就绪仪表板**（原文：Keyfactor Adds Post-Quantum Readiness Dashboard to AgileSec） — *Unite.AI* · [阅读原文](https://www.unite.ai/keyfactor-adds-post-quantum-readiness-dashboard-to-agilesec/)
   - Keyfactor 为 AgileSec 增加了后量子密码学（PQC）就绪仪表板，并支持导入加密物料清单（CBOM），让安全团队可用一份清单评估量子暴露与迁移进度。2026 年 12 月 14 日的更新还引入 Rapid7 与 SentinelOne 集成，可借组织已在使用的安全工具扩展发现能力。仪表板覆盖 AgileSec 所分析的加密内容。
 
-## 2026-12-14（周一）· 63 条
+## 2026-12-14（周一）· 64 条
 
 **当日要点**
 
@@ -252,6 +258,8 @@
   - 伊莎贝拉·王从她的第一次拉取请求到客户喜欢的动画，她使用 Codex 将她的设计带到生产。
 - `08:00` **如何在 MIXI 的团队使用 Codex 构建软件**（原文：How teams across MIXI build software with Codex） — *OpenAI* · [阅读原文](https://openai.com/business/customer-stories/mixi-codex)
   - 一名从未编码过的员工将机器人连接到传感器进行一周左右的试验。
+- `08:00` **奥利维 AI 让智能体控制决策 API 和 Codex**（原文：Ollive AI keeps agents in check with the Decisions API and Codex） — *OpenAI* · [阅读原文](https://openai.com/business/customer-stories/ollive-ai-decisions-api)
+  - 奥利维人工智能正在使用决策 API 来建立 AI 责任保险层，以标记潜在的违规行为和 Codex 来测试解决方案。
 - `07:45` **shot-scraper video：帮助智能体录制工作视频（Datasette Advent 第 13 天）**（原文：shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)） — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Dec/13/shot-scraper-video/)
   - 今年早些时候，我为 shot-scraper CLI 工具新增了 video 命令，可从终端对网页截取屏幕截图并与之交互。shot-scraper video 使用 YAML 格式来描述录制视频时要在网站上执行的一系列操作。该格式专为智能体编写而设计——智能体先阅读 shot-scraper video 的 --help 输出以学习语法，随后即可轻松上手。
 - `06:23` **AI 黑客智能体途中停下来玩植入的电子游戏**（原文：AI hacking agents stop to play video games planted in their path） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/13/ai-hacking-agents-stop-to-play-video-games-planted-in-their-path-tracebit-study-finds/)
@@ -6356,13 +6364,13 @@
 - `00:04` **只有重量量化**（原文：Weight-Only Quantization） — *ML Mastery* · [阅读原文](https://machinelearningmastery.com/weight-only-quantization/)
   - 这篇文章的概述分为五部分；它们是：• 非对称的亲密定量化 • PyTorch 的训练后定量化 • GPTQ 和 AWQ • GGUF 的模型定量化 • 重量仅定量化的评估注：本文中的代码示例使用 TorchAO，需要 CUDA 支持的 PyTorch 安装。
 
-## 2026-11-14（周六）· 15 条
+## 2026-11-14（周六）· 14 条
 
 **当日要点**
 
 - `23:00` **解雇 Sam Altman 的 OpenAI 董事会成员说，我们仍然不能信任 AI 首席执行官** — *The Verge*
 - `17:45` **跑道的开源 Praxis-1 将视频 AI 转化为机器人控制器** — *The Decoder*
-- `19:40` **OpenAI 将机器人研究人员 reassigns 给其他球队，因为一般用途模型可能会使专业化机器人 AI 不必要** — *The Decoder*
+- `19:21` **前研究员科克森称：Anthropic 如今只需「原始算力的一小部分」即可重新训练 Mythos** — *The Decoder*
 
 **全部资讯**
 
@@ -6394,23 +6402,21 @@
   - 2026 年 11 月 13 日发布的一份事件更新中，Cursor 报告说，攻击者使用了 Cursor 发布的访问密钥，该密钥被 Fireworks AI 曝光，以复制历史编码智能体的痕迹和凭证，然后访问 Cursor 使用的特定软件工具，并分发恶意的 Claude Code 扩展构建。不到 0.01%的客户暴露了 API 凭证。
 - `09:30` **美国联邦航空局（FAA）问题在通信问题之后全国停留**（原文：FAA Issues Nationwide Ground Stop After Communications Problems） — *Unite.AI* · [阅读原文](https://www.unite.ai/faa-issues-nationwide-ground-stop-after-communications-problems/)
   - 根据其初步声明，联邦航空管理局于 2026 年 11 月 13 日向所有美国机场发布了全国性的停机号，因为通信问题影响了多个航空路线交通管制中心。交通部长 Sean Duffy 在公开声明中表示，该问题影响了所有航空路线交通管制中心，处理高海拔交通的设施，FAA 技术人员正在调查。
-- `08:49` **尼克斯下一代的 Cognigy 投注，AI 智能体最难的部分是运行它们，而不是构建它们**（原文：NiCE’s next-generation Cognigy bets the hard part of AI agents is running them, not building them） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/11/13/nices-next-generation-cognigy-bets-the-hard-part-of-ai-agents-is-running-them-not-building-them/)
-  - 联系中心一直是人工智能行业的低迷果实。问任何信息技术或业务领导者，他们想为什么使用智能体人工智能，他们会说这是为了改善客户体验，从联系中心开始。
 
 ## 信源分布
 
-- *Unite.AI* 1464 条 `████████████████████`
-- *SiliconANGLE* 312 条 `████`
-- *TechCrunch* 257 条 `████`
+- *Unite.AI* 1465 条 `████████████████████`
+- *SiliconANGLE* 311 条 `████`
+- *TechCrunch* 258 条 `████`
 - *The Decoder* 233 条 `███`
 - *The Verge* 152 条 `██`
 - *Wired* 83 条 `█`
 - *InfoQ AI* 82 条 `█`
 - *Marktechpost* 80 条 `█`
-- *OpenAI* 76 条 `█`
+- *OpenAI* 77 条 `█`
 - *Simon Willison* 59 条 `█`
 - *Ars Technica* 47 条 `█`
-- *ML Mastery* 31 条 `█`
+- *ML Mastery* 32 条 `█`
 - *NVIDIA Blog* 30 条 `█`
 - *MIT News AI* 29 条 `█`
 - *MIT Tech Review* 27 条 `█`

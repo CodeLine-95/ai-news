@@ -4515,5 +4515,7 @@
   "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing": "Dan Huttenlocher 将卸任 MIT 施瓦茨曼计算机学院院长",
   "Aspen Digital Finds Businesses Are Underestimating the Post-Quantum Transition": "Aspen Digital 发现企业低估了后量子转型",
   "Battery Ventures Puts Cloud Backlog at $1.8 Trillion as AI Spending Climbs": "Battery Ventures 报告：AI 支出攀升，云订单积压达 1.8 万亿美元",
-  "sqlite-utils 4.4": "sqlite-utils 4.4 发布：table.transform() 与 table.extract() 新增 before_swap 回调"
+  "sqlite-utils 4.4": "sqlite-utils 4.4 发布：table.transform() 与 table.extract() 新增 before_swap 回调",
+  "Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out": "Oracle 无视唱衰 AI 的空头，称其 AI 建设资金已获充足保障直至 2030 年",
+  "Thinking Machines Lab Adds Zero-Mismatch RL Training to Tinker": "Thinking Machines Lab 为 Tinker 新增零失配强化学习训练"
 }

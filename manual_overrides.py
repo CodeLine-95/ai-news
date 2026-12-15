@@ -4528,6 +4528,8 @@ TITLE_OVERRIDES = {
     'Aspen Digital Finds Businesses Are Underestimating the Post-Quantum Transition': 'Aspen Digital 发现企业低估了后量子转型',
     'Battery Ventures Puts Cloud Backlog at $1.8 Trillion as AI Spending Climbs': 'Battery Ventures 报告：AI 支出攀升，云订单积压达 1.8 万亿美元',
     'sqlite-utils 4.4': 'sqlite-utils 4.4 发布：table.transform() 与 table.extract() 新增 before_swap 回调',
+    'Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out': 'Oracle 无视唱衰 AI 的空头，称其 AI 建设资金已获充足保障直至 2030 年',
+    'Thinking Machines Lab Adds Zero-Mismatch RL Training to Tinker': 'Thinking Machines Lab 为 Tinker 新增零失配强化学习训练',
 }
 
 SUMMARY_OVERRIDES = {
@@ -9052,4 +9054,6 @@ SUMMARY_OVERRIDES = {
     'Aspen Digital Finds Businesses Are Underestimating the Post-Quantum Transition': '企业领导者低估了向后量子密码学迁移所需的工作量，一些人则在等待供应商替他们完成。这是 Aspen Digital 于 12 月 14 日发布、基于对 50 多位领导者与专家访谈得出的反复出现的结论。一些组织内部人士明白风险，但告诉 Aspen Digital 他们缺乏预算或管理层支持来采取行动。',
     'Battery Ventures Puts Cloud Backlog at $1.8 Trillion as AI Spending Climbs': '根据 Battery Ventures《2026 年 AI 现状》报告，截至 9 月底，亚马逊、微软和谷歌仍有约 1.8 万亿美元的合同收入待确认，尽管这三家公司在此前 12 个月已投入 5260 亿美元资本支出。这些承诺给了云服务商继续建设的理由，但也意味着在新产能所支撑的服务转化为收入之前，这些公司要先行承担新增产能的很大一部分成本。',
     'sqlite-utils 4.4': 'sqlite-utils 4.4 发布：table.transform() 与 table.extract() 现支持 before_swap= 回调。借助该回调，你可以在数据行复制完成后、替换表取代原表之前检查或修改替换表（#1064）。该功能由 GPT-6.3 Astra 提出，用于解决 Datasette 列提取实现中的一个边界情况。',
+    'Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out': '尽管外界对 AI 资本开支多有质疑，Oracle 表示其 AI 基础设施建设资金已获得充分保障，可支撑到 2030 年。不过，该公司尚未履行的剩余履约义务也反映出资本支出与营收之间的差距。',
+    'Thinking Machines Lab Adds Zero-Mismatch RL Training to Tinker': 'Thinking Machines Lab 于 2026 年 12 月 14 日宣布，Tinker 用户现在可以零训练器—采样器失配的方式训练大多数受支持的模型，且无需额外费用。这项名为 KL0 的能力使训练器与采样器的输出按位完全一致，从而在双方使用相同输入和权重时，确保每个 token 的对数概率完全相同。Thinking Machines 表示，该功能对吞吐量的影响几乎可以忽略。',
 }
