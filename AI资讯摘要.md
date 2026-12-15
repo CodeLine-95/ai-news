@@ -1,17 +1,17 @@
 # AI 领域重点资讯摘要
 
-> 共 **3020** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-15 15:00**
+> 共 **3033** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-15 17:06**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3020/3020 条英文，另有 0 条中文原文）；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3033/3033 条英文，另有 0 条中文原文）；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 476 · **融资** 307 · **大模型** 267 · **NVIDIA** 209 · **OpenAI** 192 · **Anthropic** 181 · **Google** 174 · **芯片** 114
+**AI Agent** 478 · **融资** 309 · **大模型** 267 · **NVIDIA** 210 · **OpenAI** 192 · **Anthropic** 182 · **Google** 175 · **芯片** 116
 
 
-## 2026-12-15（周二）· 63 条
+## 2026-12-15（周二）· 76 条
 
 **当日要点**
 
@@ -21,8 +21,34 @@
 
 **全部资讯**
 
+- `17:00` **塔尔斯波特如何将体现的 AI 从示威活动转移到工厂楼层**（原文：How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors） — *IEEE Spectrum AI* · [阅读原文](https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots)
+  - 在过去几年里，具身智能的常常被讨论的都是通过高调演示：在舞台上表演的人类型的机器人，巧妙的手操纵物体，或体现的人工智能模型学习家庭任务。然而，现在其他地方正在进行更有意义的转型：在实际生产线上。TARSBOT 认为，体内智能不会仅仅通过将一个大型语言模型（LLM）附加到机器人上而成长。工业部署需要一种不同的基础模型，训练用于物理世界，而不仅仅是信息世界。基于这种信念，由 Dr。
+- `16:34` **尼乌拉机器人技术开始医院现场测试，用床运输**（原文：NEURA Robotics Begins Hospital Field Tests with Bed Transport） — *Unite.AI* · [阅读原文](https://www.unite.ai/neura-robotics-begins-hospital-field-tests-with-bed-transport/)
+  - 尼乌拉机器人公司正在与雷特林根地区医院进行医院现场测试，从一个自主平台开始，旨在使护理人员免于在病房和楼层之间移动空床。其 2026 年 12 月 15 日的公告设定了逐步扩展到病房服务和病房辅助，这些后期任务仍在计划或培训中。尼乌拉医疗保健平台是一个平坦自动移动机器人，可以朝任何方向移动。
+- `16:24` **人工智能教导了机器人思考，现在它们需要学习如何移动**（原文：AI taught robots to think. Now they need to learn to move.） — *MIT Tech Review* · [阅读原文](https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/)
+  - 今天的机器人擅长规划，但它们不能够快速或可靠地执行这些计划。没有多少语义理解，互联网数据或人们完成任务的视频能够解决这一问题，也不会观察一个人。每个工作都必须在机器人自己的身体上进行。为解为什么，看看我们所使用的两种思维方式，如诺贝尔奖得主心理学家丹尼尔·卡尼曼在「思维快速和缓慢」书中所描述的。系统 2 是缓慢和有思维的，而系统 1 是快速的和反应的。考虑设置餐桌的任务。
+- `16:21` **努班克推出了 AI 智能体访问账户查询和 Pix 支付**（原文：Nubank Rolls Out AI Agent Access for Account Queries and Pix Payments） — *Unite.AI* · [阅读原文](https://www.unite.ai/nubank-rolls-out-ai-agent-access-for-account-queries-and-pix-payments/)
+  - 努班克在巴西推出了 Nubank 对于 AI 而言，允许资格的客户将外部人工智能助理连接到他们的银行账户，以便获得授权的财务数据查询，并为在线购买准备 Pix 支付。2026 年 12 月 14 日的推出开始，只有部分符合条件的 Nubank Croma 和 Nubank Ultravioleta 客户，每个支付仍然需要 Nubank 应用程序中客户的批准。
+- `16:09` **萨卡纳 AI 发布了开源编码智能体和 Fugu Max V2**（原文：Sakana AI Releases Open-Source Coding Agent and Fugu Max V2） — *Unite.AI* · [阅读原文](https://www.unite.ai/sakana-ai-releases-open-source-coding-agent-and-fugu-max-v2/)
+  - 萨卡纳 AI 于 2026 年 12 月 15 日发布了 Sakana Code 和 Fugu Max v2，将早期访问编码智能体与默认配置的配套模型结合起来。开发人员可以用自然语言描述任务，根据不同情况审查建议的变化，并通过 macOS 桌面应用程序或 macOS 和 Linux 的命令行界面（CLI）批准命令执行；应用程序和 CLI 是免费的，使用模型的费用是通过 Sakana API…
+- `15:58` **Ixigo 同意收购 Yatra India 的控制权，为 AI 企业旅游提供了 AI 公司的控制权**（原文：Ixigo Agrees to Acquire Control of Yatra India for AI Corporate Travel） — *Unite.AI* · [阅读原文](https://www.unite.ai/ixigo-agrees-to-acquire-control-of-yatra-india-for-ai-corporate-travel/)
+  - ixigo 同意在现金交易中收购 Yatra Online Limited 的控制权，该交易将 Yatra 的企业旅行客户和酒店库存与 ixigo 的商业旅行 AI 智能体结合起来。2026 年 12 月 14 日宣布的最终协议设定了每股 110 卢比的价格，完成必须获得监管和股东批准，最终的所有权水平取决于向股东提供公开报价。
+- `15:43` **网 Box 实验室筹集了 8500 万美元的 C 系列规模人工智能基础设施管理项目**（原文：NetBox Labs Raises $85M Series C to Scale AI Infrastructure Management） — *Unite.AI* · [阅读原文](https://www.unite.ai/netbox-labs-raises-85m-series-c-to-scale-ai-infrastructure-management/)
+  - 网 Box 实验室已经筹集了超过 8500 万美元的 C 系列资金，以扩大帮助网络和数据中心团队记录快速变化的基础设施，并通过治理控制自动化变化的软件。纽约市公司于 2026 年 12 月 14 日宣布了这一轮资金，由 Lead Edge Capital 领导，总资金达到 1.4 亿美元。新的战略投资者包括 Grafana Labs，SE Ventures 和 Cisco Investments。
+- `15:40` **麦卡理技术签署了 15 年的人类 AI 数据中心租合同**（原文：Macquarie Technology Signs 15-Year Anthropic AI Data Center Lease） — *Unite.AI* · [阅读原文](https://www.unite.ai/macquarie-technology-signs-15-year-anthropic-ai-data-center-lease/)
+  - 麦卡瑞科技集团已经签署了「人类」作为悉尼 IC3 超西部数据中心的唯一租户，在一个 15 年的初始租合同下，进一步的出售和合同的收费仍在前面。2026 年 12 月 15 日的 ASX 公告还披露了 9.5 亿美元的修改，扩大和扩大企业债务设施，签署以支持交付，但仍需按常规条件完成财务关闭。
+- `15:29` **梅加波特关闭了 Aryaka 交易，增加了安全企业网络**（原文：Megaport Closes Aryaka Deal to Add Secure Enterprise Networking） — *Unite.AI* · [阅读原文](https://www.unite.ai/megaport-closes-aryaka-deal-to-add-secure-enterprise-networking/)
+  - 梅加波特完成了收购 Aryaka Networks，将其网络扩展到跨越云和数据中心的企业网站和远程用户。2026 年 12 月 14 日宣布的收购，将集成的安全访问服务边缘（SASE）添加到梅加波特的计算，网络和存储平台。现有的阿里亚卡客户将不会看到他们的网络，支持或联系人立即发生变化。
+- `15:22` **克利克豪斯在 25 亿美元的估值上提高了 500 亿美元的 E 系列数据平台规模**（原文：ClickHouse Raises $500M Series E at $25B Valuation to Scale Data Platform） — *Unite.AI* · [阅读原文](https://www.unite.ai/clickhouse-raises-500m-series-e-at-25b-valuation-to-scale-data-platform/)
+  - 在 25 亿美元的估值下，ClickHouse 在一轮 E 系列中筹集了 5 亿美元，以扩大其数据平台的发展，并增加与大型企业的市场投资，因为 AI 智能体对数据库进行了新的实时需求。在 2026 年 12 月 14 日的公告中，该公司表示，高盛替代品的增长股权率领先了这一轮，其估值已从 2026 年 1 月的 D 系列 150 亿美元上升。
+- `15:18` **Nvidia 暂停了四个出口符合 AI 芯片的中国运输**（原文：Nvidia Suspends China Shipments of Four Export-Compliant AI Chips） — *Unite.AI* · [阅读原文](https://www.unite.ai/nvidia-suspends-china-shipments-of-four-export-compliant-ai-chips/)
+  - 2026 年 12 月 15 日，路透社报道说，Nvidia 已经告诉中国客户，它正在暂停运输符合美国出口管制的四个 AI 芯片。暂停影响主要用于运行训练有素的 AI 模型的硬件，一个名为推断的工作负载，缩小了中国公司使用的供应路线，而更先进的 Nvidia 处理器仍然受到限制。悬挂覆盖 L20,RTX Pro 5000,RTX Pro 5500 和 RTX Pro 6000D。
+- `15:13` **Oracle 将 Microsoft 的前 GPU 集群发布以 12%的更高率**（原文：Oracle Relets Microsoft’s Former GPU Cluster at a 12% Higher Rate） — *Unite.AI* · [阅读原文](https://www.unite.ai/oracle-relets-microsofts-former-gpu-cluster-at-a-12-higher-rate/)
+  - 联合首席执行官 Clay Magouyrk 说，Oracle 以前由 Microsoft 使用的大型 GPU 集群为 12%高于之前的合同，并在返回 6.5 小时内安全重新为替代客户提供了它。在 Oracle 的 2026 年 12 月 14 日收益调用公布后，财务第二季度结果显示，云基础设施收入同比增长 146%至 100 亿美元，自由现金流，定义为运营现金流除了资本支出，为负 244 亿美元。
 - `15:00` **360Learning 收购了 Simbel，以自动化个人培训的管理**（原文：360Learning acquires Simbel to automate the administration of in-person training） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/15/360learning-acquires-simbel-to-automate-the-administration-of-in-person-training/)
   - 企业学习管理系统提供商 360Learning SA 今天宣布，它已以未公布的资金收购巴黎培训管理初创公司 Simbel SAS。成立于 2021 年，Simbel 提供了人工智能原生培训管理系统，旨在处理亲身企业培训背后的管理。
+- `14:56` **它将在新兴市场的新智能手机上预装 Gemini**（原文：Itel to Preload Gemini on New Smartphones for Emerging Markets） — *Unite.AI* · [阅读原文](https://www.unite.ai/itel-to-preload-gemini-on-new-smartphones-for-emerging-markets/)
+  - 它的新智能手机将配备预装的 Google Gemini 应用程序，让新兴市场的首次购买者从首个开关即可访问人工智能助理，而不需要单独下载或设置。它的 2026 年 12 月 14 日公告涵盖了即将到来的手机，并将 Gemini 视为平价手机上的日常工具，而不是仅为高端功能。它在 2025 年扩展到 80 多个新兴市场，并排名为 No。
 - `13:58` **可爱的添加数据用于人工智能构建应用程序的工作空间部署**（原文：Lovable Adds Databricks Workspace Deployment for AI-Built Apps） — *Unite.AI* · [阅读原文](https://www.unite.ai/lovable-adds-databricks-workspace-deployment-for-ai-built-apps/)
   - 在 Lovables 商业和企业计划的客户现在可以将使用 Lovables 人工智能构建的应用程序作为 Databricks 应用程序发布，这些应用程序在自己的 Databricks 工作空间内运行。Lovables2026 年 12 月 14 日公告增加了部署到现有的数据连接，允许团队在现有的 Unity Catalog 许可模式下分发现场仪表板和内部工具。
 - `12:13` **亚博机器人公司开放了 OmniCore 机器人到 AI 控制和模型培训**（原文：ABB Robotics Opens OmniCore Robots to AI Control and Model Training） — *Unite.AI* · [阅读原文](https://www.unite.ai/abb-robotics-opens-omnicore-robots-to-ai-control-and-model-training/)
@@ -6405,9 +6431,9 @@
 
 ## 信源分布
 
-- *Unite.AI* 1465 条 `████████████████████`
+- *Unite.AI* 1476 条 `████████████████████`
 - *SiliconANGLE* 313 条 `████`
-- *TechCrunch* 258 条 `████`
+- *TechCrunch* 258 条 `███`
 - *The Decoder* 233 条 `███`
 - *The Verge* 152 条 `██`
 - *Wired* 83 条 `█`
@@ -6419,8 +6445,8 @@
 - *ML Mastery* 32 条 `█`
 - *NVIDIA Blog* 30 条 `█`
 - *MIT News AI* 29 条 `█`
-- *MIT Tech Review* 27 条 `█`
-- *IEEE Spectrum AI* 23 条 `█`
+- *MIT Tech Review* 28 条 `█`
+- *IEEE Spectrum AI* 24 条 `█`
 - *Google Blog* 21 条 `█`
 - *Google DeepMind* 11 条 `█`
 

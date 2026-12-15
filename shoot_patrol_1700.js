@@ -1,69 +1,59 @@
+// 13:00 例行巡检交付截图：浅色 / 暗黑 / 系统自动(暗) / 系统自动(浅) / 英文原文 / 移动端 / 线上域名
 const { chromium } = require('/root/.nvm/versions/node/v22.13.1/lib/node_modules/playwright');
-
-const URL = 'http://127.0.0.1:8080';
-const OUT = '/workspace/ai-news/screenshots';
-
-(async () => {
-  const fs = require('fs');
-  if (!fs.existsSync(OUT)) fs.mkdirSync(OUT, { recursive: true });
-  const browser = await chromium.launch();
-  const page = await browser.newPage({ viewport: { width: 1280, height: 1600 } });
-  await page.goto(URL, { waitUntil: 'networkidle' });
-  await page.waitForSelector('.entry', { timeout: 15000 });
-  await page.waitForTimeout(1500);
-
-  // assertions
-  const res = await page.evaluate(() => {
-    let beforeCount = 0;
-    let metricsPad = null;
+const LOCAL = 'http://127.0.0.1:8080/?sharecode=YM64NRHD37';
+const ONLINE = 'https://a7888a7e046ffc95b.app.workbuddy.host/?sharecode=YM64NRHD37';
+const OUT = '/workspace/ai-news';
+const STAMP = "1700_1215_patrol";
+async function checkStyles(page) {
+  return await page.evaluate(() => {
+    const res = {};
+    let beforeCount = 0; const beforeContent = [];
     for (const sheet of document.styleSheets) {
       let rules; try { rules = sheet.cssRules; } catch (e) { continue; }
       for (const rule of rules) {
-        if (rule.selectorText && rule.selectorText.includes('.entry::before')) beforeCount++;
-        if (rule.selectorText === '.metrics') {
-          metricsPad = rule.style.padding;
+        if (rule.selectorText && rule.selectorText.includes('.entry::before')) {
+          beforeCount++; try { beforeContent.push(rule.style.content || '(none)'); } catch (e) {}
         }
       }
     }
+    res.entry_before_rules = beforeCount;
+    res.entry_before_content_samples = beforeContent;
+    const entry = document.querySelector('.entry');
+    res.entry_before_content = entry ? getComputedStyle(entry, '::before').content : '(no .entry)';
     const m = document.querySelector('.metrics');
-    const cs = getComputedStyle(m);
-    return {
-      entry_before_rules: beforeCount,
-      metrics_padding_all_zero: [cs.paddingTop, cs.paddingRight, cs.paddingBottom, cs.paddingLeft].every(v => parseFloat(v) === 0),
-      metrics_rule_padding: metricsPad,
-      entries: document.querySelectorAll('.entry').length,
-      theme_btns: Array.from(document.querySelectorAll('#themeToggle .seg-btn')).map(b => b.dataset.theme),
-      view_btns: Array.from(document.querySelectorAll('#viewToggle .seg-btn')).map(b => b.dataset.mode),
-      sync_btns: document.querySelectorAll('[class*="sync"]').length,
-    };
+    if (m) { const cs = getComputedStyle(m); res.metrics_padding = [cs.paddingTop, cs.paddingRight, cs.paddingBottom, cs.paddingLeft]; res.metrics_padding_all_zero = res.metrics_padding.every(v => parseFloat(v) === 0); }
+    const btns = Array.from(document.querySelectorAll('button, a'));
+    res.sync_buttons = btns.filter(b => /同步|sync|刷新|refresh/i.test(b.textContent || '')).map(b => (b.textContent || '').trim());
+    res.entries = document.querySelectorAll('.entry').length;
+    res.data_theme = document.documentElement.getAttribute('data-theme');
+    res.body_bg = getComputedStyle(document.body).backgroundColor;
+    return res;
   });
-  console.log('ASSERTIONS', JSON.stringify(res));
-
-  // auto theme
-  await page.evaluate(() => { localStorage.setItem('themeMode','auto'); window.dispatchEvent(new Event('storage')); document.documentElement.setAttribute('data-theme', window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'); });
-  await page.waitForTimeout(400);
-  await page.screenshot({ path: `${OUT}/巡检截图-1700-系统自动.png`, fullPage: false });
-
-  // dark
-  await page.evaluate(() => document.documentElement.setAttribute('data-theme', 'dark'));
-  await page.waitForTimeout(400);
-  await page.screenshot({ path: `${OUT}/巡检截图-1700-暗黑.png`, fullPage: false });
-
-  // light
-  await page.evaluate(() => document.documentElement.setAttribute('data-theme', 'light'));
-  await page.waitForTimeout(400);
-  await page.screenshot({ path: `${OUT}/巡检截图-1700-默认浅色.png`, fullPage: false });
-
-  // english original view (switch view to en while light)
-  await page.evaluate(() => { const b = document.querySelector('#viewToggle .seg-btn[data-mode="en"]'); if (b) b.click(); });
-  await page.waitForTimeout(500);
-  const enTitle = await page.evaluate(() => {
-    const el = document.querySelector('.entry-title') || document.querySelector('.entry h3') || document.querySelector('.entry h2');
-    return el ? el.textContent.trim().slice(0, 120) : null;
-  });
-  console.log('EN_VIEW_TITLE', JSON.stringify(enTitle));
-  await page.screenshot({ path: `${OUT}/巡检截图-1700-英文原文视图.png`, fullPage: false });
-
-  await browser.close();
-  console.log('screenshots saved');
+}
+async function shoot(pw, name, opts, url) {
+  const browser = await pw.launch({ args: ['--no-sandbox'] });
+  const ctx = await browser.newContext({ viewport: opts.viewport || { width: 1440, height: 1100 }, device_scale_factor: 2, locale: 'zh-CN', colorScheme: opts.colorScheme || 'light' });
+  const page = await ctx.newPage();
+  await page.goto(url || LOCAL, { waitUntil: 'networkidle', timeout: 90000 });
+  await page.waitForFunction("() => document.querySelectorAll('.entry').length > 3", { timeout: 60000 });
+  await page.waitForTimeout(2000);
+  if (opts.theme) { await page.click(`#themeToggle button[data-theme="${opts.theme}"]`).catch(() => {}); await page.waitForTimeout(1000); }
+  if (opts.mode) { await page.click(`#viewToggle button[data-mode="${opts.mode}"]`).catch(() => {}); await page.waitForTimeout(1200); }
+  const path = `${OUT}/${STAMP}_${name}.png`;
+  await page.screenshot({ path, full_page: false });
+  const styles = await checkStyles(page);
+  console.log(name, '=>', path, '|', JSON.stringify(styles));
+  await browser.close(); return styles;
+}
+(async () => {
+  const r = {};
+  r.light = await shoot(chromium, 'light', { theme: 'light', colorScheme: 'light' });
+  r.dark = await shoot(chromium, 'dark', { theme: 'dark', colorScheme: 'dark' });
+  r.auto_dark = await shoot(chromium, 'auto_dark', { theme: 'auto', colorScheme: 'dark' });
+  r.auto_light = await shoot(chromium, 'auto_light', { theme: 'auto', colorScheme: 'light' });
+  r.en = await shoot(chromium, 'en', { theme: 'light', mode: 'en', colorScheme: 'light' });
+  r.mobile = await shoot(chromium, 'mobile', { theme: 'light', colorScheme: 'light', viewport: { width: 390, height: 844 } });
+  r.online = await shoot(chromium, 'online', {}, ONLINE);
+  require('fs').writeFileSync(`${OUT}/assert_1700.json`, JSON.stringify(r, null, 2));
+  console.log('\nDONE');
 })();
