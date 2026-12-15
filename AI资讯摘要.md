@@ -1,26 +1,42 @@
 # AI 领域重点资讯摘要
 
-> 共 **3107** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-16 01:00**
+> 共 **3116** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-16 02:00**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3107/3107 条英文，另有 0 条中文原文）；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3116/3116 条英文，另有 0 条中文原文）；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 490 · **融资** 327 · **大模型** 274 · **NVIDIA** 213 · **OpenAI** 194 · **Anthropic** 184 · **Google** 177 · **芯片** 121
+**AI Agent** 491 · **融资** 329 · **大模型** 274 · **NVIDIA** 214 · **OpenAI** 194 · **Anthropic** 185 · **Google** 178 · **芯片** 121
 
 
-## 2026-12-16（周三）· 14 条
+## 2026-12-16（周三）· 22 条
 
 **当日要点**
 
-- `00:46` **维基百科表示，其硬件成本已经 tripled，而人工智能机器人流量没有帮助** — *The Verge*
-- `00:38` **格里特的太阳能机器人从 1 兆瓦试点到 200 兆瓦的 SOLV 能源部署** — *Unite.AI*
+- `01:45` **NVIDIA 发布了为结构化智能体选择的 Nemotron 3.5 决策** — *Unite.AI*
 - `00:06` **所有目的都筹集了 1.8 亿美元的早期资金，以建立 AI 智能体团队** — *Unite.AI*
+- `00:30` **前 Microsoft 高管乔·贝尔菲奥尔（Joe Belfiore）带来了新的人工智能应用** — *The Verge*
 
 **全部资讯**
 
+- `01:45` **NVIDIA 发布了为结构化智能体选择的 Nemotron 3.5 决策**（原文：NVIDIA Releases Nemotron 3.5 Decision for Structured Agent Choices） — *Unite.AI* · [阅读原文](https://www.unite.ai/nvidia-releases-nemotron-3-5-decision-for-structured-agent-choices/)
+  - NVIDIA 发布了 Nemotron 3.5 决策作为开放可下载权重和通过其 API 目录，为智能体开发人员提供了 84.9 亿参数的模型，它可以返回结构化的决策，而不是生成散文。2026 年 12 月 15 日发布的版本包括 BF16 和 NVFP4 检查站，用于处理频繁的，有限的决策，如路由请求，选择工具和审查拟议的行动，让复杂的案例留给更大的模型或人。
+- `01:44` **阿格托诺米保证了从摩尔顿森（Mortenson）获得建设人工智能战略投资**（原文：Agtonomy Secures Strategic Investment From Mortenson for Construction AI） — *Unite.AI* · [阅读原文](https://www.unite.ai/agtonomy-secures-strategic-investment-from-mortenson-for-construction-ai/)
+  - 阿格托诺米正在通过 Outline Ventures 进行的 Mortenson 的战略投资，将其无线自动化软件扩展到建筑和其他工业市场。2026 年 12 月 15 日的公告描述了该公司从商业农业工作扩展，而不是已经运营的商业建筑部署。这笔投资旨在加快物理人工智能和无线车设备自动化的发展。
+- `01:32` **善火筹集了 2 亿美元的 C 系列解决 AI 解释能力**（原文：Goodfire Raises $200M Series C to Solve AI Interpretability） — *Unite.AI* · [阅读原文](https://www.unite.ai/goodfire-raises-200m-series-c-to-solve-ai-interpretability/)
+  - 广告公司在 2026 年 12 月 15 日的公告中表示，这笔资金支持其目标，使高功能的模型安全，一致和可解释，跨境实验室和开放生态系统。返回投资者 Juniper Ventures 参与了，而 Battery Ventures，Sound Ventures 和 Zanbato 作为新的支持者加入了。
+- `01:31` **克林 AI 推出了 Kling 4.5 预览，在一个通过中生成 45 秒的 AI 视频片段**（原文：Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass） — *The Decoder* · [阅读原文](https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/)
+  - 克林 AI 发布了 Kling 4.5 预览。新视频模型可以在单次传递中生成从 3 到 45 秒长的剪辑，完整于几十种语言的口腔同步对话，立体音乐和音效。文章 Kling AI 推出了 Kling 4。
+- `01:30` **如何 Gemini 4 正在帮助科学家加快他们的研究**（原文：How Gemini 4 is helping scientists accelerate their research） — *Google Blog* · [阅读原文](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/)
+  - 抽象的 3D 数字艺术展示了复杂的复杂组成，包括透明的结玻璃带，蓝色分子格子结构，薄金棒和平滑的球体，这些球体在石脚台上摆设在梯度蓝色的背景下。
+- `01:29` **人类破坏网络使用 Claude 的俄罗斯军事招募**（原文：Anthropic Disrupts Network Using Claude for Russian Military Recruitment） — *Unite.AI* · [阅读原文](https://www.unite.ai/anthropic-disrupts-network-using-claude-for-russian-military-recruitment/)
+  - 该公司在 2026 年 12 月 15 日报道称，Anthropic 已经破坏了俄罗斯的运营，该公司利用 Claude 欺骗地招募外国国民参加俄罗斯对乌克兰的战争。该案例表明，编码和行政请求似乎是常规的，如果分为帐户和团队，可以支持一个有害的运动。2026 年 9 月，在约三个月半的活动后，人类自动系统标记了一个账户。
+- `01:07` **鲁恩推出了 Steerable LTX-2.5 视频生成的预览**（原文：uRun Launches Steerable LTX-2.5 Video Generation in Preview） — *Unite.AI* · [阅读原文](https://www.unite.ai/urun-launches-steerable-ltx-2-5-video-generation-in-preview/)
+  - 鲁恩正在通过在其实时人工智能平台上预览 LTX-2.5 向开发人员提供可引导，连续生成的视频。2026 年 12 月 15 日的发射也支持传统的完成片段，但 Run 的文档标签 API 访问了私人预览。运行等待名单要求团队描述自己和他们的项目，并表示工程师在随着访问扩大之前阅读每个请求。
+- `01:06` **詹妮弗·史密斯，Scribe 的联合创始人和首席执行官采访系列**（原文：Jennifer Smith, Co-Founder and CEO of Scribe – Interview Series） — *Unite.AI* · [阅读原文](https://www.unite.ai/jennifer-smith-co-founder-and-ceo-of-scribe-interview-series/)
+  - 詹妮弗·史密斯是 Scribe 的联合创始人和首席执行官。在创立该公司之前，她曾在麦肯锡和格雷洛克工作，在那里她看到组织很难理解员工实际上如何完成工作。这些经验塑造了她捕获运营知识，共享有效实践，并为员工和 AI 智能体提供有效工作所需的环境。Scribe 为团队和企业提供工作流程文档和分析软件。
 - `00:54` **博里斯·C。桑切斯，REIDY.AI 的创始人和总裁访谈系列**（原文：Boris C. Sanchez, Founder and President of REIDY.AI – Interview Series） — *Unite.AI* · [阅读原文](https://www.unite.ai/boris-c-sanchez-founder-and-president-of-reidy-ai-interview-series/)
   - 博里斯·桑切斯（Boris C. Sanchez）,MBA，是 REIDY.AI 的创始人和总裁。他的商业房地产经验涵盖了经纪，融资和房地产所有权，参与了超过 10 亿美元的交易。他创立了该公司，以将房地产估值，交易分析和融资整合为投资者的工作流程。REIDY.AI 是一个人工智能驱动的房地产平台，帮助投资者发现房地产，评估投资策略，并找到融资选择。
 - `00:51` **皮纳科恩添加了早期访问开放知识格式支持到 Nexus**（原文：Pinecone Adds Early-Access Open Knowledge Format Support to Nexus） — *Unite.AI* · [阅读原文](https://www.unite.ai/pinecone-adds-early-access-open-knowledge-format-support-to-nexus/)
@@ -50,7 +66,7 @@
 - `00:03` **公众的新交易平台围绕人工智能构建**（原文：Public’s new trading platform is built around AI） — *The Verge* · [阅读原文](https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform)
   - 数字经纪商公众正在推出一个新的交易平台的等待名单，其内置 AI 功能。该平台，称为 Public Pro，允许交易员与 AI 助理交谈，以拉上股票和表面趋势指标，以及创建定制交易工具。在一个由公众分享的例子中，交易者可以要求其人工智能助理「为 Tesla 创建一个现场选项热地图，标记不寻常的体积和公开兴趣的大跳跃」，它将构建一个显示在一个完全可定制的交易仪表板上的模块。
 
-## 2026-12-15（周二）· 151 条
+## 2026-12-15（周二）· 153 条
 
 **当日要点**
 
@@ -208,6 +224,8 @@
   - OpenAI 发布了一份日期为 2026 年 12 月 14 日的手稿，提出比尔猜想的一个证明，并附带一套独立的 Lean 形式化开发，对核心定理进行机器验证。手稿及 supporting 证明材料出自 OpenAI 一个未具名的内部模型；OpenAI 称这批材料处于不同验证阶段，属于原始研究数据，而非定稿学术论文。相关文件于 2026 年 12 月 15 日通过一次公开提交加入。
 - `17:18` **Anthropic 发现更大规模的 Claude 智能体团队可加速研究**（原文：Anthropic Finds Larger Claude Agent Teams Speed Up Research） — *Unite.AI* · [阅读原文](https://www.unite.ai/anthropic-finds-larger-claude-agent-teams-speed-up-research/)
   - Anthropic 发现，由更多 Claude 智能体组成的团队能够显著更快地取得研究与工程成果，有时计算成本仅小幅增加。收益因任务而异，较小的团队最终也能达到同等性能。这份 Anthropic 研究所技术报告发表于 2026 年 12 月 15 日，结合了 2026 年 3 月至 10 月的内部智能体使用数据，以及在 AI 研究、工程、数学与科学领域的对照实验。
+- `17:15` **2026 年 GSA 颁奖典礼的 19 个见解：人工智能将芯片制造转化为系统竞赛**（原文：19 insights from the GSA Awards Celebration 2026: AI turns chipmaking into a systems race） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/15/gsa-awards-celebration-2026-ai-makes-chipmaking-systems-race-gsaawardscelebration/)
+  - 半导体行业在 2026 年 GSA 颁奖典礼上迎来了一年的无情人工智能构建的创纪录结果。记忆制造商，连接专家和推断初创公司都报告了收入翻了一番或翻了一番，因为半导体领导者进入了中心阶段，对人工智能基础设施的需求超过了该行业提供芯片，系统和电源的能力。
 - `17:00` **TARSBOT 如何将具身智能从演示推向工厂车间**（原文：How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors） — *IEEE Spectrum AI* · [阅读原文](https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots)
   - 过去几年，具身智能常通过高调的演示被讨论：人形机器人在舞台上表演、灵巧手操纵物体，或具身 AI 模型学习家务任务。然而，一场更具实质意义的转变正在别处发生——真实的生产线。TARSBOT 认为，具身智能不会仅靠给机器人加装大语言模型（LLM）就走向成熟。工业部署需要一种不同的基础模型——为物理世界而训练，而非仅为信息世界。
 - `16:34` **尼乌拉机器人技术开始医院现场测试，用床运输**（原文：NEURA Robotics Begins Hospital Field Tests with Bed Transport） — *Unite.AI* · [阅读原文](https://www.unite.ai/neura-robotics-begins-hospital-field-tests-with-bed-transport/)
@@ -218,6 +236,8 @@
   - 努班克在巴西推出了 Nubank 对于 AI 而言，允许资格的客户将外部人工智能助理连接到他们的银行账户，以便获得授权的财务数据查询，并为在线购买准备 Pix 支付。2026 年 12 月 14 日的推出开始，只有部分符合条件的 Nubank Croma 和 Nubank Ultravioleta 客户，每个支付仍然需要 Nubank 应用程序中客户的批准。
 - `16:09` **萨卡纳 AI 发布了开源编码智能体和 Fugu Max V2**（原文：Sakana AI Releases Open-Source Coding Agent and Fugu Max V2） — *Unite.AI* · [阅读原文](https://www.unite.ai/sakana-ai-releases-open-source-coding-agent-and-fugu-max-v2/)
   - 萨卡纳 AI 于 2026 年 12 月 15 日发布了 Sakana Code 和 Fugu Max v2，将早期访问编码智能体与默认配置的配套模型结合起来。开发人员可以用自然语言描述任务，根据不同情况审查建议的变化，并通过 macOS 桌面应用程序或 macOS 和 Linux 的命令行界面（CLI）批准命令执行；应用程序和 CLI 是免费的，使用模型的费用是通过 Sakana API…
+- `16:00` **如何 Meesho 让 AI 清除低风险拉取请求**（原文：How Meesho lets AI clear low-risk pull requests） — *OpenAI* · [阅读原文](https://openai.com/business/customer-stories/meesho-code-review-codex)
+  - 通过 GPT‐6.1 Sol 和 Codex SDK 构建，Meesho 的代码审查系统检查了已验证的错误，并标志着对人类审查更高风险的变化。
 - `15:58` **Ixigo 同意收购 Yatra India 的控制权，为 AI 企业旅游提供了 AI 公司的控制权**（原文：Ixigo Agrees to Acquire Control of Yatra India for AI Corporate Travel） — *Unite.AI* · [阅读原文](https://www.unite.ai/ixigo-agrees-to-acquire-control-of-yatra-india-for-ai-corporate-travel/)
   - ixigo 同意在现金交易中收购 Yatra Online Limited 的控制权，该交易将 Yatra 的企业旅行客户和酒店库存与 ixigo 的商业旅行 AI 智能体结合起来。2026 年 12 月 14 日宣布的最终协议设定了每股 110 卢比的价格，完成必须获得监管和股东批准，最终的所有权水平取决于向股东提供公开报价。
 - `15:43` **网 Box 实验室筹集了 8500 万美元的 C 系列规模人工智能基础设施管理项目**（原文：NetBox Labs Raises $85M Series C to Scale AI Infrastructure Management） — *Unite.AI* · [阅读原文](https://www.unite.ai/netbox-labs-raises-85m-series-c-to-scale-ai-infrastructure-management/)
@@ -6524,7 +6544,7 @@
 - `00:20` **贝森特给了 Nvidia 10 天的时间来解决出口控制问题**（原文：Bessent Gives Nvidia 10 Days to Address Export-Control Questions） — *Unite.AI* · [阅读原文](https://www.unite.ai/bessent-gives-nvidia-10-days-to-address-export-control-questions/)
   - 据路透社报道，美国财政部长斯科特·贝森特于 2026 年 11 月 15 日表示，Nvidia 应从公司外部招聘其下一个首席执行官，其董事会和外部顾问应在 10 天内回答有关对出口控制的遵守问题的问题。在福克斯新闻周日早晨期货上，贝森特表示董事会需要一个戏剧性的变革，因为它正在寻找一个替代 Jensen Huang。
 
-## 2026-11-15（周日）· 21 条
+## 2026-11-15（周日）· 20 条
 
 **当日要点**
 
@@ -6574,20 +6594,18 @@
   - 独立「与詹森站在一起」运动的组织者在 2026 年 11 月 14 日的一篇文章中宣布，他们的公开信敦促 NVIDIA 董事会重新安置前首席执行官黄仁勋在不到 24 小时内超过了 10 万名签名。该活动报告说，总共包括 5000 多名自称的 NVIDIA 现任员工，近 1000 名前员工和 54,000 多名股东。
 - `03:05` **Anthropic 首席执行官阿莫迪承认，在创纪录的 IPO 前几天「，明年会发生什么？」存在着巨大的不确定性**（原文：Anthropic CEO Amodei admits "there's a huge uncertainty in what's going to happen next year" days before a record IPO） — *The Decoder* · [阅读原文](https://the-decoder.com/anthropic-ceo-amodei-admits-theres-a-huge-uncertainty-in-whats-going-to-happen-next-year-days-before-a-record-ipo/)
   - 在可能是历史上规模最大的 IPO 前几天，Anthropic 首席执行官 Dario Amodei 称购买计算是他公司面临的「最深层次的商业困境」。Anthropic 的承诺目前总计近 9010 亿美元，目前尚不清楚未来的收入是否会证明这些成本合理。计划的 IPO 主要是作为对这种不确定性的金融缓冲。
-- `01:30` **人工智能墓地：一个没有成功的项目和初创企业的清单**（原文：The AI graveyard: a running list of projects and startups that didn’t make it） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/14/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/)
-  - 从果多次推迟的 Siri AI 到 OpenAI 的混乱的「超级应用程序」发布，这里看看关闭或错过预期的 AI 项目。
 
 ## 信源分布
 
-- *Unite.AI* 1530 条 `████████████████████`
-- *SiliconANGLE* 320 条 `████`
-- *TechCrunch* 262 条 `███`
-- *The Decoder* 234 条 `███`
+- *Unite.AI* 1536 条 `████████████████████`
+- *SiliconANGLE* 321 条 `████`
+- *TechCrunch* 261 条 `███`
+- *The Decoder* 235 条 `███`
 - *The Verge* 155 条 `██`
 - *Wired* 83 条 `█`
 - *InfoQ AI* 82 条 `█`
 - *Marktechpost* 79 条 `█`
-- *OpenAI* 78 条 `█`
+- *OpenAI* 79 条 `█`
 - *Simon Willison* 59 条 `█`
 - *Ars Technica* 47 条 `█`
 - *ML Mastery* 32 条 `█`
@@ -6595,6 +6613,6 @@
 - *MIT News AI* 29 条 `█`
 - *MIT Tech Review* 28 条 `█`
 - *IEEE Spectrum AI* 25 条 `█`
-- *Google Blog* 23 条 `█`
+- *Google Blog* 24 条 `█`
 - *Google DeepMind* 11 条 `█`
 
