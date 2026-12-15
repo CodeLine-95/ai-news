@@ -4530,6 +4530,7 @@ TITLE_OVERRIDES = {
     'sqlite-utils 4.4': 'sqlite-utils 4.4 发布：table.transform() 与 table.extract() 新增 before_swap 回调',
     'Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out': 'Oracle 无视唱衰 AI 的空头，称其 AI 建设资金已获充足保障直至 2030 年',
     'Thinking Machines Lab Adds Zero-Mismatch RL Training to Tinker': 'Thinking Machines Lab 为 Tinker 新增零失配强化学习训练',
+    'Perplexity AI reveals Nvidia backed it with fresh funding at a cool $35B valuation': 'Perplexity AI 披露 Nvidia 加持新一轮融资，估值达 350 亿美元',
 }
 
 SUMMARY_OVERRIDES = {
@@ -9056,4 +9057,5 @@ SUMMARY_OVERRIDES = {
     'sqlite-utils 4.4': 'sqlite-utils 4.4 发布：table.transform() 与 table.extract() 现支持 before_swap= 回调。借助该回调，你可以在数据行复制完成后、替换表取代原表之前检查或修改替换表（#1064）。该功能由 GPT-6.3 Astra 提出，用于解决 Datasette 列提取实现中的一个边界情况。',
     'Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out': '尽管外界对 AI 资本开支多有质疑，Oracle 表示其 AI 基础设施建设资金已获得充分保障，可支撑到 2030 年。不过，该公司尚未履行的剩余履约义务也反映出资本支出与营收之间的差距。',
     'Thinking Machines Lab Adds Zero-Mismatch RL Training to Tinker': 'Thinking Machines Lab 于 2026 年 12 月 14 日宣布，Tinker 用户现在可以零训练器—采样器失配的方式训练大多数受支持的模型，且无需额外费用。这项名为 KL0 的能力使训练器与采样器的输出按位完全一致，从而在双方使用相同输入和权重时，确保每个 token 的对数概率完全相同。Thinking Machines 表示，该功能对吞吐量的影响几乎可以忽略。',
+    'Perplexity AI reveals Nvidia backed it with fresh funding at a cool $35B valuation': '人工智能搜索引擎 Perplexity AI Inc. 押注自主智能体的大胆策略似乎正在见效——公司今日披露了一轮大额融资，并公布了亮眼的营收数据。',
 }

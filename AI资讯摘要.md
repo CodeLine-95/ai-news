@@ -1,17 +1,17 @@
 # AI 领域重点资讯摘要
 
-> 共 **3020** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-15 09:29**
+> 共 **3019** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-15 10:30**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3020/3020 条英文，另有 0 条中文原文）；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3019/3019 条英文，另有 0 条中文原文）；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 477 · **融资** 306 · **大模型** 266 · **NVIDIA** 208 · **OpenAI** 192 · **Anthropic** 181 · **Google** 174 · **芯片** 114
+**AI Agent** 477 · **融资** 307 · **大模型** 266 · **NVIDIA** 209 · **OpenAI** 192 · **Anthropic** 181 · **Google** 174 · **芯片** 114
 
 
-## 2026-12-15（周二）· 59 条
+## 2026-12-15（周二）· 60 条
 
 **当日要点**
 
@@ -21,6 +21,8 @@
 
 **全部资讯**
 
+- `09:34` **Perplexity AI 披露 Nvidia 加持新一轮融资，估值达 350 亿美元**（原文：Perplexity AI reveals Nvidia backed it with fresh funding at a cool $35B valuation） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/14/perplexity-ai-reveals-nvidia-backed-it-with-fresh-funding-at-a-cool-35b-valuation/)
+  - 人工智能搜索引擎 Perplexity AI Inc. 押注自主智能体的大胆策略似乎正在见效——公司今日披露了一轮大额融资，并公布了亮眼的营收数据。
 - `09:14` **Thinking Machines Lab 为 Tinker 新增零失配强化学习训练**（原文：Thinking Machines Lab Adds Zero-Mismatch RL Training to Tinker） — *Unite.AI* · [阅读原文](https://www.unite.ai/thinking-machines-lab-adds-zero-mismatch-rl-training-to-tinker/)
   - Thinking Machines Lab 于 2026 年 12 月 14 日宣布，Tinker 用户现在可以零训练器—采样器失配的方式训练大多数受支持的模型，且无需额外费用。这项名为 KL0 的能力使训练器与采样器的输出按位完全一致，从而在双方使用相同输入和权重时，确保每个 token 的对数概率完全相同。Thinking Machines 表示，该功能对吞吐量的影响几乎可以忽略。
 - `08:46` **Oracle 无视唱衰 AI 的空头，称其 AI 建设资金已获充足保障直至 2030 年**（原文：Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/)
@@ -6364,7 +6366,7 @@
 - `00:04` **只有重量量化**（原文：Weight-Only Quantization） — *ML Mastery* · [阅读原文](https://machinelearningmastery.com/weight-only-quantization/)
   - 这篇文章的概述分为五部分；它们是：• 非对称的亲密定量化 • PyTorch 的训练后定量化 • GPTQ 和 AWQ • GGUF 的模型定量化 • 重量仅定量化的评估注：本文中的代码示例使用 TorchAO，需要 CUDA 支持的 PyTorch 安装。
 
-## 2026-11-14（周六）· 14 条
+## 2026-11-14（周六）· 12 条
 
 **当日要点**
 
@@ -6398,15 +6400,11 @@
   - Vercel 实验室发布了 UI SDK，这是一个为编码智能体构建的开源贝塔界面行为库。Vercel UI SDK 是一个无头的库，它运送行为，而不是完成的组件。智能体将这些行为结合到 React，Vue，Svelte，Solid 和 Web Components 的可访问组件中。您可以通过我们的 GPULeaderboard.com Chrome 扩展查看部署选项和规格。
 - `14:37` **开源文档 DB 1.0 达到通用可用性**（原文：Open Source DocumentDB 1.0 Reaches General Availability） — *InfoQ AI* · [阅读原文](https://www.infoq.com/news/2026/11/mongodb-compatible-documentdb/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering)
   - 文档 DB 1.0 是第一个开源，MIT 授权的文档数据库，基于 PostgreSQL 构建，兼容 MongoDB 线程协议的首个公开版本。大多数 MongoDB 驱动程序，工具和查询都没有变化。
-- `09:34` **诅咒追踪违反了火灾 AI 暴露的访问钥匙**（原文：Cursor Traces Breach to Access Key Exposed by Fireworks AI） — *Unite.AI* · [阅读原文](https://www.unite.ai/cursor-traces-breach-to-access-key-exposed-by-fireworks-ai/)
-  - 2026 年 11 月 13 日发布的一份事件更新中，Cursor 报告说，攻击者使用了 Cursor 发布的访问密钥，该密钥被 Fireworks AI 曝光，以复制历史编码智能体的痕迹和凭证，然后访问 Cursor 使用的特定软件工具，并分发恶意的 Claude Code 扩展构建。不到 0.01%的客户暴露了 API 凭证。
-- `09:30` **美国联邦航空局（FAA）问题在通信问题之后全国停留**（原文：FAA Issues Nationwide Ground Stop After Communications Problems） — *Unite.AI* · [阅读原文](https://www.unite.ai/faa-issues-nationwide-ground-stop-after-communications-problems/)
-  - 根据其初步声明，联邦航空管理局于 2026 年 11 月 13 日向所有美国机场发布了全国性的停机号，因为通信问题影响了多个航空路线交通管制中心。交通部长 Sean Duffy 在公开声明中表示，该问题影响了所有航空路线交通管制中心，处理高海拔交通的设施，FAA 技术人员正在调查。
 
 ## 信源分布
 
-- *Unite.AI* 1465 条 `████████████████████`
-- *SiliconANGLE* 311 条 `████`
+- *Unite.AI* 1463 条 `████████████████████`
+- *SiliconANGLE* 312 条 `████`
 - *TechCrunch* 258 条 `████`
 - *The Decoder* 233 条 `███`
 - *The Verge* 152 条 `██`
