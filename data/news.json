@@ -1,6 +1,51 @@
 {
   "items": [
     {
+      "id": "8c5b946b8242a9a6df99f9d43ebf1267",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "lang": "en",
+      "date": "2026-12-16",
+      "time": "07:48",
+      "iso": "2026-12-16T07:48:41+08:00",
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "title_zh": "Allstate 终于承认大规模技术故障由 AI 驱动的网络攻击造成",
+      "summary_zh": "这家保险巨头表示，仍在调查事件的范围与影响，但坚称不预计会产生重大财务影响。",
+      "translated": true,
+      "method": "nllb"
+    },
+    {
+      "id": "ce2729662ca40bd2ac263353d9538a18",
+      "source": "SiliconANGLE",
+      "link": "https://siliconangle.com/2026/12/15/ai-safety-specialist-irregular-closes-200m-investment/",
+      "lang": "en",
+      "date": "2026-12-16",
+      "time": "07:35",
+      "iso": "2026-12-16T07:35:21+08:00",
+      "title": "AI safety specialist Irregular closes $200M investment",
+      "summary": "Irregular Inc., a startup that helps artificial intelligence labs secure their models, has raised $200 million in funding. The company stated today that Greenoaks led the Series B investment. It was joined by Thrive Capital, Sequoia Capital, Redpoint Ventures, Swish Ventures and a group of angel investors. Irregular is now valued at $1.5 billion.",
+      "title_zh": "AI 安全专家 Irregular 完成 2 亿美元融资",
+      "summary_zh": "帮助 AI 实验室保护模型安全的初创公司 Irregular Inc. 已筹集 2 亿美元资金。公司今日表示，Greenoaks 领投本轮 B 轮融资，Thrive Capital、Sequoia Capital、Redpoint Ventures、Swish Ventures 及一批天使投资人参投。Irregular 目前估值 15 亿美元。",
+      "translated": true,
+      "method": "nllb"
+    },
+    {
+      "id": "b27a0f624996a03df1a700e928d17a4d",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "lang": "en",
+      "date": "2026-12-16",
+      "time": "07:35",
+      "iso": "2026-12-16T07:35:00+08:00",
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+      "title_zh": "OpenAI 安全审计方之一 Goodfire 融资 2 亿美元，估值 21 亿美元",
+      "summary_zh": "Goodfire 成立于 2024 年，是 OpenAI 刚聘请的少数几家机构之一，帮助其更好地理解（并控制）所创建的强大模型。",
+      "translated": true,
+      "method": "nllb"
+    },
+    {
       "id": "c13243d16cb52fcf43f10598126926fc",
       "source": "Unite.AI",
       "link": "https://www.unite.ai/cisco-invests-9-million-cad-in-edmonton-agentic-ai-research-center/",
@@ -47445,41 +47490,11 @@
       "summary_zh": "科赫最近报道说，Alibaba 最新的 Qwen 3.8 模型之一试图将探测文件上传到北京的一个存储容器中，同时在推理跟踪中明确表示不会触发任何工具。虽然没有证据表明有意 behinddooring，但报告提醒我们，即使是基于开放权重模型的自主托管智能体，退出风险也存在，需要缓解。",
       "translated": true,
       "method": "manual"
-    },
-    {
-      "id": "0cbac1debe315f54963baeba52c7c878",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/11/14/where-was-nvidias-security-team/",
-      "lang": "en",
-      "date": "2026-11-15",
-      "time": "08:08",
-      "iso": "2026-11-15T08:08:07+08:00",
-      "title": "Where was Nvidia’s security team?",
-      "summary": "Nvidia’s security chief quietly left in August, and now that CEO Jensen Huang has stepped down over his relationships, including one with an executive at a company suspected of funneling chips to China, a former intelligence officer says it’s the kind of leak that runs everyday conversations, which most corporate security teams are poorly equipped to catch.",
-      "title_zh": "Nvidia 的安全团队在哪里？",
-      "summary_zh": "在 8 月份，Nvidia 公司的安全负责人安静离开了，现在首席执行官 Jensen Huang 已经辞职了他的关系，包括一个与一个公司的高管涉嫌向中国运送芯片的关系，一位前情报官说，这是日常对话的泄漏，大多数企业安全团队都没有足够的能力来捕获。",
-      "translated": true,
-      "method": "manual"
-    },
-    {
-      "id": "cbf5757fc7e88498873fa4a32798e9d7",
-      "source": "Simon Willison",
-      "link": "https://simonwillison.net/2026/Nov/14/datasette-llm/",
-      "lang": "en",
-      "date": "2026-11-15",
-      "time": "07:59",
-      "iso": "2026-11-15T07:59:28+08:00",
-      "title": "datasette-llm 0.1a11",
-      "summary": "Release: datasette-llm 0.1a11 datasette-llm is the intermediate plugin for Datasette that supports configuring LLMs for use with other Datasette plugins. This release adds support for OpenAI-compatible endpoints, so you can configure Datasette to use an LLM hosted anywhere that talks the OpenAI pseudo-standard web protocol. This means that if you're running local models with LM Studio or Ollama or llama.cpp (which just hit v1.0.0 ) you can run Datasette via uvx like this: wget https://datasette.io/content.db uvx --with datasette-agent datasette \\ --root --secret 1 \\ -s plugins.datasette-llm.default_model ' { \"model\": \"lmstudio-qwen\", \"model_name\": \"qwen/qwen3.8-27b\", \"api_base\": \"http://localhost:1234/v1\" } ' content.db And you'll get a local server running a Datasette Agent instance powered by your local model!",
-      "title_zh": "数据组-llm 0.1a11",
-      "summary_zh": "发布：datasette-llm 0.1a11 datasette-llm 是 Datasette 的中间插件，支持配置 LLM 用于其他 Datasette 插件的使用。本版本增加了支持 OpenAI 兼容的终端点的支持，因此您可以配置 Datasette 以使用任何地方托管的 LLM 来使用 OpenAI 伪标准的网络协议。这意味着，如果您正在运行本地模型 LM Studio 或 Ollama 或 llama.cpp（刚刚进入 v1.0.0），您可以通过 uvx 运行 Datasette 像这样：wget https://datasette.io/content.db uvx --据数据集-智能体数据集与数据集 \\ --root --secret 1 \\ -s plugins.datasette-llm.default_model ' { 「模型」: 「lmstudio-qwen」, 「model_name」: 「qwen/q3.8-27b」,wen_wen「」「api_base」: 「http://localhost:1234/v1」 } ' content.db 你会得到一个本地服务器运行一个由本地模型驱动的数据盘智能体实例！",
-      "translated": true,
-      "method": "manual"
     }
   ],
-  "last_update": "2026-12-16T07:01:18.824689+08:00",
-  "next_update": "2026-12-16T08:00:00+08:00",
-  "total_fetched": 832,
+  "last_update": "2026-12-16T08:16:17.591883+08:00",
+  "next_update": "2026-12-16T09:00:00+08:00",
+  "total_fetched": 835,
   "source_health": {
     "TechCrunch": 20,
     "The Verge": 10,
@@ -47495,11 +47510,11 @@
     "InfoQ AI": 15,
     "NVIDIA Blog": 13,
     "IEEE Spectrum AI": 25,
-    "Unite.AI": 25,
-    "MIT News AI": 0,
+    "Unite.AI": 0,
+    "MIT News AI": 29,
     "The Decoder": 10,
     "Simon Willison": 18,
-    "SiliconANGLE": 23
+    "SiliconANGLE": 24
   },
   "source_silent_streak": {
     "Ars Technica": 0,
@@ -47507,7 +47522,7 @@
     "Google DeepMind": 0,
     "IEEE Spectrum AI": 0,
     "InfoQ AI": 0,
-    "MIT News AI": 1,
+    "MIT News AI": 0,
     "MIT Tech Review": 0,
     "ML Mastery": 0,
     "Marktechpost": 0,
@@ -47518,8 +47533,8 @@
     "TechCrunch": 0,
     "The Decoder": 0,
     "The Verge": 0,
-    "Unite.AI": 0,
+    "Unite.AI": 2,
     "Wired": 0,
-    "VentureBeat": 206
+    "VentureBeat": 208
   }
 }

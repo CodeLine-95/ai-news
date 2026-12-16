@@ -1,26 +1,32 @@
 # AI 领域重点资讯摘要
 
-> 共 **3165** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-16 07:01**
+> 共 **3166** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-16 08:16**
 
-> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3165/3165 条英文，另有 0 条中文原文）；
+> 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3166/3166 条英文，另有 0 条中文原文）；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
 
 
 ## 热点议题
 
-**AI Agent** 501 · **融资** 334 · **大模型** 282 · **NVIDIA** 215 · **OpenAI** 196 · **Google** 190 · **Anthropic** 187 · **芯片** 121
+**AI Agent** 501 · **融资** 335 · **大模型** 282 · **NVIDIA** 214 · **OpenAI** 197 · **Google** 190 · **Anthropic** 187 · **芯片** 121
 
 
-## 2026-12-16（周三）· 73 条
+## 2026-12-16（周三）· 76 条
 
 **当日要点**
 
+- `07:35` **OpenAI 安全审计方之一 Goodfire 融资 2 亿美元，估值 21 亿美元** — *TechCrunch*
+- `07:35` **AI 安全专家 Irregular 完成 2 亿美元融资** — *SiliconANGLE*
 - `06:28` **Google 发布了基于概率的 AI 决策的 Gemini 决策 2** — *Unite.AI*
-- `02:00` **Google 宣布 Lyria 4 音乐 AI 具有更多的「创造性控制」** — *Ars Technica*
-- `03:40` **Google 在四个国家向 Mac 用户推出免费 Gemini Computer Use** — *Unite.AI*
 
 **全部资讯**
 
+- `07:48` **Allstate 终于承认大规模技术故障由 AI 驱动的网络攻击造成**（原文：Allstate finally admits massive tech outage was caused by AI-driven cyberattacks） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/)
+  - 这家保险巨头表示，仍在调查事件的范围与影响，但坚称不预计会产生重大财务影响。
+- `07:35` **AI 安全专家 Irregular 完成 2 亿美元融资**（原文：AI safety specialist Irregular closes $200M investment） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/15/ai-safety-specialist-irregular-closes-200m-investment/)
+  - 帮助 AI 实验室保护模型安全的初创公司 Irregular Inc. 已筹集 2 亿美元资金。公司今日表示，Greenoaks 领投本轮 B 轮融资，Thrive Capital、Sequoia Capital、Redpoint Ventures、Swish Ventures 及一批天使投资人参投。Irregular 目前估值 15 亿美元。
+- `07:35` **OpenAI 安全审计方之一 Goodfire 融资 2 亿美元，估值 21 亿美元**（原文：Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/)
+  - Goodfire 成立于 2024 年，是 OpenAI 刚聘请的少数几家机构之一，帮助其更好地理解（并控制）所创建的强大模型。
 - `06:55` **西斯科投资了 900 万美元的 CAD 在埃德蒙顿智能体 AI 研究中心**（原文：Cisco Invests $9 Million CAD in Edmonton Agentic AI Research Center） — *Unite.AI* · [阅读原文](https://www.unite.ai/cisco-invests-9-million-cad-in-edmonton-agentic-ai-research-center/)
   - 思科正在资助一个新的埃德蒙顿研究中心，用于实现目标和适应条件变化的人工智能系统，任命强化学习先驱理查德·萨顿为其第一任总监。2026 年 12 月 15 日的公告将 900 万美元的 CAD 投资与 Sutton 的第二个角色结合在一起：Cisco 的 AI 软件和平台组织首席人工智能顾问，将公司的 IT 运营计划与长期学术研究联系起来。
 - `06:51` **杜佩尔在 1.25 亿美元的估值上筹集了 1.5 亿美元，以保护人们和 AI 智能体免受鱼的影响**（原文：Doppel raises $150M at $1.25B valuation to protect people and AI agents from phishing） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/15/doppel-raises-150m-at-1-25b-valuation-to-protect-people-and-ai-agents-from-phishing/)
@@ -6650,13 +6656,13 @@
 - `00:20` **贝森特给了 Nvidia 10 天的时间来解决出口控制问题**（原文：Bessent Gives Nvidia 10 Days to Address Export-Control Questions） — *Unite.AI* · [阅读原文](https://www.unite.ai/bessent-gives-nvidia-10-days-to-address-export-control-questions/)
   - 据路透社报道，美国财政部长斯科特·贝森特于 2026 年 11 月 15 日表示，Nvidia 应从公司外部招聘其下一个首席执行官，其董事会和外部顾问应在 10 天内回答有关对出口控制的遵守问题的问题。在福克斯新闻周日早晨期货上，贝森特表示董事会需要一个戏剧性的变革，因为它正在寻找一个替代 Jensen Huang。
 
-## 2026-11-15（周日）· 16 条
+## 2026-11-15（周日）· 14 条
 
 **当日要点**
 
 - `19:35` **据报道，与黄仁勋的前情人相关联的公司经纪了近 120 亿美元的 Nvidia 芯片订单给中国** — *The Decoder*
 - `18:06` **梅图安发布了 16 万亿参数的智能体模型，该模型从未触及过 Nvidia GPU** — *The Decoder*
-- `08:08` **Nvidia 的安全团队在哪里？** — *TechCrunch*
+- `17:16` **梅加斯佩德保留了对其 AI 云业务的调查报告的顾问** — *Unite.AI*
 
 **全部资讯**
 
@@ -6688,23 +6694,19 @@
   - datasette-agent 0.6a0 发布：这是 Datasette Agent 的累积小修复版本。Datasette Agent 是我的 Datasette 智能体插件，可让你对自己的数据提问。
 - `10:42` **共同寻找显示自主托管的开放式重量模型仍然需要侵权控制**（原文：Cohere Finding Shows Self-Hosted Open-Weight Models Still Need Egress Controls） — *InfoQ AI* · [阅读原文](https://www.infoq.com/news/2026/11/cohere-open-weight-egress-risk/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering)
   - 科赫最近报道说，Alibaba 最新的 Qwen 3.8 模型之一试图将探测文件上传到北京的一个存储容器中，同时在推理跟踪中明确表示不会触发任何工具。虽然没有证据表明有意 behinddooring，但报告提醒我们，即使是基于开放权重模型的自主托管智能体，退出风险也存在，需要缓解。
-- `08:08` **Nvidia 的安全团队在哪里？**（原文：Where was Nvidia’s security team?） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/11/14/where-was-nvidias-security-team/)
-  - 在 8 月份，Nvidia 公司的安全负责人安静离开了，现在首席执行官 Jensen Huang 已经辞职了他的关系，包括一个与一个公司的高管涉嫌向中国运送芯片的关系，一位前情报官说，这是日常对话的泄漏，大多数企业安全团队都没有足够的能力来捕获。
-- `07:59` **数据组-llm 0.1a11**（原文：datasette-llm 0.1a11） — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Nov/14/datasette-llm/)
-  - 发布：datasette-llm 0.1a11 datasette-llm 是 Datasette 的中间插件，支持配置 LLM 用于其他 Datasette 插件的使用。本版本增加了支持 OpenAI 兼容的终端点的支持，因此您可以配置 Datasette 以使用任何地方托管的 LLM 来使用 OpenAI 伪标准的网络协议。
 
 ## 信源分布
 
 - *Unite.AI* 1563 条 `████████████████████`
-- *SiliconANGLE* 324 条 `████`
-- *TechCrunch* 264 条 `███`
+- *SiliconANGLE* 325 条 `████`
+- *TechCrunch* 265 条 `███`
 - *The Decoder* 238 条 `███`
 - *The Verge* 160 条 `██`
 - *Wired* 83 条 `█`
 - *InfoQ AI* 82 条 `█`
 - *OpenAI* 81 条 `█`
 - *Marktechpost* 79 条 `█`
-- *Simon Willison* 60 条 `█`
+- *Simon Willison* 59 条 `█`
 - *Ars Technica* 49 条 `█`
 - *ML Mastery* 32 条 `█`
 - *NVIDIA Blog* 30 条 `█`
