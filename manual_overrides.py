@@ -4613,6 +4613,9 @@ TITLE_OVERRIDES = {
     'Aurascape nabs $55M to secure enterprise AI applications': 'Aurascape 获 5500 万美元融资，用于保护企业 AI 应用',
     'Goodfire bags $200M in funding to help frontier labs understand their AI model’s behavior': 'Goodfire 完成 2 亿美元融资，帮助前沿实验室理解其 AI 模型行为',
     'Meta brings Muse to India after forcing Instinct off WhatsApp': 'Meta 将 Muse 引入印度，此前已迫使 Instinct 退出 WhatsApp',
+    'Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)': '用 Fly Sprites 作为 Datasette Agent 的沙盒代码执行环境（Advent Day 15）',
+    'datasette-agent-sandbox-sprites 0.1a0': 'datasette-agent-sandbox-sprites 0.1a0 发布',
+    'Muse AI now has a Windows app': 'Muse AI 现已推出 Windows 应用',
 }
 
 SUMMARY_OVERRIDES = {
@@ -9222,4 +9225,7 @@ SUMMARY_OVERRIDES = {
     'Aurascape nabs $55M to secure enterprise AI applications': 'AI 安全初创公司 Aurascape Inc. 今日宣布完成 5500 万美元融资，由 Seligman Ventures 与 Mayfield 领投，Menlo Ventures、Celesta 与 CrossPoint Capital 参投。这是该公司继去年 4 月获得 5000 万美元后的又一轮 B 轮融资。',
     'Goodfire bags $200M in funding to help frontier labs understand their AI model’s behavior': '通过逆向工程大语言模型、解释其运作方式来推进 AI 安全的初创公司 Goodfire AI Inc. 今日表示，已完成 2 亿美元 C 轮融资。Goodfire 致力于帮助前沿实验室理解并控制其 AI 模型的行为。',
     'Meta brings Muse to India after forcing Instinct off WhatsApp': 'Muse 应用在印度首发时仅支持 iOS 平台。',
+    'Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)': 'Fly.io 今日发布 Sprites 2.0——其 Sprites 沙盒产品的升级版，我早在今年 1 月就写过它。我一直在寻找为 Datasette Agent 增加沙盒代码执行的方法，以支持导入任意数据、运行仅靠 SQL 查询无法表达的数据清理操作等场景。今天的视频演示了全新的 datasette-agent-sandbox-sprites 插件，这是我计划中的通用 datasette-agent-sandbox 抽象的首个后端。免责声明：Fly.io 过去曾赞助过我的工作，但我对 Sprites 的兴趣是独立的，本视频也未因此获得报酬，我不做赞助内容。',
+    'datasette-agent-sandbox-sprites 0.1a0': '发布：datasette-agent-sandbox-sprites 0.1a0。这是 Datasette Agent 的一个全新插件，可让你的智能体会话在由 Fly 新推出的 Sprites 2.0 驱动的沙盒中执行代码。详情见今天的视频演示。',
+    'Muse AI now has a Windows app': 'Meta 现正为其热门 AI 智能体 Muse 推出 Windows 应用，用户可从微软商店下载。Meta 早在 10 月就承诺 Windows 版 Muse 即将推出，正式上线距其 9 月发布 Mac 版已数月。（Mac 版的上线比 Muse 本身发布晚了一周多。）据 Windows Central 报道，这款新应用是完整的 Windows 原生应用，而非渐进式网页应用（PWA），同时支持 x64 与 ARM64 机型。你可授予该应用使用电脑的权限，但这些权限是可选的。',
 }

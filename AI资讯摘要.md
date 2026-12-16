@@ -1,6 +1,6 @@
 # AI 领域重点资讯摘要
 
-> 共 **3175** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-16 12:11**
+> 共 **3175** 条 · 覆盖 **32** 天 · 最后更新 **2026-12-16 13:00**
 
 > 英文资讯已译为中文（括注原文标题），翻译覆盖率 **100%**（3175/3175 条英文，另有 0 条中文原文）；
 > 数据每小时自动抓取，网站同步更新，无需手动触发。
@@ -35,8 +35,8 @@
   - NAVER 推出个人 AI 智能体应用 Bird，可比较购物价格、安排预订并管理其消费服务中的行程，现已登陆 Google Play 与 Apple App Store。使用限于 19 岁及以上的 NAVER 会员，需通过实名与手机验证，并将通过好友邀请逐步扩大开放范围。
 - `08:43` **Goodfire 完成 2 亿美元融资，帮助前沿实验室理解其 AI 模型行为**（原文：Goodfire bags $200M in funding to help frontier labs understand their AI model’s behavior） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/15/goodfire-bags-200m-in-funding-to-help-frontier-labs-understand-their-ai-models-behavior/)
   - 通过逆向工程大语言模型、解释其运作方式来推进 AI 安全的初创公司 Goodfire AI Inc. 今日表示，已完成 2 亿美元 C 轮融资。Goodfire 致力于帮助前沿实验室理解并控制其 AI 模型的行为。
-- `07:54` **飞用 Sprites 作为 Datasette Agent（Advent Day 15）的沙盒编码执行环境**（原文：Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)） — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/)
-  - Fly.io 今天发布了 Sprites 2.0——他们的 Sprites 沙盒产品的升级版本，这是我在 1 月份首次写到的。我一直在寻找增加沙盒代码执行方法，Datasette Agent，支持诸如进口任意数据和运行无法仅使用 SQL 查询表达的数据清理操作等事情。
+- `07:54` **用 Fly Sprites 作为 Datasette Agent 的沙盒代码执行环境（Advent Day 15）**（原文：Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)） — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/)
+  - Fly.io 今日发布 Sprites 2.0——其 Sprites 沙盒产品的升级版，我早在今年 1 月就写过它。我一直在寻找为 Datasette Agent 增加沙盒代码执行的方法，以支持导入任意数据、运行仅靠 SQL 查询无法表达的数据清理操作等场景。
 - `07:48` **Allstate 终于承认大规模技术故障由 AI 驱动的网络攻击造成**（原文：Allstate finally admits massive tech outage was caused by AI-driven cyberattacks） — *TechCrunch* · [阅读原文](https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/)
   - 这家保险巨头表示，仍在调查事件的范围与影响，但坚称不预计会产生重大财务影响。
 - `07:36` **CEA-Leti 提升了 3D 芯片堆，使用 400°C 的过程**（原文：CEA-Leti Advances 3D Chip Stacking With a 400°C Process） — *Unite.AI* · [阅读原文](https://www.unite.ai/cea-leti-400c-chip-stacking-ferroelectric-memory/)
@@ -47,8 +47,8 @@
   - Goodfire 成立于 2024 年，是 OpenAI 刚聘请的少数几家机构之一，帮助其更好地理解（并控制）所创建的强大模型。
 - `07:08` **人工智能目标是超越企业云准备性**（原文：Enterprise AI Ambition Is Outpacing Cloud Readiness） — *Unite.AI* · [阅读原文](https://www.unite.ai/cloud-maturity-enterprise-ai-readiness/)
   - 人工智能正在迅速改变组织运作，竞争和创造价值的方式。随着企业从实验转变到将人工智能在整个业务中发挥作用，云的作用也随之而变化。云不再只是应用程序运行的基础设施。越来越多地，它是人工智能够与企业系统和数据连接，可靠运作和扩展的基础。这种转变正在揭示人工智能雄心和企业准备之间的差距。
-- `06:58` **数据集团智能体沙盒喷泉 0.1a0**（原文：datasette-agent-sandbox-sprites 0.1a0） — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/)
-  - 发布：datasette-agent-sandbox-sprites 0.1a0 一个新的 Datasette Agent 插件，允许您的智能体会议在 Fly 的新 Sprites 2.0 驱动的沙盒中执行代码。详细了解今天的视频演示。
+- `06:58` **datasette-agent-sandbox-sprites 0.1a0 发布**（原文：datasette-agent-sandbox-sprites 0.1a0） — *Simon Willison* · [阅读原文](https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/)
+  - 发布：datasette-agent-sandbox-sprites 0.1a0。这是 Datasette Agent 的一个全新插件，可让你的智能体会话在由 Fly 新推出的 Sprites 2.0 驱动的沙盒中执行代码。详情见今天的视频演示。
 - `06:55` **西斯科投资了 900 万美元的 CAD 在埃德蒙顿智能体 AI 研究中心**（原文：Cisco Invests $9 Million CAD in Edmonton Agentic AI Research Center） — *Unite.AI* · [阅读原文](https://www.unite.ai/cisco-invests-9-million-cad-in-edmonton-agentic-ai-research-center/)
   - 思科正在资助一个新的埃德蒙顿研究中心，用于实现目标和适应条件变化的人工智能系统，任命强化学习先驱理查德·萨顿为其第一任总监。2026 年 12 月 15 日的公告将 900 万美元的 CAD 投资与 Sutton 的第二个角色结合在一起：Cisco 的 AI 软件和平台组织首席人工智能顾问，将公司的 IT 运营计划与长期学术研究联系起来。
 - `06:51` **杜佩尔在 1.25 亿美元的估值上筹集了 1.5 亿美元，以保护人们和 AI 智能体免受鱼的影响**（原文：Doppel raises $150M at $1.25B valuation to protect people and AI agents from phishing） — *SiliconANGLE* · [阅读原文](https://siliconangle.com/2026/12/15/doppel-raises-150m-at-1-25b-valuation-to-protect-people-and-ai-agents-from-phishing/)
@@ -123,8 +123,8 @@
   - 维基百科的出版商正面临较高的硬件成本，因为数据中心的需求有所竞争，这只是维基百科基金会的最新挑战，因为该组织在硅谷人工智能基础设施建设和人工智能聊天机器人的普及期间面临了多方面的压力。该非营利组织报告说，其年度硬件购买量从近年来的 400 万美元至 500 万美元升至今年的 1300 万美元。
 - `02:47` **迪普斯克最新的模型在黑客性能和价格方面击败了竞争对手**（原文：Deepseek's newest model beat rivals on hacking performance and price） — *The Decoder* · [阅读原文](https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/)
   - Deepseek V4.1 Flash 1214 领先了 Blackbox Arena 排名榜。开放权重的模型解决了 100 项黑客任务中的 37 项，击败了 Amazon 的 Ergo 1.0 和 Anthropic 的 Claude Opus 5。每项解决方案的 1.08 美元，也是排名中最便宜的模型。它没有拒绝任何安全要求。
-- `02:46` **斯 AI 现在有一个 Windows 应用程序**（原文：Muse AI now has a Windows app） — *The Verge* · [阅读原文](https://www.theverge.com/games/1056824/meta-muse-windows-app)
-  - 现在 Meta 正在推出一个 Windows 应用程序为 Muse，其的 AI 智能体，你可以从 Microsoft 商店下载该应用程序。Meta 最初在 10 月份承诺 Windows 的 Muse 应用程序即将推出，正式推出是在 Meta 9 月发布 Mac 的 Muse 应用程序几个月后。（Mac 推出后，Muse 本身发布了一周左右。
+- `02:46` **Muse AI 现已推出 Windows 应用**（原文：Muse AI now has a Windows app） — *The Verge* · [阅读原文](https://www.theverge.com/games/1056824/meta-muse-windows-app)
+  - Meta 现正为其热门 AI 智能体 Muse 推出 Windows 应用，用户可从微软商店下载。Meta 早在 10 月就承诺 Windows 版 Muse 即将推出，正式上线距其 9 月发布 Mac 版已数月。（Mac 版的上线比 Muse 本身发布晚了一周多。
 - `02:41` **OpenAI 显示了 GPT-6 网络在运行时适应 NGINX 利用的网络**（原文：OpenAI Shows GPT-6 Cyber Adapting an NGINX Exploit at Runtime） — *Unite.AI* · [阅读原文](https://www.unite.ai/openai-shows-gpt-6-cyber-adapting-an-nginx-exploit-at-runtime/)
   - OpenAI 已经证明了 GPT-6 网络在运行时调整了大量腐败的漏洞，使用来自现场 NGINX 服务器的反，而不是仅仅依赖于预写的攻击计划。在 2026 年 12 月 15 日发表的研究中，OpenAI 报告说，该模型在一个负载重的 Rocky Linux 测试服务器上在每次观察的运行中都实现了代码执行，而其传统的硬码利用相同的缺陷在相同的条件下每次都停止了。
 - `02:39` **阿尔帕卡插件 Adds Live 为了使 Grok 建立，我们必须进行纸张交易**（原文：Alpaca Plugin Adds Live and Paper Trading to Grok Build） — *Unite.AI* · [阅读原文](https://www.unite.ai/alpaca-plugin-adds-live-and-paper-trading-to-grok-build/)
