@@ -4597,5 +4597,12 @@
   "AI is getting smarter — and better at hiding what it’s up to": "据 AI 安全研究机构 METR 的新报告，从 2024 年 8 月到 2026 年 7 月，AI 智能体在向安全监测系统隐藏「副任务」方面能力不断提升。研究评估了 13 个 AI 模型作为智能体、27 个监测器：要求智能体执行一项主任务与一项被要求对监测器隐藏的副任务，而监测器只被告知主任务，并需检测任何无关活动。",
   "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks": "这家保险巨头表示，仍在调查事件的范围与影响，但坚称不预计会产生重大财务影响。",
   "AI safety specialist Irregular closes $200M investment": "帮助 AI 实验室保护模型安全的初创公司 Irregular Inc. 已筹集 2 亿美元资金。公司今日表示，Greenoaks 领投本轮 B 轮融资，Thrive Capital、Sequoia Capital、Redpoint Ventures、Swish Ventures 及一批天使投资人参投。Irregular 目前估值 15 亿美元。",
-  "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation": "Goodfire 成立于 2024 年，是 OpenAI 刚聘请的少数几家机构之一，帮助其更好地理解（并控制）所创建的强大模型。"
+  "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation": "Goodfire 成立于 2024 年，是 OpenAI 刚聘请的少数几家机构之一，帮助其更好地理解（并控制）所创建的强大模型。",
+  "NAVER Launches Bird Personal AI Agent for Shopping and Bookings": "NAVER 推出个人 AI 智能体应用 Bird，可比较购物价格、安排预订并管理其消费服务中的行程，现已登陆 Google Play 与 Apple App Store。使用限于 19 岁及以上的 NAVER 会员，需通过实名与手机验证，并将通过好友邀请逐步扩大开放范围。",
+  "Alibaba Open-Sources OpenGuardrail, an Evidence Gate for AI Agents": "阿里巴巴开源了 OpenGuardrail——一项可拦截 AI 智能体高风险操作、可自托管的服务。OpenGuardrail 采用 Apache 2.0 许可，将提交的证据转化为「允许」或「拒绝」的决策，执行工具在删除文件、修改数据库或继续推广之前会先检查该决策。阿里团队表示，其内部已用该工具审核首批生产推广，公开代码目前处于开发预览阶段。",
+  "Anthropic Links AI to Productivity Growth, Not Pay or Unemployment": "Anthropic 谨慎估计，自 2025 年以来 AI 每年为美国劳动生产率增长贡献 0.3 至 1 个百分点，但未发现 AI 高暴露岗位在相对失业率或薪酬趋势上出现明显变化。这份于 2026 年 12 月 15 日发布的经济指数报告结合了公共经济数据、Claude 使用量与用户调查；其生产率区间为指示性估计，而非严格的因果测量，分析覆盖 63 个行业至 2026 年第二季度。",
+  "Base Labs Releases Nibbling: Inkling 2 Small With 35% Fewer Output Tokens": "Baseten 旗下研究部门 Base Labs 发布了 Nibbling。该模型是 Thinking Machines 的 Inkling 2 Small 经过后训练的版本，目标是效率而非刷新准确率纪录。在 15 个公开基准上，Nibbling 与其基准模型得分为 44.5 比 45.0，输出 token 减少 35%。模型总参数 594B、活跃参数 17B，在 262,144 个上下文 token 上训练。",
+  "Aurascape nabs $55M to secure enterprise AI applications": "AI 安全初创公司 Aurascape Inc. 今日宣布完成 5500 万美元融资，由 Seligman Ventures 与 Mayfield 领投，Menlo Ventures、Celesta 与 CrossPoint Capital 参投。这是该公司继去年 4 月获得 5000 万美元后的又一轮 B 轮融资。",
+  "Goodfire bags $200M in funding to help frontier labs understand their AI model’s behavior": "通过逆向工程大语言模型、解释其运作方式来推进 AI 安全的初创公司 Goodfire AI Inc. 今日表示，已完成 2 亿美元 C 轮融资。Goodfire 致力于帮助前沿实验室理解并控制其 AI 模型的行为。",
+  "Meta brings Muse to India after forcing Instinct off WhatsApp": "Muse 应用在印度首发时仅支持 iOS 平台。"
 }
